@@ -1,0 +1,413 @@
+[
+  {
+    "id": "sociedade",
+    "label": {
+      "pt": "Sociedade",
+      "en": "Society",
+      "fr": "Société"
+    },
+    "text": {
+      "pt": "A sociedade deve se apoiar em quê?",
+      "en": "What should society rest on?",
+      "fr": "Sur quoi la société devrait-elle reposer ?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "pt": "Fé, família e tradição da nação",
+          "en": "Faith, family and national tradition",
+          "fr": "Foi, famille et tradition de la nation"
+        },
+        "effects": {
+          "moral": 12,
+          "religiao": 20,
+          "imigracao": 82
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "pt": "Costumes e fé, mudando devagar",
+          "en": "Custom and faith, changing slowly",
+          "fr": "Coutumes et foi, avec une évolution lente"
+        },
+        "effects": {
+          "moral": 32,
+          "religiao": 42,
+          "imigracao": 60
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "pt": "Cada um vive como quiser",
+          "en": "Live and let live",
+          "fr": "Vivre et laisser vivre"
+        },
+        "effects": {
+          "moral": 55,
+          "religiao": 60,
+          "imigracao": 40
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "pt": "Igualdade, diversidade e direitos civis",
+          "en": "Equality, diversity and civil rights",
+          "fr": "Égalité, diversité et droits civils"
+        },
+        "effects": {
+          "moral": 80,
+          "religiao": 75,
+          "imigracao": 20
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "pt": "Tradição e ordem, sem religião",
+          "en": "Tradition and order, without religion",
+          "fr": "Tradition et ordre, sans religion"
+        },
+        "effects": {
+          "moral": 25,
+          "religiao": 82,
+          "imigracao": 65
+        }
+      },
+      {
+        "id": "F",
+        "text": {
+          "pt": "Fé a serviço da justiça social",
+          "en": "Faith in service of social justice",
+          "fr": "La foi au service de la justice sociale"
+        },
+        "effects": {
+          "moral": 72,
+          "religiao": 25,
+          "imigracao": 30
+        }
+      }
+    ]
+  },
+  {
+    "id": "poder",
+    "label": {
+      "pt": "Poder",
+      "en": "Power",
+      "fr": "Pouvoir"
+    },
+    "text": {
+      "pt": "Como o poder deve ser organizado?",
+      "en": "How should power be organized?",
+      "fr": "Comment le pouvoir doit-il être organisé ?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "pt": "Líder ou partido único, centralizado",
+          "en": "A single leader or party, centralized",
+          "fr": "Un chef ou un parti unique, centralisé"
+        },
+        "effects": {
+          "representacao": 15,
+          "estrutura": 18,
+          "poder": 85
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "pt": "Elites decidem, com voto limitado",
+          "en": "Elites decide, with limited voting",
+          "fr": "Les élites décident, avec un vote limité"
+        },
+        "effects": {
+          "representacao": 40,
+          "estrutura": 38,
+          "poder": 65
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "pt": "Democracia com freios e contrapesos",
+          "en": "Democracy with checks and balances",
+          "fr": "Démocratie avec freins et contrepoids"
+        },
+        "effects": {
+          "representacao": 78,
+          "estrutura": 45,
+          "poder": 42
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "pt": "Estado mínimo ou nenhum",
+          "en": "Little or no state",
+          "fr": "Peu d'État, voire aucun"
+        },
+        "effects": {
+          "representacao": 70,
+          "estrutura": 88,
+          "poder": 12
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "pt": "Sem Estado, conselhos ou contratos",
+          "en": "No state, councils or contracts",
+          "fr": "Pas d'État : conseils ou contrats"
+        },
+        "effects": {
+          "representacao": 90,
+          "estrutura": 95,
+          "poder": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "economia",
+    "label": {
+      "pt": "Economia",
+      "en": "Economy",
+      "fr": "Économie"
+    },
+    "text": {
+      "pt": "Quem deve controlar a produção?",
+      "en": "Who should control production?",
+      "fr": "Qui doit contrôler la production ?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "pt": "Produção coletiva e planejada, sem patrões",
+          "en": "Collective, planned production, no bosses",
+          "fr": "Production collective et planifiée, sans patrons"
+        },
+        "effects": {
+          "economia": 92,
+          "controle": 92,
+          "comercio": 80
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "pt": "Cooperativas, Estado social e regulação",
+          "en": "Co-ops, welfare state and regulation",
+          "fr": "Coopératives, État-providence et régulation"
+        },
+        "effects": {
+          "economia": 76,
+          "controle": 66,
+          "comercio": 55
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "pt": "Mercado com regras e rede de proteção",
+          "en": "Markets with rules and a safety net",
+          "fr": "Marché régulé, avec un filet de sécurité"
+        },
+        "effects": {
+          "economia": 42,
+          "controle": 44,
+          "comercio": 42
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "pt": "Patrões e sindicatos unidos pelo Estado",
+          "en": "Bosses and unions united by the state",
+          "fr": "Patrons et syndicats unis sous l'égide de l'État"
+        },
+        "effects": {
+          "economia": 65,
+          "controle": 84,
+          "comercio": 88
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "pt": "Empresas nacionais protegidas pelo Estado",
+          "en": "National firms shielded by the state",
+          "fr": "Entreprises nationales protégées par l'État"
+        },
+        "effects": {
+          "economia": 38,
+          "controle": 60,
+          "comercio": 80
+        }
+      },
+      {
+        "id": "F",
+        "text": {
+          "pt": "Livre comércio e impostos mínimos",
+          "en": "Free trade and minimal taxes",
+          "fr": "Libre-échange et impôts minimes"
+        },
+        "effects": {
+          "economia": 12,
+          "controle": 8,
+          "comercio": 12
+        }
+      }
+    ]
+  },
+  {
+    "id": "mundo",
+    "label": {
+      "pt": "Mundo",
+      "en": "World",
+      "fr": "Monde"
+    },
+    "text": {
+      "pt": "Como o país deve agir no mundo?",
+      "en": "How should the country act abroad?",
+      "fr": "Comment le pays doit-il agir à l'étranger ?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "pt": "Potência militar influente",
+          "en": "An influential military power",
+          "fr": "Une puissance militaire influente"
+        },
+        "effects": {
+          "diplomacia": 85,
+          "intervencao": 15
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "pt": "Defesa forte e aliados próximos",
+          "en": "Strong defense and close allies",
+          "fr": "Défense solide et alliés proches"
+        },
+        "effects": {
+          "diplomacia": 60,
+          "intervencao": 40
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "pt": "Diplomacia antes da força",
+          "en": "Diplomacy before force",
+          "fr": "La diplomatie avant la force"
+        },
+        "effects": {
+          "diplomacia": 30,
+          "intervencao": 62
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "pt": "Armado, mas fora de guerras alheias",
+          "en": "Armed, but out of others' wars",
+          "fr": "Armé, mais à l'écart des guerres des autres"
+        },
+        "effects": {
+          "diplomacia": 70,
+          "intervencao": 80
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "pt": "Paz e não intervenção, sempre",
+          "en": "Peace and non-intervention, always",
+          "fr": "Toujours la paix et la non-intervention"
+        },
+        "effects": {
+          "diplomacia": 8,
+          "intervencao": 90
+        }
+      }
+    ]
+  },
+  {
+    "id": "tecnologia",
+    "label": {
+      "pt": "Tecnologia",
+      "en": "Technology",
+      "fr": "Technologie"
+    },
+    "text": {
+      "pt": "Qual deve ser o papel da tecnologia?",
+      "en": "What role should technology play?",
+      "fr": "Quel doit être le rôle de la technologie ?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": {
+          "pt": "Voltar à natureza, sem indústria",
+          "en": "Back to nature, no industry",
+          "fr": "Retour à la nature, sans industrie"
+        },
+        "effects": {
+          "tecnologia": 8
+        }
+      },
+      {
+        "id": "B",
+        "text": {
+          "pt": "Natureza acima do progresso",
+          "en": "Nature before progress",
+          "fr": "La nature avant le progrès"
+        },
+        "effects": {
+          "tecnologia": 30
+        }
+      },
+      {
+        "id": "C",
+        "text": {
+          "pt": "Equilíbrio entre progresso e natureza",
+          "en": "Balance progress and nature",
+          "fr": "Concilier progrès et nature"
+        },
+        "effects": {
+          "tecnologia": 50
+        }
+      },
+      {
+        "id": "D",
+        "text": {
+          "pt": "Tecnologia e indústria como motor",
+          "en": "Technology and industry as the engine",
+          "fr": "La technologie et l'industrie comme moteur"
+        },
+        "effects": {
+          "tecnologia": 72
+        }
+      },
+      {
+        "id": "E",
+        "text": {
+          "pt": "Acelerar a tecnologia, sem freios",
+          "en": "Accelerate technology, no brakes",
+          "fr": "Accélérer la technologie, sans frein"
+        },
+        "effects": {
+          "tecnologia": 92
+        }
+      }
+    ]
+  }
+]

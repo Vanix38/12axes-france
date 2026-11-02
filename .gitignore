@@ -1,0 +1,59 @@
+# Java
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+hs_err_pid*
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/.npm-cache/
+frontend/.vite/
+*.tsbuildinfo
+.tools/
+
+# Local env / secrets
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+*.log
+.claude/*.json
+.claude/*.lock
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.cursor/
+*.swp
+*~
+
+# Analytics
+analytics/
+
+# Python (ferramentas de auditoria)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Superpowers (specs/plans gerados pelo plugin)
+docs/superpowers/
+.claude/skills/superpowers*/
+.codex-run
+
+# Materiais de referência visual
+docs/
+
+# Artefatos de screenshots do Playwright MCP
+.playwright-mcp/
+
+# Generated marketing / brag exports
+brag-output/
