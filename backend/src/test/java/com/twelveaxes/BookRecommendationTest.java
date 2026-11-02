@@ -72,17 +72,11 @@ class BookRecommendationTest {
     }
 
     @Test
-    void usesBrazilianStoreAndTagInPortuguese() throws Exception {
-        assertThat(result("pt").bookRecommendations()).allSatisfy(book -> {
+    void usesFrenchStoreInFrench() throws Exception {
+        assertThat(result("fr").bookRecommendations()).allSatisfy(book -> {
             assertThat(book.title()).isNotBlank();
-            assertThat(book.url()).startsWith("https://www.amazon.com.br/").contains("tag=12axes-20");
+            assertThat(book.url()).startsWith("https://www.amazon.fr/");
         });
-    }
-
-    @Test
-    void usesUsStoreAndTagInEnglish() throws Exception {
-        assertThat(result("en").bookRecommendations()).allSatisfy(book ->
-                assertThat(book.url()).startsWith("https://www.amazon.com/").contains("tag=12axes0d-20"));
     }
 
     @Test

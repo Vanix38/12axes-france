@@ -5,80 +5,6 @@
 import { poleUse } from './pole-icons.mjs';
 
 export const FILTER_STR = {
-  pt: {
-    filterBtn: 'Filtros',
-    filterTitle: 'Filtros avançados',
-    filterDesc: 'Filtre por inclinação nos 12 eixos políticos, intensidade e outras características.',
-    axesHeading: 'Posição nos 12 eixos políticos',
-    axesSubtitle: 'Selecione o polo desejado em cada eixo para encontrar perfis alinhados:',
-    intensityLabel: 'Intensidade:',
-    intensityAny: 'Qualquer inclinação',
-    intensityStrong: 'Posição forte (≥ 60%)',
-    religionsHeading: 'Tradição religiosa / espiritual',
-    erasHeading: 'Época histórica',
-    clearAll: 'Limpar tudo',
-    applyBtn: 'Ver resultados',
-    activeFiltersLabel: 'Filtros ativos:',
-    close: 'Fechar painel',
-    foundCount: (n) => `${n} ${n === 1 ? 'perfil encontrado' : 'perfis encontrados'}`,
-    allPoles: 'Ambos os polos',
-    religions: {
-      catholic: 'Católica',
-      protestant: 'Protestante',
-      orthodox: 'Ortodoxa',
-      judaism: 'Judaísmo',
-      islam: 'Islã',
-      buddhism: 'Budismo',
-      hinduism: 'Hinduísmo',
-      other: 'Outra religião',
-      secular: 'Laico / Sem religião'
-    },
-    eras: {
-      antiguidade: 'Antiguidade',
-      medieval: 'Idade Média',
-      moderna: 'Idade Moderna',
-      xix: 'Século XIX',
-      xx: 'Século XX',
-      xxi: 'Século XXI'
-    }
-  },
-  en: {
-    filterBtn: 'Filters',
-    filterTitle: 'Advanced filters',
-    filterDesc: 'Filter by leaning across the 12 political axes, intensity and attributes.',
-    axesHeading: 'Position across the 12 political axes',
-    axesSubtitle: 'Select the desired pole on each axis to find matching profiles:',
-    intensityLabel: 'Intensity:',
-    intensityAny: 'Any leaning',
-    intensityStrong: 'Strong stance (≥ 60%)',
-    religionsHeading: 'Religious / spiritual tradition',
-    erasHeading: 'Historical era',
-    clearAll: 'Clear all',
-    applyBtn: 'View results',
-    activeFiltersLabel: 'Active filters:',
-    close: 'Close panel',
-    foundCount: (n) => `${n} ${n === 1 ? 'profile found' : 'profiles found'}`,
-    allPoles: 'Both poles',
-    religions: {
-      catholic: 'Catholic',
-      protestant: 'Protestant',
-      orthodox: 'Orthodox',
-      judaism: 'Judaism',
-      islam: 'Islam',
-      buddhism: 'Buddhism',
-      hinduism: 'Hinduism',
-      other: 'Other religion',
-      secular: 'Secular / Non-religious'
-    },
-    eras: {
-      antiguidade: 'Antiquity',
-      medieval: 'Middle Ages',
-      moderna: 'Early modern era',
-      xix: '19th century',
-      xx: '20th century',
-      xxi: '21st century'
-    }
-  },
   fr: {
     filterBtn: 'Filtres',
     filterTitle: 'Filtres avancés',
@@ -248,7 +174,7 @@ export function renderFilterDrawer({ axes, locale, type = 'generic', escapeHtml 
 }
 
 // Client-side script para gerenciar filtros avançados em tempo real
-export function renderClientFilterScript({ cardSelector = '.ic', hasHistorical = false, locale = 'pt' }) {
+export function renderClientFilterScript({ cardSelector = '.ic', hasHistorical = false, locale = 'fr' }) {
   const t = FILTER_STR[locale];
   return `
 const S = window.__SCRIPT_STRINGS__;

@@ -112,11 +112,11 @@ class AxisAnalysisServiceTest {
     }
 
     @Test
-    void everyWrittenAxisHasTheSevenTextsInPortugueseAndEnglish() throws Exception {
+    void everyWrittenAxisHasTheSevenTextsInPortugueseAndFrench() throws Exception {
         Map<String, String> pt = texts("/data/axis-analysis.json");
-        Map<String, String> en = texts("/data/i18n/en/axis-analysis.json");
+        Map<String, String> fr = texts("/data/i18n/fr/axis-analysis.json");
 
-        assertThat(new TreeSet<>(en.keySet())).isEqualTo(new TreeSet<>(pt.keySet()));
+        assertThat(new TreeSet<>(fr.keySet())).isEqualTo(new TreeSet<>(pt.keySet()));
         Set<String> axisIds = pt.keySet().stream().map(key -> key.substring(0, key.indexOf('.'))).collect(Collectors.toSet());
         assertThat(axisIds).isNotEmpty();
         for (String axisId : axisIds) {
@@ -125,23 +125,23 @@ class AxisAnalysisServiceTest {
             }
         }
         assertThat(pt.values()).allSatisfy(text -> assertThat(text).isNotBlank());
-        assertThat(en.values()).allSatisfy(text -> assertThat(text).isNotBlank());
+        assertThat(fr.values()).allSatisfy(text -> assertThat(text).isNotBlank());
     }
 
-    // Os quatro lotes de textos estao escritos: 12 eixos x 7 inclinacoes, em PT e EN.
+    // Os quatro lotes de textos estao escritos: 12 eixos x 7 inclinacoes, em PT e FR.
     @Test
     void allTwelveAxesAreCovered() throws Exception {
         Map<String, String> pt = texts("/data/axis-analysis.json");
-        Map<String, String> en = texts("/data/i18n/en/axis-analysis.json");
+        Map<String, String> fr = texts("/data/i18n/fr/axis-analysis.json");
 
         for (var axis : dataService.getAxes("pt")) {
             for (String levelKey : LEVEL_KEYS) {
                 assertThat(pt).containsKey(axis.id() + "." + levelKey);
-                assertThat(en).containsKey(axis.id() + "." + levelKey);
+                assertThat(fr).containsKey(axis.id() + "." + levelKey);
             }
         }
         assertThat(pt).hasSize(84);
-        assertThat(en).hasSize(84);
+        assertThat(fr).hasSize(84);
     }
 
     @Test

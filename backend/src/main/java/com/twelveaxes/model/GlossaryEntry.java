@@ -3,7 +3,7 @@ package com.twelveaxes.model;
 import java.util.List;
 
 /**
- * Entrada de data/glossary.json (e do overlay i18n/en/glossary.json).
+ * Entrada de data/glossary.json (e do overlay i18n/fr/glossary.json).
  *
  * @param match trechos do texto da pergunta que acionam o termo; vazio quando o idioma não usa o termo
  */

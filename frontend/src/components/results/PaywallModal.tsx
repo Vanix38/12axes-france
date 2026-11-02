@@ -1,5 +1,5 @@
 import { useState, type CSSProperties, type FormEvent } from 'react';
-import { LANG, t } from '../../i18n';
+import { t } from '../../i18n';
 import { isValidEmail, loadBuyerEmail, saveBuyerEmail } from '../../utils/buyerEmail';
 import { catStyle } from '../../utils/ideologyColors';
 import { InfoSheet } from './InfoSheet';
@@ -15,8 +15,8 @@ export function PaywallModal({ access, category, onClose }: { access: PremiumAcc
   const { state, purchase } = access;
   const busy = state.status === 'locked' && state.busy;
   const problem = state.status === 'locked' ? state.problem : null;
-  // Em reais o pagamento é da AbacatePay, que só recebe o e-mail do comprador (pedido aqui); em dólar a Paddle pede o dela.
-  const needsEmail = LANG === 'pt';
+  // Pagamento internacional (USD): o provedor pede o e-mail dele, não precisamos coletá-lo aqui.
+  const needsEmail = false;
   const [email, setEmail] = useState(loadBuyerEmail);
   const [emailInvalid, setEmailInvalid] = useState(false);
 

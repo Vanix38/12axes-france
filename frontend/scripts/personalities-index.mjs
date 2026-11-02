@@ -1,4 +1,4 @@
-// Página /personalities (e /en/personalities): catálogo agrupado por área de
+// Página /personalities : catálogo agrupado por área de
 // atuação, com busca, filtro por área, retrato e a "faixa" de 12 ícones de polo.
 // Reaproveita o CSS do catálogo de ideologias e soma os estilos do card com foto.
 import { siteHeader } from './site-header.mjs';
@@ -11,26 +11,6 @@ import { buildCardPoles, renderFilterButton, renderFilterDrawer, renderClientFil
 export const AREA_ORDER = ['politico', 'teorico', 'filosofo', 'economista', 'intelectual', 'ativista', 'religioso', 'empresario'];
 
 export const AREA_LABELS = {
-  pt: {
-    politico: 'Política',
-    religioso: 'Religião',
-    economista: 'Economia',
-    filosofo: 'Filosofia',
-    teorico: 'Teoria política',
-    empresario: 'Empresariado',
-    intelectual: 'Vida intelectual',
-    ativista: 'Ativismo'
-  },
-  en: {
-    politico: 'Politics',
-    religioso: 'Religion',
-    economista: 'Economics',
-    filosofo: 'Philosophy',
-    teorico: 'Political theory',
-    empresario: 'Business',
-    intelectual: 'Intellectual life',
-    ativista: 'Activism'
-  },
   fr: {
     politico: 'Politique',
     religioso: 'Religion',
@@ -44,82 +24,6 @@ export const AREA_LABELS = {
 };
 
 const STR = {
-  pt: {
-    skip: 'Pular para a lista',
-    catalogNav: 'Catálogo',
-    homeAria: '12 axes, página inicial',
-    eyebrow: 'Catálogo',
-    lead: (n) => `${n} líderes, pensadores, economistas e ativistas mapeados pelo 12 Axes, organizados por área de atuação. Cada um tem foto, biografia curta e perfil completo nos 12 eixos.`,
-    stats: ['personalidades', 'áreas de atuação', 'eixos por perfil'],
-    areasAria: 'Áreas de atuação',
-    searchLabel: 'Buscar personalidade',
-    searchPlaceholder: 'Buscar nome, cargo ou época',
-    filterAria: 'Filtrar por área de atuação',
-    count: ['personalidade', 'personalidades'],
-    viewProfile: 'Ver perfil',
-    dnaNote:
-      '<b>Como ler a faixa de 12 ícones:</b> cada ícone é um eixo e mostra o polo para onde a pessoa pende. Quanto mais forte o ícone, mais intensa a posição. Passe o mouse para ver os valores.',
-    legendAria: 'Polos de cada eixo, na ordem da faixa',
-    emptyTitle: 'Nenhuma personalidade encontrada',
-    emptyText: 'Tente outro termo ou limpe os filtros.',
-    found: ['personalidade encontrada', 'personalidades encontradas'],
-    clear: 'Limpar filtros',
-    credit: 'Retratos: Wikimedia Commons / Wikipédia, conforme a fonte indicada em cada perfil.',
-    portraitAlt: (name) => `Retrato de ${name}`,
-    ctaTitle: 'Com quem você mais se parece?',
-    ctaText: (n) => `Responda ao quiz e descubra quais destas ${n} personalidades pensam mais como você.`,
-    takeTheTest: 'Fazer o teste',
-    footer: 'Quiz político independente · 12axes.vercel.app · © 2026. Todos os direitos reservados',
-    otherLang: { label: 'English', href: '/en/personalities' },
-    descriptions: {
-      politico: 'Chefes de Estado, parlamentares, revolucionários e líderes partidários que exerceram o poder ou disputaram-no.',
-      teorico: 'Autores que formularam doutrinas, programas e conceitos que orientam movimentos e governos.',
-      filosofo: 'Pensadores que discutiram justiça, liberdade, autoridade e a natureza do Estado.',
-      economista: 'Economistas cujas ideias moldaram políticas monetárias, fiscais e o debate entre mercado e Estado.',
-      intelectual: 'Escritores, historiadores, jornalistas e acadêmicos que influenciaram o debate público.',
-      ativista: 'Militantes e líderes de movimentos sociais, de direitos civis, sindicais e de causas específicas.',
-      religioso: 'Líderes e pensadores religiosos com influência direta na vida política e moral.',
-      empresario: 'Empreendedores e executivos com atuação ou influência relevante na política.'
-    }
-  },
-  en: {
-    skip: 'Skip to the list',
-    catalogNav: 'Catalog',
-    homeAria: '12 axes, home page',
-    eyebrow: 'Catalog',
-    lead: (n) => `${n} leaders, thinkers, economists and activists mapped by 12 Axes, organized by field. Each one has a photo, a short bio and a full profile across the 12 axes.`,
-    stats: ['personalities', 'fields', 'axes per profile'],
-    areasAria: 'Fields',
-    searchLabel: 'Search personality',
-    searchPlaceholder: 'Search name, role or era',
-    filterAria: 'Filter by field',
-    count: ['personality', 'personalities'],
-    viewProfile: 'View profile',
-    dnaNote:
-      '<b>How to read the 12-icon strip:</b> each icon is an axis and shows the pole the person leans toward. The stronger the icon, the more intense the position. Hover to see the values.',
-    legendAria: 'Poles of each axis, in strip order',
-    emptyTitle: 'No personality found',
-    emptyText: 'Try another term or clear the filters.',
-    found: ['personality found', 'personalities found'],
-    clear: 'Clear filters',
-    credit: 'Portraits: Wikimedia Commons / Wikipedia, as credited on each profile.',
-    portraitAlt: (name) => `Portrait of ${name}`,
-    ctaTitle: 'Who do you resemble most?',
-    ctaText: (n) => `Take the quiz and find out which of these ${n} personalities think most like you.`,
-    takeTheTest: 'Take the test',
-    footer: 'Independent political quiz · 12axes.vercel.app · © 2026. All rights reserved',
-    otherLang: { label: 'Português', href: '/personalities' },
-    descriptions: {
-      politico: 'Heads of state, lawmakers, revolutionaries and party leaders who held power or fought for it.',
-      teorico: 'Authors who formulated the doctrines, programs and concepts that guide movements and governments.',
-      filosofo: 'Thinkers who debated justice, liberty, authority and the nature of the state.',
-      economista: 'Economists whose ideas shaped monetary and fiscal policy and the market-versus-state debate.',
-      intelectual: 'Writers, historians, journalists and academics who shaped public debate.',
-      ativista: 'Militants and leaders of social, civil rights, labor and single-issue movements.',
-      religioso: 'Religious leaders and thinkers with direct influence on political and moral life.',
-      empresario: 'Entrepreneurs and executives with a relevant role or influence in politics.'
-    }
-  },
   fr: {
     skip: 'Aller à la liste',
     catalogNav: 'Catalogue',
@@ -146,7 +50,6 @@ const STR = {
     ctaText: (n) => `Répondez au quiz et découvrez lesquelles de ces ${n} personnalités pensent le plus comme vous.`,
     takeTheTest: 'Faire le test',
     footer: 'Quiz politique indépendant · 12axes.vercel.app · © 2026. Tous droits réservés',
-    otherLang: { label: 'Português', href: '/personalities' },
     descriptions: {
       politico: 'Chefs d’État, parlementaires, révolutionnaires et dirigeants de partis qui ont exercé le pouvoir ou l’ont disputé.',
       teorico: 'Auteurs qui ont formulé les doctrines, programmes et concepts qui guident mouvements et gouvernements.',
@@ -177,13 +80,9 @@ export function catalogHead(L, { site, basePath, title, description, ogType, ogI
     <meta name="theme-color" content="#F4F1E8" />
     <title>${escapeHtml(title)}</title>
     <meta name="description" content="${escapeHtml(description)}" />
-    <meta name="copyright" content="${{ 'pt-BR': '© 2026 12 Axes. Todos os direitos reservados', fr: '© 2026 12 Axes. Tous droits réservés' }[L.s.htmlLang] ?? '© 2026 12 Axes. All rights reserved'}" />
+    <meta name="copyright" content="© 2026 12 Axes. Tous droits réservés" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="${url}" />
-    <link rel="alternate" hreflang="pt-BR" href="${site}${basePath}" />
-    <link rel="alternate" hreflang="en" href="${site}/en${basePath}" />
-    <link rel="alternate" hreflang="fr" href="${site}/fr${basePath}" />
-    <link rel="alternate" hreflang="x-default" href="${site}/en${basePath}" />
     ${iconLinks()}
     <meta property="og:type" content="${ogType}" />
     <meta property="og:site_name" content="12 Axes" />
@@ -296,7 +195,7 @@ ${drawerHtml}
   <p class="credit">${escapeHtml(t.credit)}</p>
   <aside class="cta"><div><h2>${escapeHtml(t.ctaTitle)}</h2><p>${escapeHtml(t.ctaText(n))}</p></div><a class="btn" href="${prefix || '/'}">${escapeHtml(t.takeTheTest)} ${ARROW}</a></aside>
 </main>
-<footer class="foot"><div class="wrap"><a class="logo" href="${prefix || '/'}"><b>12</b><span>axes</span></a><p>${escapeHtml(t.footer)} · <a href="${t.otherLang.href}">${escapeHtml(t.otherLang.label)}</a></p></div></footer>
+<footer class="foot"><div class="wrap"><a class="logo" href="${prefix || '/'}"><b>12</b><span>axes</span></a><p>${escapeHtml(t.footer)}</p></div></footer>
 <script>
 window.__SCRIPT_STRINGS__=${scriptStrings};
 document.querySelectorAll('.ph img').forEach(im=>{if(im.complete&&!im.naturalWidth)im.remove();else im.addEventListener('error',()=>im.remove())});

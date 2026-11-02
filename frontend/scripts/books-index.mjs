@@ -1,4 +1,4 @@
-// Página /books (e /en/books): catálogo de livros e obras das personalidades,
+// Página /books : catálogo de livros e obras das personalidades,
 // agrupado por área de atuação, com busca, filtro, capa/autor, ano e a faixa de 12 ícones de polo.
 import { siteHeader } from './site-header.mjs';
 import { ARROW, IDEOLOGIES_CSS } from './ideologies-index.mjs';
@@ -13,9 +13,8 @@ export function amazonAffiliateUrl(directUrl, title, authorName, locale) {
   if (directUrl && String(directUrl).trim().length > 0) {
     return directUrl;
   }
-  const isNonPt = locale !== 'pt';
-  const host = isNonPt ? AMAZON_US_HOST : AMAZON_BR_HOST;
-  const tag = isNonPt ? AMAZON_US_TAG : AMAZON_BR_TAG;
+  const host = AMAZON_US_HOST;
+  const tag = AMAZON_US_TAG;
   const query = encodeURIComponent(`${title} ${authorName}`);
   return `https://${host}/s?k=${query}&i=stripbooks&tag=${tag}`;
 }
@@ -25,88 +24,6 @@ export const AMAZON_SVG = `<svg viewBox="0 0 24 24" aria-hidden="true" width="18
 export const BOOK_ICO_SVG = `<svg class="e-read-ico" viewBox="0 0 24 24" aria-hidden="true" width="22" height="22"><path d="M4 19V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2"/><path d="M4 19a2 2 0 0 1 2-2h13"/></svg>`;
 
 const STR = {
-  pt: {
-    skip: 'Pular para a lista',
-    catalogNav: 'Catálogo',
-    homeAria: '12 axes, página inicial',
-    eyebrow: 'Biblioteca política',
-    lead: (n, cats, years) => `Uma biblioteca com ${n} obras políticas, econômicas e filosóficas fundamentais escritas pelas figuras mapeadas pelo 12 Axes. Organize por área, descubra ideias ao longo de ~${years} anos e encontre onde ler cada obra.`,
-    stats: ['obras catalogadas', 'áreas de pensamento', 'anos de história'],
-    areasAria: 'Áreas de atuação',
-    searchLabel: 'Buscar livro ou autor',
-    searchPlaceholder: 'Buscar livro, autor, ano ou corrente…  ( / )',
-    filterAria: 'Filtrar por área de atuação',
-    count: ['livro', 'livros'],
-    viewAuthor: 'Ver autor',
-    viewOnAmazon: 'Ver na Amazon',
-    authorLabel: 'Autor',
-    yearBc: (y) => `${y} a.C.`,
-    dnaNote:
-      '<b>Como ler a faixa de 12 ícones:</b> cada ícone representa a inclinação ideológica do autor nos 12 eixos. Quanto mais forte o ícone, mais nítida a posição. Passe o cursor para ver os valores.',
-    legendAria: 'Polos de cada eixo, na ordem da faixa',
-    emptyTitle: 'Nenhum livro encontrado',
-    emptyText: 'Tente outro termo de busca ou limpe os filtros.',
-    found: ['livro encontrado', 'livros encontrados'],
-    clear: 'Limpar filtros',
-    credit: 'Obras originais escritas pelas personalidades históricas e contemporâneas do catálogo 12 Axes.',
-    portraitAlt: (name) => `Retrato de ${name}`,
-    ctaTitle: 'Qual livro combina com suas ideias?',
-    ctaText: 'Responda ao quiz de 12 eixos e receba uma lista personalizada de livros das personalidades mais compatíveis com o seu resultado.',
-    takeTheTest: 'Fazer o teste',
-    footer: 'Quiz político independente · 12axes.vercel.app · © 2026. Todos os direitos reservados',
-    otherLang: { label: 'English', href: '/en/books' },
-    descriptions: {
-      filosofo: 'Tratados e diálogos clássicos sobre justiça, liberdade, natureza humana, ética e os fundamentos do Estado.',
-      teorico: 'Manifestos, programas doutrinários e teses que estruturaram grandes movimentos e modelos políticos.',
-      economista: 'Obras seminais sobre valor, mercado, moeda, comércio, tributação e intervenção estatal.',
-      politico: 'Discursos, memórias e escritos de chefes de Estado, governantes e líderes que exerceram o poder.',
-      intelectual: 'Ensaios, análises históricas, sociológicas e jornalísticas que moldaram o debate público.',
-      ativista: 'Cartas, manifestos e livros de líderes de direitos civis, lutas sindicais e movimentos sociais.',
-      religioso: 'Escritos teológicos, encíclicas e textos ético-espirituais com impacto direto na política e na sociedade.',
-      empresario: 'Livros e tratados de negócios, estratégia e inovação com forte ressonância política e econômica.'
-    }
-  },
-  en: {
-    skip: 'Skip to the list',
-    catalogNav: 'Catalog',
-    homeAria: '12 axes, home page',
-    eyebrow: 'Political library',
-    lead: (n, cats, years) => `A library of ${n} foundational political, economic, and philosophical works written by the figures mapped across the 12 Axes. Browse by field, explore ideas across ~${years} years, and find where to read each work.`,
-    stats: ['cataloged works', 'fields of thought', 'years of history'],
-    areasAria: 'Fields',
-    searchLabel: 'Search book or author',
-    searchPlaceholder: 'Search book, author, year or doctrine…  ( / )',
-    filterAria: 'Filter by field',
-    count: ['book', 'books'],
-    viewAuthor: 'View author',
-    viewOnAmazon: 'See on Amazon',
-    authorLabel: 'Author',
-    yearBc: (y) => `${y} BC`,
-    dnaNote:
-      '<b>How to read the 12-icon strip:</b> each icon shows the author\'s ideological leaning across the 12 axes. The stronger the icon, the stronger the position. Hover to see exact values.',
-    legendAria: 'Poles of each axis, in strip order',
-    emptyTitle: 'No book found',
-    emptyText: 'Try another search term or clear the filters.',
-    found: ['book found', 'books found'],
-    clear: 'Clear filters',
-    credit: 'Original works written by historical and contemporary figures mapped in the 12 Axes catalog.',
-    portraitAlt: (name) => `Portrait of ${name}`,
-    ctaTitle: 'Which book matches your ideas?',
-    ctaText: 'Take the 12-axis quiz and receive a tailored list of books written by the political figures closest to your result.',
-    takeTheTest: 'Take the test',
-    footer: 'Independent political quiz · 12axes.vercel.app · © 2026. All rights reserved',
-    otherLang: { label: 'Português', href: '/books' },
-    descriptions: {
-      filosofo: 'Classical treatises and dialogues on justice, liberty, human nature, ethics, and the state.',
-      teorico: 'Manifestos, doctrinal programs, and theses that structured major political movements and systems.',
-      economista: 'Seminal works on value, markets, money, trade, taxation, and government intervention.',
-      politico: 'Speeches, memoirs, and writings by heads of state, rulers, and leaders who held power.',
-      intelectual: 'Essays, historical, sociological, and journalistic analyses that shaped public debate.',
-      ativista: 'Letters, manifestos, and books by civil rights, labor, and grassroots movement leaders.',
-      religioso: 'Theological treatises, encyclicals, and spiritual-ethical texts with direct political impact.',
-      empresario: 'Books and treatises on business, strategy, and innovation with strong political resonance.'
-    }
-  },
   fr: {
     skip: 'Aller à la liste',
     catalogNav: 'Catalogue',
@@ -136,7 +53,6 @@ const STR = {
     ctaText: 'Répondez au quiz sur 12 axes et recevez une liste personnalisée de livres écrits par les figures politiques les plus proches de votre résultat.',
     takeTheTest: 'Faire le test',
     footer: 'Quiz politique indépendant · 12axes.vercel.app · © 2026. Tous droits réservés',
-    otherLang: { label: 'Português', href: '/books' },
     descriptions: {
       filosofo: 'Traités et dialogues classiques sur la justice, la liberté, la nature humaine, l’éthique et les fondements de l’État.',
       teorico: 'Manifestes, programmes doctrinaux et thèses qui ont structuré de grands mouvements et systèmes politiques.',
@@ -322,7 +238,7 @@ ${siteHeader({ L, basePath, current: 'books' })}
     <a class="btn" href="${prefix || '/'}">${escapeHtml(t.takeTheTest)} ${ARROW}</a>
   </aside>
 </main>
-<footer class="foot"><div class="wrap"><a class="logo" href="${prefix || '/'}"><b>12</b><span>axes</span></a><p>${escapeHtml(t.footer)} · <a href="${t.otherLang.href}">${escapeHtml(t.otherLang.label)}</a></p></div></footer>
+<footer class="foot"><div class="wrap"><a class="logo" href="${prefix || '/'}"><b>12</b><span>axes</span></a><p>${escapeHtml(t.footer)}</p></div></footer>
 <script>
 const S = ${scriptStrings};
 const q = document.getElementById('q'), chips = [...document.querySelectorAll('.chip')], cats = [...document.querySelectorAll('.cat')];

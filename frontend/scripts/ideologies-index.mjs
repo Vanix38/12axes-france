@@ -1,4 +1,4 @@
-// Página /ideologies (e /en/ideologies): catálogo agrupado por espectro, com busca,
+// Página /ideologies : catálogo agrupado por espectro, com busca,
 // filtro por espectro e a "faixa" de 12 ícones de polo que resume o vetor de cada
 // ideologia. Tem layout e CSS próprios (ideologies.css), separados do pages.css
 // das páginas de detalhe.
@@ -22,99 +22,35 @@ export const SPECTRUM = [
 export const CATEGORY_KEY = {
   'esquerda radical': 'esq-radical',
   'radical left': 'esq-radical',
+  'gauche radicale': 'esq-radical',
   esquerda: 'esquerda',
   left: 'esquerda',
+  gauche: 'esquerda',
   'esquerda tecnossocialista pós-capitalista': 'esquerda',
   'post-capitalist techno-socialist left': 'esquerda',
   centro: 'centro',
   center: 'centro',
+  centre: 'centro',
   direita: 'direita',
   right: 'direita',
+  droite: 'direita',
   'extrema direita': 'ext-direita',
   'far-right': 'ext-direita',
+  'extrême droite': 'ext-direita',
+  'extreme droite': 'ext-direita',
   'terceira posição': 'terceira',
   'third position': 'terceira',
+  'troisième position': 'terceira',
+  'troisieme position': 'terceira',
   libertário: 'libertario',
   libertarian: 'libertario',
+  libertarien: 'libertario',
   anarquismo: 'anarquismo',
-  anarchist: 'anarquismo'
+  anarchist: 'anarquismo',
+  anarchiste: 'anarquismo'
 };
 
 const STR = {
-  pt: {
-    skip: 'Pular para a lista',
-    catalogNav: 'Catálogo',
-    homeAria: '12 axes, página inicial',
-    eyebrow: 'Catálogo',
-    lead: (n) => `As ${n} correntes políticas mapeadas pelo 12 Axes, organizadas por espectro. Cada uma tem descrição e perfil completo nos 12 eixos.`,
-    stats: ['correntes', 'espectros', 'eixos por perfil'],
-    distribution: 'Distribuição no espectro',
-    distributionAria: (label, n) => `${label}: ${n} ideologias`,
-    searchLabel: 'Buscar ideologia',
-    searchPlaceholder: 'Buscar ideologia…  ( / )',
-    filterAria: 'Filtrar por espectro',
-    count: 'correntes',
-    viewProfile: 'Ver perfil',
-    dnaNote:
-      '<b>Como ler a faixa de 12 ícones:</b> cada ícone é um eixo e mostra o polo para onde a ideologia pende. Quanto mais forte o ícone, mais intensa a posição. Passe o mouse para ver os valores.',
-    legendAria: 'Polos de cada eixo, na ordem da faixa',
-    emptyTitle: 'Nenhuma ideologia encontrada',
-    emptyText: 'Tente outro termo ou limpe os filtros.',
-    found: ['ideologia encontrada', 'ideologias encontradas'],
-    clear: 'Limpar filtros',
-    ctaTitle: 'E você, onde se encaixa?',
-    ctaText: (n) => `Responda ao quiz e veja com quais dessas ${n} ideologias você é mais compatível.`,
-    takeTheTest: 'Fazer o teste',
-    footer: 'Quiz político independente · 12axes.vercel.app · © 2026. Todos os direitos reservados',
-    otherLang: { label: 'English', href: '/en/ideologies' },
-    descriptions: {
-      'esq-radical': 'Comunismo revolucionário ou de partido único, com economia planificada e forte concentração do poder do Estado.',
-      esquerda: 'Social-democracia, progressismo e maior intervenção do Estado na economia dentro da democracia liberal.',
-      centro: 'Equilíbrio entre mercado e Estado, reformas e estabilidade, com posicionamento moderado ou pragmático.',
-      direita: 'Conservadorismo, liberalismo econômico e nacionalismo moderado dentro da democracia liberal.',
-      'ext-direita': 'Rejeição explícita da democracia liberal, nacionalismo radical e concentração autoritária do poder.',
-      terceira: 'Síntese nacionalista e corporativista que rejeita tanto o capitalismo liberal quanto o marxismo.',
-      libertario: 'Estado mínimo, livre mercado, propriedade privada e liberdades individuais, sem abolir o Estado.',
-      anarquismo: 'Rejeição do Estado e de toda autoridade coercitiva, com organização social livre e voluntária.'
-    }
-  },
-  en: {
-    skip: 'Skip to the list',
-    catalogNav: 'Catalog',
-    homeAria: '12 axes, home page',
-    eyebrow: 'Catalog',
-    lead: (n) => `The ${n} political currents mapped by 12 Axes, organized by spectrum. Each one has a description and a full profile across the 12 axes.`,
-    stats: ['currents', 'spectrums', 'axes per profile'],
-    distribution: 'Distribution across the spectrum',
-    distributionAria: (label, n) => `${label}: ${n} ideologies`,
-    searchLabel: 'Search ideology',
-    searchPlaceholder: 'Search ideology…  ( / )',
-    filterAria: 'Filter by spectrum',
-    count: 'currents',
-    viewProfile: 'View profile',
-    dnaNote:
-      '<b>How to read the 12-icon strip:</b> each icon is an axis and shows the pole the ideology leans toward. The stronger the icon, the more intense the position. Hover to see the values.',
-    legendAria: 'Poles of each axis, in strip order',
-    emptyTitle: 'No ideology found',
-    emptyText: 'Try another term or clear the filters.',
-    found: ['ideology found', 'ideologies found'],
-    clear: 'Clear filters',
-    ctaTitle: 'And you, where do you fit?',
-    ctaText: (n) => `Take the quiz and see which of these ${n} ideologies you are most compatible with.`,
-    takeTheTest: 'Take the test',
-    footer: 'Independent political quiz · 12axes.vercel.app · © 2026. All rights reserved',
-    otherLang: { label: 'Português', href: '/ideologies' },
-    descriptions: {
-      'esq-radical': 'Revolutionary or one-party communism, with a planned economy and strong concentration of state power.',
-      esquerda: 'Social democracy, progressivism and greater state intervention in the economy within liberal democracy.',
-      centro: 'Balance between market and state, reform and stability, with a moderate or pragmatic stance.',
-      direita: 'Conservatism, economic liberalism and moderate nationalism within liberal democracy.',
-      'ext-direita': 'Explicit rejection of liberal democracy, radical nationalism and authoritarian concentration of power.',
-      terceira: 'Nationalist and corporatist synthesis that rejects both liberal capitalism and Marxism.',
-      libertario: 'Minimal state, free market, private property and individual liberties, without abolishing the state.',
-      anarquismo: 'Rejection of the state and of all coercive authority, with free and voluntary social organization.'
-    }
-  },
   fr: {
     skip: 'Aller à la liste',
     catalogNav: 'Catalogue',
@@ -140,7 +76,6 @@ const STR = {
     ctaText: (n) => `Répondez au quiz et voyez avec lesquelles de ces ${n} idéologies vous êtes le plus compatible.`,
     takeTheTest: 'Faire le test',
     footer: 'Quiz politique indépendant · 12axes.vercel.app · © 2026. Tous droits réservés',
-    otherLang: { label: 'Português', href: '/ideologies' },
     descriptions: {
       'esq-radical': 'Communisme révolutionnaire ou à parti unique, avec économie planifiée et forte concentration du pouvoir de l’État.',
       esquerda: 'Social-démocratie, progressisme et plus grande intervention de l’État dans l’économie au sein de la démocratie libérale.',
@@ -252,13 +187,9 @@ export function ideologiesIndexPage(L, { locale, site, gaSnippet, escapeHtml, pr
     <meta name="theme-color" content="#F4F1E8" />
     <title>${escapeHtml(title)}</title>
     <meta name="description" content="${escapeHtml(description)}" />
-    <meta name="copyright" content="${{ 'pt-BR': '© 2026 12 Axes. Todos os direitos reservados', fr: '© 2026 12 Axes. Tous droits réservés' }[L.s.htmlLang] ?? '© 2026 12 Axes. All rights reserved'}" />
+    <meta name="copyright" content="© 2026 12 Axes. Tous droits réservés" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="${url}" />
-    <link rel="alternate" hreflang="pt-BR" href="${site}${basePath}" />
-    <link rel="alternate" hreflang="en" href="${site}/en${basePath}" />
-    <link rel="alternate" hreflang="fr" href="${site}/fr${basePath}" />
-    <link rel="alternate" hreflang="x-default" href="${site}/en${basePath}" />
     ${iconLinks()}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="12 Axes" />
@@ -310,7 +241,7 @@ ${drawerHtml}
   <div class="empty" id="empty"><h2>${escapeHtml(t.emptyTitle)}</h2><p>${escapeHtml(t.emptyText)}</p></div>
   <aside class="cta"><div><h2>${escapeHtml(t.ctaTitle)}</h2><p>${escapeHtml(t.ctaText(n))}</p></div><a class="btn" href="${prefix || '/'}">${escapeHtml(t.takeTheTest)} ${ARROW}</a></aside>
 </main>
-<footer class="foot"><div class="wrap"><a class="logo" href="${prefix || '/'}"><b>12</b><span>axes</span></a><p>${escapeHtml(t.footer)} · <a href="${t.otherLang.href}">${escapeHtml(t.otherLang.label)}</a></p></div></footer>
+<footer class="foot"><div class="wrap"><a class="logo" href="${prefix || '/'}"><b>12</b><span>axes</span></a><p>${escapeHtml(t.footer)}</p></div></footer>
 <script>
 window.__SCRIPT_STRINGS__=${scriptStrings};
 ${renderClientFilterScript({ cardSelector: '.ic', hasHistorical: false, locale })}

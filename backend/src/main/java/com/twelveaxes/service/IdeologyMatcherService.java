@@ -159,25 +159,24 @@ public class IdeologyMatcherService {
     }
 
     private String longDescription(String rawDescription, String lang) {
-        // FR ideology overlays are still English placeholders, so use the EN boilerplate.
-        boolean en = QuizDataService.LANG_EN.equals(lang) || QuizDataService.LANG_FR.equals(lang);
+        boolean fr = QuizDataService.LANG_FR.equals(lang);
         DescriptionParts parts = splitDescription(cleanDescription(rawDescription));
         StringBuilder description = new StringBuilder(parts.summary());
         if (!parts.summary().endsWith(".")) {
             description.append(".");
         }
-        description.append(en
-                ? " Compatibility indicates how close your answers are to this profile."
+        description.append(fr
+                ? " La compatibilité indique la proximité entre vos réponses et ce profil."
                 : " A compatibilidade indica proximidade entre suas respostas e esse perfil.");
         if (!parts.isEmpty()) {
-            if (en) {
+            if (fr) {
                 description.append(" ")
-                        .append("In practical terms: political values and form of government tend to ")
-                        .append("be ")
+                        .append("Concrètement : les valeurs politiques et la forme de gouvernement tendent à ")
+                        .append("être ")
                         .append(parts.political())
-                        .append("; the economy tends to be ")
+                        .append(" ; l'économie tend à être ")
                         .append(parts.economic())
-                        .append("; social norms tend to be ")
+                        .append(" ; les normes sociales tendent à être ")
                         .append(parts.social())
                         .append(".");
             } else {

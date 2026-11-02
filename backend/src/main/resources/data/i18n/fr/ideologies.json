@@ -2,1526 +2,1526 @@
   {
     "id": "marxismo-leninismo",
     "name": "Marxisme-léninisme",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Branche révolutionnaire du marxisme qui prône la prise du pouvoir par un parti d'avant-garde et la dictature du prolétariat, avec une économie planifiée et la collectivisation ; elle a servi de fondement aux régimes communistes du XXe siècle.",
     "phrase": "Je veux une société dirigée par un parti d'avant-garde, avec la dictature du prolétariat et une économie planifiée et collectivisée."
   },
   {
     "id": "socialismo-stalinista",
     "name": "Socialisme stalinien",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Modèle soviétique consolidé par Staline, marqué par l'industrialisation accélérée, la collectivisation agricole, une planification centrale rigide, un pouvoir personnalisé et une répression politique de masse.",
     "phrase": "Je veux une société sous un chef fort et un parti unique, avec la collectivisation agraire, des plans quinquennaux et une industrialisation forcée."
   },
   {
     "id": "comunismo-maoista",
     "name": "Communisme maoïste",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Adaptation chinoise du marxisme par Mao, centrée sur la paysannerie comme force révolutionnaire, la guerre populaire prolongée, la mobilisation permanente des masses et la révolution culturelle contre la bureaucratie du parti.",
     "phrase": "Je veux une société mobilisée dans une guerre populaire prolongée menée par la paysannerie, avec une révolution culturelle permanente contre la bureaucratie."
   },
   {
     "id": "comunismo-trotskista",
     "name": "Communisme trotskiste",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Courant de Trotski, cofondateur de l'État soviétique et de l'Armée rouge, qui défend la révolution permanente, un parti d'avant-garde et la dictature du prolétariat, en critiquant la bureaucratie stalinienne sans renoncer au parti unique.",
     "phrase": "Je veux une révolution permanente et mondiale menée par un parti d'avant-garde, avec la dictature du prolétariat, une économie planifiée et sans bureaucratie stalinienne."
   },
   {
     "id": "socialismo-luxemburguista",
     "name": "Socialisme luxemburgiste",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Marxisme démocratique inspiré de Rosa Luxemburg, qui unit révolution et liberté, valorise la spontanéité des masses et la grève générale, et critique à la fois le réformisme et le centralisme autoritaire des partis d'avant-garde.",
     "phrase": "Je veux une société animée par la spontanéité des masses et la grève générale, révolutionnaire et libre, sans avant-gardes autoritaires ni réformisme."
   },
   {
     "id": "comunismo-nacional",
     "name": "Communisme national",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Courant qui combine une économie socialiste planifiée et une forte identité nationale, en donnant la priorité à la souveraineté et aux intérêts de son propre pays plutôt qu'à l'internationalisme, souvent sous un pouvoir personnel et centralisé.",
     "phrase": "Je veux une société socialiste vouée à la souveraineté et aux intérêts de sa propre nation, sous un pouvoir fort, et non à l'internationalisme."
   },
   {
     "id": "socialismo-juche",
     "name": "Socialisme Juche",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Doctrine nord-coréenne formulée par Kim Il-sung qui associe socialisme d'État, autosuffisance nationale, parti unique, direction suprême, militarisation et rejet de toute dépendance extérieure, en subordonnant l'économie et la société à la souveraineté du régime.",
     "phrase": "Je veux une société autosuffisante et militarisée, guidée par le Juche sous un parti unique et une direction suprême, sans dépendance envers l'extérieur."
   },
   {
     "id": "socialismo-pol-potista",
     "name": "Socialisme pol-potiste",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Communisme agraire radical des Khmers rouges, qui a vidé les villes, aboli la monnaie et les marchés et cherché à imposer par la force une société paysanne égalitaire, provoquant l'un des plus grands génocides du XXe siècle au Cambodge.",
     "phrase": "Je veux une société paysanne égalitaire, sans villes, sans monnaie ni marchés, reconstruite par la force sous l'Angkar révolutionnaire."
   },
   {
     "id": "socialismo-denguista",
     "name": "Socialisme dengiste",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Réforme pragmatique lancée par Deng Xiaoping, qui a introduit les marchés, la propriété privée et l'ouverture économique sous le contrôle absolu du Parti communiste, et qui constitue le modèle du socialisme à caractéristiques chinoises.",
     "phrase": "Je veux un socialisme pragmatique, qui ouvre les marchés et la propriété privée pour enrichir le pays, sous le contrôle absolu du Parti communiste."
   },
   {
     "id": "socialismo-de-estado",
     "name": "Socialisme d'État",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Système dans lequel l'État contrôle les moyens de production et dirige l'économie par la planification centrale, en favorisant l'industrialisation et la protection sociale sous une autorité politique forte et avec une participation démocratique populaire limitée.",
     "phrase": "Je veux une société où l'État contrôle les moyens de production et planifie l'économie, avec une autorité politique forte et peu de débat électoral."
   },
   {
     "id": "progressismo-autoritario",
     "name": "Progressisme autoritaire",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Projet qui impose d'en haut des transformations sociales progressistes, en utilisant le pouvoir de l'État pour accélérer l'évolution des mœurs et de l'égalité, même au prix des libertés individuelles et de l'opposition politique organisée.",
     "phrase": "Je veux une société transformée du haut vers le bas dans ses mœurs et son égalité, en utilisant l'État même contre l'opposition organisée."
   },
   {
     "id": "ecoautoritarismo",
     "name": "Écoautoritarisme",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Courant qui prône un État fort et interventionniste pour faire face à la crise environnementale, en subordonnant les libertés économiques et politiques à l'urgence écologique et à un contrôle strict de la consommation et de la production.",
     "phrase": "Je veux une société où l'État impose des limites strictes à la consommation et à la production pour enrayer la crise écologique, au-dessus des libertés individuelles."
   },
   {
     "id": "tecnocracia-de-esquerda",
     "name": "Technocratie de gauche",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Modèle qui associe planification socialiste et gestion scientifique de l'économie, en confiant à des comités d'experts, plutôt qu'aux élections ou à la concurrence entre partis, l'organisation rationnelle de la production et la répartition égalitaire des ressources de la société.",
     "phrase": "Je veux une société dirigée par des comités d'experts, et non par des élections, qui planifient la production et répartissent les ressources de façon égalitaire."
   },
   {
     "id": "nacional-bolchevismo",
     "name": "National-bolchevisme (NazBol)",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Idéologie syncrétique, aussi appelée NazBol, qui fusionne socialisme révolutionnaire et nationalisme radical, en combinant économie collectiviste, autoritarisme d'État et rejet du libéralisme, de l'Occident et de l'individualisme bourgeois.",
     "phrase": "Je veux une société qui fusionne soviet et nation, collectiviste et autoritaire, contre le libéralisme, l'Occident et l'individualisme bourgeois."
   },
   {
     "id": "socialismo-strasserista",
     "name": "Socialisme strasserien",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Aile anticapitaliste du national-socialisme, liée à Gregor Strasser, qui mettait l'accent sur un socialisme nationaliste de masse, les nationalisations et la révolution sociale au sein du mouvement, avant d'être écrasée par Hitler.",
     "phrase": "Je veux une révolution sociale nationaliste de masse au sein du mouvement, qui nationalise l'économie contre le capital et l'ancien ordre."
   },
   {
     "id": "fascismo",
     "name": "Fascisme",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Doctrine ultranationaliste de renaissance nationale qui rejette le libéralisme et le marxisme, exalte l'État totalitaire et le pouvoir d'un chef unique, voit dans l'action et la violence un moyen de régénération et traite la nation comme une religion séculière, avec des variantes au-delà du régime italien qui lui a donné son nom.",
     "phrase": "Je veux une nation exaltée sous un État fort et un chef unique, avec le militarisme, la mobilisation de masse et des corporations au service de la patrie."
   },
   {
     "id": "nacional-socialismo",
     "name": "National-socialisme",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Variante allemande du fascisme fondée sur le racisme, l'antisémitisme et l'expansionnisme, qui a uni totalitarisme, culte d'Hitler et idée de race supérieure, et qui a abouti à la Seconde Guerre mondiale et à la Shoah.",
     "phrase": "Je veux une société fondée sur la race aryenne, hiérarchisée politiquement et autoritaire, avec un capitalisme d'État fort et protectionniste."
   },
   {
     "id": "falangismo",
     "name": "Phalangisme",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Nationalisme autoritaire espagnol d'inspiration catholique et syndicaliste, créé par José Antonio Primo de Rivera à partir du corporatisme de la dictature de son père Miguel ; il défend un État corporatiste, l'unité nationale et la hiérarchie sociale, et fut un pilier du franquisme.",
     "phrase": "Je veux un État corporatiste catholique, uni sous un chef autoritaire, avec des syndicats verticaux qui organisent le travail et un commerce protégé."
   },
   {
     "id": "nacional-sindicalismo",
     "name": "National-syndicalisme",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Courant nationaliste et syndicaliste qui rejette le libéralisme et le marxisme, en prônant l'unité nationale, l'organisation corporatiste du travail, une justice sociale autoritaire et la mobilisation populaire autour de l'État.",
     "phrase": "Je veux une nation mobilisée autour de l'État, avec des syndicats corporatistes qui organisent le travail, en rejetant le libéralisme et le marxisme."
   },
   {
     "id": "integralismo-brasileiro",
     "name": "Intégralisme brésilien",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Mouvement nationaliste autoritaire apparu au Brésil dans les années 1930, chrétien et corporatiste, avec la devise « Dieu, Patrie et Famille », une esthétique de masse et une opposition au libéralisme et au communisme.",
     "phrase": "Je veux une patrie sous « Dieu, Patrie et Famille », avec un État fort et une direction nationale, opposée au libéralisme et au communisme."
   },
   {
     "id": "capitalismo-autoritario",
     "name": "Capitalisme autoritaire",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Modèle qui combine économie de marché et propriété privée avec un régime politique fermé, dans lequel l'État garantit l'ordre, la croissance et la stabilité tout en restreignant les libertés civiles et la concurrence politique.",
     "phrase": "Je veux une économie de marché avec propriété privée, sous un État fermé qui garantit l'ordre et la croissance en restreignant la concurrence politique."
   },
   {
     "id": "capitalismo-nacional",
     "name": "Capitalisme national",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Système qui unit libre entreprise, fort protectionnisme et direction étatique, en donnant la priorité à l'industrie, à l'emploi et à la souveraineté nationale plutôt qu'au libre-échange mondial et aux capitaux étrangers sans contrôle.",
     "phrase": "Je veux une industrie nationale protégée par des droits de douane et la planification de l'État, avec une libre entreprise au service de la souveraineté et de l'emploi du pays."
   },
   {
     "id": "alt-right",
     "name": "Droite radicale",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Mouvement de droite radicale né sur Internet, qui combine nationalisme identitaire, opposition à l'immigration et au multiculturalisme, critique du mondialisme et rhétorique provocatrice. Une partie de ses voix défend un nationalisme fondé sur la race.",
     "phrase": "Je veux une nation dotée de sa propre identité et de frontières contrôlées, qui remet en question le multiculturalisme et le mondialisme, avec la liberté de parole sans censure."
   },
   {
     "id": "alt-lite",
     "name": "Alt-Lite",
-    "category": "Right",
+    "category": "Droite",
     "description": "Branche de la droite radicale nationaliste et antimondialiste, qui met l'accent sur l'identité culturelle, la critique de l'immigration et l'opposition au politiquement correct, sans adopter de positions fondées sur la race.",
     "phrase": "Je veux préserver l'identité culturelle de mon peuple, avec un contrôle de l'immigration et la liberté d'expression contre le politiquement correct."
   },
   {
     "id": "aceleracionismo-de-direita",
     "name": "Accélérationnisme de droite",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Courant qui défend l'accélération des contradictions du système par la technologie et l'affaiblissement des institutions libérales, en misant sur une rupture avec l'ordre existant pour faire naître un nouvel ordre social et politique hiérarchisé.",
     "phrase": "Je veux accélérer, par la technologie et des marchés sans État, le dépassement des institutions libérales, afin qu'émerge un nouvel ordre hiérarchique."
   },
   {
     "id": "neoconservadorismo",
     "name": "Néoconservatisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Courant de droite qui unit marchés libres, valeurs traditionnelles et politique étrangère interventionniste, en prônant la promotion de la démocratie et des intérêts nationaux par la force militaire et le leadership mondial.",
     "phrase": "Je veux exporter la démocratie et défendre les intérêts de la nation par la force militaire, en unissant marchés libres et valeurs traditionnelles dans mon pays."
   },
   {
     "id": "monarquismo-absoluto",
     "name": "Monarchisme absolu",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Défense d'une monarchie au pouvoir illimité concentré dans le souverain, légitimée par la tradition ou le droit divin, sans constitution ni parlement pour restreindre l'autorité du roi sur l'État et la société.",
     "phrase": "Je veux un royaume unitaire gouverné par un souverain de droit divin, sans parlement ni constitution pour limiter l'autorité de la couronne."
   },
   {
     "id": "conservadorismo-autoritario",
     "name": "Conservatisme autoritaire",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Courant qui préserve l'ordre, la tradition et la hiérarchie par un État fort, en restreignant les libertés et la participation politique au nom de la stabilité sociale, de la morale, de la religion et de l'autorité établie.",
     "phrase": "Je veux un ordre hiérarchique soutenu par un État fort, qui protège la tradition, la religion et les mœurs contre la subversion morale."
   },
   {
     "id": "conservadorismo-nacional",
     "name": "Conservatisme national",
-    "category": "Right",
+    "category": "Droite",
     "description": "Courant qui unit valeurs traditionnelles, famille et religion à un fort nationalisme culturel, en défendant la souveraineté, les frontières et l'identité du peuple dans le cadre de la démocratie, avec une nette méfiance envers le mondialisme.",
     "phrase": "Je veux une démocratie qui protège les frontières, la famille et la religion, et qui affirme l'identité de mon peuple face au mondialisme culturel."
   },
   {
     "id": "conservadorismo-paternalista",
     "name": "Conservatisme paternaliste",
-    "category": "Right",
+    "category": "Droite",
     "description": "Tradition conservatrice qui accepte des réformes sociales et la protection des plus pauvres pour préserver la cohésion nationale, en voyant dans les élites les responsables du bien-être du peuple et de l'harmonie entre les classes.",
     "phrase": "Je veux une nation unie par des élites responsables, qui réforment et protègent les plus pauvres pour maintenir l'harmonie entre les classes."
   },
   {
     "id": "fundamentalismo-religioso",
     "name": "Fondamentalisme religieux",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Projet qui cherche à organiser l'État et la société selon l'interprétation stricte d'une doctrine religieuse, en subordonnant les lois, les mœurs et la politique aux préceptes sacrés et en rejetant la laïcité moderne.",
     "phrase": "Je veux un État subordonné à la loi sacrée, où les mœurs et la politique obéissent à la doctrine religieuse et rejettent la laïcité."
   },
   {
     "id": "nacionalismo-etnico",
     "name": "Nationalisme ethnique",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Conception qui définit la nation par l'origine, la langue et la descendance communes, en défendant un État pour le groupe ethnique majoritaire et la préservation de son identité, ce qui implique généralement des critères d'appartenance liés à l'ascendance.",
     "phrase": "Je veux un État de mon groupe ethnique, uni par la langue, l'origine et la descendance communes, qui préserve l'identité et la continuité de mon peuple."
   },
   {
     "id": "nacionalismo-cultural",
     "name": "Nationalisme culturel",
-    "category": "Right",
+    "category": "Droite",
     "description": "Nationalisme fondé sur la langue, les traditions et le patrimoine communs plutôt que sur la race, qui valorise l'identité culturelle du peuple et l'intégration de ceux qui adoptent ces valeurs, en défendant la cohésion de la nation.",
     "phrase": "Je veux une nation unie par la langue, les traditions et le patrimoine communs, ouverte à ceux qui adoptent nos valeurs, avec une économie protégée et coordonnée."
   },
   {
     "id": "neorreacionarismo",
     "name": "Néoréaction",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Courant qui rejette la démocratie moderne et l'égalitarisme et propose de les remplacer par des gouvernements hiérarchiques et efficaces, gérés comme des entreprises par un souverain, en alliant traditionalisme et technologie.",
     "phrase": "Je veux une société gouvernée par un souverain hiérarchique comme un PDG, sans démocratie, qui unit tradition et technologie dans un État léger et efficace."
   },
   {
     "id": "cameralismo",
     "name": "Caméralisme",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Doctrine administrative de l'absolutisme éclairé qui organisait l'État autour d'une bureaucratie disciplinée et de finances centralisées, en favorisant l'industrie, la population et les recettes comme sources de la puissance du monarque.",
     "phrase": "Je veux un royaume servi par une bureaucratie disciplinée et des finances centralisées, qui développe l'industrie, la population et les recettes pour la couronne."
   },
   {
     "id": "corporativismo",
     "name": "Corporatisme",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Modèle qui organise la société en corporations de travailleurs et d'employeurs intégrées à l'État, en recherchant l'harmonie entre les classes et une coopération économique dirigée plutôt que le conflit ou la libre concurrence.",
     "phrase": "Je veux une société organisée en corporations d'employeurs et de travailleurs intégrées à l'État, dans une harmonie dirigée entre les classes."
   },
   {
     "id": "reacionarismo",
     "name": "Réactionnarisme",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Posture qui rejette la modernité et cherche à restaurer l'ordre d'avant les révolutions, en défendant la monarchie, la religion, la tradition et la hiérarchie contre le rationalisme des Lumières, le libéralisme et la démocratie.",
     "phrase": "Je veux restaurer le trône, l'autel et la hiérarchie qui ont précédé les révolutions, en contrepoids au rationalisme des Lumières et à la démocratie libérale."
   },
   {
     "id": "quarta-teoria-politica",
     "name": "Quatrième théorie politique",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Théorie d'Alexandre Douguine qui rejette le libéralisme, le communisme et le fascisme et propose un monde multipolaire fondé sur les civilisations, la tradition et l'identité collective, en s'opposant au mondialisme et à l'hégémonie occidentale.",
     "phrase": "Je veux un monde multipolaire de civilisations enracinées dans la tradition et l'identité collective, dressé contre le mondialisme et l'hégémonie occidentale."
   },
   {
     "id": "democracia-nacional",
     "name": "Démocratie nationale",
-    "category": "Right",
+    "category": "Droite",
     "description": "Courant qui combine souveraineté populaire et institutions démocratiques avec un fort nationalisme culturel, en donnant la priorité aux intérêts et à l'identité de la nation sur les engagements supranationaux et le multiculturalisme.",
     "phrase": "Je veux une nation souveraine qui vote librement ses propres lois, mais place l'identité et les intérêts du peuple au-dessus de tout engagement supranational."
   },
   {
     "id": "bioconservadorismo",
     "name": "Bioconservatisme",
-    "category": "Center",
+    "category": "Centre",
     "description": "Position qui s'oppose à la manipulation génétique et à l'amélioration technologique du corps humain, en défendant des limites éthiques à la science au nom de la dignité, de la nature humaine et de la prudence envers l'avenir.",
     "phrase": "Je veux une société qui pose des limites éthiques à la manipulation génétique et à l'amélioration du corps, en protégeant la dignité humaine face à la science."
   },
   {
     "id": "tecnocracia-de-direita",
     "name": "Technocratie de droite",
-    "category": "Right",
+    "category": "Droite",
     "description": "Modèle qui confie la gestion de l'État et de l'économie à des experts et à l'efficacité technologique, en combinant marchés, innovation et décisions techniques à la place de la délibération politique et de la concurrence traditionnelle entre partis.",
     "phrase": "Je veux un gouvernement confié à des experts et à l'efficacité technologique, qui remplace la concurrence entre partis par des décisions techniques et des marchés."
   },
   {
     "id": "democracia-crista",
     "name": "Démocratie chrétienne",
-    "category": "Center",
+    "category": "Centre",
     "description": "Courant centriste qui applique les valeurs chrétiennes à la politique démocratique, en défendant l'économie sociale de marché, la famille, la solidarité et le bien commun comme fondements d'institutions libres et pluralistes.",
     "phrase": "Je veux une démocratie pluraliste guidée par les valeurs chrétiennes, avec une économie sociale de marché qui soutient la famille et le bien commun."
   },
   {
     "id": "conservadorismo-cristao",
     "name": "Conservatisme chrétien",
-    "category": "Right",
+    "category": "Droite",
     "description": "Courant qui fonde la politique sur la morale et la tradition chrétiennes, en défendant la famille, la vie et les valeurs religieuses dans le cadre de la démocratie, avec un accent sur la préservation des coutumes et du patrimoine culturel du peuple.",
     "phrase": "Je veux une société fidèle à la morale et à la foi chrétiennes, qui protège la famille, la vie et les coutumes héritées contre l'érosion du temps."
   },
   {
     "id": "republicanismo",
     "name": "Républicanisme",
-    "category": "Center",
+    "category": "Centre",
     "description": "Tradition politique qui valorise la souveraineté populaire, la vertu civique et l'État de droit, en défendant l'autogouvernement des citoyens, la séparation des pouvoirs et la protection contre la tyrannie et la corruption du pouvoir.",
     "phrase": "Je veux une république de citoyens vertueux, avec séparation des pouvoirs et État de droit, vigilante face à la tyrannie et à la corruption du pouvoir."
   },
   {
     "id": "monarquismo-constitucional",
     "name": "Monarchisme constitutionnel",
-    "category": "Center",
+    "category": "Centre",
     "description": "Défense de la monarchie comme symbole d'unité et de continuité, avec un roi soumis à la constitution et au parlement, qui allie tradition et stabilité institutionnelle à la démocratie représentative et à l'État de droit.",
     "phrase": "Je veux un roi soumis à la constitution et au parlement, symbole d'unité et de continuité au sein d'une démocratie représentative stable."
   },
   {
     "id": "neoliberalismo",
     "name": "Néolibéralisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Courant qui prône les marchés libres, la déréglementation, les privatisations et la discipline budgétaire, en réduisant le rôle économique de l'État et en faisant confiance à la concurrence et à la stabilité monétaire comme moteurs de la prospérité.",
     "phrase": "Je veux un marché libre et déréglementé, avec un État léger, des privatisations et une discipline budgétaire comme moteurs de la prospérité et de la concurrence."
   },
   {
     "id": "ordoliberalismo",
     "name": "Ordolibéralisme",
-    "category": "Center",
+    "category": "Centre",
     "description": "École libérale allemande de Fribourg (Eucken, Rüstow, Müller-Armack) qui défend le marché libre dans le cadre de règles fermes garanties par l'État, contre les monopoles et la planification centrale, avec une base éthique chrétienne et une politique sociale, à l'origine de l'économie sociale de marché.",
     "phrase": "Je veux un marché libre discipliné par des règles fermes de l'État, qui préviennent les monopoles et soutiennent l'économie sociale de marché."
   },
   {
     "id": "distributismo",
     "name": "Distributisme",
-    "category": "Center",
+    "category": "Centre",
     "description": "Doctrine d'inspiration chrétienne qui prône la large distribution de la propriété et la production à petite échelle, en s'opposant à la fois au capitalisme monopolistique et au socialisme d'État au profit de communautés autonomes.",
     "phrase": "Je veux des communautés de petits propriétaires autonomes, avec une propriété largement distribuée, qui rejettent le capitalisme monopolistique et l'État socialiste."
   },
   {
     "id": "tecnocracia",
     "name": "Technocratie",
-    "category": "Center",
+    "category": "Centre",
     "description": "Modèle de gouvernement dans lequel les décisions sont prises par des experts selon des critères techniques et scientifiques, en confiant à des ingénieurs, des économistes et des scientifiques la gestion rationnelle et efficace de l'État et de l'économie.",
     "phrase": "Je veux une société dirigée par des experts, où les décisions techniques remplacent le marchandage politique et où l'économie est planifiée selon des critères scientifiques."
   },
   {
     "id": "comunitarismo",
     "name": "Communautarisme",
-    "category": "Center",
+    "category": "Centre",
     "description": "Courant qui valorise les liens communautaires, les traditions et le bien commun au-dessus de l'individualisme, en soutenant que la justice et l'identité naissent de la vie en communauté et des responsabilités que les personnes partagent.",
     "phrase": "Je veux une société tissée de liens communautaires et de traditions partagées, avec une démocratie participative et une économie tournée vers le bien commun."
   },
   {
     "id": "liberalismo",
     "name": "Libéralisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Tradition politique qui place la liberté individuelle au centre, en défendant les droits, la tolérance, l'État de droit, l'économie de marché et la limitation du pouvoir, avec un gouvernement soumis au consentement des citoyens.",
     "phrase": "Je veux une société tolérante fondée sur les droits individuels, avec un gouvernement limité par l'État de droit et une économie de marché libre."
   },
   {
     "id": "liberalismo-classico",
     "name": "Libéralisme classique",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Branche originelle du libéralisme qui défend les droits naturels, la propriété, les marchés libres et un État minimal, en voyant dans la liberté individuelle et la stricte limitation du pouvoir les fondements d'une société juste.",
     "phrase": "Je veux une société de droits naturels et de propriété sacrée, avec un État minimal et un marché libre comme fondements d'une vie juste."
   },
   {
     "id": "libertarianismo",
     "name": "Libertarianisme",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Philosophie qui prône un maximum de liberté individuelle et un État réduit à ses fonctions essentielles, en valorisant la propriété privée, les marchés libres et l'autonomie personnelle tout en rejetant la coercition de l'État sur la vie des individus.",
     "phrase": "Je veux une société d'autonomie personnelle maximale, avec un État réduit à ses fonctions essentielles et la propriété privée au-dessus de toute coercition."
   },
   {
     "id": "liberalismo-verde",
     "name": "Libéralisme vert",
-    "category": "Center",
+    "category": "Centre",
     "description": "Courant qui unit liberté individuelle, marchés et démocratie à l'agenda écologique, en défendant la durabilité, les droits et l'innovation pour concilier prospérité économique et protection efficace de l'environnement.",
     "phrase": "Je veux une société qui unit marché et démocratie à la cause écologique, en innovant pour concilier prospérité et durabilité environnementale."
   },
   {
     "id": "liberalismo-social",
     "name": "Libéralisme social",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Branche qui combine libertés individuelles et forte action de l'État pour garantir le bien-être, l'éducation et la santé, en défendant l'égalité des chances et la sécurité sociale dans le cadre de l'économie de marché.",
     "phrase": "Je veux une société de libertés individuelles soutenues par une forte protection sociale, avec un État qui garantit la santé et l'éducation pour tous."
   },
   {
     "id": "liberalismo-conservador",
     "name": "Libéralisme conservateur",
-    "category": "Right",
+    "category": "Droite",
     "description": "Synthèse qui unit marchés libres et libertés économiques à l'attachement à la tradition, à l'ordre et aux institutions, en défendant un changement prudent et la stabilité sociale dans le cadre de la démocratie libérale.",
     "phrase": "Je veux une société qui unit le marché libre à la tradition et aux institutions, en changeant avec prudence dans le cadre de la démocratie libérale."
   },
   {
     "id": "geolibertarianismo",
     "name": "Géolibertarianisme",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Synthèse du libertarianisme et du géorgisme qui combine marchés libres et libertés individuelles avec la taxation de la valeur du sol, vu comme une ressource commune, pour financer l'État minimal sans pénaliser le travail.",
     "phrase": "Je veux des libertés civiles pleines et des marchés libres, en taxant uniquement la détention de la terre pour financer l'État minimal."
   },
   {
     "id": "liberalismo-de-estado",
     "name": "Libéralisme d'État",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant libéral qui accepte un rôle actif de l'État dans l'économie et dans la garantie des droits, en combinant libertés individuelles et marchés avec une régulation et des politiques publiques orientées vers le bien collectif et l'égalité.",
     "phrase": "Je veux une société de marché avec un État actif, qui régule l'économie et étend les droits pour garantir le bien-être collectif."
   },
   {
     "id": "ambientalismo",
     "name": "Environnementalisme",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Mouvement voué à la protection de l'environnement et à l'utilisation durable des ressources, qui prône des politiques contre la pollution et le changement climatique et l'harmonie entre développement humain et équilibre écologique.",
     "phrase": "Je veux une société qui place l'équilibre écologique au-dessus de la consommation, avec de fortes politiques publiques contre la pollution et le changement climatique."
   },
   {
     "id": "conservadorismo",
     "name": "Conservatisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Tradition politique qui valorise l'ordre, les coutumes, la famille et les institutions établies, en préférant un changement graduel et prudent à la rupture, sur la base de l'expérience historique et d'un scepticisme envers les utopies.",
     "phrase": "Je veux une société qui préserve les coutumes, la famille et les institutions, en changeant lentement et avec scepticisme envers les utopies et les ruptures."
   },
   {
     "id": "progressismo",
     "name": "Progressisme",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant qui prône des réformes sociales et l'élargissement des droits pour promouvoir l'égalité et la justice, en faisant confiance au progrès, à la science et à l'action collective pour transformer les institutions et surmonter les inégalités.",
     "phrase": "Je veux une société multiculturelle en réforme constante, qui élargit les droits et utilise l'État pour surmonter les inégalités grâce à la science."
   },
   {
     "id": "nacionalismo",
     "name": "Nationalisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Idéologie qui fait de la nation la valeur centrale, en défendant sa souveraineté, son unité et son identité, et en plaçant les intérêts du peuple et de l'État-nation au-dessus des influences extérieures et du mondialisme.",
     "phrase": "Je veux une société où tous s'assimilent à l'identité nationale, avec un ordre fort et une économie protégée de l'étranger au nom de la souveraineté du peuple."
   },
   {
     "id": "nacionalismo-civico",
     "name": "Nationalisme civique",
-    "category": "Center",
+    "category": "Centre",
     "description": "Nationalisme fondé sur la citoyenneté et les valeurs partagées plutôt que sur l'ethnie, qui définit la nation par l'adhésion à des lois et à des institutions communes, ouverte à tous ceux qui acceptent ses principes démocratiques et civiques.",
     "phrase": "Je veux une nation définie par la citoyenneté et des lois communes, et non par l'ethnie, ouverte à quiconque accepte nos principes démocratiques."
   },
   {
     "id": "indigenismo",
     "name": "Indigénisme",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant qui valorise les peuples autochtones et leurs droits, en défendant l'autonomie, le territoire, la culture et la participation politique, ainsi que des modèles de développement et un État plurinational qui respectent leurs traditions.",
     "phrase": "Je veux une société plurinationale qui respecte le territoire, l'autonomie et les traditions des peuples autochtones, avec leur pleine participation politique."
   },
   {
     "id": "conservadorismo-socialista",
     "name": "Conservatisme socialiste",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Courant qui unit une économie socialiste à des valeurs traditionnelles, en défendant la protection sociale et un rôle fort de l'État aux côtés de la famille, de l'ordre et des coutumes, loin du progressisme culturel des gauches libérales.",
     "phrase": "Je veux un État fort qui garantit la protection sociale et une industrie publique, mais qui défend la famille, l'ordre et les coutumes contre le progressisme culturel."
   },
   {
     "id": "anarquismo",
     "name": "Anarchisme",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Philosophie qui rejette l'État et toute autorité coercitive, en défendant l'organisation libre de la société par des associations volontaires, la coopération et l'autogestion, avec la liberté et l'égalité pour valeurs centrales.",
     "phrase": "Je veux une société sans État, organisée par des associations volontaires et l'entraide, où la liberté et l'égalité remplacent toute autorité coercitive."
   },
   {
     "id": "anarcocomunismo",
     "name": "Anarcho-communisme",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Courant qui unit anarchisme et communisme, en proposant une société sans État ni propriété privée, avec une production collective et une distribution selon les besoins, fondées sur l'association libre et l'entraide.",
     "phrase": "Je veux abolir l'État et la propriété privée, avec une production collective et une distribution selon les besoins, soutenues par l'association libre et l'entraide."
   },
   {
     "id": "anarcossindicalismo",
     "name": "Anarcho-syndicalisme",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Courant qui voit dans les syndicats révolutionnaires la base du renversement du capitalisme par l'action directe et la grève générale, en organisant la production par les travailleurs eux-mêmes dans une société libre et sans État.",
     "phrase": "Je veux des syndicats révolutionnaires qui renversent le capitalisme par l'action directe et la grève générale, avec les travailleurs aux commandes de la production, sans État."
   },
   {
     "id": "sindicalismo",
     "name": "Syndicalisme",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Mouvement qui place les syndicats et l'organisation des travailleurs au centre de la politique, en défendant la négociation collective, l'action directe et le contrôle ouvrier de la production comme voie vers l'émancipation de la classe ouvrière.",
     "phrase": "Je veux des syndicats et la négociation collective au centre de la politique, avec le contrôle ouvrier de la production comme voie vers l'émancipation de la classe ouvrière."
   },
   {
     "id": "socialismo-libertario",
     "name": "Socialisme libertaire",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Courant qui poursuit le socialisme sans État autoritaire, en unissant propriété collective et autogestion à une large liberté individuelle, organisé par le bas par des communautés libres et des travailleurs.",
     "phrase": "Je veux un socialisme sans État autoritaire, avec propriété collective et autogestion organisées par le bas par des communautés libres et des travailleurs."
   },
   {
     "id": "socialismo-de-mercado",
     "name": "Socialisme de marché",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Système dans lequel des entreprises détenues collectivement ou publiquement se font concurrence sur les marchés, en alliant l'efficacité de la concurrence et la répartition socialiste des profits, sans la planification centrale rigide des économies étatiques.",
     "phrase": "Je veux des entreprises détenues collectivement qui se font concurrence sur les marchés, en alliant l'efficacité de la concurrence et la répartition socialiste des profits, sans planification centrale rigide."
   },
   {
     "id": "mutualismo",
     "name": "Mutualisme",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Courant anarchiste fondé par Proudhon qui prône l'échange équitable, le crédit gratuit et la propriété fondée sur l'usage, avec des producteurs et des coopératives qui échangent entre eux sans exploitation, sans patrons ni État central.",
     "phrase": "Je veux des coopératives et des producteurs qui échangent équitablement, avec un crédit gratuit et la possession par l'usage, sans patrons, sans exploitation ni État central."
   },
   {
     "id": "minarco-mutualismo",
     "name": "Minarcho-mutualisme",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Synthèse qui unit le mutualisme à un État minimal, en combinant échange équitable, coopératives et crédit gratuit avec une structure publique réduite aux fonctions essentielles de protection des droits, des contrats et des libertés.",
     "phrase": "Je veux les coopératives et le crédit gratuit du mutualisme ajoutés à un État minimal, limité à la protection des droits essentiels, des contrats et des libertés."
   },
   {
     "id": "comunalismo",
     "name": "Communalisme",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Modèle créé par Murray Bookchin, fondé sur des municipalités autonomes et des assemblées populaires fédérées, avec une économie communautaire et la démocratie directe, cherchant à remplacer l'État par une confédération libre.",
     "phrase": "Je veux des municipalités autonomes avec des assemblées populaires fédérées, une économie communautaire et la démocratie directe, qui remplacent l'État par une confédération libre."
   },
   {
     "id": "socialismo-cristao",
     "name": "Socialisme chrétien",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Courant de Thomas Müntzer, des paysans de 1525 et de prêtres comme Camilo Torres, qui cherche le Royaume de Dieu sur Terre par la révolution, avec la propriété commune et le pouvoir aux mains des pauvres.",
     "phrase": "Je veux le Royaume de Dieu sur Terre par la révolution des pauvres, avec tous les biens en commun et le pouvoir aux mains de ceux qui travaillent."
   },
   {
     "id": "trabalhismo-cristao",
     "name": "Travaillisme chrétien",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Branche qui combine la défense des travailleurs et de la justice sociale avec les valeurs chrétiennes, en promouvant les droits du travail, la solidarité et la protection sociale dans le cadre de la démocratie, inspirée par la doctrine sociale de l'Église.",
     "phrase": "Je veux des droits du travail et une protection sociale dans le cadre de la démocratie, inspirés par la doctrine sociale de l'Église et la solidarité chrétienne."
   },
   {
     "id": "social-democracia-crista",
     "name": "Social-démocratie chrétienne",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant qui traduit l'Évangile en réformes dans le cadre de la démocratie, en défendant l'État-providence, les droits du travail, les syndicats et la redistribution sans rompre avec le marché ni avec les institutions libérales.",
     "phrase": "Je veux une justice sociale guidée par l'Évangile, conquise dans les urnes, avec des syndicats forts, un État-providence et la dignité pour les travailleurs."
   },
   {
     "id": "social-democracia",
     "name": "Social-démocratie",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant qui cherche à concilier capitalisme et justice sociale par la démocratie, en défendant des marchés régulés, un État-providence fort, les droits du travail et la redistribution pour réduire les inégalités sociales.",
     "phrase": "Je veux une société de marchés régulés et d'État-providence fort, avec des droits du travail et la redistribution par des moyens démocratiques."
   },
   {
     "id": "socialismo",
     "name": "Socialisme",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Vaste doctrine qui prône la propriété sociale ou collective des moyens de production et la planification économique pour surmonter l'exploitation capitaliste, en acceptant aussi bien la voie révolutionnaire que la voie réformiste pour y parvenir.",
     "phrase": "Je veux une société sans exploitation, avec des moyens de production collectifs et une planification économique qui remplacent le marché capitaliste."
   },
   {
     "id": "socialismo-liberal",
     "name": "Socialisme libéral",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant qui unit les objectifs socialistes d'égalité et de justice sociale à la défense des libertés individuelles et de la démocratie, en combinant forte protection sociale, pluralisme, droits civils et économie mixte.",
     "phrase": "Je veux une société qui unit l'égalité socialiste et les pleines libertés individuelles, avec le pluralisme démocratique et une économie mixte."
   },
   {
     "id": "libertarianismo-social",
     "name": "Libertarianisme social",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Branche libertarienne de gauche qui unit une large liberté individuelle à la propriété collective ou partagée des ressources, en défendant l'autonomie, la coopération et le rejet à la fois de l'État autoritaire et du capital.",
     "phrase": "Je veux des communautés autonomes à propriété partagée, sans État ni capital, qui unissent liberté individuelle et coopération collective."
   },
   {
     "id": "ecossocialismo",
     "name": "Écosocialisme",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant qui fusionne socialisme et écologie, en attribuant la crise environnementale au capitalisme et en défendant une production collective, durable et démocratique qui respecte les limites de la nature et les besoins sociaux.",
     "phrase": "Je veux une société qui dépasse le capitalisme grâce à une production collective et durable, planifiée démocratiquement dans les limites de la nature."
   },
   {
     "id": "ecologia-profunda",
     "name": "Écologie profonde",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant qui attribue une valeur intrinsèque à toute vie et pas seulement aux êtres humains, en défendant un profond changement de valeurs, la réduction de l'impact humain et le respect de l'équilibre des écosystèmes de la planète.",
     "phrase": "Je veux une société qui reconnaît une valeur intrinsèque à toute vie, en réduisant l'impact humain par respect de l'équilibre des écosystèmes."
   },
   {
     "id": "anarquismo-agrario",
     "name": "Anarchisme agraire",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Branche anarchiste centrée sur les campagnes, qui défend des communautés rurales autonomes, la propriété collective de la terre et la coopération paysanne, en rejetant l'État et la concentration foncière au profit de l'autogestion.",
     "phrase": "Je veux des communautés rurales autonomes avec une terre collective, sans État ni grands domaines, organisées par la coopération paysanne et l'autogestion."
   },
   {
     "id": "anarquismo-verde",
     "name": "Anarchisme vert",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Courant qui unit anarchisme et écologie radicale, en défendant des communautés décentralisées et durables, sans État ni exploitation de la nature, en harmonie avec les cycles écologiques et la vie non humaine.",
     "phrase": "Je veux des communautés décentralisées sans État, vivant en harmonie avec les cycles écologiques, sans exploiter la nature."
   },
   {
     "id": "anarco-progressismo",
     "name": "Anarcho-progressisme",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Synthèse de courants anarchistes centrée sur la libération du corps et de l'identité, qui unit la critique du patriarcat et des normes de genre et de sexualité à une ouverture à la technologie comme outil d'émancipation, le tout dans le rejet de l'État, du capitalisme et de toute hiérarchie imposée.",
     "phrase": "Je veux une société sans État, sans capital ni hiérarchie, qui libère le corps et l'identité du patriarcat grâce à une technologie émancipatrice."
   },
   {
     "id": "anarcopacifismo",
     "name": "Anarcho-pacifisme",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Branche anarchiste qui rejette l'État et toute violence, en défendant la transformation sociale par des moyens non violents, la désobéissance civile et la coopération volontaire comme voie vers une société libre et juste.",
     "phrase": "Je veux une société sans État ni violence, construite par la désobéissance civile et la coopération volontaire entre personnes libres."
   },
   {
     "id": "anarquismo-cristao",
     "name": "Anarchisme chrétien",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Courant qui unit la foi chrétienne et l'anarchisme, en soutenant que l'Évangile prêche un amour, une égalité et une non-violence incompatibles avec l'État, et en défendant des communautés libres fondées sur la conscience et la charité.",
     "phrase": "Je veux des communautés libres guidées par l'Évangile, sans État, qui vivent l'amour et l'égalité par la conscience et la charité."
   },
   {
     "id": "anarco-naturalismo",
     "name": "Anarcho-naturisme",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Branche anarchiste liée au naturisme qui défend une vie simple au contact de la nature, sans État ni conventions oppressives, en valorisant l'autonomie individuelle, la santé et l'harmonie avec le monde naturel.",
     "phrase": "Je veux vivre sans État ni conventions oppressives, en simple contact avec la nature, en valorisant l'autonomie individuelle et la santé."
   },
   {
     "id": "geoanarquismo",
     "name": "Géoanarchisme",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Synthèse de l'anarchisme et du géorgisme qui rejette l'État mais traite la terre et les ressources naturelles comme des biens communs, en défendant que leur rente soit partagée par toute la communauté de manière libre et égalitaire.",
     "phrase": "Je veux abolir l'État et traiter la terre comme un patrimoine commun, en partageant directement ses revenus entre des communes libres."
   },
   {
     "id": "anarcocapitalismo",
     "name": "Anarcho-capitalisme",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Courant qui propose d'abolir l'État et d'organiser toute la société par des contrats et des marchés libres, avec la sécurité, la justice et les services fournis par des entreprises privées concurrentes, sous des droits de propriété absolus.",
     "phrase": "Je veux abolir l'État et tout organiser par des contrats et des marchés libres, avec une sécurité et une justice vendues par des entreprises privées."
   },
   {
     "id": "minarquismo",
     "name": "Minarchisme",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Branche libertarienne qui défend un État minimal limité à la police, aux tribunaux et à la défense, en laissant tout le reste au marché et à l'initiative privée, pour protéger les droits individuels sans opprimer la liberté.",
     "phrase": "Je veux un État minimal, limité à la police, aux tribunaux et à la défense, qui laisse tout le reste au marché libre et à l'initiative privée."
   },
   {
     "id": "paleolibertarianismo",
     "name": "Paléolibertarianisme",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Branche qui combine des marchés libres radicaux et des valeurs culturelles traditionnelles et conservatrices, en défendant la liberté économique, la propriété et des communautés locales autonomes contre l'État et le progressisme.",
     "phrase": "Je veux des marchés libres radicaux unis à des valeurs traditionnelles, avec la propriété et des communautés locales autonomes contre l'État."
   },
   {
     "id": "libertarianismo-hoppeano",
     "name": "Libertarianisme hoppéen",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Courant lié à Hans-Hermann Hoppe qui allie anarcho-capitalisme, propriété privée absolue et critique de la démocratie, en défendant des ordres sociaux fondés sur le contrat, l'association volontaire et l'autorité privée.",
     "phrase": "Je veux un ordre de propriété privée absolue, régi par des contrats et par des communautés qui fixent leurs propres règles, sans démocratie ni État."
   },
   {
     "id": "capitalismo",
     "name": "Capitalisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Système économique fondé sur la propriété privée, les marchés libres et la recherche du profit, dans lequel la production et les prix sont régulés par la concurrence et par l'offre et la demande, avec l'initiative individuelle pour moteur.",
     "phrase": "Je veux une société portée par l'initiative individuelle, où la concurrence et le marché libre, et non l'État, décident des prix, de la production et du profit."
   },
   {
     "id": "objetivismo",
     "name": "Objectivisme",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Philosophie créée par Ayn Rand qui exalte la raison, l'individualisme et l'égoïsme rationnel, en défendant le capitalisme de laissez-faire et la recherche de son propre bonheur comme but moral suprême de la vie de chacun.",
     "phrase": "Je veux une société d'égoïsme rationnel et de raison, où chacun poursuit son propre bonheur et où le capitalisme de laissez-faire est la seule morale valable."
   },
   {
     "id": "ecocapitalismo",
     "name": "Écocapitalisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Courant qui cherche à résoudre la crise environnementale par le marché, en utilisant la tarification, les technologies vertes et les incitations pour rendre la protection de la nature rentable et compatible avec la croissance et la libre entreprise.",
     "phrase": "Je veux une économie de marché verte, où la tarification, la technologie et le profit rendent la protection de la nature compatible avec la croissance et la libre entreprise."
   },
   {
     "id": "ecoconservadorismo",
     "name": "Écoconservatisme",
-    "category": "Center",
+    "category": "Centre",
     "description": "Branche qui unit conservatisme et protection de l'environnement, en défendant la préservation de la nature comme partie de la tradition et du patrimoine à transmettre aux générations futures, avec prudence envers le changement.",
     "phrase": "Je veux préserver la nature comme partie de la tradition et du patrimoine qui nous ont été transmis, avec prudence envers le changement et une économie mixte et équilibrée."
   },
   {
     "id": "econacionalismo",
     "name": "Éconationalisme",
-    "category": "Center",
+    "category": "Centre",
     "description": "Courant qui lie la protection de l'environnement à la souveraineté nationale, en donnant la priorité à la protection des ressources naturelles et du territoire du pays et à un développement durable à l'intérieur des frontières nationales.",
     "phrase": "Je veux protéger les ressources naturelles et le territoire de ma nation, avec une planification de l'État et des frontières économiques qui garantissent la souveraineté et la durabilité."
   },
   {
     "id": "criptoanarquismo",
     "name": "Crypto-anarchisme",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Courant qui utilise la cryptographie et les technologies numériques pour garantir la vie privée, la liberté et des transactions hors du contrôle de l'État, en cherchant à affaiblir la surveillance et l'autorité par des moyens technologiques.",
     "phrase": "Je veux une vie protégée par la cryptographie, libre de toute surveillance et de frontières qui bloquent les transactions, en dissolvant l'autorité de l'État par la technologie."
   },
   {
     "id": "libertarianismo-bleeding-heart",
     "name": "Libertarianisme « bleeding-heart »",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Courant qui unit marchés libres et libertés individuelles au souci de la justice sociale, en soutenant que la liberté économique doit aussi améliorer concrètement la vie des plus pauvres et des plus vulnérables.",
     "phrase": "Je veux une liberté économique et individuelle qui sorte aussi les plus pauvres de la misère, en unissant le marché libre et la compassion pour la justice sociale."
   },
   {
     "id": "libertarianismo-nacional",
     "name": "Libertarianisme national",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Branche qui combine la défense des libertés individuelles et des marchés libres avec l'attachement à la souveraineté et à l'identité nationales, en défendant un gouvernement limité aux côtés du contrôle des frontières et de la nation.",
     "phrase": "Je veux un gouvernement limité et des marchés libres qui protègent aussi les frontières, la souveraineté et l'identité de ma nation."
   },
   {
     "id": "monarquismo-libertario",
     "name": "Monarchisme libertarien",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Courant qui voit dans la monarchie une garantie de liberté et de stabilité, en défendant un roi au pouvoir limité qui protège la propriété et les droits individuels et maintient un État léger, à l'interventionnisme minimal.",
     "phrase": "Je veux un roi au pouvoir limité qui garantit la propriété et les droits individuels, en gardant l'État léger et hors de la vie des gens."
   },
   {
     "id": "monarquismo-federalista",
     "name": "Monarchisme fédéraliste",
-    "category": "Right",
+    "category": "Droite",
     "description": "Courant qui prône un monarque qui gouverne réellement, comme chef constitutionnel de l'exécutif ou comme souverain absolu, à la tête d'une fédération d'États ou de régions disposant d'une large autonomie, comme dans l'Empire allemand de 1871, aux Émirats arabes unis et en Malaisie.",
     "phrase": "Je veux un monarque qui gouverne réellement une fédération d'États dotés de leurs propres lois, dynasties et autonomie, unis par la couronne et la foi."
   },
   {
     "id": "conservadorismo-libertario",
     "name": "Conservatisme libertarien",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Synthèse qui unit marchés libres et État minimal à la défense de la tradition, de la famille et de l'ordre, en valorisant la liberté individuelle et la responsabilité personnelle aux côtés de la préservation des coutumes et des institutions.",
     "phrase": "Je veux la liberté économique et un État minimal aux côtés de la tradition, de la famille et des coutumes qui soutiennent l'ordre social."
   },
   {
     "id": "feminismo-libertario",
     "name": "Libertarianisme progressiste",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Branche qui poursuit l'égalité des sexes par la liberté individuelle et le marché plutôt que par l'État, en défendant l'autonomie, l'égalité des droits et la fin des restrictions légales aux choix des femmes.",
     "phrase": "Je veux que les femmes conquièrent l'égalité par la liberté individuelle et le marché, sans tutelle de l'État sur leur corps et leurs choix."
   },
   {
     "id": "anarcoconservadorismo",
     "name": "Anarcho-conservatisme",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Courant qui rejette l'État mais préserve la tradition, la religion et les valeurs communautaires, en défendant un ordre social spontané fondé sur les coutumes, la famille et l'autorité naturelle plutôt que sur un pouvoir politique central.",
     "phrase": "Je veux abolir le pouvoir politique central et vivre sous la coutume, la famille et l'autorité naturelle, dans un ordre spontané qui préserve la tradition et la foi."
   },
   {
     "id": "anarcodistributismo",
     "name": "Anarcho-distributisme",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Synthèse de l'anarchisme et du distributisme qui défend la large distribution de la propriété et la production à petite échelle, avec des communautés autonomes et des coopératives organisées sans État ni grands monopoles.",
     "phrase": "Je veux une propriété largement distribuée entre des coopératives et des communautés autonomes, qui produisent à petite échelle sans État ni monopoles."
   },
   {
     "id": "centrismo",
     "name": "Centrisme",
-    "category": "Center",
+    "category": "Centre",
     "description": "Position politique qui cherche l'équilibre entre gauche et droite, en valorisant la modération, le pragmatisme et le consensus, et en combinant des éléments de différents courants pour éviter les extrêmes et favoriser des réformes graduelles.",
     "phrase": "Je veux de la modération et du pragmatisme entre gauche et droite, en combinant le meilleur de chaque courant dans des réformes graduelles qui évitent les extrêmes."
   },
   {
     "id": "trabalhismo",
     "name": "Travaillisme",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant qui défend les intérêts des travailleurs dans le cadre de la démocratie, en promouvant les droits du travail, la sécurité sociale, des syndicats forts et la redistribution des revenus par des réformes et l'État-providence.",
     "phrase": "Je veux une société où des syndicats forts et l'État-providence garantissent les droits du travail et des revenus redistribués par la voie démocratique."
   },
   {
     "id": "positivismo",
     "name": "Positivisme",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Courant inspiré d'Auguste Comte qui fait confiance à la science et à la raison pour organiser la société, en défendant l'ordre, le progrès et une administration technique guidée par la connaissance à la place de la métaphysique et de la tradition.",
     "phrase": "Je veux une société gouvernée par l'ordre et le progrès, dirigée par des techniciens qui remplacent la tradition et la métaphysique par la science."
   },
   {
     "id": "conservadorismo-secular",
     "name": "Conservatisme laïque",
-    "category": "Right",
+    "category": "Droite",
     "description": "Branche conservatrice qui défend l'ordre, la tradition et les institutions sans les fonder sur la religion, en soutenant les valeurs culturelles et la stabilité sociale par des arguments laïques, historiques et pragmatiques.",
     "phrase": "Je veux une société qui préserve la tradition et les institutions par des arguments laïques et historiques, sans recourir à la religion pour cela."
   },
   {
     "id": "progressismo-cristao",
     "name": "Progressisme chrétien",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant qui unit la foi chrétienne à la défense de la justice sociale, des droits et des réformes, en voyant dans l'Évangile un appel à la solidarité, à l'égalité et au soin des pauvres et des marginalisés de la société et du monde.",
     "phrase": "Je veux une société guidée par l'Évangile comme appel à la justice sociale, à la solidarité et au soin des pauvres."
   },
   {
     "id": "autoritarismo-modernizador",
     "name": "Autoritarisme modernisateur",
-    "category": "Right",
+    "category": "Droite",
     "description": "Modèle inspiré du régime de Park Chung-hee, qui combine industrialisation dirigée par l'État, crédit aux entreprises privées et planification avec une répression politique anticommuniste.",
     "phrase": "Je veux un État développeur qui oriente le crédit et l'industrie privée, en imposant l'ordre politique au nom du progrès national."
   },
   {
     "id": "desenvolvimentismo-de-estado",
     "name": "Développementalisme d'État",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Modèle dans lequel l'État dirige l'industrialisation et la croissance économique par la planification, l'investissement public et la protection industrielle, en cherchant à surmonter le retard de la nation et sa dépendance extérieure.",
     "phrase": "Je veux un État qui stimule l'industrialisation par des plans et l'investissement public, en protégeant l'industrie contre la dépendance extérieure."
   },
   {
     "id": "atlantismo",
     "name": "Atlantisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Doctrine géopolitique de l'alliance entre les États-Unis, le Canada et l'Europe autour de l'OTAN et de l'UE, qui soutient l'élargissement de l'alliance vers l'est et l'usage de la puissance militaire occidentale pour diffuser la démocratie libérale et les marchés libres face à la Russie et à la Chine.",
     "phrase": "Je veux un Occident uni dans l'OTAN et l'UE, qui élargit l'alliance et use de la puissance militaire pour diffuser la démocratie libérale et les marchés libres."
   },
   {
     "id": "tecno-monarquismo",
     "name": "Techno-monarchisme",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Variante unitaire de la néoréaction : un monarque-PDG absolu dirige un État centralisé grâce aux données et aux technologies de sécurité (surveillance, IA), sous un capitalisme de marché, la propriété privée et la libre entreprise, au nom de la stabilité et de l'efficacité.",
     "phrase": "Je veux un monarque absolu à l'esprit de PDG qui gouverne un État unitaire grâce aux données et aux technologies de sécurité tout en laissant le marché libre."
   },
   {
     "id": "progressismo-de-direita",
     "name": "Progressisme de droite",
-    "category": "Right",
+    "category": "Droite",
     "description": "Branche progressiste de droite qui unit le capitalisme et le culte du progrès technologique à une culture socialement progressiste, pragmatique et laïque, en confiant la direction de la société à une élite technique plutôt qu'à la démocratie de masse.",
     "phrase": "Je veux une société laïque et progressiste portée par le culte du progrès technologique, guidée par une élite technique au-dessus de la démocratie de masse."
   },
   {
     "id": "tecno-socialismo",
     "name": "Techno-socialisme",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Courant qui associe la dictature du prolétariat à l'accélérationnisme technologique, en défendant un parti révolutionnaire, une planification fondée sur les données, l'automatisation et la propriété collective pour conduire la transition vers le communisme.",
     "phrase": "Je veux une société sous la dictature du prolétariat, avec une planification algorithmique, l'automatisation et la propriété collective qui avancent vers le communisme."
   },
   {
     "id": "tecno-fascismo",
     "name": "Techno-fascisme",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Courant qui associe l'autoritarisme totalitaire du fascisme à la surveillance numérique, à l'intelligence artificielle et au contrôle technologique de la population, en utilisant la technique pour garantir l'ordre et l'unité nationale.",
     "phrase": "Je veux un État fort et totalitaire qui utilise la surveillance numérique et l'intelligence artificielle pour garantir l'ordre et l'unité de la nation."
   },
   {
     "id": "liberalismo-autoritario",
     "name": "Libéralisme autoritaire",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Courant qui combine économie de marché, propriété privée, ouverture commerciale et technocratie avec une faible participation démocratique, en soutenant qu'un État fort et efficace doit préserver l'ordre, la stabilité et la croissance.",
     "phrase": "Je veux une économie de marché et technocratique, avec une faible participation démocratique, sous un État fort qui garantit l'ordre et la croissance."
   },
   {
     "id": "nacionalismo-progressista",
     "name": "Nationalisme progressiste",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant qui unit souveraineté nationale, protection économique et intégration populaire à des réformes sociales progressistes, en cherchant un État capable de défendre la nation tout en élargissant les droits, l'égalité et l'inclusion.",
     "phrase": "Je veux une nation souveraine et économiquement protégée qui élargit les droits et l'égalité par des réformes sociales progressistes."
   },
   {
     "id": "ecofascismo",
     "name": "Écofascisme",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Courant qui associe écologie radicale, autoritarisme et nationalisme organique, en défendant le contrôle de la population, une préservation de l'environnement imposée par l'État et la subordination des libertés individuelles à la survie de la communauté nationale.",
     "phrase": "Je veux une communauté nationale organique en harmonie avec la terre, qui place la préservation de l'environnement et la survie du peuple au-dessus des libertés individuelles."
   },
   {
     "id": "comunismo-agrario",
     "name": "Communisme agraire",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Modèle révolutionnaire qui idéalise la vie paysanne et la production rurale collective, en rejetant les villes, les marchés et la propriété privée au profit d'une égalité imposée par la mobilisation de l'État et la discipline communautaire.",
     "phrase": "Je veux une vie paysanne collectivisée, sans villes ni marchés, avec une égalité imposée par la mobilisation de l'État et la discipline communautaire."
   },
   {
     "id": "socialismo-bolivariano",
     "name": "Socialisme bolivarien",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Projet latino-américain qui combine nationalisme populaire, anti-impérialisme, redistribution sociale et fort leadership présidentiel, en utilisant l'État et les ressources stratégiques pour promouvoir la souveraineté et l'inclusion populaire.",
     "phrase": "Je veux une patrie souveraine sous un fort leadership présidentiel, qui utilise des ressources stratégiques nationalisées pour la redistribution et l'inclusion populaire."
   },
   {
     "id": "nacional-desenvolvimentismo",
     "name": "National-développementalisme",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant qui prône l'industrialisation, la souveraineté nationale et une planification stratégique de l'État, en cherchant à moderniser l'économie par l'investissement public, la protection de la production et la coordination entre gouvernement, science et entreprises nationales.",
     "phrase": "Je veux une nation industrialisée par une forte planification de l'État, qui protège les entreprises nationales et coordonne gouvernement, science et industrie."
   },
   {
     "id": "populismo-libertario",
     "name": "Populisme libertarien",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Branche qui unit antipolitique, marchés libres radicaux et communication populaire directe, en s'attaquant aux bureaucraties, aux impôts et aux élites partisanes au nom de la liberté individuelle, de l'entrepreneuriat et de la souveraineté du citoyen ordinaire.",
     "phrase": "Je veux une société libérée de la bureaucratie et des impôts, où le citoyen ordinaire monte une entreprise sans que des élites partisanes dirigent sa vie."
   },
   {
     "id": "teocratismo-cristao",
     "name": "Théocratisme chrétien",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Doctrine théocratiste chrétienne qui subordonne le pouvoir politique à l'autorité religieuse, en soutenant que la loi divine et l'Église doivent gouverner l'État et les mœurs, de l'ultramontanisme médiéval et papal aux projets reconstructionnistes modernes.",
     "phrase": "Je veux une société gouvernée par la loi divine, avec l'Église au-dessus de l'État et des mœurs subordonnées à l'autorité religieuse."
   },
   {
     "id": "socialismo-titoista",
     "name": "Socialisme titiste",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Variante du socialisme développée dans la Yougoslavie de Tito, qui combine parti unique et culte du chef avec l'autogestion ouvrière des entreprises, la décentralisation fédérale, l'ouverture au marché et le non-alignement entre les blocs de la guerre froide.",
     "phrase": "Je veux une fédération de soviets autogérés par les travailleurs, avec un parti unique, le non-alignement et une ouverture contrôlée au marché."
   },
   {
     "id": "socialismo-anticolonial",
     "name": "Socialisme anticolonial",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant socialiste né des luttes de libération nationale en Afrique, en Asie et en Amérique latine, qui défend la souveraineté économique, la nationalisation des ressources, le non-alignement et la solidarité entre les peuples du Sud global contre l'impérialisme.",
     "phrase": "Je veux un peuple libéré de l'impérialisme, avec des ressources nationalisées et la solidarité entre les nations du Sud global."
   },
   {
     "id": "tecno-comunismo",
     "name": "Techno-communisme",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Courant qui combine le stade final du communisme avec l'accélération technologique, en utilisant l'automatisation et l'IA pour dépasser la rareté, le travail nécessaire et la propriété privée.",
     "phrase": "Je veux une société sans classes et d'abondance, où l'automatisation et l'IA dépassent la rareté, le travail nécessaire et la propriété privée."
   },
   {
     "id": "tecno-anarquismo",
     "name": "Techno-anarchisme",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Anarchisme technologique qui propose d'abolir l'État grâce à l'automatisation, à l'énergie abondante, aux réseaux décentralisés et à des communautés volontaires autogérées dotées d'outils numériques et d'une production locale libre.",
     "phrase": "Je veux des communautés autogérées et sans État, libérées par l'automatisation et l'énergie abondante, qui produisent localement dans des réseaux libres."
   },
   {
     "id": "aceleracionismo-cristao",
     "name": "Accélérationnisme chrétien",
-    "category": "Right",
+    "category": "Droite",
     "description": "Courant qui fusionne christianisme traditionnel et accélération technologique, en soutenant que l'intelligence artificielle, l'industrie et la puissance nationale doivent être poussées sans frein comme une mission civilisationnelle contre la décadence séculière.",
     "phrase": "Je veux accélérer la technologie et la puissance nationale sous des valeurs chrétiennes traditionnelles, sans freins progressistes ni décadence séculière."
   },
   {
     "id": "populismo-de-direita",
     "name": "Populisme de droite",
-    "category": "Right",
+    "category": "Droite",
     "description": "Courant qui mobilise le peuple contre les élites politiques et culturelles, en combinant nationalisme, restriction de l'immigration, valeurs traditionnelles, religion publique, sécurité renforcée et pragmatisme économique anti-establishment autour de leaders personnalisés.",
     "phrase": "Je veux un peuple uni contre des élites éloignées de lui, avec des frontières contrôlées, des valeurs traditionnelles et un chef qui rétablit l'ordre."
   },
   {
     "id": "populismo-de-esquerda",
     "name": "Populisme de gauche",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant qui mobilise le peuple contre les élites économiques, en défendant la redistribution, le contrôle public, la souveraineté nationale, la démocratie plébiscitaire et une large politique sociale, dans un langage populaire anti-establishment.",
     "phrase": "Je veux le peuple mobilisé contre les élites économiques, avec des plébiscites populaires et un État qui redistribue la richesse à ceux d'en bas."
   },
   {
     "id": "centrismo-social",
     "name": "Centrisme social",
-    "category": "Center",
+    "category": "Centre",
     "description": "Branche centriste qui accepte l'économie de marché mais donne la priorité à la protection sociale, aux services publics, aux réformes graduelles et au consensus institutionnel pour réduire les inégalités sans rupture politique ni polarisation permanente.",
     "phrase": "Je veux un marché équilibré par une forte protection sociale, avec des réformes graduelles et un consensus institutionnel qui réduisent les inégalités."
   },
   {
     "id": "centrismo-liberal",
     "name": "Centrisme libéral",
-    "category": "Center",
+    "category": "Centre",
     "description": "Branche centriste favorable au marché qui combine responsabilité budgétaire, démocratie libérale, ouverture internationale modérée et réforme des institutions, en rejetant comme programme politique aussi bien l'étatisme étendu que le radicalisme libertarien.",
     "phrase": "Je veux une démocratie libérale budgétairement responsable, ouverte sur le monde, loin de l'étatisme lourd et du radicalisme libertarien."
   },
   {
     "id": "centrismo-ambientalista",
     "name": "Centrisme écologiste",
-    "category": "Center",
+    "category": "Centre",
     "description": "Branche centriste qui privilégie la durabilité, la transition énergétique graduelle, la réglementation environnementale et la prudence technologique, en cherchant à concilier protection du climat, marchés et institutions démocratiques sans rupture anticapitaliste.",
     "phrase": "Je veux une transition énergétique graduelle dans le cadre du marché et de la démocratie, sans rupture anticapitaliste ni déni climatique."
   },
   {
     "id": "centrismo-conservador",
     "name": "Centrisme conservateur",
-    "category": "Center",
+    "category": "Centre",
     "description": "Branche centriste qui combine modération économique et respect des institutions avec un conservatisme social, en valorisant la famille, la religion, l'ordre et le changement graduel sans rejoindre la droite autoritaire ni le radicalisme populiste.",
     "phrase": "Je veux une société qui préserve la famille, la religion et l'ordre, en changeant lentement sans basculer dans le populisme ni l'autoritarisme."
   },
   {
     "id": "nacional-liberalismo",
     "name": "National-libéralisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Courant de droite qui combine marchés libres, libre-échange et gouvernement limité avec une forte identité nationale, l'assimilation culturelle, des valeurs traditionnelles et religieuses et une armée robuste.",
     "phrase": "Je veux une nation à forte identité et aux marchés libres, avec des frontières assimilationnistes, la tradition religieuse et une défense militaire robuste."
   },
   {
     "id": "arqueofuturismo",
     "name": "Archéofuturisme",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Doctrine forgée par Guillaume Faye qui fusionne des valeurs archaïques, hiérarchiques et traditionalistes — identité ethnique, spiritualité et éthos guerrier — avec une adoption sans réserve de la technologie de pointe, en soutenant qu'un effondrement civilisationnel imminent forcera l'humanité à combiner l'ordre social tribal et une science hypermoderne.",
     "phrase": "Je veux un ordre tribal et hiérarchique renaissant de l'effondrement, qui fusionne les traditions archaïques avec une science hypermoderne et une technologie sans restrictions."
   },
   {
     "id": "pragmatismo",
     "name": "Pragmatisme",
-    "category": "Center",
+    "category": "Centre",
     "description": "Posture politique qui juge les propositions selon les résultats pratiques qu'elles produisent plutôt que selon la fidélité à un dogme idéologique, en combinant mesures de marché, régulation et politique sociale selon les faits et le contexte de chaque problème.",
     "phrase": "Je veux des solutions jugées sur leurs résultats, et non sur un dogme, en mêlant marché, régulation et politique sociale selon ce que chaque problème exige."
   },
   {
     "id": "pragmatismo-de-direita",
     "name": "Pragmatisme de droite",
-    "category": "Right",
+    "category": "Droite",
     "description": "Branche pragmatique qui privilégie l'ajustement budgétaire, la stabilité économique et la gouvernabilité par de larges coalitions, en acceptant réformes de marché et concessions politiques au nom de résultats à court et moyen terme.",
     "phrase": "Je veux la gouvernabilité par une large coalition, avec un ajustement budgétaire et des réformes de marché acceptés en échange de stabilité et de résultats rapides."
   },
   {
     "id": "pragmatismo-de-esquerda",
     "name": "Pragmatisme de gauche",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Branche qui cherche des résultats sociaux concrets en négociant avec le marché et les institutions existantes, en privilégiant une austérité budgétaire responsable, une politique sociale ciblée et la gouvernabilité plutôt que la pureté idéologique révolutionnaire.",
     "phrase": "Je veux négocier avec le marché et les institutions existantes pour mettre en œuvre une politique sociale ciblée, sans m'accrocher à la pureté révolutionnaire."
   },
   {
     "id": "imperialismo",
     "name": "Impérialisme",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Doctrine qui défend l'expansion territoriale, militaire et économique d'une nation sur d'autres peuples et territoires, en maintenant colonies et zones d'influence liées aux intérêts de la métropole par la puissance militaire et politique.",
     "phrase": "Je veux une nation puissante qui étend son territoire et son influence dans le monde, appuyée sur une forte capacité militaire et économique."
   },
   {
     "id": "liberalismo-progressista",
     "name": "Libéralisme progressiste",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant qui unit capitalisme de marché et commerce mondialisé à un État-providence robuste, en prônant une morale progressiste, la laïcité et des institutions démocratiques, dans le modèle social nordique.",
     "phrase": "Je veux le modèle nordique : un marché ouvert au commerce mondial qui finance un État-providence robuste, laïque et progressiste dans ses mœurs."
   },
   {
     "id": "militarismo",
     "name": "Militarisme",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Régime centré sur les forces armées comme noyau du pouvoir politique, gouvernant par junte ou hiérarchie militaire, avec centralisation, discipline, forte valorisation de l'ordre et expansionnisme, et une politique civile subordonnée au commandement militaire.",
     "phrase": "Je veux un État commandé par les forces armées, avec la discipline et l'ordre comme valeurs centrales et la politique civile subordonnée au commandement militaire."
   },
   {
     "id": "federalismo",
     "name": "Fédéralisme",
-    "category": "Center",
+    "category": "Centre",
     "description": "Doctrine qui organise l'État par une répartition constitutionnelle du pouvoir entre un gouvernement central et des unités régionales autonomes, comme les cantons ou les États, dotées de compétences propres, de tribunaux indépendants et de contrepouvoirs mutuels contre toute concentration excessive du pouvoir.",
     "phrase": "Je veux un pouvoir divisé par la constitution entre un gouvernement central et des États autonomes, avec des tribunaux indépendants qui contrôlent toute concentration excessive."
   },
   {
     "id": "aceleracionismo-de-esquerda",
     "name": "Accélérationnisme de gauche",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Synthèse techno-socialiste post-capitaliste qui accélère l'IA, l'automatisation et la cybernétique pour réduire le travail obligatoire, socialiser l'abondance et planifier une économie au-delà du capital ; elle combine universalisme et démarchandisation avec une transformation sociale radicalement progressiste.",
     "phrase": "Je veux accélérer l'IA et l'automatisation, socialiser l'abondance, dépasser le capitalisme et libérer la vie du travail obligatoire et des hiérarchies traditionnelles."
   },
   {
     "id": "conservadorismo-americano",
     "name": "Conservatisme américain",
-    "category": "Right",
+    "category": "Droite",
     "description": "Programme du Parti républicain, qui combine sécurité des frontières et expulsions, droits de douane et protectionnisme industriel, baisses d'impôts et déréglementation, droit de porter des armes, valeurs chrétiennes et retour de l'avortement aux États.",
     "phrase": "Je veux une frontière sûre avec des expulsions, des droits de douane qui protègent l'industrie, des baisses d'impôts, le droit de porter des armes et les valeurs chrétiennes comme étendard national."
   },
   {
     "id": "democracia-securitaria",
     "name": "Démocratie sécuritaire",
-    "category": "Center",
+    "category": "Centre",
     "description": "Doctrine de la démocratie militante, qui autorise un État démocratique à restreindre les ennemis de la démocratie elle-même en interdisant les partis antisystème, en surveillant les extrémistes et en maintenant la conscription et une sécurité renforcée pour défendre l'ordre constitutionnel.",
     "phrase": "Je veux une démocratie militante qui surveille les extrémistes, interdit les partis antisystème et maintient le service militaire pour protéger l'ordre constitutionnel."
   },
   {
     "id": "pacifismo-militar",
     "name": "Pacifisme armé",
-    "category": "Center",
+    "category": "Centre",
     "description": "Neutralité armée qui refuse les alliances, les interventions et la projection extérieure, tout en maintenant des forces armées robustes, un service obligatoire et une défense territoriale préparée, en traitant la force militaire comme la garantie de ne pas être entraîné dans les guerres des autres nations.",
     "phrase": "Je veux une neutralité armée, sans alliances ni interventions étrangères, mais avec des forces armées robustes et un service obligatoire qui défendent le territoire."
   },
   {
     "id": "teocracia-progressista",
     "name": "Théocratie progressiste",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Théocratie dirigée par l'autorité cléricale sans souveraineté populaire, qui établit d'en haut une morale progressiste comme commandement divin : égalité des sexes, libération sexuelle, écologie sacrée et rupture avec les coutumes héritées, vues comme une superstition à réformer.",
     "phrase": "Je veux une direction religieuse qui établit, comme commandement divin, l'égalité des sexes et la libération sexuelle, en rupture avec les coutumes héritées."
   },
   {
     "id": "ateismo-tradicionalista",
     "name": "Athéisme traditionaliste",
-    "category": "Right",
+    "category": "Droite",
     "description": "Conservatisme entièrement laïque qui rejette la foi et le clergé tout en défendant la hiérarchie, la famille, l'autorité, la nation et les coutumes héritées comme des biens civilisationnels, en traitant la morale traditionnelle comme une nécessité sociale plutôt que comme un commandement divin.",
     "phrase": "Je veux une nation sans foi ni clergé, mais fidèle à la hiérarchie, à la famille et aux coutumes héritées comme biens civilisationnels, et non comme commandement religieux."
   },
   {
     "id": "mercantilismo",
     "name": "Mercantilisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Doctrine qui combine libre entreprise et concurrence sur le marché intérieur avec un mur tarifaire extérieur, des subventions aux industries naissantes, une banque nationale, des infrastructures publiques et l'excédent commercial comme source de puissance nationale.",
     "phrase": "Je veux une libre concurrence à l'intérieur, protégée par un mur tarifaire extérieur, avec une banque nationale et des subventions aux industries naissantes qui génèrent un excédent."
   },
   {
     "id": "imperialismo-pluralista",
     "name": "Impérialisme pluraliste",
-    "category": "Right",
+    "category": "Droite",
     "description": "Ordre impérial autocratique et militarisé qui étend son territoire par la conquête mais gouverne les peuples conquis par l'autonomie communautaire, la tolérance religieuse administrée et le tribut, sans exiger de ses sujets une assimilation culturelle.",
     "phrase": "Je veux un empire qui conquiert par l'autocratie militaire, mais gouverne les peuples sujets avec une autonomie communautaire et une tolérance religieuse administrée."
   },
   {
     "id": "imperialismo-federalista",
     "name": "Impérialisme fédéraliste",
-    "category": "Right",
+    "category": "Droite",
     "description": "Projet d'un empire dynastique organisé en fédération de nationalités, avec autonomie régionale, parlements locaux et langues reconnues, tout en conservant une couronne héréditaire, une armée unifiée et l'affirmation militaire de la grandeur impériale.",
     "phrase": "Je veux une couronne héréditaire qui unit des nationalités autonomes dotées de parlements locaux, une armée unifiée et des conquêtes qui affirment la grandeur impériale."
   },
   {
     "id": "aristotelismo",
     "name": "Aristotélisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Philosophie politique d'Aristote, qui défend une constitution mixte d'éléments monarchiques, aristocratiques et populaires pour éviter à la fois la tyrannie et la démocratie radicale, en réservant la pleine citoyenneté à ceux qui ont la vertu, la propriété et l'éducation nécessaires pour délibérer.",
     "phrase": "Je veux une constitution mixte de monarchie, d'aristocratie et de peuple, avec la pleine citoyenneté réservée à ceux qui ont la vertu et la propriété."
   },
   {
     "id": "monarquismo-financeiro",
     "name": "Monarchisme financier",
-    "category": "Right",
+    "category": "Droite",
     "description": "Modèle de micro-État dynastique qui échange la souveraineté politique contre la prospérité : un prince héréditaire au pouvoir réel, une fiscalité minimale, le secret et les services financiers comme base de recettes, l'ouverture aux capitaux et aux résidents étrangers, et pas d'armée permanente.",
     "phrase": "Je veux une principauté héréditaire sans armée, aux impôts minimaux et au secret bancaire, qui vit de la finance et des capitaux étrangers."
   },
   {
     "id": "liberalismo-aristocratico",
     "name": "Libéralisme aristocratique",
-    "category": "Right",
+    "category": "Droite",
     "description": "Libéralisme d'avant la démocratie de masse : il garantit la liberté civile, la propriété, une presse libre et un État léger, mais restreint le droit de vote aux propriétaires instruits, craignant qu'une souveraineté populaire illimitée détruise les libertés mêmes qu'elle protège.",
     "phrase": "Je veux des libertés civiles, une presse libre et un État léger, mais avec le droit de vote restreint aux propriétaires instruits qui les protégeront."
   },
   {
     "id": "autoritarismo-libertario",
     "name": "Autoritarisme libertarien",
-    "category": "Right",
+    "category": "Droite",
     "description": "Doctrine qui sépare l'autorité politique du contrôle social : elle favorise un pouvoir exécutif concentré et non élu, à l'abri du vote populaire, qui en échange garantit la liberté civile, la vie privée et une ingérence minimale de l'État dans la vie privée et les mœurs.",
     "phrase": "Je veux un exécutif fort, à l'abri du vote populaire, qui en échange garantit la liberté civile et n'interfère pas dans les mœurs privées."
   },
   {
     "id": "liberalismo-jacobino",
     "name": "Libéralisme jacobin",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant qui voit dans l'État unitaire et centralisé le garant de la liberté individuelle : la loi uniforme, la laïcité et la citoyenneté unique démantèlent les privilèges locaux, cléricaux et corporatifs qui opprimeraient l'individu sans un pouvoir national fort.",
     "phrase": "Je veux une république unitaire de lois uniformes et laïques, qui démantèle les privilèges locaux et cléricaux au nom du citoyen."
   },
   {
     "id": "militarismo-libertario",
     "name": "Militarisme libertarien",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Doctrine qui combine un État minimal en matière de fiscalité, de réglementation et de mœurs avec de fortes forces armées et un peuple armé : la défense nationale est l'unique fonction étatique élargie, traitée comme la condition de la liberté civile plutôt que comme son exception.",
     "phrase": "Je veux un État minimal en matière d'impôts et de mœurs, mais avec de fortes forces armées et un peuple armé comme fondement de la liberté civile."
   },
   {
     "id": "zapatismo",
     "name": "Zapatisme",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Mouvement néo-zapatiste apparu en 1994 dans le sud du Mexique, qui combine autonomie autochtone, démocratie directe par assemblées et caracoles, économie coopérative de subsistance et refus de prendre le pouvoir d'État, résumé par la formule « diriger en obéissant ».",
     "phrase": "Je veux des communautés autochtones autonomes qui décident en assemblées et en caracoles, des coopératives de subsistance, en dirigeant en obéissant au peuple."
   },
   {
     "id": "sindicalismo-revolucionario",
     "name": "Syndicalisme révolutionnaire",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Courant qui rejette la voie parlementaire et réformiste, en misant sur la grève générale et le mythe mobilisateur : l'action syndicale directe et la violence prolétarienne doivent détruire l'État et la bourgeoisie décadente.",
     "phrase": "Je veux la grève générale et l'action syndicale directe pour détruire l'État et la bourgeoisie, sans parlement ni réformisme."
   },
   {
     "id": "confucionismo",
     "name": "Confucianisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Doctrine qui fonde l'ordre politique sur la vertu du souverain, la hiérarchie rituelle et la piété filiale, en privilégiant le mérite bureaucratique et l'éducation morale plutôt que la loi coercitive ou la participation populaire.",
     "phrase": "Je veux un ordre fondé sur la vertu du souverain, la piété filiale et le mérite bureaucratique, et non sur des lois coercitives ou des votes."
   },
   {
     "id": "socialismo-lassalliano",
     "name": "Socialisme lassallien",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant socialiste qui cherche à émanciper les travailleurs par l'État national lui-même, avec le suffrage universel, des coopératives de production financées par des fonds publics et un refus explicite de la voie révolutionnaire.",
     "phrase": "Je veux émanciper le travailleur par le suffrage universel et des coopératives financées par l'État national lui-même, sans la voie révolutionnaire."
   },
   {
     "id": "liberal-desenvolvimentismo",
     "name": "Libéral-développementalisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Le modèle des Tigres asiatiques (Singapour, Corée du Sud, Taïwan, Hong Kong) : il défend les marchés libres, le commerce extérieur et l'entreprise privée comme moteurs de la croissance, associés à un État technocratique actif qui planifie les infrastructures, l'éducation et l'industrialisation stratégique, sans aller jusqu'au protectionnisme fermé ni au contrôle autoritaire dur.",
     "phrase": "Je veux des marchés libres et le commerce extérieur comme moteurs de la croissance, guidés par un État technocratique qui planifie les infrastructures et l'éducation."
   },
   {
     "id": "aristocratismo",
     "name": "Aristocratisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Doctrine du gouvernement des meilleurs, qui confie le pouvoir à une minorité qualifiée par la vertu, l'éducation ou la naissance, en rejetant l'égalité politique et la règle de la majorité, qu'elle voit comme un risque pour la compétence.",
     "phrase": "Je veux un gouvernement confié à une minorité qualifiée par la vertu et la naissance, avec des limites au pouvoir de la majorité et la priorité à la compétence."
   },
   {
     "id": "aristocratismo-nietzschiano",
     "name": "Aristocratisme nietzschéen",
-    "category": "Right",
+    "category": "Droite",
     "description": "Courant nietzschéen qui rejette la morale égalitaire comme ressentiment du troupeau, en défendant une hiérarchie des valeurs, la création aristocratique de sens et l'affirmation tragique de la vie après la mort de Dieu.",
     "phrase": "Je veux affirmer la vie au-delà de la morale du troupeau, en créant une hiérarchie aristocratique des valeurs après la mort de Dieu."
   },
   {
     "id": "catolicismo",
     "name": "Catholicisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Doctrine sociale de l'Église catholique, qui combine morale traditionaliste et défense de la vie avec le souci de la justice sociale, la subsidiarité et la dignité des travailleurs, sous l'autorité hiérarchique de la papauté et du droit canonique.",
     "phrase": "Je veux une société de morale traditionnelle et de défense de la vie, avec justice sociale et subsidiarité sous l'autorité de la papauté."
   },
   {
     "id": "monarquismo-moderador",
     "name": "Monarchisme modérateur",
-    "category": "Right",
+    "category": "Droite",
     "description": "Modèle de monarchie constitutionnelle du XIXe siècle dans lequel le monarque exerce un quatrième pouvoir, le Pouvoir modérateur, au-dessus de l'exécutif, du législatif et du judiciaire, en arbitrant les conflits et en garantissant la stabilité sur une économie agraire.",
     "phrase": "Je veux un empereur qui exerce le Pouvoir modérateur au-dessus des trois pouvoirs, en arbitrant les conflits sur une économie agraire stable."
   },
   {
     "id": "mutualismo-proudhoniano",
     "name": "Mutualisme proudhonien",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Doctrine originelle de Proudhon, qui dénonce la propriété comme un vol et prône le crédit mutuel gratuit, le fédéralisme de communautés autonomes et la possession par l'usage, avec de fortes réserves morales envers le progrès et les mœurs.",
     "phrase": "Je veux abolir la propriété comme vol, avec un crédit mutuel gratuit et une fédération de communes autonomes où la possession découle de l'usage."
   },
   {
     "id": "republicanismo-kantiano",
     "name": "Républicanisme kantien",
-    "category": "Center",
+    "category": "Centre",
     "description": "Philosophie politique de Kant, qui fonde la légitimité de l'État sur l'autonomie de la raison et l'État de droit, en défendant un républicanisme représentatif modéré et une fédération d'États libres comme voie vers la paix perpétuelle.",
     "phrase": "Je veux une république fondée sur l'autonomie de la raison et l'État de droit, avec des États libres unis en fédération pour la paix perpétuelle."
   },
   {
     "id": "socratismo",
     "name": "Socratisme",
-    "category": "Center",
+    "category": "Centre",
     "description": "Méthode dialectique de Socrate, qui examine les croyances par le questionnement rationnel et la recherche de la vertu, méfiante envers la politique de masse et la rhétorique des démagogues, mais respectueuse de l'État de droit de la cité.",
     "phrase": "Je veux une cité qui examine ses croyances par le dialogue rationnel et cherche la vertu, méfiante envers les démagogues mais obéissante aux lois de la cité."
   },
   {
     "id": "socialismo-marxista",
     "name": "Socialisme marxiste",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Doctrine originelle de Marx, qui analyse l'histoire comme lutte des classes et prédit le dépassement du capitalisme par la révolution prolétarienne, avec l'abolition de la propriété privée des moyens de production et une forte critique de la religion.",
     "phrase": "Je veux la révolution prolétarienne, qui abolit la propriété privée des moyens de production et dépasse la religion comme opium du peuple."
   },
   {
     "id": "platonismo",
     "name": "Platonisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Philosophie politique de Platon, qui confie le gouvernement de la cité à une élite philosophique formée par la vertu et la connaissance, avec un fort contrôle de l'éducation, de la propriété et des mœurs au nom de la justice et de l'harmonie sociale.",
     "phrase": "Je veux une cité gouvernée par des philosophes-rois, avec des gardiens éduqués à la vertu et un contrôle strict de la propriété et des mœurs."
   },
   {
     "id": "democracia-ateniense",
     "name": "Démocratie athénienne",
-    "category": "Right",
+    "category": "Droite",
     "description": "Idéologie de la polis classique, qui prône la souveraineté populaire directe par l'assemblée et le tirage au sort entre citoyens égaux, tout en réservant la citoyenneté à une minorité héréditaire, à l'exclusion des femmes, des étrangers et des esclaves.",
     "phrase": "Je veux une polis à l'assemblée souveraine et aux charges tirées au sort entre citoyens libres, avec la citoyenneté réservée par le sang aux hommes de la cité."
   },
   {
     "id": "social-democracia-nordica",
     "name": "Social-démocratie nordique",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Modèle scandinave qui combine négociation collective tripartite entre syndicats, patronat et État, un État-providence universaliste financé par de hauts impôts, et une économie de marché ouverte et tournée vers l'exportation, avec un fort consensus social et de faibles inégalités.",
     "phrase": "Je veux un pacte tripartite entre syndicats, patronat et État, avec une protection sociale universelle financée par de hauts impôts et un marché ouvert et exportateur."
   },
   {
     "id": "comunismo",
     "name": "Communisme",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Stade final théorisé par Marx et Engels : une société sans classes et sans État, sans propriété privée des moyens de production, avec une production collective et une distribution selon les besoins, qui dépasse le capitalisme et la phase socialiste de transition.",
     "phrase": "Je veux une société sans classes ni État, sans propriété privée, où chacun produit et reçoit selon ses besoins."
   },
   {
     "id": "tecnocracia-liberal",
     "name": "Technocratie libérale",
-    "category": "Right",
+    "category": "Droite",
     "description": "Synthèse des Tigres asiatiques : elle confie le gouvernement à une élite technique recrutée au mérite, à l'abri du vote et guidée par les résultats plutôt que par la doctrine, en combinant libre-échange, marchés ouverts et faible fiscalité avec un ordre public strict et une planification étatique là où elle s'avère efficace.",
     "phrase": "Je veux un gouvernement d'une élite technique recrutée au mérite, à l'abri du vote populaire, qui guide le libre-échange et l'ordre public par les résultats, et non par la doctrine."
   },
   {
     "id": "trabalhismo-de-direita",
     "name": "Nationalisme péroniste",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Doctrine justicialiste de Juan et Eva Perón qui unit souveraineté politique, indépendance économique et justice sociale, avec les syndicats de la CGT, les nationalisations, une industrialisation protégée, le catholicisme social et un chef charismatique au-dessus des partis.",
     "phrase": "Je veux des travailleurs organisés en syndicats forts, avec des salaires décents et une industrie nationale protégée, sous une direction ferme, la foi et la famille."
   },
   {
     "id": "fascismo-vermelho",
     "name": "Fascisme rouge",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Régime qui fusionne l'esthétique autoritaire et la hiérarchie du fascisme, avec un chef fort, l'ordre et la discipline nationale, à une économie socialiste de collectivisation, d'entreprises nationalisées et de planification centrale des moyens de production.",
     "phrase": "Je veux une nation hiérarchisée et disciplinée sous un chef fort, avec des usines et des terres collectivisées sous une planification étatique totale."
   },
   {
     "id": "estoicismo",
     "name": "Stoïcisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Philosophie gréco-romaine qui enseigne à vivre selon la raison et la nature, à accepter avec sérénité ce qui échappe à notre contrôle, à cultiver le devoir, la maîtrise de soi et la vertu au-dessus du plaisir, et à reconnaître une loi naturelle commune à toute l'humanité rationnelle.",
     "phrase": "Je veux vivre selon la raison et le devoir, accepter le destin avec sérénité, sous une loi naturelle commune à toute l'humanité rationnelle."
   },
   {
     "id": "agrarianismo",
     "name": "Agrarisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Tradition républicaine qui idéalise le petit agriculteur propriétaire comme base de la vertu civique et de la liberté, en prônant une large distribution des terres, un gouvernement limité et décentralisé, et la méfiance envers les banques, la dette publique, l'industrie et les grandes villes.",
     "phrase": "Je veux une république de petits agriculteurs propriétaires de leurs terres, décentralisée et libre de banques et de dette publique, loin des usines et des villes."
   },
   {
     "id": "socialismo-utopico",
     "name": "Socialisme utopique",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant du début du XIXe siècle qui imaginait une société industrielle réorganisée par une planification rationnelle, dirigée par les scientifiques, les ingénieurs et les producteurs, en remplaçant les politiciens et les aristocrates sans recourir à la lutte des classes ni à la révolution.",
     "phrase": "Je veux une société industrielle dirigée par des scientifiques et des producteurs, rationnellement planifiée, qui remplace les politiciens et les aristocrates sans révolution."
   },
   {
     "id": "tecno-comercialismo",
     "name": "Techno-commercialisme",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Courant néoréactionnaire qui rejette la démocratie au profit de micro-États gérés comme des entreprises. Il privilégie la concurrence entre juridictions, les marchés libres, le droit de sortie et l'innovation technologique comme principes de gouvernement.",
     "phrase": "Je veux des cités-entreprises concurrentes dirigées par leurs actionnaires, avec la liberté de partir, et des marchés et une technologie qui récompensent l'efficacité."
   },
   {
     "id": "neotomismo",
     "name": "Néothomisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Renouveau de la pensée de Thomas d'Aquin à partir de 1879 (Léon XIII), avec Maritain et Gilson. Il fonde la politique sur le droit naturel, le bien commun et la subsidiarité, en favorisant le gouvernement mixte, la propriété à fonction sociale et la guerre juste, sous la foi catholique.",
     "phrase": "Je veux un ordre politique guidé par le droit naturel et le bien commun, avec un gouvernement mixte et la subsidiarité, où la foi et la raison inspirent les lois."
   },
   {
     "id": "eurasianismo",
     "name": "Eurasisme",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Courant géopolitique russe qui voit l'Eurasie comme une civilisation distincte et propose un bloc continental dirigé par Moscou, avec autonomie régionale et commandement stratégique partagé, contre l'atlantisme et l'hégémonie américaine.",
     "phrase": "Je veux des peuples eurasiens autonomes dans leurs traditions, unis sous la direction stratégique de Moscou, avec la souveraineté économique et des industries essentielles planifiées."
   },
   {
     "id": "socialismo-democratico",
     "name": "Socialisme démocratique",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant qui cherche à dépasser le capitalisme par les élections, avec la propriété sociale des grandes entreprises, des coopératives et la démocratie au travail, en rejetant à la fois le parti d'avant-garde et la simple gestion social-démocrate du marché.",
     "phrase": "Je veux dépasser le capitalisme par les urnes, avec les grandes entreprises sous propriété sociale, des coopératives et la démocratie au travail, jamais un parti unique."
   },
   {
     "id": "terceira-via",
     "name": "Troisième voie",
-    "category": "Center",
+    "category": "Centre",
     "description": "Renouveau du centre gauche dans les années 1990 sous Blair, Clinton et Giddens, qui accepte les marchés mondialisés et la discipline budgétaire, remplace l'aide sociale par l'activation par le travail, se montre ferme face à la criminalité et soutient les interventions libérales.",
     "phrase": "Je veux un marché mondialisé avec un État qui investit dans l'éducation, qui échange l'aide sociale contre le travail et qui est ferme face à la criminalité et à ses causes."
   },
   {
     "id": "paleoconservadorismo",
     "name": "Paléoconservatisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Droite traditionaliste américaine, de Buchanan et Kirk, qui défend l'héritage chrétien, le localisme et les droits des États, la restriction de l'immigration, le protectionnisme et le non-interventionnisme, contre les néoconservateurs et l'État managérial.",
     "phrase": "Je veux une république chrétienne de communautés locales et d'États souverains, des frontières fermées, une industrie nationale protégée et aucune guerre d'empire."
   },
   {
     "id": "bonapartismo",
     "name": "Bonapartisme",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Courant césariste qui légitime par plébiscite un chef charismatique au-dessus des partis, en combinant autorité personnelle, centralisation bureaucratique, mobilisation militaire et réformes modernisatrices dirigées par l'État.",
     "phrase": "Je veux une nation mobilisée par un chef plébiscitaire au-dessus des partis, qui modernise l'État et dirige avec autorité les secteurs stratégiques."
   },
   {
     "id": "quilombismo",
     "name": "Quilombisme",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Projet politique élaboré par Abdias Nascimento à partir de l'histoire des quilombos du Brésil. Il prône l'égalité raciale, l'autodétermination afro-brésilienne, la démocratie participative, une économie coopérative et une terre détenue pour un usage collectif.",
     "phrase": "Je veux un État quilombiste avec égalité raciale et participation populaire, une terre collective et une production organisée par des coopératives."
   },
   {
     "id": "democracia-intervencionista",
     "name": "Démocratie interventionniste",
-    "category": "Right",
+    "category": "Droite",
     "description": "Doctrine de politique étrangère associée à la stratégie américaine de 2002. Elle privilégie la force militaire et l'action préventive contre les menaces, aux côtés de la promotion internationale de la démocratie, des marchés ouverts et des alliances dirigées par les États-Unis.",
     "phrase": "Je veux des démocraties et des marchés ouverts protégés par de solides alliances, avec une action militaire préventive contre les menaces pour la sécurité."
   },
   {
     "id": "ambientalismo-malthusiano",
     "name": "Environnementalisme malthusien",
-    "category": "Center",
+    "category": "Centre",
     "description": "Courant environnemental inspiré de Garrett Hardin, qui lie la pression démographique à l'épuisement des ressources communes. Il privilégie des limites à l'usage des ressources imposées collectivement et des politiques visant à freiner la croissance démographique.",
     "phrase": "Je veux préserver les ressources limitées par des règles fermes pour les biens communs et des limites à la croissance démographique."
   },
   {
     "id": "conservadorismo-reaganista",
     "name": "Conservatisme reaganien",
-    "category": "Right",
+    "category": "Droite",
     "description": "Courant conservateur américain associé à Ronald Reagan. Il combine baisse des impôts et rôle économique réduit de l'État fédéral avec la libre entreprise, les valeurs religieuses traditionnelles, l'anticommunisme et la puissance militaire.",
     "phrase": "Je veux des familles et des communautés libres sous un gouvernement fédéral plus petit, avec des impôts bas, des entreprises fortes et une défense ferme face aux adversaires étrangers."
   },
   {
     "id": "centrismo-radical",
     "name": "Centrisme radical",
-    "category": "Center",
+    "category": "Centre",
     "description": "Centrisme poussé à sa limite : il refuse toute inclinaison par principe et cherche l'équidistance exacte entre tous les pôles, de l'économie à la morale, en traitant chaque axe politique comme un point d'équilibre à préserver.",
     "phrase": "Je veux une société qui ne prend parti pour personne, un pouvoir qui ne penche jamais vers aucun pôle et une économie qui pèse exactement à égalité l'État et le marché."
   },
   {
     "id": "budismo-politico",
     "name": "Bouddhisme politique",
-    "category": "Center",
+    "category": "Centre",
     "description": "Applique le Dharma à la politique : le roi juste d'Ashoka, l'économie bouddhiste de Schumacher, le socialisme dhammique de Buddhadasa et le Bonheur national brut du Bhoutan. Il privilégie la non-violence, la consommation modérée, la communauté et l'harmonie avec la nature.",
     "phrase": "Je veux une société guidée par le Dharma et la non-violence, avec des dirigeants justes, une consommation modérée et une économie communautaire en harmonie avec la nature."
   },
   {
     "id": "anarquismo-egoista",
     "name": "Anarchisme égoïste",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Courant fondé par Max Stirner dans L'Unique et sa propriété (1844), qui rejette l'État, la morale, la religion et les droits comme des fantômes et propose des unions volontaires d'égoïstes qui ne s'associent que tant que cela leur sert.",
     "phrase": "Je veux l'Unique libre de Dieu, de la morale et de l'État, allié aux égoïstes seulement tant que cela lui profite, ne possédant que ce que sa puissance tient."
   },
   {
     "id": "social-desenvolvimentismo",
     "name": "Social-développementalisme",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Modèle associé aux gouvernements du Parti des travailleurs du Brésil, qui cherche la croissance avec inclusion sociale, en combinant hausse du salaire minimum, crédit populaire, transferts monétaires et banques publiques sans rompre avec le marché.",
     "phrase": "Je veux une croissance qui partage les revenus, avec des salaires minimums en hausse, du crédit et des banques publiques, de larges alliances et le marché maintenu en place."
   },
   {
     "id": "liberalismo-new-deal",
     "name": "Libéralisme du New Deal",
-    "category": "Center",
+    "category": "Centre",
     "description": "Courant du Parti démocrate né avec Franklin Roosevelt, qui unit régulation financière, sécurité sociale, travaux publics et syndicats forts à un patriotisme civique, un capitalisme préservé et un leadership international.",
     "phrase": "Je veux une nation patriote et croyante, avec un gouvernement fédéral fort qui bride les banques, des syndicats protégés, la sécurité sociale et un leadership mondial."
   },
   {
     "id": "liberalismo-keynesiano",
     "name": "Libéralisme keynésien",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant inspiré de John Maynard Keynes qui accepte les marchés et la démocratie libérale mais confie à l'État la gestion de la demande, avec des dépenses publiques contracycliques, le plein emploi comme objectif et une économie mixte.",
     "phrase": "Je veux une démocratie libérale à l'économie mixte, où l'État dépense contre les récessions et poursuit le plein emploi sans posséder l'industrie."
   },
   {
     "id": "social-democracia-brasileira",
     "name": "Social-démocratie brésilienne",
-    "category": "Center",
+    "category": "Centre",
     "description": "Courant du PSDB brésilien, fondé en 1988 par Covas, Montoro et Cardoso, qui allie économie de marché, État social, réforme de l'État et responsabilité budgétaire au parlementarisme et à la modération sur les questions sociales.",
     "phrase": "Je veux une démocratie parlementaire avec une monnaie stable, des comptes équilibrés, des privatisations encadrées et un État léger qui veille à la santé et à l'école."
   },
   {
     "id": "nacionalismo-varguista",
     "name": "Nationalisme varguiste",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Doctrine de l'Estado Novo de Getúlio Vargas, qui unit nationalisme économique, État centralisé, syndicats liés à l'État, droit du travail et entreprises d'État comme Petrobras, contre les oligarchies régionales et le libéralisme.",
     "phrase": "Je veux une nation unie sous un État fort, avec des lois du travail qui protègent les travailleurs, l'industrie nationale et le pétrole, et sans oligarchie régionale."
   },
   {
     "id": "socialismo-cubano",
     "name": "Socialisme cubain",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Régime révolutionnaire de Fidel Castro et de Che Guevara, avec un parti unique, une économie dirigée par l'État, la santé et l'éducation universelles, l'exportation de la révolution armée et l'idéal de l'homme nouveau contre l'impérialisme.",
     "phrase": "Je veux une révolution souveraine et internationaliste, avec un parti unique, une économie planifiée, la santé et l'école pour tous et un homme nouveau."
   },
   {
     "id": "socialismo-africano",
     "name": "Socialisme africain",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant de Sankara, Samora Machel, Nkrumah et Nyerere qui unit panafricanisme, conscience noire, lutte anticoloniale, collectivisation agraire et autosuffisance contre le néocolonialisme et le racisme.",
     "phrase": "Je veux des peuples africains et une diaspora unis et souverains, avec des villages collectifs, une production autosuffisante et un parti révolutionnaire contre le néocolonialisme."
   },
   {
     "id": "anarquismo-kropotkiniano",
     "name": "Anarchisme kropotkinien",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Courant de Pierre Kropotkine qui voit dans l'entraide une loi de la nature et propose des communes fédérées, l'intégration de l'agriculture et de l'industrie, une science au service de tous et une éthique de solidarité sans État.",
     "phrase": "Je veux des communes libres fédérées par l'entraide, qui unissent champ et usine, avec tout partagé selon les besoins et aucun État."
   },
   {
     "id": "conservadorismo-confederado",
     "name": "Conservatisme confédéré",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Tradition politique du Sud américain du XIXe siècle liée à la Confédération, qui défend les droits des États et la sécession, une société agraire, patriarcale et chrétienne, le libre-échange et une tradition militaire. Historiquement, cette tradition défendait aussi l'esclavage et la hiérarchie raciale.",
     "phrase": "Je veux des États souverains libres du pouvoir central, une société agraire, chrétienne et patriarcale, le libre-échange, ainsi que la tradition et l'honneur du Sud."
   },
   {
     "id": "socialismo-agrario",
     "name": "Socialisme agraire",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Courant qui construit le socialisme à partir des campagnes, avec un parti unique, la collectivisation en villages et en coopératives, l'autosuffisance alimentaire et la protection des terres et des forêts, comme l'Ujamaa de Nyerere.",
     "phrase": "Je veux un socialisme construit à partir des campagnes, avec des villages collectifs, une alimentation produite sur place, des forêts protégées et un parti qui guide la nation."
   },
   {
     "id": "futurismo",
     "name": "Futurisme",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Mouvement de Filippo Marinetti qui exaltait la vitesse, les machines, l'industrie et la guerre comme hygiène du monde, en prêchant le nationalisme, l'anticléricalisme et la rupture avec le passé, et qui a contribué à fonder le fascisme italien.",
     "phrase": "Je veux une nation jeune et rapide, portée par les machines et les usines, libérée des prêtres, des rois et des musées, forgée dans la guerre comme hygiène du monde."
   },
   {
     "id": "cesarismo",
     "name": "Césarisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Tradition impériale romaine qui, de Jules César à Justinien en passant par Auguste, Néron et Marc Aurèle, concentre l'armée, la loi et l'administration dans la personne du souverain tout en préservant les institutions, le ravitaillement du peuple et la souveraineté sur un empire divers.",
     "phrase": "Je veux un empire sous un seul commandement, soutenu par l'armée, la loi et les dieux de la cité, avec du pain pour le peuple et des frontières défendues."
   },
   {
     "id": "capitalismo-industrial",
     "name": "Capitalisme industriel",
-    "category": "Right",
+    "category": "Droite",
     "description": "Capitalisme des grands industriels comme Henry Ford, Rockefeller et Thomas Edison, qui exalte l'usine, la production de masse, l'invention et l'entrepreneur, avec une éthique du travail, la famille traditionnelle et une ingérence minimale de l'État.",
     "phrase": "Je veux une nation d'usines, d'invention et de travail, avec la propriété privée, des entrepreneurs libres et peu d'ingérence de l'État."
   },
   {
     "id": "neoliberalismo-autoritario",
     "name": "Néolibéralisme autoritaire",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Régime qui introduit des politiques de marché libre radicales sous une dictature militaire, avec privatisations, ouverture commerciale et économistes de l'école de Chicago, en restreignant syndicats, partis et opposants au nom de l'ordre et de l'anticommunisme.",
     "phrase": "Je veux des marchés ouverts, des privatisations et une discipline budgétaire sous un gouvernement fort, avec l'ordre politique et des restrictions pour l'opposition."
   },
   {
     "id": "catolicismo-universalista",
     "name": "Catholicisme universaliste",
-    "category": "Center",
+    "category": "Centre",
     "description": "Vision chrétienne qui place l'Église universelle au-dessus des nations, des races et des frontières, dans la ligne de Paul de Tarse et d'Augustin, en unissant foi intense, morale traditionnelle et autorité spirituelle à la fraternité entre tous les peuples.",
     "phrase": "Je veux une communauté chrétienne universelle, unie par l'Église et la loi morale, au-dessus des frontières, des races et des intérêts nationaux."
   },
   {
     "id": "republicanismo-confederal",
     "name": "Républicanisme confédéral",
-    "category": "Right",
+    "category": "Droite",
     "description": "Tradition de républiques composées de provinces ou de cantons souverains, comme la République néerlandaise et l'ancienne Confédération suisse, avec autonomie locale, commerce ouvert, neutralité armée et foi protestante profondément enracinée.",
     "phrase": "Je veux des provinces souveraines unies par un pacte républicain, un commerce ouvert, des milices locales et la foi protestante."
   },
   {
     "id": "anarcoprimitivismo",
     "name": "Anarcho-primitivisme",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Courant de John Zerzan et de Ted Kaczynski qui voit dans la civilisation industrielle et dans l'agriculture elle-même la racine de la domination, en appelant à la fin de la technologie moderne et au retour à de petites communautés de chasseurs-cueilleurs sans État.",
     "phrase": "Je veux abolir l'État, l'industrie et l'agriculture, et vivre en petites communautés autonomes libres de technologie et de domination."
   },
   {
     "id": "socialismo-federalista",
     "name": "Socialisme fédéraliste",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Modèle d'une fédération de républiques socialistes sous un parti d'avant-garde, comme dans l'URSS de Lénine, qui combine économie planifiée et parti unique avec l'autonomie nationale, des langues et des cultures locales et des républiques fédérées disposant d'un droit formel à la sécession.",
     "phrase": "Je veux une union de républiques socialistes aux langues et cultures propres, guidée par le parti d'avant-garde et par un plan économique commun.",
     "countryId": "uniao-sovietica-urss",
@@ -1530,7 +1530,7 @@
   {
     "id": "socialismo-patriotico",
     "name": "Socialisme patriotique",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Courant qui allie une économie socialiste dirigée par l'État et un parti fort au patriotisme, à la famille traditionnelle, à la religion comme patrimoine national et au rejet du progressisme culturel, en voyant dans les politiques identitaires une diversion libérale de la lutte des classes.",
     "phrase": "Je veux le socialisme des travailleurs avec patrie, famille et foi ancestrale, planifié par le parti et libre des modes libérales.",
     "countryId": "bielorrussia",
@@ -1539,7 +1539,7 @@
   {
     "id": "socialismo-vietnamita",
     "name": "Socialisme vietnamien",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Modèle du Parti communiste du Vietnam qui unit la Pensée de Hô Chi Minh, la libération nationale anticoloniale et le Đổi Mới de 1986 : parti unique, économie de marché à orientation socialiste, secteur d'État dominant et ouverture au commerce mondial.",
     "phrase": "Je veux la nation libérée sur la voie de Hô Chi Minh, dirigée par le Parti, avec un marché à orientation socialiste et des portes ouvertes au commerce.",
     "countryId": "vietna",
@@ -1548,294 +1548,294 @@
   {
     "id": "socialismo-baathista",
     "name": "Socialisme baasiste",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Courant arabe de socialisme d'État qui combine nationalisme panarabe, parti d'avant-garde, planification, réforme agraire et contrôle des secteurs stratégiques, en prônant l'unité arabe, la laïcité et l'indépendance face à l'impérialisme.",
     "phrase": "Je veux la nation arabe unie par un parti révolutionnaire, avec un socialisme d'État, la réforme agraire, la laïcité et l'indépendance face à l'impérialisme."
   },
   {
     "id": "islamismo",
     "name": "Islamisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Mouvement politique qui prône un État régi par la charia et l'identité islamique, né avec les Frères musulmans de Hassan al-Banna et de Sayyid Qutb, en combinant militantisme de masse, action sociale religieuse et rejet de la laïcité occidentale.",
     "phrase": "Je veux une société islamique guidée par la charia, avec des croyants organisés à partir des mosquées et une économie de la zakat libre de l'usure."
   },
   {
     "id": "democracia-islamica",
     "name": "Démocratie islamique",
-    "category": "Right",
+    "category": "Droite",
     "description": "Courant qui concilie l'islam et la démocratie électorale à travers des partis religieux conservateurs qui se présentent aux élections et soutiennent l'économie de marché et les valeurs musulmanes dans la vie publique, comme l'AKP turc à ses débuts et Ennahdha en Tunisie.",
     "phrase": "Je veux un parti musulman qui gagne les élections, protège la famille et la foi dans la vie publique et fait croître l'économie de marché."
   },
   {
     "id": "socialismo-islamico",
     "name": "Socialisme islamique",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Courant qui fonde le socialisme sur des principes islamiques comme la zakat, l'interdiction de l'usure et la justice sociale coranique, en combinant anti-impérialisme et économie dirigée par l'État, de la Troisième Théorie universelle de Kadhafi à la pensée d'Ali Shariati.",
     "phrase": "Je veux la justice coranique : la terre appartient à Dieu, la zakat partage la richesse et l'État dirige l'économie contre l'usure et l'impérialisme."
   },
   {
     "id": "pan-islamismo",
     "name": "Panislamisme",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Idéologie qui prône l'unité politique des musulmans au-delà des frontières nationales, autour de l'oumma et de l'idéal d'un califat, formulée par Jamal al-Din al-Afghani et adoptée par le sultan ottoman Abdülhamid II contre le colonialisme européen.",
     "phrase": "Je veux l'oumma unie au-delà des frontières sous un califat, avec la loi islamique partout et le monde musulman libéré de la domination occidentale."
   },
   {
     "id": "nacionalismo-kemalista",
     "name": "Nationalisme kémaliste",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Doctrine de Mustafa Kemal Atatürk qui a fondé la Turquie moderne sur six flèches : républicanisme, nationalisme, populisme, étatisme, laïcisme et réformisme, en imposant d'en haut l'occidentalisation et le contrôle de la religion par l'État.",
     "phrase": "Je veux une république turque laïque et moderne, avec la religion sous contrôle de l'État, une identité nationale unique et une industrie bâtie par l'État."
   },
   {
     "id": "liberalismo-islamico",
     "name": "Libéralisme islamique",
-    "category": "Center",
+    "category": "Centre",
     "description": "Courant réformiste qui réinterprète l'islam à la lumière de la raison, des droits humains et du pluralisme, en prônant la démocratie, l'égalité des sexes, un État non confessionnel et la liberté de conscience, dans la tradition moderniste de Muhammad Abduh.",
     "phrase": "Je veux vivre ma foi islamique avec raison et liberté, dans un État démocratique et non confessionnel qui garantit l'égalité entre les hommes et les femmes."
   },
   {
     "id": "nacionalismo-budista",
     "name": "Nationalisme bouddhiste",
-    "category": "Right",
+    "category": "Droite",
     "description": "Courant qui unit identité ethnique et foi bouddhiste theravada et voit dans la nation la gardienne du Dharma, méfiante envers l'influence des autres communautés, comme le nationalisme cingalais au Sri Lanka et des mouvements de moines tels que Ma Ba Tha et 969 au Myanmar.",
     "phrase": "Je veux une nation qui protège le Dharma et l'identité bouddhiste de la majorité, avec des moines influents et une direction ferme."
   },
   {
     "id": "sionismo",
     "name": "Sionisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Mouvement national juif créé par Herzl en 1897, qui a mené à l'État d'Israël en 1948. Il recouvre des courants travailliste, révisionniste et religieux et s'exprime aujourd'hui dans une démocratie parlementaire dotée d'une forte défense militaire et d'une Loi du retour.",
     "phrase": "Je veux un État juif démocratique et fort sur la terre d'Israël, qui accueille chaque Juif, se défend avec ses propres armes et préserve l'hébreu."
   },
   {
     "id": "sionismo-trabalhista",
     "name": "Sionisme travailliste",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant socialiste du sionisme qui a bâti l'État d'Israël à travers les kibboutzim, la centrale syndicale Histadrout et le parti Mapaï de Ben Gourion, en unissant nationalisme juif, travail collectif de la terre et État-providence laïque.",
     "phrase": "Je veux bâtir la nation juive de nos propres mains, dans des kibboutzim et des syndicats forts, avec une terre publique et un État-providence laïque."
   },
   {
     "id": "feudalismo",
     "name": "Féodalisme",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Ordre médiéval fondé sur des liens personnels de vassalité entre seigneur et vassaux, avec des terres concédées en fiefs, une noblesse guerrière héréditaire, des serfs attachés à la terre, l'Église comme autorité morale et un pouvoir fragmenté entre seigneurs locaux.",
     "phrase": "Je veux des seigneurs et des vassaux liés par la fidélité, l'Église au centre, et chacun dans son état : ceux qui prient, ceux qui combattent et ceux qui labourent."
   },
   {
     "id": "tradicionalismo-carlista",
     "name": "Traditionalisme carliste",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Courant espagnol de traditionalisme contre-révolutionnaire, né des guerres carlistes du XIXe siècle sous la devise « Dieu, Patrie, Fueros et Roi », qui prône une monarchie catholique légitimiste, l'unité religieuse, les fueros régionaux et une société organique contre le libéralisme.",
     "phrase": "Je veux l'Espagne catholique sous le roi légitime, avec des fueros régionaux, des cortès par états et des corporations, contre le libéralisme et le centralisme."
   },
   {
     "id": "fascismo-clerical",
     "name": "Fascisme clérical",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Variante du fascisme qui fusionne ultranationalisme, parti de masse et milices avec l'autorité d'une Église nationale, avec le clergé au pouvoir, comme dans l'austrofascisme de Dollfuss, la Slovaquie du père Tiso, les oustachis croates et la Garde de fer roumaine.",
     "phrase": "Je veux une nation consacrée par l'Église, avec le clergé au gouvernement, un parti unique, des milices de la foi et des corporations chrétiennes qui dirigent l'économie."
   },
   {
     "id": "teocratismo-islamico",
     "name": "Théocratisme islamique",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Doctrine qui remet l'État au clergé islamique et fait de la charia la loi suprême, au-dessus de la souveraineté populaire, comme dans la tutelle du juriste (velayat-e faqih) de Khomeiny en Iran et l'émirat taliban en Afghanistan.",
     "phrase": "Je veux la souveraineté de Dieu au-dessus du vote, avec le juriste religieux aux commandes, la charia comme seule loi et une économie libre de l'usure."
   },
   {
     "id": "socialismo-blanquista",
     "name": "Socialisme blanquiste",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Doctrine d'Auguste Blanqui selon laquelle une minorité révolutionnaire conspiratrice doit s'emparer du pouvoir et gouverner par une dictature provisoire qui exproprie la bourgeoisie, avec un athéisme militant et une méfiance envers les élections et l'action spontanée des masses.",
     "phrase": "Je veux une minorité insurrectionnelle qui prend d'assaut Paris, impose une dictature provisoire contre la bourgeoisie et l'Église, et remet la richesse au peuple."
   },
   {
     "id": "socialismo-budista",
     "name": "Socialisme bouddhiste",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant qui fonde le socialisme sur l'éthique bouddhiste, en voyant dans la compassion et la fin de l'attachement la base de l'égalité, de la propriété commune et du rejet des castes, d'Ambedkar et du dalaï-lama au socialisme birman de Ne Win.",
     "phrase": "Je veux une société de compassion sans castes, avec une terre et des ressources communes et un État qui prend soin de tous sans attachement au profit."
   },
   {
     "id": "teocracia-budista",
     "name": "Théocratie bouddhiste",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Gouvernement par une hiérarchie monastique bouddhiste, avec des dirigeants réincarnés et des monastères qui dominent la politique et la terre, l'ordre traditionnel et les préceptes moraux comme loi, comme dans le Tibet du dalaï-lama avant 1950.",
     "phrase": "Je veux une société gouvernée par la sangha, avec des lamas réincarnés aux commandes, les cinq préceptes comme loi et l'ordre traditionnel au-dessus des élections."
   },
   {
     "id": "monarquismo-iluminista",
     "name": "Monarchisme éclairé",
-    "category": "Right",
+    "category": "Droite",
     "description": "Absolutisme éclairé : un monarque souverain qui gouverne par la raison, « tout pour le peuple, rien par le peuple », avec une bureaucratie d'experts, l'éducation et des réformes contre l'Église et la noblesse, de Frédéric II à Joseph II.",
     "phrase": "Je veux un monarque éclairé, premier serviteur de l'État, qui réforme par la raison avec des sages et de la tolérance : tout pour le peuple, rien par le peuple."
   },
   {
     "id": "teocracia-judaica",
     "name": "Théocratie juive",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Gouvernement régi par la Torah et la halakha, avec des tribunaux rabbiniques, des juges ou des rois sous autorité religieuse, le judaïsme comme religion d'État et le rejet de l'assimilation, inspiré des royaumes bibliques d'Israël et de Juda.",
     "phrase": "Je veux un État régi par la Torah et la halakha, avec des tribunaux rabbiniques, des juges ou un roi sous la loi de Dieu, et des domaines familiaux."
   },
   {
     "id": "municipalismo",
     "name": "Municipalisme",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Un monde divisé en cités-États et micro-États indépendants qui se font concurrence comme sur un marché, avec sécession libre, droit de sortie et expérimentation politique, des cités libres médiévales au « patchwork » de Yarvin et au seasteading.",
     "phrase": "Je veux des milliers de cités-États souveraines en concurrence pour attirer des habitants, avec la sécession libre, le droit de sortie et chaque cité qui choisit ses propres lois."
   },
   {
     "id": "comunismo-de-conselhos",
     "name": "Communisme de conseils",
-    "category": "Anarchist",
+    "category": "Anarchiste",
     "description": "Courant marxiste antiléniniste de Pannekoek, Gorter et Mattick, qui soutient que les travailleurs eux-mêmes doivent diriger la production et le pouvoir par des conseils ouvriers, en rejetant le parti d'avant-garde, l'État et le parlementarisme.",
     "phrase": "Je veux des conseils ouvriers qui dirigent les usines et le pouvoir par des mandats révocables, sans parti d'avant-garde, sans État et sans travail salarié."
   },
   {
     "id": "confederalismo-democratico",
     "name": "Confédéralisme démocratique",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Modèle d'autogouvernement par le bas d'Abdullah Öcalan, avec des assemblées locales fédérées en une confédération, l'écologie, l'égalité des sexes et une économie coopérative, sans État-nation, mis en pratique au Rojava.",
     "phrase": "Je veux des communes et des assemblées locales fédérées en une confédération, avec l'égalité des sexes, l'écologie, une économie coopérative et l'autodéfense, sans État-nation."
   },
   {
     "id": "tradicionalismo",
     "name": "Traditionalisme",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Courant de René Guénon et de Julius Evola qui voit dans la modernité la décadence d'une tradition spirituelle universelle, en défendant la hiérarchie sacrée, les castes, l'ordre initiatique et la primauté de l'esprit sur l'économie et la politique de masse.",
     "phrase": "Je veux un ordre hiérarchique sacré de castes et d'initiés qui place l'esprit au-dessus de l'argent et de la politique de masse, contre la modernité."
   },
   {
     "id": "aceleracionismo-efetivo",
     "name": "Accélérationnisme effectif",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Mouvement né en ligne en 2022 qui plaide pour accélérer l'IA, l'énergie et l'innovation par le marché et sans régulation, en traitant le progrès technologique comme un impératif moral et en rejetant les partisans du ralentissement.",
     "phrase": "Je veux accélérer l'IA, l'énergie et l'innovation par le marché libre, sans régulation ni décroissance, en traitant le progrès technologique comme un devoir moral."
   },
   {
     "id": "democracia-direta",
     "name": "Démocratie directe",
-    "category": "Center",
+    "category": "Centre",
     "description": "Système dans lequel les citoyens décident directement des lois par des référendums, des initiatives populaires, des assemblées et la révocation des élus, au lieu de déléguer à des représentants, comme dans les cantons suisses et l'Athènes classique.",
     "phrase": "Je veux que les citoyens décident des lois par des référendums, des initiatives populaires et la révocation des élus, avec un pouvoir décentralisé vers les communes et les cantons."
   },
   {
     "id": "iluminismo-sombrio",
     "name": "Lumières sombres",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Courant intellectuel de Nick Land et de Curtis Yarvin qui critique la démocratie, l'égalitarisme et la « Cathédrale » académico-médiatique, défend les gouvernements autocratiques et le droit de sortie, et comprend des courants accélérationnistes. Ses critiques l'associent aussi au prétendu réalisme racial.",
     "phrase": "Je veux remplacer la démocratie et l'égalitarisme par des souverains forts, la hiérarchie naturelle et des micro-États libres qui accélèrent la technologie, au-delà de la Cathédrale."
   },
   {
     "id": "neocameralismo",
     "name": "Néocaméralisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Doctrine de Curtis Yarvin qui propose de gérer l'État comme une société par actions : des actionnaires, un PDG souverain, des citoyens clients qui peuvent partir, la propriété privée garantie et la politique remplacée par la gestion.",
     "phrase": "Je veux un État géré comme une entreprise, avec des actionnaires et un PDG souverain, sans politique ni élections, où les citoyens sont des clients libres de partir."
   },
   {
     "id": "tridemismo",
     "name": "Tridémisme",
-    "category": "Center",
+    "category": "Centre",
     "description": "Doctrine républicaine de Sun Yat-sen, articulée dans les Trois principes du peuple : nationalisme, démocratie et bien-être du peuple. Son programme prévoyait une tutelle politique transitoire, la souveraineté populaire et des réformes sociales et économiques.",
     "phrase": "Je veux libérer la nation, confier le pouvoir politique au peuple après une tutelle révolutionnaire et assurer sa subsistance par le développement national."
   },
   {
     "id": "posmodernismo",
     "name": "Postmodernisme",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Critique plurielle de l'universalisme, du progrès linéaire et des grands récits. Dans une lecture foucaldienne, la généalogie et l'analyse du pouvoir/savoir montrent comment les institutions, les normes et les discours produisent des sujets et ouvrent des possibilités de résistance locale.",
     "phrase": "Je veux montrer comment le pouvoir et le savoir produisent des vérités et des sujets, remettre en cause les normes qui disciplinent la vie et faire place à la résistance locale."
   },
   {
     "id": "socialismo-chines",
     "name": "Socialisme chinois",
-    "category": "Radical Left",
+    "category": "Gauche radicale",
     "description": "Doctrine du PCC du XXIe siècle associée à Xi Jinping. Elle combine direction centralisée du Parti et modernisation socialiste, en prônant le rajeunissement national, la prédominance de la propriété publique et un marché socialiste avec entreprise privée et innovation technologique.",
     "phrase": "Je veux moderniser la Chine sous la direction du Parti, combiner planification et marchés et poursuivre la prospérité commune par l'autosuffisance technologique."
   },
   {
     "id": "nacionalismo-de-esquerda",
     "name": "Nationalisme de gauche",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Combine autodétermination nationale et souveraineté populaire avec l'égalité sociale et des politiques économiques de gauche. Ses expressions historiques vont des mouvements anticoloniaux et socialistes aux mouvements développementalistes, sans programme économique ou institutionnel unique.",
     "phrase": "Je veux unir autodétermination nationale et égalité sociale, utiliser l'État pour développer l'économie et garantir la participation populaire et les droits sociaux."
   },
   {
     "id": "nacionalismo-de-direita",
     "name": "Nationalisme de droite",
-    "category": "Right",
+    "category": "Droite",
     "description": "Donne la priorité à la souveraineté, à l'identité et à la cohésion nationales, en les associant à des positions de droite comme la hiérarchie sociale, le conservatisme culturel ou la restriction de l'immigration. Les courants divergent sur l'État et l'économie, du marché libre au protectionnisme national.",
     "phrase": "Je veux défendre la souveraineté, protéger les frontières et les coutumes nationales, préserver la production nationale et renforcer la défense collective."
   },
   {
     "id": "republicanismo-maquiavelico",
     "name": "Républicanisme machiavélien",
-    "category": "Center",
+    "category": "Centre",
     "description": "Courant républicain inspiré des Discours sur la première décade de Tite-Live de Machiavel. Il défend la liberté civique par les lois, la participation populaire et le conflit régulé entre groupes sociaux, en admettant des mesures exceptionnelles pour préserver la république.",
     "phrase": "Je veux protéger la liberté républicaine par les lois et la participation populaire, freiner la domination des élites et préserver l'indépendance collective."
   },
   {
     "id": "eurocomunismo",
     "name": "Eurocommunisme",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Courant communiste ouest-européen des années 1970 qui cherchait une voie nationale vers le socialisme par les élections, le pluralisme des partis et les libertés civiles, indépendante de Moscou, avec une économie mixte sous planification démocratique.",
     "phrase": "Je veux construire le socialisme par les élections et le pluralisme, avec les libertés civiles, l'autonomie nationale et une planification économique démocratique."
   },
   {
     "id": "internacionalismo",
     "name": "Internationalisme",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Doctrine politique qui prône la solidarité et la coopération entre les nations, le dépassement du nationalisme et le renforcement des institutions mondiales pour une paix et un développement partagés.",
     "phrase": "Je veux un ordre mondial ouvert et solidaire, avec la coopération multilatérale, la paix négociée et les droits humains universels."
   },
   {
     "id": "socialismo-internacionalista",
     "name": "Socialisme internationaliste",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Branche du socialisme qui prône l'unité mondiale des travailleurs contre le capitalisme, en rejetant le nationalisme bourgeois et en défendant la solidarité internationale de la classe ouvrière.",
     "phrase": "Je veux l'unité mondiale des travailleurs contre le capitalisme, qui dépasse les frontières nationales par la propriété collective et la planification coopérative."
   },
   {
     "id": "democracia-internacionalista",
     "name": "Démocratie internationaliste",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Doctrine qui propose un ordre politique mondial démocratique et fédéré, où citoyens et nations délibèrent ensemble à travers des institutions représentatives multilatérales et une coopération fondée sur le droit.",
     "phrase": "Je veux une fédération mondiale démocratique, avec des assemblées représentatives multilatérales, une souveraineté populaire transnationale et l'État de droit international."
   },
   {
     "id": "georgismo",
     "name": "Géorgisme",
-    "category": "Libertarian",
+    "category": "Libertarien",
     "description": "Philosophie économique fondée par Henry George, selon laquelle les ressources naturelles et la terre appartiennent à toute la communauté, qui prône un impôt unique sur la valeur du sol (LVT) et l'abolition des impôts sur le travail et le capital.",
     "phrase": "Je veux financer la société par un impôt unique sur la valeur du sol, en abolissant les impôts sur la production et le travail."
   },
   {
     "id": "geossocialismo",
     "name": "Géosocialisme",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Synthèse du géorgisme et du socialisme qui prône la socialisation de la rente économique du sol et des monopoles naturels pour financer des services publics universels et un dividende citoyen.",
     "phrase": "Je veux socialiser la rente du sol et des monopoles naturels pour financer des services publics universels et un dividende citoyen."
   },
   {
     "id": "distributismo-georgista",
     "name": "Distributisme géorgiste",
-    "category": "Center",
+    "category": "Centre",
     "description": "Fusion du distributisme et du géorgisme qui promeut une large propriété familiale des biens productifs, combinée à la taxation de la valeur du sol, pour prévenir les monopoles et le collectivisme d'État.",
     "phrase": "Je veux une large propriété productive familiale et des freins à la spéculation foncière, libres de monopoles et de collectivisme d'État."
   },
   {
     "id": "malthusianismo",
     "name": "Malthusianisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Doctrine inspirée de Malthus qui propose de freiner la croissance démographique par le mariage tardif, l'éducation et la responsabilité familiale, en remplaçant l'assistance aux pauvres par des incitations au travail et en protégeant la propriété et l'agriculture nationale.",
     "phrase": "Je veux des familles responsables, le mariage tardif et l'éducation morale, qui remplacent l'assistance aux pauvres par des incitations au travail, avec la propriété et l'agriculture protégées."
   },
   {
     "id": "neomalthusianismo",
     "name": "Néomalthusianisme",
-    "category": "Center",
+    "category": "Centre",
     "description": "Courant qui propose de traiter la pression démographique sur les ressources par la contraception, la planification familiale volontaire, l'éducation sexuelle et l'autonomie reproductive des femmes, appuyées par la santé publique et le développement.",
     "phrase": "Je veux une planification familiale volontaire, la contraception et l'éducation à la portée de tous, avec l'autonomie reproductive et le développement pour préserver les ressources."
   },
@@ -1844,82 +1844,82 @@
     "name": "Anarcho-monarchisme",
     "description": "Doctrine syncrétique qui propose l'abolition de l'État tout en conservant un monarque traditionnel sans pouvoir coercitif, qui sert de symbole d'unité, d'arbitre volontaire et de gardien de l'ordre contre la tyrannie.",
     "phrase": "Je veux l'abolition de l'État et un ordre volontaire avec propriété privée et communautés libres, sous l'arbitrage moral d'un roi traditionnel.",
-    "category": "Libertarian"
+    "category": "Libertarien"
   },
   {
     "id": "tecnoprogressismo",
     "name": "Techno-progressisme",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Transhumanisme démocratique qui combine contrôle public de la technologie et justice sociale, en défendant l'amélioration humaine, la prolongation radicale de la vie, la liberté morphologique et le partage universel des gains de l'automatisation.",
     "phrase": "Je veux une amélioration humaine et une longévité démocratisées, la liberté sur notre propre corps et les gains de l'automatisation partagés avec tous."
   },
   {
     "id": "federalismo-rioplatense",
     "name": "Fédéralisme rioplatense",
-    "category": "Left",
+    "category": "Gauche",
     "description": "Tradition fédéraliste du Río de la Plata fondée par José Gervasio Artigas dans la Ligue des peuples libres (1813-1820). Elle prône un confédéralisme républicain de provinces souveraines contre le centralisme de Buenos Aires, la liberté civile et religieuse, la protection douanière et une réforme agraire populaire.",
     "phrase": "Je veux des provinces souveraines dans un pacte confédéral républicain, avec la liberté civile et religieuse, une réforme agraire populaire et des droits de douane qui protègent la production locale."
   },
   {
     "id": "vitalismo",
     "name": "Vitalisme",
-    "category": "Right",
+    "category": "Droite",
     "description": "Courant qui prend la vie elle-même, l'élan vital de Bergson et la volonté de puissance de Nietzsche, comme valeur suprême, en exaltant l'instinct, la vigueur physique, la création et l'héroïsme contre la décadence, la maladie et l'égalitarisme.",
     "phrase": "Je veux la vie affirmée comme valeur suprême, avec la vigueur, le courage et la création portés par une élite exceptionnelle, contre le ressentiment, le renoncement et le nivellement."
   },
   {
     "id": "fascismo-britanico",
     "name": "Fascisme britannique",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Le fascisme d'Oswald Mosley et de l'Union britannique des fascistes : un chef unique, les Chemises noires et un État corporatif, avec un empire autarcique, le nationalisme britannique, l'antisémitisme et l'opposition au libéralisme et au communisme.",
     "phrase": "Je veux un État corporatif sous un chef unique et les Chemises noires, avec un empire fermé et autosuffisant, la Grande-Bretagne d'abord, et la fin du parlement libéral."
   },
   {
     "id": "tecno-feudalismo",
     "name": "Techno-féodalisme",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Courant qui voit dans le pouvoir des plateformes et des grandes entreprises technologiques un nouvel ordre féodal et le défend : une mosaïque de fiefs d'entreprise souverains où le propriétaire du cloud gouverne vassaux et utilisateurs et vit de la rente, non de la concurrence.",
     "phrase": "Je veux une mosaïque de fiefs d'entreprise où le propriétaire de la plateforme gouverne des vassaux et vit de la rente, et où la sortie est la seule garantie."
   },
   {
     "id": "liberalismo-pragmatico",
     "name": "Libéralisme pragmatique",
-    "category": "Center",
+    "category": "Centre",
     "description": "Libéralisme qui défend la démocratie, les droits individuels et l'économie de marché, mais éprouve chaque politique à l'aune des faits : il accepte la régulation, un filet de sécurité et une intervention ciblée lorsqu'ils corrigent les défaillances du marché, comme dans la Troisième voie de Clinton.",
     "phrase": "Je veux une démocratie libérale avec des marchés ouverts et le libre-échange, où la régulation et un filet de sécurité n'interviennent que lorsque les faits montrent qu'ils fonctionnent."
   },
   {
     "id": "conservadorismo-pragmatico",
     "name": "Conservatisme pragmatique",
-    "category": "Right",
+    "category": "Droite",
     "description": "Conservatisme qui protège les institutions, la famille et l'ordre sans rigidité doctrinale : il admet la réforme graduelle et les concessions afin de conserver l'essentiel, dans la ligne de Burke et de Disraeli, plutôt que de restaurer un passé idéalisé.",
     "phrase": "Je veux conserver la famille, la foi civique et les institutions par la réforme graduelle, avec le parlement, l'ordre et un marché tempéré par le devoir de la « nation une »."
   },
   {
     "id": "colonialismo",
     "name": "Colonialisme",
-    "category": "Far-Right",
+    "category": "Extrême droite",
     "description": "Système dans lequel une métropole domine des territoires et des peuples lointains pour les peupler et en extraire des richesses, en imposant un pacte commercial exclusif, le travail forcé et la hiérarchie sous prétexte de mission civilisatrice ou religieuse.",
     "phrase": "Je veux une métropole qui peuple et gouverne des colonies par des gouverneurs nommés, avec un pacte commercial exclusif, le travail forcé et une mission civilisatrice."
   },
   {
     "id": "desenvolvimentismo",
     "name": "Développementalisme",
-    "category": "Center",
+    "category": "Centre",
     "description": "Courant qui cherche à surmonter le sous-développement par l'industrialisation accélérée, la planification de l'État, les infrastructures publiques, la protection des industries naissantes et un partenariat entre l'État, le capital national et le capital étranger, comme dans le Plan des objectifs de Kubitschek.",
     "phrase": "Je veux industrialiser la nation par des plans et des travaux publics, en unissant État, capital national et capital étranger, avec les industries naissantes protégées."
   },
   {
     "id": "social-democracia-conservadora",
     "name": "Social-démocratie conservatrice",
-    "category": "Center",
+    "category": "Centre",
     "description": "Courant qui conserve l'État-providence, les syndicats et l'économie mixte, mais défend la famille, la nation, l'ordre public et une immigration restreinte, comme dans la social-démocratie danoise de Mette Frederiksen.",
     "phrase": "Je veux une nation cohésive de famille, de travail et de frontières fermes, avec la démocratie parlementaire, des syndicats forts et une protection sociale universelle dans une économie mixte."
   },
   {
     "id": "austrofascismo",
     "name": "Austrofascisme",
-    "category": "Third Position",
+    "category": "Troisième position",
     "description": "Régime autoritaire, corporatiste et catholique de Dollfuss et de Schuschnigg (1934-1938) : parti unique (le Front patriotique), un Ständestaat inspiré de Quadragesimo Anno, répression des socialistes et des nazis, et défense d'une Autriche allemande, chrétienne et indépendante.",
     "phrase": "Je veux une Autriche chrétienne et indépendante sous un chancelier fort et un parti unique, avec des corporations catholiques qui remplacent le parlement, les partis et les syndicats."
   }

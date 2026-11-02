@@ -32,7 +32,7 @@ import org.springframework.stereotype.Service;
  * forte e enganoso.
  *
  * As categorias vivem em data/political-values.json e os textos em ingles em
- * data/i18n/en/political-values.json; incluir uma categoria nova nao exige codigo.
+ * data/i18n/fr/political-values.json; incluir uma categoria nova nao exige codigo.
  */
 @Service
 public class PoliticalValuesService {
@@ -41,22 +41,22 @@ public class PoliticalValuesService {
     static final double NEUTRAL_BAND = 7.5;
 
     private final List<Category> categories;
-    private final Map<String, Map<String, String>> englishText;
+    private final Map<String, Map<String, String>> frenchText;
 
     @Autowired
     public PoliticalValuesService(ObjectMapper objectMapper) throws IOException {
-        this(parse(objectMapper, read("data/political-values.json"), read("data/i18n/en/political-values.json")));
+        this(parse(objectMapper, read("data/political-values.json"), read("data/i18n/fr/political-values.json")));
     }
 
     private PoliticalValuesService(Loaded loaded) {
         this.categories = loaded.categories();
-        this.englishText = loaded.englishText();
+        this.frenchText = loaded.frenchText();
     }
 
     /** Monta o servico a partir de JSON ja lido; usado nos testes de dados invalidos. */
-    public static PoliticalValuesService fromJson(ObjectMapper objectMapper, String ptJson, String enJson) {
+    public static PoliticalValuesService fromJson(ObjectMapper objectMapper, String ptJson, String frJson) {
         try {
-            return new PoliticalValuesService(parse(objectMapper, ptJson, enJson));
+            return new PoliticalValuesService(parse(objectMapper, ptJson, frJson));
         } catch (IOException exception) {
             throw new IllegalStateException("Valores politicos: JSON ilegivel", exception);
         }
@@ -65,8 +65,7 @@ public class PoliticalValuesService {
     /** Um valor por categoria, na ordem do JSON. */
     public List<PoliticalValue> resolve(List<AxisResult> axes, String lang) {
         String normalized = QuizDataService.normalizeLang(lang);
-        // FR catalog overlays are still English placeholders for political values.
-        boolean english = QuizDataService.LANG_EN.equals(normalized) || QuizDataService.LANG_FR.equals(normalized);
+        boolean french = QuizDataService.LANG_FR.equals(normalized);
         Map<String, Double> user = new LinkedHashMap<>();
         axes.forEach(axis -> user.put(axis.axisId(), axis.leftPercent()));
 
@@ -76,10 +75,10 @@ public class PoliticalValuesService {
             String label = category.label();
             String name = chosen.name();
             String description = chosen.description();
-            if (english) {
-                label = englishText.get(category.id()).get("label");
-                name = englishText.get(chosen.id()).get("name");
-                description = englishText.get(chosen.id()).get("description");
+            if (french) {
+                label = frenchText.get(category.id()).get("label");
+                name = frenchText.get(chosen.id()).get("name");
+                description = frenchText.get(chosen.id()).get("description");
             }
             result.add(new PoliticalValue(category.id(), label, chosen.id(), name, description, chosen.neutral()));
         }
@@ -115,29 +114,29 @@ public class PoliticalValuesService {
         }
     }
 
-    private static Loaded parse(ObjectMapper objectMapper, String ptJson, String enJson) throws IOException {
+    private static Loaded parse(ObjectMapper objectMapper, String ptJson, String frJson) throws IOException {
         List<Category> categories = objectMapper.readValue(ptJson, new TypeReference<>() {});
-        List<Map<String, String>> overlay = objectMapper.readValue(enJson, new TypeReference<>() {});
-        Map<String, Map<String, String>> english = new LinkedHashMap<>();
-        overlay.forEach(item -> english.put(item.get("id"), item));
+        List<Map<String, String>> overlay = objectMapper.readValue(frJson, new TypeReference<>() {});
+        Map<String, Map<String, String>> french = new LinkedHashMap<>();
+        overlay.forEach(item -> french.put(item.get("id"), item));
 
         Set<String> knownAxes = new HashSet<>();
         List<Map<String, Object>> axisList = objectMapper.readValue(read("data/axes.json"), new TypeReference<>() {});
         axisList.forEach(axis -> knownAxes.add((String) axis.get("id")));
 
         for (Category category : categories) {
-            validate(category, knownAxes, english);
+            validate(category, knownAxes, french);
         }
-        return new Loaded(List.copyOf(categories), Map.copyOf(english));
+        return new Loaded(List.copyOf(categories), Map.copyOf(french));
     }
 
-    private static void validate(Category category, Set<String> knownAxes, Map<String, Map<String, String>> english) {
+    private static void validate(Category category, Set<String> knownAxes, Map<String, Map<String, String>> french) {
         String where = "Valores politicos, categoria " + category.id() + ": ";
         if (category.axes() == null || category.axes().isEmpty() || !knownAxes.containsAll(category.axes())) {
             throw new IllegalStateException(where + "eixos ausentes ou desconhecidos " + category.axes());
         }
-        if (english.get(category.id()) == null || isBlank(english.get(category.id()).get("label"))) {
-            throw new IllegalStateException(where + "sem label em ingles");
+        if (french.get(category.id()) == null || isBlank(french.get(category.id()).get("label"))) {
+            throw new IllegalStateException(where + "sem label em frances");
         }
         long neutrals = category.values().stream().filter(Value::neutral).count();
         if (neutrals != 1) {
@@ -149,10 +148,10 @@ public class PoliticalValuesService {
                 throw new IllegalStateException(where + "perfil de " + value.id()
                         + " deve ter todos os eixos da categoria e so eixos conhecidos (extras sao opcionais)");
             }
-            Map<String, String> text = english.get(value.id());
+            Map<String, String> text = french.get(value.id());
             if (isBlank(value.name()) || isBlank(value.description())
                     || text == null || isBlank(text.get("name")) || isBlank(text.get("description"))) {
-                throw new IllegalStateException(where + "valor " + value.id() + " sem texto em portugues ou ingles");
+                throw new IllegalStateException(where + "valor " + value.id() + " sem texto em portugues ou frances");
             }
         }
     }
@@ -161,7 +160,7 @@ public class PoliticalValuesService {
         return text == null || text.isBlank();
     }
 
-    private record Loaded(List<Category> categories, Map<String, Map<String, String>> englishText) {
+    private record Loaded(List<Category> categories, Map<String, Map<String, String>> frenchText) {
     }
 
     private record Category(String id, String label, List<String> axes, List<Value> values) {

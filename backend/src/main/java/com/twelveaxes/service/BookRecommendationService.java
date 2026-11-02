@@ -18,6 +18,7 @@ public class BookRecommendationService {
     // Uma conta de Associados por loja: a tag do Brasil nao rende nada na amazon.com.
     static final String AMAZON_BR_HOST = "www.amazon.com.br";
     static final String AMAZON_BR_TAG = "12axes-20";
+    static final String AMAZON_FR_HOST = "www.amazon.fr";
     static final String AMAZON_US_HOST = "www.amazon.com";
     static final String AMAZON_US_TAG = "12axes0d-20";
 
@@ -67,8 +68,12 @@ public class BookRecommendationService {
         if (directUrl != null && !directUrl.isBlank()) {
             return directUrl;
         }
-        boolean english = QuizDataService.LANG_EN.equals(lang) || QuizDataService.LANG_FR.equals(lang);
         String query = URLEncoder.encode(title + " " + author, StandardCharsets.UTF_8);
+        if (QuizDataService.LANG_FR.equals(lang)) {
+            // Sem conta de Associados na amazon.fr ainda: link de busca simples, sem tag.
+            return "https://" + AMAZON_FR_HOST + "/s?k=" + query + "&i=stripbooks";
+        }
+        boolean english = QuizDataService.LANG_EN.equals(lang);
         return "https://" + (english ? AMAZON_US_HOST : AMAZON_BR_HOST)
                 + "/s?k=" + query + "&i=stripbooks&tag=" + (english ? AMAZON_US_TAG : AMAZON_BR_TAG);
     }

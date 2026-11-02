@@ -141,7 +141,7 @@ export function accessTokenFromHash(hash: string): string | null {
  * depois a religião e, em inglês, o idioma. Fica de fora o que é ruído do caminho até aqui (marca de teste, volta do pagamento,
  * âncora, parâmetros que a Paddle reordena). Sem os 12 valores (link curto, por exemplo) devolve o endereço como veio.
  */
-export function canonicalResultLink(resultUrl: string, lang: string): string {
+export function canonicalResultLink(resultUrl: string): string {
   const source = new URL(resultUrl);
   const query = new URLSearchParams();
   for (const key of RESULT_URL_KEYS) {
@@ -151,6 +151,5 @@ export function canonicalResultLink(resultUrl: string, lang: string): string {
   }
   const religion = source.searchParams.get('religion');
   if (religion) query.set('religion', religion);
-  if (lang === 'en' || lang === 'fr') query.set('lang', lang);
   return `${source.origin}${source.pathname}?${query.toString()}`;
 }

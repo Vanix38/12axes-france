@@ -48,14 +48,14 @@ class SharedResultsTest {
     void sharedResultRespectsLanguage() throws Exception {
         String body = mockMvc.perform(get("/api/results/by-axes")
                         .param("v", LEFT_LIBERTARIAN_VECTOR)
-                        .param("lang", "en"))
+                        .param("lang", "fr"))
                 .andExpect(status().isOk())
                 .andReturn().getResponse().getContentAsString(StandardCharsets.UTF_8);
         QuizResult result = objectMapper.readValue(body, QuizResult.class);
 
         assertThat(result.axes()).anySatisfy(axis -> assertThat(axis.label()).isEqualTo("Structure"));
         assertThat(result.axes()).allSatisfy(axis -> assertThat(axis.intensity())
-                .isIn("Balanced", "Leaning", "Strong", "Very strong"));
+                .isIn("Équilibré", "Incliné", "Fort", "Très fort"));
     }
 
     @Test

@@ -1,5 +1,5 @@
 import type { CSSProperties, ReactNode } from 'react';
-import { LANG, t } from '../../i18n';
+import { t } from '../../i18n';
 import type {
   Axis,
   AxisOutlier,
@@ -66,7 +66,7 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
     ...(compass ? [t.compassTitle] : []),
     ...(premium ? [P.axisTitle, P.disagreeTitle, P.governmentTitle, P.timelineTitle, P.countriesTitle] : [])
   ];
-  const dateLocale = LANG === 'pt' ? 'pt-BR' : LANG === 'fr' ? 'fr-FR' : 'en-US';
+  const dateLocale = 'fr-FR';
   const today = new Date().toLocaleDateString(dateLocale, {
     day: 'numeric',
     month: 'long',
@@ -458,7 +458,7 @@ function CompassX({ left, top, color }: { left: number; top?: number; color: str
 }
 
 function formatPct(value: number, decimals: number): string {
-  return `${value.toLocaleString(LANG === 'pt' ? 'pt-BR' : LANG === 'fr' ? 'fr-FR' : 'en-US', {
+  return `${value.toLocaleString('fr-FR', {
     minimumFractionDigits: decimals,
     maximumFractionDigits: decimals
   })}%`;

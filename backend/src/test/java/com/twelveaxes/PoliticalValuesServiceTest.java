@@ -22,7 +22,7 @@ import org.springframework.core.io.ClassPathResource;
 class PoliticalValuesServiceTest {
     private static final List<String> AXIS_IDS = List.of("estrutura", "representacao", "poder", "imigracao",
             "diplomacia", "intervencao", "economia", "controle", "comercio", "religiao", "moral", "tecnologia");
-    private static final String[] STATE_WORDS = {"estado", "governo", "state", "government"};
+    private static final String[] STATE_WORDS = {"estado", "governo", "state", "government", "état", "gouvernement"};
 
     @Autowired
     private PoliticalValuesService service;
@@ -108,13 +108,13 @@ class PoliticalValuesServiceTest {
     }
 
     @Test
-    void societyHasNineteenValuesInBothLanguages() throws Exception {
+    void societyHasNineteenValuesAndFrenchLabel() throws Exception {
         Map<String, Object> society = readCategories().stream()
                 .filter(category -> category.get("id").equals("sociedade")).findFirst().orElseThrow();
 
         assertThat(values(society)).hasSize(19);
-        assertThat(pick(service.resolve(axes(Map.of("moral", 8.0, "religiao", 10.0), 50), "en"), "sociedade").categoryLabel())
-                .isEqualTo("Society");
+        assertThat(pick(service.resolve(axes(Map.of("moral", 8.0, "religiao", 10.0), 50), "fr"), "sociedade").categoryLabel())
+                .isEqualTo("Société");
     }
 
     private PoliticalValue society(Map<String, Double> overrides) {
@@ -334,21 +334,23 @@ class PoliticalValuesServiceTest {
     }
 
     @Test
-    void englishReturnsEnglishTextAndUnknownLangFallsBackToPortuguese() {
+    void everyLangReturnsFrenchText() throws Exception {
         List<AxisResult> planned = axes(Map.of("economia", 94.0, "controle", 96.0, "comercio", 80.0), 50);
+        Map<String, Object> basePt = readCategories().stream()
+                .filter(category -> category.get("id").equals("economicos")).findFirst().orElseThrow();
+        String ptDescription = values(basePt).stream()
+                .filter(value -> value.get("id").equals("socialismo-planificado"))
+                .map(value -> (String) value.get("description")).findFirst().orElseThrow();
 
-        PoliticalValue pt = economic(planned, "pt");
-        PoliticalValue en = economic(planned, "en");
+        PoliticalValue fr = economic(planned, "fr");
         PoliticalValue unknown = economic(planned, "xx");
 
-        assertThat(pt.valueId()).isEqualTo("socialismo-planificado");
-        assertThat(en.valueId()).isEqualTo("socialismo-planificado");
-        assertThat(en.description()).isNotEqualTo(pt.description());
-        assertThat(en.categoryLabel()).isEqualTo("Economy");
-        assertThat(unknown.name()).isEqualTo(pt.name());
-        assertThat(unknown.description()).isEqualTo(pt.description());
+        assertThat(fr.valueId()).isEqualTo("socialismo-planificado");
+        assertThat(fr.description()).isNotEqualTo(ptDescription);
+        assertThat(fr.categoryLabel()).isEqualTo("Économie");
+        assertThat(unknown.name()).isEqualTo(fr.name());
+        assertThat(unknown.description()).isEqualTo(fr.description());
     }
-
     @Test
     void economicTextNeverMentionsStateInEitherLanguage() throws Exception {
         // A regra vale so para a categoria economica; em Politica "governo" e "Estado" sao legitimos.
@@ -359,7 +361,7 @@ class PoliticalValuesServiceTest {
             texts.add(value.get("name") + " " + value.get("description"));
             economicIds.add((String) value.get("id"));
         }
-        try (InputStream input = new ClassPathResource("data/i18n/en/political-values.json").getInputStream()) {
+        try (InputStream input = new ClassPathResource("data/i18n/fr/political-values.json").getInputStream()) {
             List<Map<String, String>> overlay = objectMapper.readValue(input, new TypeReference<>() {});
             overlay.stream()
                     .filter(item -> economicIds.contains(item.get("id")))
@@ -375,25 +377,25 @@ class PoliticalValuesServiceTest {
     @Test
     void startupRejectsBrokenData() {
         ObjectMapper mapper = new ObjectMapper();
-        String enOk = "[{\"id\":\"c\",\"label\":\"C\"},{\"id\":\"a\",\"name\":\"A\",\"description\":\"da\"},"
+        String frOk = "[{\"id\":\"c\",\"label\":\"C\"},{\"id\":\"a\",\"name\":\"A\",\"description\":\"da\"},"
                 + "{\"id\":\"n\",\"name\":\"N\",\"description\":\"dn\"}]";
         String ok = category("{\"economia\":10}", "{\"economia\":50}", true);
 
         // sanidade: o JSON minimo valido carrega, inclusive com um eixo extra conhecido no perfil
-        PoliticalValuesService.fromJson(mapper, ok, enOk);
-        PoliticalValuesService.fromJson(mapper, category("{\"economia\":10,\"moral\":20}", "{\"economia\":50}", true), enOk);
+        PoliticalValuesService.fromJson(mapper, ok, frOk);
+        PoliticalValuesService.fromJson(mapper, category("{\"economia\":10,\"moral\":20}", "{\"economia\":50}", true), frOk);
 
         assertThatThrownBy(() -> PoliticalValuesService.fromJson(mapper,
-                category("{\"naoexiste\":10}", "{\"economia\":50}", true), enOk))
+                category("{\"naoexiste\":10}", "{\"economia\":50}", true), frOk))
                 .isInstanceOf(IllegalStateException.class);
         assertThatThrownBy(() -> PoliticalValuesService.fromJson(mapper,
-                category("{\"economia\":10,\"naoexiste\":3}", "{\"economia\":50}", true), enOk))
+                category("{\"economia\":10,\"naoexiste\":3}", "{\"economia\":50}", true), frOk))
                 .isInstanceOf(IllegalStateException.class);
         assertThatThrownBy(() -> PoliticalValuesService.fromJson(mapper,
-                category("{}", "{\"economia\":50}", true), enOk))
+                category("{}", "{\"economia\":50}", true), frOk))
                 .isInstanceOf(IllegalStateException.class);
         assertThatThrownBy(() -> PoliticalValuesService.fromJson(mapper,
-                category("{\"economia\":10}", "{\"economia\":50}", false), enOk))
+                category("{\"economia\":10}", "{\"economia\":50}", false), frOk))
                 .isInstanceOf(IllegalStateException.class);
         assertThatThrownBy(() -> PoliticalValuesService.fromJson(mapper, ok,
                 "[{\"id\":\"c\",\"label\":\"C\"},{\"id\":\"a\",\"name\":\"A\",\"description\":\"da\"}]"))

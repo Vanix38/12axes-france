@@ -1,8 +1,7 @@
-import type { Lang } from '../i18n';
 import type { PremiumRanking, RankingRow } from '../types/quiz';
 import { resolveIdeologyColor } from './ideologyColors';
 
-type SheetLang = 'pt' | 'en' | 'fr';
+type SheetLang = 'fr';
 type Kind = keyof PremiumRanking;
 
 interface SheetText {
@@ -15,24 +14,7 @@ interface SheetText {
 
 const KINDS: Kind[] = ['ideologies', 'personalities', 'countries', 'parties'];
 
-function sheetLang(lang: Lang): SheetLang {
-  if (lang === 'pt' || lang === 'fr') return lang;
-  return 'en';
-}
-
 const TEXT: Record<SheetLang, Record<Kind, SheetText>> = {
-  pt: {
-    ideologies: { name: 'Ideologias', subject: 'Ideologia', hasHistorical: false },
-    personalities: { name: 'Personalidades', subject: 'Personalidade', hasHistorical: false },
-    countries: { name: 'Países', subject: 'País', hasHistorical: true },
-    parties: { name: 'Partidos', subject: 'Partido', hasHistorical: true }
-  },
-  en: {
-    ideologies: { name: 'Ideologies', subject: 'Ideology', hasHistorical: false },
-    personalities: { name: 'Figures', subject: 'Figure', hasHistorical: false },
-    countries: { name: 'Countries', subject: 'Country', hasHistorical: true },
-    parties: { name: 'Parties', subject: 'Party', hasHistorical: true }
-  },
   fr: {
     ideologies: { name: 'Idéologies', subject: 'Idéologie', hasHistorical: false },
     personalities: { name: 'Personnalités', subject: 'Personnalité', hasHistorical: false },
@@ -42,8 +24,6 @@ const TEXT: Record<SheetLang, Record<Kind, SheetText>> = {
 };
 
 const COLUMNS: Record<SheetLang, { position: string; category: string; historical: string; compatibility: string; yes: string; no: string }> = {
-  pt: { position: 'Posição', category: 'Categoria', historical: 'Histórico', compatibility: 'Compatibilidade', yes: 'Sim', no: 'Não' },
-  en: { position: 'Position', category: 'Category', historical: 'Historical', compatibility: 'Compatibility', yes: 'Yes', no: 'No' },
   fr: { position: 'Position', category: 'Catégorie', historical: 'Historique', compatibility: 'Compatibilité', yes: 'Oui', no: 'Non' }
 };
 
@@ -60,8 +40,8 @@ export interface RankingSheet {
 }
 
 /** Uma planilha por tipo de perfil: posição, nome, categoria, histórico (só países e partidos) e compatibilidade. */
-export function rankingSheets(ranking: PremiumRanking, lang: Lang): RankingSheet[] {
-  const locale = sheetLang(lang);
+export function rankingSheets(ranking: PremiumRanking): RankingSheet[] {
+  const locale: SheetLang = 'fr';
   const columns = COLUMNS[locale];
   return KINDS.map((kind) => {
     const text = TEXT[locale][kind];
@@ -95,13 +75,13 @@ const argb = (hex: string): string => `FF${hex.replace('#', '').toUpperCase()}`;
  * resultado (Sora no cabeçalho, Poppins no corpo) e a coluna de categoria leva a cor do espectro de cada linha.
  * A biblioteca é grande e só carrega quando alguém clica em exportar.
  */
-export async function downloadRankingXlsx(ranking: PremiumRanking, lang: Lang, userCategory: string): Promise<void> {
+export async function downloadRankingXlsx(ranking: PremiumRanking, userCategory: string): Promise<void> {
   const { default: ExcelJS } = await import('exceljs');
   const palette = resolveIdeologyColor(userCategory);
   const workbook = new ExcelJS.Workbook();
   workbook.creator = '12 Axes';
 
-  for (const sheet of rankingSheets(ranking, lang)) {
+  for (const sheet of rankingSheets(ranking)) {
     const worksheet = workbook.addWorksheet(sheet.name, { views: [{ state: 'frozen', ySplit: 1 }] });
     worksheet.columns = sheet.widths.map((width) => ({ width }));
 

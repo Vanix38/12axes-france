@@ -25,8 +25,8 @@ describe('local catalogue navigation', () => {
 
   afterAll(async () => { await server?.close(); });
 
-  it.each(['ideologies', 'personalities', 'countries'])('serves %s in both languages instead of the quiz homepage', async (catalogue) => {
-    for (const prefix of ['', 'en/']) {
+  it.each(['ideologies', 'personalities', 'countries'])('serves %s instead of the quiz homepage', async (catalogue) => {
+    for (const prefix of ['']) {
       const response = await fetch(`${base}${prefix}${catalogue}`);
       const html = await response.text();
       expect(response.status).toBe(200);
@@ -36,8 +36,8 @@ describe('local catalogue navigation', () => {
     }
   }, 30_000);
 
-  it('serves books catalogue in both languages instead of the quiz homepage', async () => {
-    for (const prefix of ['', 'en/']) {
+  it('serves books catalogue instead of the quiz homepage', async () => {
+    for (const prefix of ['']) {
       const response = await fetch(`${base}${prefix}books`);
       const html = await response.text();
       expect(response.status).toBe(200);
@@ -48,7 +48,7 @@ describe('local catalogue navigation', () => {
   }, 30_000);
 
   it('serves detail pages, clean URL aliases and generated styles', async () => {
-    for (const path of ['en/personalities/donald-trump', 'personalities.html', 'livros.html', 'books.css', 'en/countries/?search=test', 'profile.css']) {
+    for (const path of ['personalities/donald-trump', 'personalities.html', 'books.css', 'countries/?search=test', 'profile.css']) {
       const response = await fetch(base + path);
       expect(response.status).toBe(200);
       expect(await response.text()).not.toContain('/src/main.tsx');
@@ -59,6 +59,6 @@ describe('local catalogue navigation', () => {
 
   it('keeps the quiz homepage and returns 404 for missing catalogue entries', async () => {
     expect(await (await fetch(base)).text()).toContain('/src/main.tsx');
-    expect((await fetch(base + 'en/personalities/nonexistent-profile')).status).toBe(404);
+    expect((await fetch(base + 'personalities/nonexistent-profile')).status).toBe(404);
   });
 });

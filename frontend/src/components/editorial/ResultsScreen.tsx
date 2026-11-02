@@ -1,6 +1,6 @@
 import { lazy, Suspense, useEffect, useMemo, useState, type CSSProperties } from 'react';
 import { createPortal } from 'react-dom';
-import { LANG, t } from '../../i18n';
+import { t } from '../../i18n';
 import type { Axis, AxisResult, PremiumReport, QuizPayload, QuizResult } from '../../types/quiz';
 import { catStyle } from '../../utils/ideologyColors';
 import { PdfReport } from '../report/PdfReport';
@@ -35,14 +35,12 @@ import { pdfButtonAction } from '../../utils/pdfAccess';
 import { paywallEnabled, paywallMode, salesOpen } from '../../utils/paywallFlag';
 import { downloadRankingXlsx } from '../../utils/rankingXlsx';
 
-// Modo de desenvolvimento local do Relatório Completo: abre sem pagamento (o backend também precisa de PREMIUM_DEV_OPEN).
-// Fica fora do build de produção porque a variável só existe em frontend/.env.local.
-const PREMIUM_DEV_OPEN = import.meta.env.VITE_PREMIUM_DEV_OPEN === 'true';
-// Compra do Relatório completo (Mercado Pago): VITE_PAYWALL_ENABLED = true (todos), preview (só navegadores marcados com ?paywall=1),
-// paused (vendas pausadas: só quem já pagou vê o relatório) ou
-// desligada (padrão). Ver utils/paywallFlag.
-// Cada idioma tem o seu interruptor: VITE_PAYWALL_ENABLED (português, reais) e VITE_PAYWALL_EN_ENABLED (inglês, dólar, pela Paddle).
-const PAYWALL_MODE = paywallMode(LANG === 'pt' ? import.meta.env.VITE_PAYWALL_ENABLED : import.meta.env.VITE_PAYWALL_EN_ENABLED);
+// Fork France: le rapport complet est gratuit pour tout le monde (VITE_PREMIUM_FREE=false pour le désactiver).
+const PREMIUM_FREE = import.meta.env.VITE_PREMIUM_FREE !== 'false';
+// Mode développement local: ouvre sans paiement (le backend doit aussi avoir PREMIUM_DEV_OPEN).
+const PREMIUM_DEV_OPEN = !PREMIUM_FREE && import.meta.env.VITE_PREMIUM_DEV_OPEN === 'true';
+// Paywall désactivé en mode gratuit. Sinon: VITE_PAYWALL_EN_ENABLED (true / preview / paused).
+const PAYWALL_MODE = PREMIUM_FREE ? 'off' : paywallMode(import.meta.env.VITE_PAYWALL_EN_ENABLED);
 const PremiumReportSection = lazy(() => import('../results/premium/PremiumReportSection'));
 
 interface ResultsScreenProps {
@@ -124,7 +122,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     setPaywallOpen(true);
   };
   const premiumToken = access.state.status === 'unlocked' ? access.state.token : null;
-  const hasPremium = (PREMIUM_DEV_OPEN && !previewAsFree) || premiumToken !== null;
+  const hasPremium = PREMIUM_FREE || (PREMIUM_DEV_OPEN && !previewAsFree) || premiumToken !== null;
   const shownReport = hasPremium ? premiumReport : null;
 
   // O PDF é do Relatório completo: sem acesso (e com a compra ligada), o botão abre o modal de compra em vez de imprimir.
@@ -182,7 +180,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
         {printingPdf ? t.generatingPdf : t.downloadPdf} <DownloadIcon />
       </button>
       {shownReport && (
-        <button className="e-btn e-btn-ghost" type="button" onClick={() => void downloadRankingXlsx(shownReport.ranking, LANG, top.category)}>
+        <button className="e-btn e-btn-ghost" type="button" onClick={() => void downloadRankingXlsx(shownReport.ranking, top.category)}>
           {t.exportCsv} <CsvIcon />
         </button>
       )}

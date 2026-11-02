@@ -62,13 +62,13 @@ class QuestionHelpResolverTest {
     }
 
     @Test
-    void everyShippedQuestionIsExplainedInBothLanguages() throws IOException {
+    void everyShippedQuestionIsExplainedInPortugueseAndFrench() throws IOException {
         List<Question> questions = read("data/questions-pool.json", new TypeReference<>() {});
         List<QuestionHelpEntry> pt = read("data/question-help.json", new TypeReference<>() {});
-        List<QuestionHelpEntry> en = read("data/i18n/en/question-help.json", new TypeReference<>() {});
+        List<QuestionHelpEntry> fr = read("data/i18n/fr/question-help.json", new TypeReference<>() {});
 
         assertThat(QuestionHelpResolver.attach(questions, pt, "question-help.json")).allSatisfy(q -> assertThat(q.help()).isNotNull());
-        assertThat(QuestionHelpResolver.attach(questions, en, "i18n/en/question-help.json")).allSatisfy(q -> assertThat(q.help()).isNotNull());
+        assertThat(QuestionHelpResolver.attach(questions, fr, "i18n/fr/question-help.json")).allSatisfy(q -> assertThat(q.help()).isNotNull());
     }
 
     private static <T> T read(String path, TypeReference<T> type) throws IOException {

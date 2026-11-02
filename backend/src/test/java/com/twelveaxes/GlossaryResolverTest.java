@@ -76,16 +76,16 @@ class GlossaryResolverTest {
     @Test
     void everyGlossaryTermShowsUpInTheShippedQuestionsOfEachLanguage() throws IOException {
         List<GlossaryEntry> pt = read("data/glossary.json", new TypeReference<>() {});
-        List<GlossaryEntry> en = read("data/i18n/en/glossary.json", new TypeReference<>() {});
+        List<GlossaryEntry> fr = read("data/i18n/fr/glossary.json", new TypeReference<>() {});
         List<Question> ptQuestions = read("data/questions-pool.json", new TypeReference<List<Question>>() {});
-        Map<String, String> enText = read("data/i18n/en/questions.json", new TypeReference<List<Map<String, String>>>() {})
+        Map<String, String> frText = read("data/i18n/fr/questions.json", new TypeReference<List<Map<String, String>>>() {})
                 .stream().collect(Collectors.toMap(item -> item.get("id"), item -> item.get("text")));
-        List<Question> enQuestions = ptQuestions.stream().map(q -> q.withText(enText.get(q.id()))).toList();
+        List<Question> frQuestions = ptQuestions.stream().map(q -> q.withText(frText.get(q.id()))).toList();
 
-        assertThat(en.stream().map(GlossaryEntry::id).toList())
+        assertThat(fr.stream().map(GlossaryEntry::id).toList())
                 .containsExactlyInAnyOrderElementsOf(pt.stream().map(GlossaryEntry::id).toList());
         assertUsed(pt, GlossaryResolver.attach(ptQuestions, pt, "glossary.json"));
-        assertUsed(en, GlossaryResolver.attach(enQuestions, en, "i18n/en/glossary.json"));
+        assertUsed(fr, GlossaryResolver.attach(frQuestions, fr, "i18n/fr/glossary.json"));
     }
 
     // Um termo com trechos deve aparecer em alguma pergunta; senão o trecho está errado.

@@ -1,4 +1,4 @@
-// Página /parties/:id (e /en/...): perfil de um partido, movimento, casa dinástica ou
+// Página /parties/:id: perfil de um partido, movimento, casa dinástica ou
 // organização, com o logo oficial 1:1 e o país associado. Mesma lógica das páginas de
 // país e personalidade: o vetor do perfil é comparado com ideologias, personalidades e
 // outros partidos pela fórmula do backend (profile-match.mjs).
@@ -9,100 +9,6 @@ import { poleSprite } from './pole-icons.mjs';
 import { dimensionMatches, rank, religionVisibility } from './profile-match.mjs';
 
 const STR = {
-  pt: {
-    skip: 'Pular para o conteúdo',
-    catalogNav: 'Catálogo',
-    homeAria: '12 axes, página inicial',
-    takeTheTest: 'Fazer o teste',
-    compareWith: 'Comparar com…',
-    currentKind: 'Atual',
-    historicalKind: 'Período histórico',
-    kpiSpectrum: 'Espectro predominante',
-    kpiClosestIdeology: 'Ideologia mais próxima',
-    kpiClosestPerson: 'Personalidade mais próxima',
-    portraitAlt: (name) => `Retrato de ${name}`,
-    logoAlt: (name) => `Símbolo de ${name}`,
-    flagAlt: (name) => `Bandeira: ${name}`,
-    tabsAria: 'Seções do perfil',
-    tabs: { axes: 'Eixos', ideologies: 'Ideologias', personalities: 'Personalidades', parties: 'Partidos e organizações' },
-    ids: { axes: 'eixos', ideologies: 'ideologias', personalities: 'personalidades', parties: 'partidos' },
-    axesEyebrow: 'Eixos políticos',
-    axesTitle: 'Perfil nos 12 eixos',
-    distTitle: (name) => `O que distingue ${name}`,
-    rareTag: 'Posição mais incomum',
-    commonTag: 'Posição mais comum',
-    rareText: (pole, pct, n) => `Puxa mais para ${pole.toLowerCase()} que ${pct}% dos ${n} partidos e organizações do catálogo.`,
-    rareNote: (axis) => `De todos os eixos, ${axis} é onde mais se afasta do conjunto.`,
-    commonText: (axis, exact) => (exact ? `Em ${axis}, fica praticamente na mediana do catálogo.` : `Em ${axis}, fica perto da mediana do catálogo.`),
-    commonNote: 'Aqui está em terreno comum com a maioria dos partidos e organizações.',
-    median: 'Mediana dos partidos',
-    ideologyEyebrow: 'Proximidade ideológica',
-    ideologiesTitle: 'Ideologias',
-    compatibleSub: (n) => `Mais compatíveis entre as ${n} ideologias`,
-    distantIdeology: 'A ideologia mais distante',
-    personalitiesTitle: 'Personalidades',
-    mostCompatible: 'Mais compatível',
-    byDimension: 'Mais próximas, por dimensão',
-    dimensionLabels: { political: 'Politicamente', social: 'Socialmente', economic: 'Economicamente' },
-    nearSub: 'Outros perfis compatíveis',
-    farPeople: 'As mais distantes',
-    partiesTitle: 'Partidos e organizações parecidos',
-    partyKicker: 'Mais parecido',
-    alsoSimilar: 'Também parecidos',
-    farParties: 'Os mais diferentes',
-    associatedCountry: 'País associado',
-    matchWord: 'match',
-    ctaTitle: 'Você se identifica com este perfil?',
-    ctaText: (name, n) => `Responda ao quiz e veja sua compatibilidade com ${name} e outros ${n} partidos e organizações nos 12 eixos.`,
-    footer: 'Quiz político independente · 12axes.vercel.app · © 2026. Todos os direitos reservados'
-  },
-  en: {
-    skip: 'Skip to content',
-    catalogNav: 'Catalog',
-    homeAria: '12 axes, home page',
-    takeTheTest: 'Take the test',
-    compareWith: 'Compare with…',
-    currentKind: 'Current',
-    historicalKind: 'Historical period',
-    kpiSpectrum: 'Predominant spectrum',
-    kpiClosestIdeology: 'Closest ideology',
-    kpiClosestPerson: 'Closest personality',
-    portraitAlt: (name) => `Portrait of ${name}`,
-    logoAlt: (name) => `Symbol of ${name}`,
-    flagAlt: (name) => `Flag: ${name}`,
-    tabsAria: 'Profile sections',
-    tabs: { axes: 'Axes', ideologies: 'Ideologies', personalities: 'Personalities', parties: 'Parties and organizations' },
-    ids: { axes: 'axes', ideologies: 'ideologies', personalities: 'personalities', parties: 'parties' },
-    axesEyebrow: 'Political axes',
-    axesTitle: 'Profile across the 12 axes',
-    distTitle: (name) => `What sets ${name} apart`,
-    rareTag: 'Most unusual position',
-    commonTag: 'Most common position',
-    rareText: (pole, pct, n) => `Leans further toward ${pole.toLowerCase()} than ${pct}% of the ${n} parties and organizations in the catalog.`,
-    rareNote: (axis) => `Of all the axes, ${axis} is where it stands furthest from the rest.`,
-    commonText: (axis, exact) => (exact ? `On ${axis}, it sits practically at the catalog median.` : `On ${axis}, it sits close to the catalog median.`),
-    commonNote: 'Here it shares common ground with most parties and organizations.',
-    median: 'Party median',
-    ideologyEyebrow: 'Ideological proximity',
-    ideologiesTitle: 'Ideologies',
-    compatibleSub: (n) => `Most compatible among the ${n} ideologies`,
-    distantIdeology: 'The most distant ideology',
-    personalitiesTitle: 'Personalities',
-    mostCompatible: 'Most compatible',
-    byDimension: 'Closest, by dimension',
-    dimensionLabels: { political: 'Politically', social: 'Socially', economic: 'Economically' },
-    nearSub: 'Other compatible profiles',
-    farPeople: 'The most distant',
-    partiesTitle: 'Similar parties and organizations',
-    partyKicker: 'Most similar',
-    alsoSimilar: 'Also similar',
-    farParties: 'The most different',
-    associatedCountry: 'Associated country',
-    matchWord: 'match',
-    ctaTitle: 'Do you identify with this profile?',
-    ctaText: (name, n) => `Take the quiz and see your compatibility with ${name} and ${n} other parties and organizations across the 12 axes.`,
-    footer: 'Independent political quiz · 12axes.vercel.app · © 2026. All rights reserved'
-  },
   fr: {
     skip: 'Aller au contenu',
     catalogNav: 'Catalogue',
@@ -334,7 +240,7 @@ ${siteHeader({ L, basePath, current: 'parties', webView: `/tree/parties?id=${par
 
   <aside class="panel pcta"><div><h2>${esc(t.ctaTitle)}</h2><p>${esc(t.ctaText(name, L.parties.length - 1))}</p></div><a class="btn btn-primary" href="${home}">${esc(t.takeTheTest)} ${ARR}</a></aside>
 </div></main>
-<footer class="foot"><div class="wrap"><a class="logo" href="${home}"><b>12</b><span>axes</span></a><p>${esc(t.footer)} · <a href="${prefix === '' ? '/en' : ''}${basePath}">${prefix === '' ? 'English' : 'Português'}</a></p></div></footer>
+<footer class="foot"><div class="wrap"><a class="logo" href="${home}"><b>12</b><span>axes</span></a><p>${esc(t.footer)}</p></div></footer>
 ${axisSheetHtml(locale)}
 <script>
 ${PAGE_SCRIPT}</script>

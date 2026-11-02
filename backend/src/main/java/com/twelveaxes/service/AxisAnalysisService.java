@@ -18,7 +18,7 @@ import org.springframework.stereotype.Service;
 
 /**
  * Analise eixo a eixo do relatorio pago. O texto de cada inclinacao e fixo (data/axis-analysis.json, e a versao em
- * ingles em data/i18n/en/axis-analysis.json), escolhido pela chave de {@link AxisLevel#textKey(String)}.
+ * frances em data/i18n/fr/axis-analysis.json), escolhido pela chave de {@link AxisLevel#textKey(String)}.
  */
 @Service
 public class AxisAnalysisService {
@@ -27,11 +27,11 @@ public class AxisAnalysisService {
     };
 
     private final Map<String, String> portugueseTexts;
-    private final Map<String, String> englishTexts;
+    private final Map<String, String> frenchTexts;
 
     public AxisAnalysisService(ObjectMapper objectMapper) {
         this.portugueseTexts = load(objectMapper, "/data/axis-analysis.json");
-        this.englishTexts = load(objectMapper, "/data/i18n/en/axis-analysis.json");
+        this.frenchTexts = load(objectMapper, "/data/i18n/fr/axis-analysis.json");
     }
 
     /** disagreements traz a posicao da ideologia, da personalidade e do pais mais compativeis em cada eixo. */
@@ -42,9 +42,7 @@ public class AxisAnalysisService {
             String lang
     ) {
         String normalized = QuizDataService.normalizeLang(lang);
-        // FR axis-analysis overlay is still an English placeholder.
-        boolean useEnglish = QuizDataService.LANG_EN.equals(normalized) || QuizDataService.LANG_FR.equals(normalized);
-        Map<String, String> texts = useEnglish ? englishTexts : portugueseTexts;
+        Map<String, String> texts = QuizDataService.LANG_FR.equals(normalized) ? frenchTexts : portugueseTexts;
         return axes.stream()
                 .map(axis -> {
                     AxisLevel level = AxisLevel.of(axis.leftPercent());

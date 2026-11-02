@@ -103,12 +103,9 @@ public class PaymentController {
     @PostMapping("/api/checkout")
     public CheckoutResponse checkout(@Valid @RequestBody CheckoutRequest request) {
         requireEnabled();
-        // FR uses the same international USD checkout path as EN.
-        String lang = QuizDataService.LANG_PT.equals(QuizDataService.normalizeLang(request.lang()))
-                ? QuizDataService.LANG_PT
-                : QuizDataService.LANG_EN;
-        boolean english = QuizDataService.LANG_EN.equals(lang);
-        String amount = english ? priceUsd : priceBrl;
+        // Fork France: todo checkout segue o caminho internacional (USD / Paddle), seja qual for o idioma pedido.
+        String lang = QuizDataService.LANG_EN;
+        String amount = priceUsd;
         if (amount == null || amount.isBlank()) {
             // Moeda ainda nao liberada para venda.
             throw new ResponseStatusException(HttpStatus.NOT_FOUND);
@@ -117,7 +114,7 @@ public class PaymentController {
         String vectorHash = EntitlementToken.hashOf(AxisValuesParser.parse(request.v()));
         String email = validEmail(request.email());
         String nonce = newNonce();
-        CheckoutSession session = gateway().create(amount.trim(), english ? "USD" : "BRL", nonce, vectorHash, returnUrl, lang, email);
+        CheckoutSession session = gateway().create(amount.trim(), "USD", nonce, vectorHash, returnUrl, lang, email);
         return new CheckoutResponse(session.url());
     }
 
@@ -134,7 +131,7 @@ public class PaymentController {
         boolean hasSession = request.sessionId() != null && !request.sessionId().isBlank();
         boolean hasNonce = request.pay() != null && !request.pay().isBlank();
         if ((hasGift ? 1 : 0) + (hasRenew ? 1 : 0) + (hasSession ? 1 : 0) + (hasNonce ? 1 : 0) != 1) {
-            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Informe so um entre sessionId, pay, gift ou renew");
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Indique un seul parametre parmi sessionId, pay, gift ou renew");
         }
         if (hasGift) {
             return unlockByGift(request, vectorHash);
@@ -145,23 +142,23 @@ public class PaymentController {
         Optional<PaidPayment> found;
         if (hasSession) {
             if (!SESSION_ID.matcher(request.sessionId()).matches()) {
-                throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "sessionId invalido");
+                throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "sessionId invalide");
             }
             found = gateway().findBySession(request.sessionId());
         } else {
             if (!NONCE.matcher(request.pay()).matches()) {
-                throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "pay invalido");
+                throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "pay invalide");
             }
             found = gateway().findByNonce(request.pay());
         }
         // 402: ainda nao ha pagamento confirmado (nao achado, nao pago, ou Pix pendente). O front tenta de novo.
         PaidPayment payment = found.filter(paid -> !paid.pending())
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.PAYMENT_REQUIRED, "Pagamento ainda nao confirmado"));
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.PAYMENT_REQUIRED, "Paiement pas encore confirme"));
         if (!vectorHash.equals(payment.vectorHash())) {
-            throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Este pagamento e de outro resultado");
+            throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Ce paiement correspond a un autre resultat");
         }
         if (refundChecker.isRefunded(payment.paymentRef())) {
-            throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Pagamento reembolsado");
+            throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Paiement rembourse");
         }
         return new UnlockResponse(entitlementToken.issue(vectorHash, payment.paymentRef(), tokenValidity));
     }
@@ -170,7 +167,7 @@ public class PaymentController {
     private UnlockResponse unlockByGift(UnlockRequest request, String vectorHash) {
         boolean valid = giftKey.length > 0 && MessageDigest.isEqual(giftKey, request.gift().trim().getBytes(StandardCharsets.UTF_8));
         if (!valid) {
-            throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Codigo de cortesia invalido");
+            throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Code de courtoisie invalide");
         }
         return new UnlockResponse(entitlementToken.issue(vectorHash, GIFT_REF, tokenValidity));
     }
@@ -181,9 +178,9 @@ public class PaymentController {
      */
     private UnlockResponse renewAccess(String oldToken, String vectorHash) {
         EntitlementToken.Claims claims = entitlementToken.verifyAnyVector(oldToken.trim())
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.FORBIDDEN, "Acesso anterior invalido"));
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.FORBIDDEN, "Acces precedent invalide"));
         if (!GIFT_REF.equals(claims.paymentRef()) && refundChecker.isRefunded(claims.paymentRef())) {
-            throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Pagamento reembolsado");
+            throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Paiement rembourse");
         }
         return new UnlockResponse(entitlementToken.issue(vectorHash, claims.paymentRef(), tokenValidity));
     }
@@ -193,7 +190,7 @@ public class PaymentController {
     public ResponseEntity<Map<String, String>> gatewayFailed(PaymentGatewayException e) {
         LOG.warn("Falha ao falar com o gateway de pagamento: {}", e.getMessage(), e);
         return ResponseEntity.status(HttpStatus.SERVICE_UNAVAILABLE)
-                .body(Map.of("error", "payment_unavailable", "message", "Pagamento indisponivel no momento"));
+                .body(Map.of("error", "payment_unavailable", "message", "Paiement indisponible pour le moment"));
     }
 
     private void requireEnabled() {
@@ -206,7 +203,7 @@ public class PaymentController {
         PaymentGateway gateway = gatewayProvider.getIfAvailable();
         if (gateway == null) {
             // Pagamentos ligados mas sem MERCADOPAGO_ACCESS_TOKEN: configuracao incompleta, nunca libera.
-            throw new ResponseStatusException(HttpStatus.SERVICE_UNAVAILABLE, "Pagamento nao configurado");
+            throw new ResponseStatusException(HttpStatus.SERVICE_UNAVAILABLE, "Paiement non configure");
         }
         return gateway;
     }
@@ -218,7 +215,7 @@ public class PaymentController {
         }
         String trimmed = email.trim();
         if (trimmed.length() > 254 || !EMAIL.matcher(trimmed).matches()) {
-            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "email invalido");
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "email invalide");
         }
         return trimmed;
     }
@@ -235,11 +232,11 @@ public class PaymentController {
             URI uri = new URI(returnUrl.trim());
             boolean hasHost = uri.getScheme() != null && uri.getHost() != null;
             if (!hasHost || uri.getFragment() != null || !allowedOrigins.contains(normalizeOrigin(originOf(uri)))) {
-                throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "returnUrl invalida");
+                throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "returnUrl invalide");
             }
             return uri.toString();
         } catch (URISyntaxException e) {
-            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "returnUrl invalida");
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "returnUrl invalide");
         }
     }
 

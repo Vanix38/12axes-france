@@ -11,8 +11,9 @@ import org.springframework.boot.test.context.SpringBootTest;
 class IdeologyPhraseTest {
     // A frase e livre na redacao, mas cabe num card: media observada 135
     // caracteres / 20 palavras.
-    private static final int MAX_CHARS = 170;
-    private static final int MAX_WORDS = 25;
+    // Em frances (mais longo que o PT) o maximo observado e 208 caracteres / 32 palavras.
+    private static final int MAX_CHARS = 220;
+    private static final int MAX_WORDS = 34;
 
     @Autowired
     private QuizDataService dataService;
@@ -46,7 +47,7 @@ class IdeologyPhraseTest {
         assertThat(dataService.getIdeologies()).allSatisfy(ideology -> {
             assertThat(ideology.phrase())
                     .as("Frase de %s precisa comecar em primeira pessoa: %s", ideology.id(), ideology.phrase())
-                    .startsWith("Quero");
+                    .startsWith("Je veux");
             assertThat(ideology.phrase())
                     .as("Frase de %s precisa terminar com ponto: %s", ideology.id(), ideology.phrase())
                     .endsWith(".");

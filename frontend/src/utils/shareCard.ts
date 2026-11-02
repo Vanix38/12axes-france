@@ -184,8 +184,7 @@ export function buildShareCard(
       // Inteiros (meio ponto a menos de precisão): link mais curto, QR 33x33 e não 37x37.
       shortResultUrl(
         result.axes.map((axis) => Math.round(axis.leftPercent)),
-        religion,
-        LANG
+        religion
       )
     )
   );

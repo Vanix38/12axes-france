@@ -35,9 +35,9 @@ window.addEventListener('vite:preloadError', (event) => {
   }
 });
 
-// Visualização em teia dos catálogos: /tree/... (PT), /en/tree/... e /fr/tree/...
+// Visualisation en toile des catalogues : /tree/...
 const TreePage = lazy(() => import('./tree/TreePage'));
-const TREE_ROUTE = /^\/((?:en|fr)\/)?tree(?:\/(ideologies|personalities|countries|parties))?\/?$/.exec(window.location.pathname);
+const TREE_ROUTE = /^\/tree(?:\/(ideologies|personalities|countries|parties))?\/?$/.exec(window.location.pathname);
 
 const root = document.getElementById('root') as HTMLElement;
 protectTranslatedText(root);
@@ -48,8 +48,8 @@ ReactDOM.createRoot(root).render(
       {TREE_ROUTE ? (
         <Suspense fallback={null}>
           <TreePage
-            kind={(TREE_ROUTE[2] as TreeKind | undefined) ?? 'ideologies'}
-            locale={TREE_ROUTE[1] === 'fr/' ? 'fr' : TREE_ROUTE[1] === 'en/' ? 'en' : 'pt'}
+            kind={(TREE_ROUTE[1] as TreeKind | undefined) ?? 'ideologies'}
+            locale="fr"
           />
         </Suspense>
       ) : (

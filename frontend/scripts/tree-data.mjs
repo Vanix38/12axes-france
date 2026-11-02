@@ -8,7 +8,7 @@ import { buildTreeLayout } from './tree-layout.mjs';
 import { CATEGORY_KEY } from './ideologies-index.mjs';
 
 export const TREE_KINDS = ['ideologies', 'personalities', 'countries', 'parties'];
-const LOCALES = ['pt', 'en', 'fr'];
+const LOCALES = ['fr'];
 
 // Centro de cada região da bússola política (direita, autoritário), em 0–100.
 const REGION_CENTERS = {
@@ -71,7 +71,7 @@ export function buildTreeData(dataDir) {
     const tr = readOverlay(locale, 'axes.json');
     return axesPt.map((axis) => ({ ...axis, ...(tr.get(axis.id) ?? {}) }));
   };
-  const axesByLocale = { pt: axesPt, en: translatedAxes('en'), fr: translatedAxes('fr') };
+  const axesByLocale = { fr: translatedAxes('fr') };
 
   // Referências do espectro: categoria de cada ideologia, para etiquetar os demais catálogos como o quiz faz.
   const ideologyMetas = read('ideologies.json');
@@ -150,9 +150,9 @@ export function buildTreeData(dataDir) {
     );
 
     for (const locale of LOCALES) {
-      const tr = readOverlay(locale === 'pt' ? 'en' : locale, files.meta); // PT usa o arquivo base
+      const tr = readOverlay(locale, files.meta);
       const nodes = items.map((meta, i) => {
-        const t = locale === 'pt' ? undefined : tr.get(meta.id);
+        const t = tr.get(meta.id);
         const category = t?.category ?? meta.category ?? '';
         const period = meta.historical && meta.period ? ` · ${meta.period}` : '';
         const sub = kind === 'personalities' ? (t?.role ?? meta.role ?? '') : kind === 'ideologies' ? '' : `${category}${period}`;

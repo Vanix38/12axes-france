@@ -15,7 +15,7 @@ import {
 } from '../../utils/compareUrl';
 import { compassPoints } from '../../utils/politicalCompass';
 import { ArrowIcon, Logo, SiteFooter } from '../editorial/primitives';
-import { CatalogLinks, LangToggle, MenuButton, NavLinks } from '../editorial/SiteNav';
+import { CatalogLinks, MenuButton, NavLinks } from '../editorial/SiteNav';
 import { CompareSearchField, ProfileFace, searchItems } from '../results/CompareSection';
 import { CompassChart, SocialStrip, compassOutlines, socialStripCells } from '../results/PoliticalCompassSection';
 import { PARTIES_ENABLED } from '../../utils/partyLogos';
@@ -86,7 +86,7 @@ export function ComparePage() {
 
   // O link sempre reflete a comparação na tela, para recarregar ou compartilhar.
   useEffect(() => {
-    window.history.replaceState(null, '', compareUrl(refs, religion, LANG));
+    window.history.replaceState(null, '', compareUrl(refs, religion));
   }, [refs, religion]);
 
   useEffect(() => {
@@ -162,7 +162,7 @@ export function ComparePage() {
     setRefs((current) => current.filter((other) => refKey(other) !== refKey(ref)));
   };
 
-  const home = LANG === 'en' ? '/en' : LANG === 'fr' ? '/fr' : '/';
+  const home = '/';
 
   return (
     <div className="app-shell" data-screen="compare">
@@ -174,7 +174,6 @@ export function ComparePage() {
           <Logo href={home} />
           <NavLinks open={isMenuOpen} onClose={() => setIsMenuOpen(false)}>
             <CatalogLinks current="compare" />
-            <LangToggle />
           </NavLinks>
           <a className="e-btn e-btn-primary e-btn-sm" href={home}>
             {t.navTakeTest} <ArrowIcon />

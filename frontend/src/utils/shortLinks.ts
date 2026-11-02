@@ -34,16 +34,15 @@ function compact(value: number): string {
   return Number.isInteger(rounded) ? String(rounded) : rounded.toFixed(1);
 }
 
-export function shortResultQuery(values: number[], religion: Religion | null, lang: Lang): string {
+export function shortResultQuery(values: number[], religion: Religion | null): string {
   const parts = [`v=${values.map(compact).join('-')}`];
   if (religion) parts.push(`r=${RELIGION_CODES[religion]}`);
-  if (lang === 'en' || lang === 'fr') parts.push(`l=${lang}`);
   return parts.join('&');
 }
 
 /** Link curto de um resultado, para o QR code do cartão de compartilhamento. */
-export function shortResultUrl(values: number[], religion: Religion | null, lang: Lang, origin = PUBLIC_ORIGIN): string {
-  return `${origin}${SHORT_RESULT_PATH}?${shortResultQuery(values, religion, lang)}`;
+export function shortResultUrl(values: number[], religion: Religion | null, origin = PUBLIC_ORIGIN): string {
+  return `${origin}${SHORT_RESULT_PATH}?${shortResultQuery(values, religion)}`;
 }
 
 /** Lê /r?v=…&r=…: null quando não traz os 12 valores válidos (0 a 100). */
@@ -64,7 +63,6 @@ export function compactCompareUrl(
   names: [string, string],
   values: [number[], number[]],
   religions: [string | null, string | null],
-  lang: Lang,
   origin = PUBLIC_ORIGIN
 ): string {
   // Inteiros: meio ponto a menos de precisão no QR, em troca de um link bem mais curto (e um QR mais fácil de ler).
@@ -75,8 +73,7 @@ export function compactCompareUrl(
     ...(religions[0] ? [`ra=${religions[0]}`] : []),
     `bn=${encodeURIComponent(names[1])}`,
     `b=${list(values[1])}`,
-    ...(religions[1] ? [`rb=${religions[1]}`] : []),
-    ...(lang === 'en' || lang === 'fr' ? [`lang=${lang}`] : [])
+    ...(religions[1] ? [`rb=${religions[1]}`] : [])
   ];
   return `${origin}/compare/people?${parts.join('&')}`;
 }

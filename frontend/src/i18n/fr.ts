@@ -59,8 +59,8 @@ export const fr: Strings = {
   navParties: 'Partis',
   navCompare: 'Comparer',
   navSupport: 'Soutenir',
-  langToggleLabel: 'PT',
-  langToggleAria: 'Passer en portugais',
+  langToggleLabel: 'FR',
+  langToggleAria: 'Français',
   redoQuiz: 'Refaire le quiz',
   religionLabel: 'Religion',
   religionQuestion:
@@ -813,7 +813,7 @@ export const fr: Strings = {
     `${country} - ${countryPct}% de compatibilité\n\n` +
     `👤 Personnalité la plus compatible :\n` +
     `${personality} - ${personalityPct}% de compatibilité\n\n` +
-    `👉 Passez le test et partagez votre résultat :\nhttps://12axes.vercel.app/fr`,
+    `👉 Passez le test et partagez votre résultat :\nhttps://12axes.vercel.app/`,
   progress: (current, total) => `Question ${current} sur ${total}`,
   progressDone: (percent) => `${percent}% terminé`,
   archetypeHeader: 'Identification de votre archétype',

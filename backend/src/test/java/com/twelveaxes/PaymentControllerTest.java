@@ -35,7 +35,7 @@ import org.springframework.test.web.servlet.MockMvc;
         "app.payments.enabled=true",
         "app.payments.entitlement-secret=0123456789abcdef0123456789abcdef",
         "app.payments.price-brl=14.99",
-        "app.payments.price-usd=",
+        "app.payments.price-usd=9.99",
         "app.payments.gift-key=gift-test-key"
 })
 @Import(PaymentControllerTest.GatewayConfig.class)
@@ -148,7 +148,7 @@ class PaymentControllerTest {
     @Test
     void checkoutReturnsGatewayUrlAndBindsNonceToVectorHash() throws Exception {
         mockMvc.perform(post("/api/checkout").contentType(MediaType.APPLICATION_JSON)
-                        .content(checkoutBody(VECTOR, "pt", RETURN_URL, Map.of())))
+                        .content(checkoutBody(VECTOR, "fr", RETURN_URL, Map.of())))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.url").value("https://www.mercadopago.com.br/checkout/v1/redirect?pref_id=" + SESSION));
 
@@ -157,14 +157,15 @@ class PaymentControllerTest {
         assertThat(call.vectorHash()).isEqualTo("18d01bba7aa7c961b486b74323df99109415dcc72a22ab6fab349e49f3ac102b");
         assertThat(call.nonce()).matches("[A-Za-z0-9_-]{16,64}");
         assertThat(call.returnUrl()).isEqualTo(RETURN_URL);
-        assertThat(call.lang()).isEqualTo("pt");
+        // O checkout e sempre internacional (USD): o gateway recebe "en", seja qual for o idioma pedido.
+        assertThat(call.lang()).isEqualTo("en");
     }
 
     @Test
     void everyCheckoutGetsItsOwnNonce() throws Exception {
         for (int i = 0; i < 2; i++) {
             mockMvc.perform(post("/api/checkout").contentType(MediaType.APPLICATION_JSON)
-                    .content(checkoutBody(VECTOR, "pt", RETURN_URL, Map.of()))).andExpect(status().isOk());
+                    .content(checkoutBody(VECTOR, "fr", RETURN_URL, Map.of()))).andExpect(status().isOk());
         }
         assertThat(GATEWAY.creates.get(0).nonce()).isNotEqualTo(GATEWAY.creates.get(1).nonce());
     }
@@ -174,41 +175,32 @@ class PaymentControllerTest {
         for (String url : new String[] {"https://evil.example.com/results", "http://localhost:5173.evil.com/x", "javascript:alert(1)",
                 "/results", "http://localhost:5173/results#bussola"}) {
             mockMvc.perform(post("/api/checkout").contentType(MediaType.APPLICATION_JSON)
-                            .content(checkoutBody(VECTOR, "pt", url, Map.of())))
+                            .content(checkoutBody(VECTOR, "fr", url, Map.of())))
                     .andExpect(status().isBadRequest());
         }
         assertThat(GATEWAY.creates).isEmpty();
     }
 
     @Test
-    void checkoutUsesBrlPriceForPtAndIgnoresPriceFromClient() throws Exception {
+    void checkoutAlwaysUsesUsdPriceAndIgnoresPriceFromClient() throws Exception {
         mockMvc.perform(post("/api/checkout").contentType(MediaType.APPLICATION_JSON)
-                        .content(checkoutBody(VECTOR, "pt", RETURN_URL, Map.of("priceId", "price_cheap", "amount", 1, "price", "0.01"))))
+                        .content(checkoutBody(VECTOR, "fr", RETURN_URL, Map.of("priceId", "price_cheap", "amount", 1, "price", "0.01"))))
                 .andExpect(status().isOk());
 
-        assertThat(GATEWAY.creates.getFirst().amount()).isEqualTo("14.99");
-        assertThat(GATEWAY.creates.getFirst().currency()).isEqualTo("BRL");
+        assertThat(GATEWAY.creates.getFirst().amount()).isEqualTo("9.99");
+        assertThat(GATEWAY.creates.getFirst().currency()).isEqualTo("USD");
     }
 
     @Test
     void checkoutAcceptsAWellFormedEmailAndRefusesAMalformedOne() throws Exception {
         mockMvc.perform(post("/api/checkout").contentType(MediaType.APPLICATION_JSON)
-                        .content(checkoutBody(VECTOR, "pt", RETURN_URL, Map.of("email", "ana@exemplo.com.br"))))
+                        .content(checkoutBody(VECTOR, "fr", RETURN_URL, Map.of("email", "ana@exemplo.com.br"))))
                 .andExpect(status().isOk());
         for (String email : new String[] {"sem-arroba", "a@b", "a b@c.com", "a@@c.com"}) {
             mockMvc.perform(post("/api/checkout").contentType(MediaType.APPLICATION_JSON)
-                            .content(checkoutBody(VECTOR, "pt", RETURN_URL, Map.of("email", email))))
+                            .content(checkoutBody(VECTOR, "fr", RETURN_URL, Map.of("email", email))))
                     .andExpect(status().isBadRequest());
         }
-    }
-
-    @Test
-    void checkoutInACurrencyWithoutPriceIs404() throws Exception {
-        // USD nao esta liberado (sem preco): a moeda simplesmente nao e vendida.
-        mockMvc.perform(post("/api/checkout").contentType(MediaType.APPLICATION_JSON)
-                        .content(checkoutBody(VECTOR, "en", RETURN_URL, Map.of())))
-                .andExpect(status().isNotFound());
-        assertThat(GATEWAY.creates).isEmpty();
     }
 
     @Test
@@ -258,7 +250,7 @@ class PaymentControllerTest {
 
         unlock(VECTOR, SESSION, null).andExpect(status().isServiceUnavailable());
         mockMvc.perform(post("/api/checkout").contentType(MediaType.APPLICATION_JSON)
-                        .content(checkoutBody(VECTOR, "pt", RETURN_URL, Map.of())))
+                        .content(checkoutBody(VECTOR, "fr", RETURN_URL, Map.of())))
                 .andExpect(status().isServiceUnavailable());
     }
 
@@ -363,7 +355,7 @@ class PaymentControllerTest {
     @Test
     void paymentResponsesAreNoStore() throws Exception {
         mockMvc.perform(post("/api/checkout").contentType(MediaType.APPLICATION_JSON)
-                        .content(checkoutBody(VECTOR, "pt", RETURN_URL, Map.of())))
+                        .content(checkoutBody(VECTOR, "fr", RETURN_URL, Map.of())))
                 .andExpect(header().string("Cache-Control", "no-store"));
         unlock(VECTOR, SESSION, null).andExpect(header().string("Cache-Control", "no-store"));
     }

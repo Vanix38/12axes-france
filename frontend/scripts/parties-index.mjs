@@ -1,4 +1,4 @@
-// Página /parties (e /en/parties): partidos, movimentos, casas dinásticas e organizações
+// Página /parties : partidos, movimentos, casas dinásticas e organizações
 // agrupados por tipo, com busca, filtro, logo 1:1, país associado e a faixa de 12 ícones
 // de polo. Reaproveita o CSS do catálogo de personalidades e troca o retrato pelo logo.
 import { siteHeader } from './site-header.mjs';
@@ -17,88 +17,6 @@ const KINDS = [
 ];
 
 const STR = {
-  pt: {
-    skip: 'Pular para a lista',
-    catalogNav: 'Catálogo',
-    homeAria: '12 axes, página inicial',
-    eyebrow: 'Catálogo',
-    lead: (n, cur, hist) => `${n} partidos, movimentos, casas dinásticas e organizações, ${cur} atuais e ${hist} históricos, com perfil completo nos 12 eixos e o país associado a cada um.`,
-    stats: ['perfis', 'atuais', 'históricos'],
-    kindsAria: 'Tipos',
-    searchLabel: 'Buscar partido ou organização',
-    searchPlaceholder: 'Buscar partido, organização ou país',
-    filterAria: 'Filtrar por tipo',
-    count: { Partido: ['partido', 'partidos'], Movimento: ['movimento', 'movimentos'], 'Casa dinástica': ['casa', 'casas'], 'Organização armada': ['organização', 'organizações'], 'Organização internacional': ['organização', 'organizações'] },
-    viewProfile: 'Ver perfil',
-    dnaNote:
-      '<b>Como ler a faixa de 12 ícones:</b> cada ícone é um eixo e mostra o polo para onde o partido ou a organização pende. Quanto mais forte o ícone, mais intensa a posição. Passe o mouse para ver os valores.',
-    legendAria: 'Polos de cada eixo, na ordem da faixa',
-    emptyTitle: 'Nenhum perfil encontrado',
-    emptyText: 'Tente outro termo ou limpe os filtros.',
-    found: ['perfil encontrado', 'perfis encontrados'],
-    clear: 'Limpar filtros',
-    logoAlt: (name) => `Símbolo de ${name}`,
-    ctaTitle: 'Qual partido combina com você?',
-    ctaText: 'Responda ao quiz e descubra quais partidos, movimentos e organizações mais combinam com você.',
-    takeTheTest: 'Fazer o teste',
-    footer: 'Quiz político independente · 12axes.vercel.app · © 2026. Todos os direitos reservados',
-    otherLang: { label: 'English', href: '/en/parties' },
-    labels: {
-      Partido: 'Partidos',
-      Movimento: 'Movimentos',
-      'Casa dinástica': 'Casas dinásticas',
-      'Organização armada': 'Organizações armadas',
-      'Organização internacional': 'Organizações internacionais'
-    },
-    descriptions: {
-      Partido: 'Partidos políticos, atuais e históricos, com a prática e as ideias de cada um.',
-      Movimento: 'Movimentos políticos e sociais, de massas ou de vanguarda.',
-      'Casa dinástica': 'Dinastias e casas reais e imperiais, no poder ou pretendentes.',
-      'Organização armada': 'Grupos armados e insurgentes, com a doutrina e a prática declaradas.',
-      'Organização internacional': 'Organizações e blocos que atuam acima dos Estados.'
-    }
-  },
-  en: {
-    skip: 'Skip to the list',
-    catalogNav: 'Catalog',
-    homeAria: '12 axes, home page',
-    eyebrow: 'Catalog',
-    lead: (n, cur, hist) => `${n} parties, movements, dynastic houses and organizations, ${cur} current and ${hist} historical, with a full profile across the 12 axes and the country each one is tied to.`,
-    stats: ['profiles', 'current', 'historical'],
-    kindsAria: 'Types',
-    searchLabel: 'Search party or organization',
-    searchPlaceholder: 'Search party, organization or country',
-    filterAria: 'Filter by type',
-    count: { Partido: ['party', 'parties'], Movimento: ['movement', 'movements'], 'Casa dinástica': ['house', 'houses'], 'Organização armada': ['organization', 'organizations'], 'Organização internacional': ['organization', 'organizations'] },
-    viewProfile: 'View profile',
-    dnaNote:
-      '<b>How to read the 12-icon strip:</b> each icon is an axis and shows the pole the party or organization leans toward. The stronger the icon, the more intense the position. Hover to see the values.',
-    legendAria: 'Poles of each axis, in strip order',
-    emptyTitle: 'No profile found',
-    emptyText: 'Try another term or clear the filters.',
-    found: ['profile found', 'profiles found'],
-    clear: 'Clear filters',
-    logoAlt: (name) => `Symbol of ${name}`,
-    ctaTitle: 'Which party matches you?',
-    ctaText: 'Take the quiz and find out which parties, movements and organizations match you best.',
-    takeTheTest: 'Take the test',
-    footer: 'Independent political quiz · 12axes.vercel.app · © 2026. All rights reserved',
-    otherLang: { label: 'Português', href: '/parties' },
-    labels: {
-      Partido: 'Parties',
-      Movimento: 'Movements',
-      'Casa dinástica': 'Dynastic houses',
-      'Organização armada': 'Armed organizations',
-      'Organização internacional': 'International organizations'
-    },
-    descriptions: {
-      Partido: 'Political parties, current and historical, with the practice and ideas of each.',
-      Movimento: 'Political and social movements, mass-based or vanguard.',
-      'Casa dinástica': 'Royal and imperial dynasties and houses, in power or claimants.',
-      'Organização armada': 'Armed and insurgent groups, with their declared doctrine and practice.',
-      'Organização internacional': 'Organizations and blocs acting above states.'
-    }
-  },
   fr: {
     skip: 'Aller à la liste',
     catalogNav: 'Catalogue',
@@ -124,7 +42,6 @@ const STR = {
     ctaText: 'Répondez au quiz et découvrez quels partis, mouvements et organisations vous correspondent le mieux.',
     takeTheTest: 'Faire le test',
     footer: 'Quiz politique indépendant · 12axes.vercel.app · © 2026. Tous droits réservés',
-    otherLang: { label: 'Português', href: '/parties' },
     labels: {
       Partido: 'Partis',
       Movimento: 'Mouvements',
@@ -226,7 +143,7 @@ ${drawerHtml}
   <div class="empty" id="empty"><h2>${escapeHtml(t.emptyTitle)}</h2><p>${escapeHtml(t.emptyText)}</p></div>
   <aside class="cta"><div><h2>${escapeHtml(t.ctaTitle)}</h2><p>${escapeHtml(t.ctaText)}</p></div><a class="btn" href="${prefix || '/'}">${escapeHtml(t.takeTheTest)} ${ARROW}</a></aside>
 </main>
-<footer class="foot"><div class="wrap"><a class="logo" href="${prefix || '/'}"><b>12</b><span>axes</span></a><p>${escapeHtml(t.footer)} · <a href="${t.otherLang.href}">${escapeHtml(t.otherLang.label)}</a></p></div></footer>
+<footer class="foot"><div class="wrap"><a class="logo" href="${prefix || '/'}"><b>12</b><span>axes</span></a><p>${escapeHtml(t.footer)}</p></div></footer>
 <script>
 window.__SCRIPT_STRINGS__=${scriptStrings};
 ${renderClientFilterScript({ cardSelector: '.pc', hasHistorical: false, locale })}

@@ -32,8 +32,8 @@ import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.server.ResponseStatusException;
 
 /**
- * Relatorio Completo (pago). Recebe as mesmas respostas do quiz, recalcula o resultado e so entrega o relatorio a
- * quem tem um token valido para ESSE resultado. Com os pagamentos desligados o endpoint nao existe (404).
+ * Relatorio Completo. Em mode gratuit (fork France, {@code app.premium.free}), livre pour tout le monde.
+ * Sinon: token valide pour CE resultat; paiements off = 404; PREMIUM_DEV_OPEN = ouvert en loopback seulement.
  */
 @RestController
 public class PremiumController {
@@ -48,6 +48,7 @@ public class PremiumController {
     private final RefundChecker refundChecker;
     private final Clock clock;
     private final boolean paymentsEnabled;
+    private final boolean free;
     private final boolean devOpen;
 
     public PremiumController(
@@ -57,6 +58,7 @@ public class PremiumController {
             RefundChecker refundChecker,
             Clock clock,
             @Value("${app.payments.enabled:false}") boolean paymentsEnabled,
+            @Value("${app.premium.free:true}") boolean free,
             @Value("${app.premium.dev-open:false}") boolean devOpen
     ) {
         this.premiumReportService = premiumReportService;
@@ -65,11 +67,15 @@ public class PremiumController {
         this.refundChecker = refundChecker;
         this.clock = clock;
         this.paymentsEnabled = paymentsEnabled;
+        this.free = free;
         this.devOpen = devOpen;
     }
 
     @PostConstruct
     void warnIfDevOpen() {
+        if (free) {
+            LOG.info("PREMIUM_FREE: le rapport complet est ouvert sans paiement pour tout le monde.");
+        }
         if (devOpen) {
             LOG.warn("PREMIUM_DEV_OPEN ligado: o relatorio pago abre sem pagamento para chamadas da propria maquina. Nunca ligar em producao.");
         }
@@ -78,20 +84,20 @@ public class PremiumController {
     @PostMapping("/api/premium/report")
     public PremiumReport report(
             @Valid @RequestBody PremiumRequest request,
-            @RequestParam(defaultValue = QuizDataService.LANG_PT) String lang,
+            @RequestParam(defaultValue = QuizDataService.LANG_FR) String lang,
             @RequestParam(required = false) String religion,
             @RequestHeader(value = "X-Entitlement", required = false) String token,
             HttpServletRequest http
     ) {
-        // Modo local: so quem chama do proprio computador, mesmo que a variavel seja esquecida ligada em producao.
-        boolean local = devOpen && isLoopback(http.getRemoteAddr());
-        if (!local && !paymentsEnabled) {
+        // Mode gratuit (produit France) ou local: pas de token. Sinon paiements obligatoires.
+        boolean local = !free && devOpen && isLoopback(http.getRemoteAddr());
+        if (!free && !local && !paymentsEnabled) {
             throw new ResponseStatusException(HttpStatus.NOT_FOUND);
         }
 
         List<Double> values = AxisValuesParser.parse(request.v());
         List<AxisResult> axes = scoringService.scoreFromLeftPercents(values, lang);
-        if (!local) {
+        if (!free && !local) {
             authorize(values, token);
         }
 

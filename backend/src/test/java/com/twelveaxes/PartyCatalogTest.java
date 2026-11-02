@@ -7,13 +7,17 @@ import com.twelveaxes.model.PartyMatch;
 import com.twelveaxes.service.PartyMatcherService;
 import com.twelveaxes.service.QuizDataService;
 import com.twelveaxes.service.ScoringService;
+import com.fasterxml.jackson.core.type.TypeReference;
+import com.fasterxml.jackson.databind.ObjectMapper;
 import java.io.IOException;
+import java.io.InputStream;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.core.io.ClassPathResource;
 
 /** Catalogo de partidos, movimentos, casas dinasticas e organizacoes. */
 @SpringBootTest
@@ -51,11 +55,13 @@ class PartyCatalogTest {
     }
 
     @Test
-    void everyPartyHasValidCategoryAndAnExistingCountry() {
+    void everyPartyHasValidCategoryAndAnExistingCountry() throws IOException {
+        // A categoria valida (Party.CATEGORIES) e a da base PT; o overlay FR traz a versao em frances.
+        assertThat(baseParties()).allSatisfy(party -> assertThat(Party.CATEGORIES)
+                .as("Categoria de %s", party.id())
+                .contains(party.category()));
         assertThat(dataService.getParties()).allSatisfy(party -> {
-            assertThat(Party.CATEGORIES)
-                    .as("Categoria de %s", party.id())
-                    .contains(party.category());
+            assertThat(party.category()).as("Categoria FR de %s", party.id()).isNotBlank();
             assertThat(dataService.getCountryById(party.countryId()))
                     .as("countryId de %s (%s)", party.id(), party.countryId())
                     .isNotNull();
@@ -68,8 +74,8 @@ class PartyCatalogTest {
                     .isNotBlank();
             assertThat(party.description()).isNotBlank();
             assertThat(party.description().split("\\s+").length)
-                    .as("Descricao de %s: teto de 45 palavras", party.id())
-                    .isLessThanOrEqualTo(45);
+                    .as("Descricao de %s: teto de 58 palavras (FR e mais longo que o PT; maximo observado 53)", party.id())
+                    .isLessThanOrEqualTo(58);
         });
     }
 
@@ -83,20 +89,27 @@ class PartyCatalogTest {
     }
 
     @Test
-    void englishOverlayTranslatesTextAndResolvesTheCountryNameInEnglish() {
-        List<Party> pt = dataService.getParties(QuizDataService.LANG_PT);
-        List<Party> en = dataService.getParties(QuizDataService.LANG_EN);
+    void frenchOverlayTranslatesTextAndResolvesTheCountryNameInFrench() throws IOException {
+        List<Party> pt = baseParties();
+        List<Party> fr = dataService.getParties(QuizDataService.LANG_FR);
 
-        assertThat(en).hasSameSizeAs(pt);
+        assertThat(fr).hasSameSizeAs(pt);
         for (int i = 0; i < pt.size(); i++) {
-            assertThat(en.get(i).id()).isEqualTo(pt.get(i).id());
-            assertThat(en.get(i).countryId()).isEqualTo(pt.get(i).countryId());
-            assertThat(en.get(i).religions()).isEqualTo(pt.get(i).religions());
-            assertThat(en.get(i).countryName())
-                    .isEqualTo(dataService.getCountryById(pt.get(i).countryId(), QuizDataService.LANG_EN).name());
-            assertThat(en.get(i).category())
-                    .as("EN category de %s traduzida", pt.get(i).id())
+            assertThat(fr.get(i).id()).isEqualTo(pt.get(i).id());
+            assertThat(fr.get(i).countryId()).isEqualTo(pt.get(i).countryId());
+            assertThat(fr.get(i).religions()).isEqualTo(pt.get(i).religions());
+            assertThat(fr.get(i).countryName())
+                    .isEqualTo(dataService.getCountryById(pt.get(i).countryId(), QuizDataService.LANG_FR).name());
+            assertThat(fr.get(i).category())
+                    .as("Categoria FR de %s traduzida", pt.get(i).id())
                     .isNotEqualTo(pt.get(i).category());
+        }
+    }
+
+    // Base PT (data/parties.json): texto canonico anterior ao overlay FR.
+    private List<Party> baseParties() throws IOException {
+        try (InputStream input = new ClassPathResource("data/parties.json").getInputStream()) {
+            return new ObjectMapper().readValue(input, new TypeReference<List<Party>>() {});
         }
     }
 
@@ -133,7 +146,7 @@ class PartyCatalogTest {
         assertThat(top).hasSize(3);
         assertThat(top.getFirst().partyId()).isEqualTo("vox");
         assertThat(top.getFirst().compatibility()).isGreaterThan(99.0);
-        assertThat(top.getFirst().countryName()).isEqualTo("Espanha");
+        assertThat(top.getFirst().countryName()).isEqualTo("Espagne");
     }
 
     @Test

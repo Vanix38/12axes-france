@@ -57,11 +57,8 @@ describe('serializeCompareItems e compareUrl', () => {
     expect(parsed).toEqual({ refs, religion: 'catholic' });
   });
 
-  it('em inglês o caminho leva o prefixo /en, como no catálogo', () => {
-    expect(comparePath('pt')).toBe('/compare');
-    expect(comparePath('en')).toBe('/en/compare');
-    expect(compareUrl(refs, null, 'en')).toBe('/en/compare?items=personality:alvaro-uribe,country:colombia');
-    expect(compareUrl([], null, 'en')).toBe('/en/compare');
+  it('le chemin est toujours /compare (sans préfixe de langue)', () => {
+    expect(comparePath()).toBe('/compare');
   });
 
   it('religião desconhecida no link vira sem filtro', () => {

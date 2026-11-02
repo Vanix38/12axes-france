@@ -119,16 +119,16 @@ class QuizFlowAutomationTest {
                 Map.entry("tecnologia", Pole.LEFT)
         )));
 
-        assertThat(authoritarianTraditional.topMatch().category()).isEqualTo("Extrema Direita");
+        assertThat(authoritarianTraditional.topMatch().category()).isEqualTo("Far-Right");
         assertThat(libertarianProfile.topMatch().category())
-                .isIn("Libertário", "Anarquismo");
+                .isIn("Libertarian", "Anarchist");
         assertThat(authoritarianTraditional.topMatch().ideologyId())
                 .isNotEqualTo(libertarianProfile.topMatch().ideologyId());
     }
 
     @ParameterizedTest
     @EnumSource(AnswerValue.class)
-    void answerOptionsExposeExpectedPortugueseLabels(AnswerValue answer) throws Exception {
+    void answerOptionsExposeExpectedFrenchLabels(AnswerValue answer) throws Exception {
         QuizPayload quiz = fetchQuiz(QuizDataService.SHORT_VARIANT);
 
         assertThat(quiz.answerOptions())
@@ -144,7 +144,7 @@ class QuizFlowAutomationTest {
                 .andExpect(jsonPath("$.variant").value(variant))
                 .andReturn()
                 .getResponse()
-                .getContentAsString();
+                .getContentAsString(java.nio.charset.StandardCharsets.UTF_8);
         return objectMapper.readValue(json, QuizPayload.class);
     }
 
@@ -202,11 +202,11 @@ class QuizFlowAutomationTest {
 
     private String expectedLabel(AnswerValue answer) {
         return switch (answer) {
-            case STRONGLY_AGREE -> "Concordo totalmente";
-            case AGREE -> "Concordo";
-            case NEUTRAL -> "Neutro ou Depende";
-            case DISAGREE -> "Discordo";
-            case STRONGLY_DISAGREE -> "Discordo totalmente";
+            case STRONGLY_AGREE -> "Tout à fait d'accord";
+            case AGREE -> "D'accord";
+            case NEUTRAL -> "Neutre ou Cela dépend";
+            case DISAGREE -> "Pas d'accord";
+            case STRONGLY_DISAGREE -> "Pas du tout d'accord";
         };
     }
 }

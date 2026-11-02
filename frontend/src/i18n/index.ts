@@ -1,111 +1,34 @@
-// Dicionário de UI PT/EN/FR. O idioma é resolvido uma vez por carga de página
-// (?lang → localStorage → navigator) e trocar de idioma recarrega a página,
-// para que quiz e resultados sejam rebuscados já no idioma novo.
+// Dicionnaire de l'interface : le produit n'existe qu'en français (à la racine /).
 import type { PersonalityCategory, ProfileDimension } from '../types/quiz';
 
-export type Lang = 'pt' | 'en' | 'fr';
+export type Lang = 'fr';
 
-/** Idioma enviado à API de quiz/catálogos. */
-export type ApiLang = 'pt' | 'en' | 'fr';
+/** Langue envoyée à l'API de quiz/catalogues. */
+export type ApiLang = 'fr';
 
-/** Idioma de pagamento: FR segue o fluxo internacional (USD), como o inglês. */
-export type PaymentLang = 'pt' | 'en';
+/** Langue de paiement : la France suit le parcours international (USD). */
+export type PaymentLang = 'en';
 
-const STORAGE_KEY = '12axes-lang';
+export const LANG: Lang = 'fr';
 
-const isLang = (value: string | null): value is Lang => value === 'pt' || value === 'en' || value === 'fr';
-
-// Idioma forçado pelo caminho: /en inglês, /fr francês, /br português,
-// independente do aparelho ou da preferência salva. A comparação segue o mesmo padrão.
-const normalizePath = (pathname: string): string => pathname.replace(/\.html$/, '').replace(/\/+$/, '') || '/';
-
-export function langForcedByPath(pathname: string): Lang | null {
-  const path = normalizePath(pathname);
-  if (path === '/en' || path === '/en/compare') return 'en';
-  if (path === '/fr' || path === '/fr/compare') return 'fr';
-  if (path === '/br' || path === '/compare') return 'pt';
-  return null;
-}
-
-/** Home path for the given UI language. */
-export function homePath(lang: Lang): string {
-  if (lang === 'en') return '/en';
-  if (lang === 'fr') return '/fr';
+/** Chemin de l'accueil. */
+export function homePath(_lang: Lang = LANG): string {
   return '/';
 }
 
-/** Prefixo dos catálogos estáticos: PT sem prefixo, EN em /en, FR em /fr. */
-export function catalogPathPrefix(lang: Lang): string {
-  if (lang === 'en') return '/en';
-  if (lang === 'fr') return '/fr';
+/** Préfixe des catalogues statiques : aucun (le français vit à la racine). */
+export function catalogPathPrefix(_lang: Lang = LANG): string {
   return '';
 }
 
-/** Próximo idioma no ciclo do toggle: pt → en → fr → pt. */
-export function nextLang(lang: Lang): Lang {
-  if (lang === 'pt') return 'en';
-  if (lang === 'en') return 'fr';
-  return 'pt';
+/** Langue des catalogues/quiz dans l'API. */
+export function apiLang(_lang: Lang = LANG): ApiLang {
+  return 'fr';
 }
 
-/** Caminho equivalente noutro idioma, para o toggle; null quando o idioma não vem do caminho. */
-export function langSwitchPath(pathname: string, lang: Lang): string | null {
-  const path = normalizePath(pathname);
-  if (path === '/compare' || path === '/en/compare' || path === '/fr/compare') {
-    if (lang === 'en') return '/en/compare';
-    if (lang === 'fr') return '/fr/compare';
-    return '/compare';
-  }
-  if (path === '/en' || path === '/br' || path === '/fr') return homePath(lang) === '/' ? '/br' : homePath(lang);
-  return null;
-}
-
-export function resolveLang(): Lang {
-  if (typeof window === 'undefined') {
-    return 'pt';
-  }
-  const forced = langForcedByPath(window.location.pathname);
-  if (forced) {
-    return forced;
-  }
-  // No link curto de resultado (/r, do QR code) o idioma vai como "l" para o link ficar menor.
-  const query = new URLSearchParams(window.location.search);
-  const fromUrl = query.get('lang') ?? (normalizePath(window.location.pathname) === '/r' ? query.get('l') : null);
-  if (isLang(fromUrl)) {
-    window.localStorage.setItem(STORAGE_KEY, fromUrl);
-    return fromUrl;
-  }
-  const stored = window.localStorage.getItem(STORAGE_KEY);
-  if (isLang(stored)) {
-    return stored;
-  }
-  const browser = navigator.language?.toLowerCase() ?? '';
-  if (browser.startsWith('pt')) return 'pt';
-  if (browser.startsWith('fr')) return 'fr';
+/** Langue envoyée au checkout : toujours le chemin USD international. */
+export function paymentLang(_lang: Lang = LANG): PaymentLang {
   return 'en';
-}
-
-export const LANG: Lang = resolveLang();
-
-/** Idioma dos catálogos/quiz na API. */
-export function apiLang(lang: Lang = LANG): ApiLang {
-  return lang
-}
-
-/** Idioma enviado ao checkout: FR usa o mesmo caminho USD que EN. */
-export function paymentLang(lang: Lang = LANG): PaymentLang {
-  return lang === 'pt' ? 'pt' : 'en'
-}
-
-export function setLang(lang: Lang) {
-  window.localStorage.setItem(STORAGE_KEY, lang);
-  const url = new URL(window.location.href);
-  url.searchParams.delete('lang');
-  // Em /en, /br, /fr e na comparação a URL é o que define o idioma, então o toggle troca de rota
-  // (na comparação, mantendo os perfis escolhidos na query).
-  const switched = langSwitchPath(url.pathname, lang);
-  if (switched) url.pathname = switched;
-  window.location.href = url.toString();
 }
 
 export interface QuizFormatStrings {
@@ -615,11 +538,5 @@ export interface Strings {
   }[];
 }
 
-// Só o dicionário do idioma da página é baixado (trocar de idioma recarrega a página, então o outro vem nessa hora).
-// O await no topo do módulo garante que `t` já exista para quem o importa, inclusive no escopo de módulo.
-export const t: Strings =
-  LANG === 'en'
-    ? (await import('./en')).en
-    : LANG === 'fr'
-      ? (await import('./fr')).fr
-      : (await import('./pt')).pt;
+// Seul le dictionnaire français existe ; l'await au sommet du module garantit que 	 est prêt pour les importateurs.
+export const t: Strings = (await import('./fr')).fr;

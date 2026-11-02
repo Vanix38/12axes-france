@@ -40,10 +40,10 @@ class ArchetypeScoringTest {
 
     @Test
     void archetypeQuestionsAreServedWithTheQuiz() {
-        var payload = dataService.getQuiz("short", "en");
+        var payload = dataService.getQuiz("short", "fr");
         assertThat(payload.archetypeQuestions()).hasSize(5);
         assertThat(payload.archetypeQuestions().get(2).options()).hasSize(6);
-        assertThat(payload.archetypeQuestions().getFirst().text()).isEqualTo("What should society rest on?");
+        assertThat(payload.archetypeQuestions().getFirst().text()).isEqualTo("Sur quoi la société devrait-elle reposer ?");
     }
 
     @Test

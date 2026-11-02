@@ -186,7 +186,7 @@ export function buildCompareShareCard(data: CompareShareData): { stage: HTMLDivE
   header.style.height = '64px';
   const footer = buildShareFooter(
     t.shareFooterCta,
-    compactCompareUrl(data.names, data.values, data.religions, LANG)
+    compactCompareUrl(data.names, data.values, data.religions)
   );
   footer.style.marginTop = 'auto';
   content.append(

@@ -33,10 +33,10 @@ class PoliticalValuesPayloadTest {
     }
 
     @Test
-    void extremeVectorStillResolvesInEnglish() throws Exception {
-        mockMvc.perform(get("/api/results/by-axes").param("v", EXTREMO).param("lang", "en"))
+    void extremeVectorStillResolvesInFrench() throws Exception {
+        mockMvc.perform(get("/api/results/by-axes").param("v", EXTREMO).param("lang", "fr"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.politicalValues[0].name").isNotEmpty())
-                .andExpect(jsonPath("$.politicalValues[0].categoryLabel").value("Politics"));
+                .andExpect(jsonPath("$.politicalValues[0].categoryLabel").value("Politique"));
     }
 }

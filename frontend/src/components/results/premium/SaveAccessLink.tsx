@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from 'react';
-import { LANG } from '../../../i18n';
 import { accessLink, canonicalResultLink } from '../../../utils/entitlement';
 import { copyToClipboard } from '../../../utils/clipboard';
 import { resultUrlWithoutPaymentParams } from '../usePremiumAccess';
@@ -23,7 +22,7 @@ export function SaveAccessLink({ token }: { token: string }) {
 export function useCopyAccessLink(token: string): { link: string; copied: boolean; copy: () => Promise<void> } {
   const [copied, setCopied] = useState(false);
   const timer = useRef<number | null>(null);
-  const link = accessLink(canonicalResultLink(resultUrlWithoutPaymentParams(), LANG), token);
+  const link = accessLink(canonicalResultLink(resultUrlWithoutPaymentParams()), token);
 
   useEffect(() => () => {
     if (timer.current !== null) window.clearTimeout(timer.current);

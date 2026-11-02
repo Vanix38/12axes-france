@@ -27,22 +27,21 @@ function decode(modules: boolean[][]): string | null {
 
 describe('link curto do resultado', () => {
   it('usa uma casa decimal só quando precisa e vai e volta', () => {
-    const query = shortResultQuery(VALUES, 'catholic', 'pt');
+    const query = shortResultQuery(VALUES, 'catholic');
     expect(query).toBe('v=88.8-13.8-50-87.5-68.8-41.3-20-30.3-40-66-27.6-88.9&r=c');
     const parsed = parseShortResult(`?${query}`);
     expect(parsed?.religion).toBe('catholic');
     expect(parsed?.values).toEqual([88.8, 13.8, 50, 87.5, 68.8, 41.3, 20, 30.3, 40, 66, 27.6, 88.9]);
   });
 
-  it('inclui o idioma inglês e ignora o português (padrão)', () => {
-    expect(shortResultQuery(VALUES, null, 'en')).toContain('&l=en');
-    expect(shortResultQuery(VALUES, null, 'pt')).not.toContain('lang');
+  it("n'inclut pas la langue (le français est la valeur par défaut)", () => {
+    expect(shortResultQuery(VALUES, null)).not.toContain('l=');
   });
 
   it('a religião vai em uma letra e o link aceita também o nome inteiro', () => {
     const codes = { catholic: 'c', protestant: 'p', orthodox: 'o', judaism: 'j', islam: 'i', buddhism: 'b', hinduism: 'h', other: 'x' } as const;
     for (const [religion, code] of Object.entries(codes)) {
-      const query = shortResultQuery(VALUES, religion as keyof typeof codes, 'pt');
+      const query = shortResultQuery(VALUES, religion as keyof typeof codes);
       expect(query.endsWith(`&r=${code}`)).toBe(true);
       expect(parseShortResult(`?${query}`)?.religion).toBe(religion);
     }
@@ -60,7 +59,7 @@ describe('link curto do resultado', () => {
 
 describe('QR code do cartão', () => {
   it('o link curto do resultado cabe num QR pequeno e é lido de volta', () => {
-    const url = shortResultUrl(VALUES, 'catholic', 'pt');
+    const url = shortResultUrl(VALUES, 'catholic');
     expect(url.startsWith(`${PUBLIC_ORIGIN}/r?v=`)).toBe(true);
     expect(url.length).toBeLessThan(100);
     const modules = qrModules(url);
@@ -69,20 +68,20 @@ describe('QR code do cartão', () => {
   });
 
   it('com religião e inglês o link curto típico ainda cabe num QR de 33x33', () => {
-    const url = shortResultUrl(VALUES.map(Math.round), 'protestant', 'en');
+    const url = shortResultUrl(VALUES.map(Math.round), 'protestant');
     expect(url.length).toBeLessThanOrEqual(78);
     expect(qrModules(url, 'L').length).toBe(33);
     expect(decode(qrModules(url, 'L'))).toBe(url);
   });
 
   it('no pior caso (todos os eixos em 100, religião e inglês) o QR sobe só para 37x37', () => {
-    const url = shortResultUrl(Array(12).fill(100), 'protestant', 'en');
+    const url = shortResultUrl(Array(12).fill(100), 'protestant');
     expect(qrModules(url, 'L').length).toBeLessThanOrEqual(37);
     expect(decode(qrModules(url, 'L'))).toBe(url);
   });
 
   it('com valores inteiros e nível L o QR do resultado cai para 33x33 e continua legível', () => {
-    const url = shortResultUrl(VALUES.map(Math.round), null, 'pt');
+    const url = shortResultUrl(VALUES.map(Math.round), null);
     const modules = qrModules(url, 'L');
     expect(modules.length).toBe(33);
     expect(decode(modules)).toBe(url);
@@ -90,7 +89,7 @@ describe('QR code do cartão', () => {
 
   it('o link da comparação entre duas pessoas também é lido de volta', () => {
     const other = VALUES.map((value) => 100 - value);
-    const url = compactCompareUrl(['Você', 'José Antonio'], [VALUES, other], [null, 'catholic'], 'pt');
+    const url = compactCompareUrl(['Você', 'José Antonio'], [VALUES, other], [null, 'catholic']);
     expect(url).not.toContain('%2C');
     expect(url).toContain('a=89,14,50,88,69,41,20,30,40,66,28,89');
     expect(qrModules(url, 'L').length).toBeLessThanOrEqual(53);

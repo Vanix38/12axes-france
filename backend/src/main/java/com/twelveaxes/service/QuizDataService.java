@@ -39,6 +39,7 @@ public class QuizDataService {
     public static final String EXTREME_VARIANT = "extreme";
 
     public static final String LANG_PT = "pt";
+    /** Mantido so para o pagamento (checkout em USD); o conteudo do produto e sempre FR. */
     public static final String LANG_EN = "en";
     public static final String LANG_FR = "fr";
 
@@ -146,9 +147,8 @@ public class QuizDataService {
         validateArchetypeQuestions(axes);
 
         LocaleBundle pt = LocaleBundle.of(axes, questions, ideologies, countries, personalities, parties);
-        LocaleBundle en = buildOverlayBundle(pt, LANG_EN);
         LocaleBundle fr = buildOverlayBundle(pt, LANG_FR);
-        bundles = Map.of(LANG_PT, pt, LANG_EN, en, LANG_FR, fr);
+        bundles = Map.of(LANG_PT, pt, LANG_FR, fr);
 
         List<Book> bookList = readJson("data/books.json", new TypeReference<>() {});
         List<String> unknownBookAuthors = bookList.stream()
@@ -288,14 +288,8 @@ public class QuizDataService {
     }
 
     public static String normalizeLang(String lang) {
-        if (lang == null) {
-            return LANG_PT;
-        }
-        return switch (lang.trim().toLowerCase()) {
-            case LANG_EN, "en-us", "en-gb" -> LANG_EN;
-            case LANG_FR, "fr-fr", "fr-ca" -> LANG_FR;
-            default -> LANG_PT;
-        };
+        // Fork France: todo o conteudo (quiz, catalogos, relatorio) e servido em frances.
+        return LANG_FR;
     }
 
     private LocaleBundle bundle(String lang) {
@@ -403,7 +397,7 @@ public class QuizDataService {
     }
 
     public QuizPayload getQuiz(String variant) {
-        return getQuiz(variant, LANG_PT);
+        return getQuiz(variant, LANG_FR);
     }
 
     public QuizPayload getQuiz(String variant, String lang) {
@@ -418,11 +412,7 @@ public class QuizDataService {
         int questionCount = normalizedVariant.equals(EXTREME_VARIANT)
                 ? data.questions().size()
                 : questionsPerAxis * data.axes().size();
-        String description = switch (normalizedLang) {
-            case LANG_EN -> "A quiz of " + questionCount + " questions to estimate your position on the 12 political axes.";
-            case LANG_FR -> "Un quiz de " + questionCount + " questions pour estimer votre position sur les 12 axes politiques.";
-            default -> "Um quiz de " + questionCount + " perguntas para estimar sua posição nos 12 eixos políticos.";
-        };
+        String description = "Un quiz de " + questionCount + " questions pour estimer votre position sur les 12 axes politiques.";
         return new QuizPayload(
                 "12 Axes",
                 description,
@@ -457,7 +447,7 @@ public class QuizDataService {
     }
 
     public List<Axis> getAxes() {
-        return getAxes(LANG_PT);
+        return getAxes(LANG_FR);
     }
 
     public List<Axis> getAxes(String lang) {
@@ -465,12 +455,12 @@ public class QuizDataService {
     }
 
     public List<Question> getQuestions() {
-        return bundle(LANG_PT).questions();
+        return bundle(LANG_FR).questions();
     }
 
     public List<Question> getQuestions(String variant) {
         normalizeVariant(variant);
-        return bundle(LANG_PT).questions();
+        return bundle(LANG_FR).questions();
     }
 
     public List<Question> getQuestionsForLang(String lang) {
@@ -478,7 +468,7 @@ public class QuizDataService {
     }
 
     public List<Ideology> getIdeologies() {
-        return getIdeologies(LANG_PT);
+        return getIdeologies(LANG_FR);
     }
 
     public List<Ideology> getIdeologies(String lang) {
@@ -486,7 +476,7 @@ public class QuizDataService {
     }
 
     public Ideology getIdeologyById(String id) {
-        return getIdeologyById(id, LANG_PT);
+        return getIdeologyById(id, LANG_FR);
     }
 
     public Ideology getIdeologyById(String id, String lang) {
@@ -494,7 +484,7 @@ public class QuizDataService {
     }
 
     public Country getCountryById(String id) {
-        return getCountryById(id, LANG_PT);
+        return getCountryById(id, LANG_FR);
     }
 
     public Country getCountryById(String id, String lang) {
@@ -502,7 +492,7 @@ public class QuizDataService {
     }
 
     public List<Personality> getPersonalities() {
-        return getPersonalities(LANG_PT);
+        return getPersonalities(LANG_FR);
     }
 
     public List<Personality> getPersonalities(String lang) {
@@ -510,7 +500,7 @@ public class QuizDataService {
     }
 
     public Personality getPersonalityById(String id) {
-        return getPersonalityById(id, LANG_PT);
+        return getPersonalityById(id, LANG_FR);
     }
 
     public Personality getPersonalityById(String id, String lang) {
@@ -526,7 +516,7 @@ public class QuizDataService {
     }
 
     public List<Country> getCountries() {
-        return getCountries(LANG_PT);
+        return getCountries(LANG_FR);
     }
 
     public List<Country> getCountries(String lang) {
@@ -538,7 +528,7 @@ public class QuizDataService {
     }
 
     public List<Party> getParties() {
-        return getParties(LANG_PT);
+        return getParties(LANG_FR);
     }
 
     public List<Party> getParties(String lang) {
@@ -565,30 +555,12 @@ public class QuizDataService {
     }
 
     private String labelFor(AnswerValue value, String lang) {
-        if (LANG_EN.equals(lang)) {
-            return switch (value) {
-                case STRONGLY_AGREE -> "Strongly agree";
-                case AGREE -> "Agree";
-                case NEUTRAL -> "Neutral or It depends";
-                case DISAGREE -> "Disagree";
-                case STRONGLY_DISAGREE -> "Strongly disagree";
-            };
-        }
-        if (LANG_FR.equals(lang)) {
-            return switch (value) {
-                case STRONGLY_AGREE -> "Tout à fait d'accord";
-                case AGREE -> "D'accord";
-                case NEUTRAL -> "Neutre ou Cela dépend";
-                case DISAGREE -> "Pas d'accord";
-                case STRONGLY_DISAGREE -> "Pas du tout d'accord";
-            };
-        }
         return switch (value) {
-            case STRONGLY_AGREE -> "Concordo totalmente";
-            case AGREE -> "Concordo";
-            case NEUTRAL -> "Neutro ou Depende";
-            case DISAGREE -> "Discordo";
-            case STRONGLY_DISAGREE -> "Discordo totalmente";
+            case STRONGLY_AGREE -> "Tout à fait d'accord";
+            case AGREE -> "D'accord";
+            case NEUTRAL -> "Neutre ou Cela dépend";
+            case DISAGREE -> "Pas d'accord";
+            case STRONGLY_DISAGREE -> "Pas du tout d'accord";
         };
     }
 

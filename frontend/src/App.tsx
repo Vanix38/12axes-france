@@ -8,7 +8,7 @@ import type { AnswerValue, ArchetypeQuestion, QuizPayload, QuizResult, QuizVaria
 import { HomeScreen } from './components/editorial/HomeScreen';
 import { VariantScreen } from './components/editorial/VariantScreen';
 import { ArrowIcon, Logo, SiteFooter } from './components/editorial/primitives';
-import { CatalogLinks, LangToggle, MenuButton, NavLinks } from './components/editorial/SiteNav';
+import { CatalogLinks, MenuButton, NavLinks } from './components/editorial/SiteNav';
 import { useScrollReveal } from './hooks/useScrollReveal';
 import { useQuizTheme } from './hooks/useQuizTheme';
 import { QuizThemeToggle } from './components/QuizThemeToggle';
@@ -58,11 +58,11 @@ const FULL_MODE =
 
 const INITIAL_VARIANT: QuizVariant = FULL_MODE ? 'extreme' : 'short';
 
-// /compare, /en/compare e /fr/compare (comparação entre perfis do catálogo) são uma página à parte,
+// /compare (comparação entre perfis do catálogo) são uma página à parte,
 // carregada sob demanda: o catálogo inteiro só é baixado por quem abre essa rota.
 const COMPARE_MODE =
   typeof window !== 'undefined' &&
-  ['/compare', '/en/compare', '/fr/compare'].includes(
+  ['/compare'].includes(
     window.location.pathname.replace(/\.html$/, '').replace(/\/+$/, '') || '/'
   );
 
@@ -894,7 +894,6 @@ function MainApp() {
                 <a href="#como-funciona">{t.navHow}</a>
                 <a href="#guia-eixos">{t.navAxes}</a>
                 <CatalogLinks showCompare={false} />
-                <LangToggle />
               </NavLinks>
               <button className="e-btn e-btn-primary e-btn-sm" type="button" onClick={openVariantChooser}>
                 {t.navStart} <ArrowIcon />

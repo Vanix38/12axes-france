@@ -1,4 +1,4 @@
-// Página /personalities/:id (e /en/...): perfil de uma personalidade com a
+// Página /personalities/:id: perfil de uma personalidade com a
 // identidade nova, na mesma lógica da tela de resultados do quiz — o vetor da
 // pessoa faz o papel do "usuário" e é comparado com ideologias, outras
 // personalidades e países pela mesma fórmula do backend (profile-match.mjs).
@@ -10,98 +10,6 @@ import { AXIS_EXPLANATIONS } from './app-strings.mjs';
 import { poleSprite, poleUse, profileReligion, religionPoleUse } from './pole-icons.mjs';
 
 const STR = {
-  pt: {
-    skip: 'Pular para o conteúdo',
-    catalogNav: 'Catálogo',
-    homeAria: '12 axes, página inicial',
-    takeTheTest: 'Fazer o teste',
-    compareWith: 'Comparar com…',
-    kpiSpectrum: 'Espectro mais próximo',
-    kpiClosestIdeology: 'Ideologia mais próxima',
-    kpiClosestPerson: 'Personalidade mais próxima',
-    portraitAlt: (name) => `Retrato de ${name}`,
-    flagAlt: (name) => `Bandeira: ${name}`,
-    tabsAria: 'Seções do perfil',
-    tabs: { axes: 'Eixos', ideologies: 'Ideologias', personalities: 'Personalidades', countries: 'Países' },
-    ids: { axes: 'eixos', ideologies: 'ideologias', personalities: 'personalidades', countries: 'paises' },
-    axesEyebrow: 'Eixos políticos',
-    axesTitle: 'Perfil nos 12 eixos',
-    distTitle: (name) => `O que distingue ${name}`,
-    rareTag: 'Posição mais incomum',
-    commonTag: 'Posição mais comum',
-    rareText: (name, pole, pct, n) => `${name} puxa mais para ${pole.toLowerCase()} que ${pct}% das ${n} personalidades do catálogo.`,
-    rareNote: (axis, name) => `De todos os eixos, ${axis} é onde ${name} mais se afasta do conjunto.`,
-    commonText: (axis, name, exact) =>
-      exact ? `Em ${axis}, ${name} fica praticamente na mediana do catálogo.` : `Em ${axis}, ${name} fica perto da mediana do catálogo.`,
-    commonNote: 'Aqui está em terreno comum com a maioria das personalidades.',
-    median: 'Mediana das personalidades',
-    ideologyEyebrow: 'Proximidade ideológica',
-    ideologyTitle: (name) => `Ideologias de ${name}`,
-    closestIdeologies: (n) => `As mais próximas entre as ${n} ideologias`,
-    distantIdeology: 'A ideologia mais distante',
-    matchWord: 'match',
-    personalitiesTitle: 'Personalidades mais próximas',
-    mostCompatible: 'Mais compatível',
-    alsoByDimension: 'Também próximos, por dimensão',
-    dimensionLabels: { political: 'Politicamente', social: 'Socialmente', economic: 'Economicamente' },
-    nearSub: 'Outros perfis parecidos',
-    farSub: (name) => `Os mais distantes de ${name}`,
-    countriesTitle: 'Países mais próximos',
-    countryTabsAria: 'Tipo de país',
-    currentTab: 'País atual',
-    historicalTab: 'Experiência histórica',
-    currentKicker: 'País mais compatível',
-    historicalKicker: 'Experiência histórica mais compatível',
-    ctaTitle: 'E você, com quem se parece?',
-    ctaText: (name) => `Responda ao quiz e veja sua compatibilidade com ${name}, ideologias, países e outras personalidades nos 12 eixos.`,
-    footer: 'Quiz político independente · 12axes.vercel.app · © 2026. Todos os direitos reservados'
-  },
-  en: {
-    skip: 'Skip to content',
-    catalogNav: 'Catalog',
-    homeAria: '12 axes, home page',
-    takeTheTest: 'Take the test',
-    compareWith: 'Compare with…',
-    kpiSpectrum: 'Closest spectrum',
-    kpiClosestIdeology: 'Closest ideology',
-    kpiClosestPerson: 'Closest personality',
-    portraitAlt: (name) => `Portrait of ${name}`,
-    flagAlt: (name) => `Flag: ${name}`,
-    tabsAria: 'Profile sections',
-    tabs: { axes: 'Axes', ideologies: 'Ideologies', personalities: 'Personalities', countries: 'Countries' },
-    ids: { axes: 'axes', ideologies: 'ideologies', personalities: 'personalities', countries: 'countries' },
-    axesEyebrow: 'Political axes',
-    axesTitle: 'Profile across the 12 axes',
-    distTitle: (name) => `What sets ${name} apart`,
-    rareTag: 'Most unusual position',
-    commonTag: 'Most common position',
-    rareText: (name, pole, pct, n) => `${name} leans further toward ${pole.toLowerCase()} than ${pct}% of the ${n} personalities in the catalog.`,
-    rareNote: (axis, name) => `Of all the axes, ${axis} is where ${name} stands furthest from the rest.`,
-    commonText: (axis, name, exact) =>
-      exact ? `On ${axis}, ${name} sits practically at the catalog median.` : `On ${axis}, ${name} sits close to the catalog median.`,
-    commonNote: 'Here they share common ground with most personalities.',
-    median: 'Personality median',
-    ideologyEyebrow: 'Ideological proximity',
-    ideologyTitle: (name) => `${name}'s ideologies`,
-    closestIdeologies: (n) => `The closest among the ${n} ideologies`,
-    distantIdeology: 'The most distant ideology',
-    matchWord: 'match',
-    personalitiesTitle: 'Closest personalities',
-    mostCompatible: 'Most compatible',
-    alsoByDimension: 'Also close, by dimension',
-    dimensionLabels: { political: 'Politically', social: 'Socially', economic: 'Economically' },
-    nearSub: 'Other similar profiles',
-    farSub: (name) => `Furthest from ${name}`,
-    countriesTitle: 'Closest countries',
-    countryTabsAria: 'Country type',
-    currentTab: 'Modern country',
-    historicalTab: 'Historical experience',
-    currentKicker: 'Most compatible country',
-    historicalKicker: 'Most compatible historical experience',
-    ctaTitle: 'And you, who do you resemble?',
-    ctaText: (name) => `Take the quiz and see your compatibility with ${name}, ideologies, countries and other personalities across the 12 axes.`,
-    footer: 'Independent political quiz · 12axes.vercel.app · © 2026. All rights reserved'
-  },
   fr: {
     skip: 'Aller au contenu',
     catalogNav: 'Catalogue',
@@ -209,8 +117,6 @@ export function mbarHtml(d, strong, medianLabel, youLabel, esc) {
 const INFO_ICON = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m0-2a8 8 0 1 0 0-16a8 8 0 0 0 0 16m-1-4h2v2h-2zm0-1.992s2-.008 2 0C13 13.006 16 12 16 10c0-2.21-1.773-4-3.991-4A4 4 0 0 0 8 10h2c0-1.1.9-2 2-2s2 .9 2 2c0 .9-3 2.367-3 4.008"/></svg>';
 const BALANCED_COLOR = '#9C988C';
 const AXIS_INFO = {
-  pt: { aria: (label) => `O que significa o eixo ${label}?`, close: 'Fechar' },
-  en: { aria: (label) => `What does the ${label} axis mean?`, close: 'Close' },
   fr: { aria: (label) => `Que signifie l’axe ${label} ?`, close: 'Fermer' }
 };
 
@@ -425,7 +331,7 @@ ${siteHeader({ L, basePath, current: 'personalities', webView: `/tree/personalit
 
   <aside class="panel pcta"><div><h2>${esc(t.ctaTitle)}</h2><p>${esc(t.ctaText(name))}</p></div><a class="btn btn-primary" href="${home}">${esc(t.takeTheTest)} ${ARR}</a></aside>
 </div></main>
-<footer class="foot"><div class="wrap"><a class="logo" href="${home}"><b>12</b><span>axes</span></a><p>${esc(t.footer)} · <a href="${prefix === '' ? '/en' : ''}${basePath}">${prefix === '' ? 'English' : 'Português'}</a></p></div></footer>
+<footer class="foot"><div class="wrap"><a class="logo" href="${home}"><b>12</b><span>axes</span></a><p>${esc(t.footer)}</p></div></footer>
 ${axisSheetHtml(locale)}
 <script>
 ${PAGE_SCRIPT}</script>

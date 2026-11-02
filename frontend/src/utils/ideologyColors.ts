@@ -29,28 +29,38 @@ const PALETTE: Record<IdeologyColorKey, IdeologyColor> = {
   anarquismo: { key: 'anarquismo', base: '#2B2B2B', bg: '#E2DFD8' }
 };
 
-// Nomes de categoria vindos da API (PT e EN) e ids do espectro da home.
+// Noms de catégorie venant de l'API (FR, et aliases PT/EN historiques) + ids du spectre.
 const ALIASES: Record<string, IdeologyColorKey> = {
   'esquerda radical': 'esq-radical',
   'radical left': 'esq-radical',
+  'gauche radicale': 'esq-radical',
   'left-radical': 'esq-radical',
   esquerda: 'esquerda',
   left: 'esquerda',
+  gauche: 'esquerda',
   centro: 'centro',
   center: 'centro',
+  centre: 'centro',
   direita: 'direita',
   right: 'direita',
+  droite: 'direita',
   'extrema direita': 'ext-direita',
   'far-right': 'ext-direita',
+  'extrême droite': 'ext-direita',
+  'extreme droite': 'ext-direita',
   'right-extreme': 'ext-direita',
   'terceira posição': 'terceira',
   'third position': 'terceira',
+  'troisième position': 'terceira',
+  'troisieme position': 'terceira',
   'third-position': 'terceira',
   libertário: 'libertario',
   libertarian: 'libertario',
+  libertarien: 'libertario',
   anarquismo: 'anarquismo',
   anarquista: 'anarquismo',
-  anarchist: 'anarquismo'
+  anarchist: 'anarquismo',
+  anarchiste: 'anarquismo'
 };
 
 export const SPECTRUM_ORDER: IdeologyColor[] = [

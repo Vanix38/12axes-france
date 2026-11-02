@@ -31,7 +31,7 @@ class CompareControllerTest {
 
     @Test
     void catalogListsAllFourTypes() throws Exception {
-        mockMvc.perform(get("/api/compare/catalog").param("lang", "pt"))
+        mockMvc.perform(get("/api/compare/catalog").param("lang", "fr"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.length()", greaterThan(600)))
                 .andExpect(jsonPath("$[?(@.type=='personality')]").isNotEmpty())
@@ -42,10 +42,10 @@ class CompareControllerTest {
 
     @Test
     void partyCaptionShowsTheAssociatedCountryAndComparisonWorks() throws Exception {
-        mockMvc.perform(get("/api/compare/catalog").param("lang", "pt"))
-                .andExpect(jsonPath("$[?(@.id=='partido-republicano-eua')].caption").value("Estados Unidos"))
+        mockMvc.perform(get("/api/compare/catalog").param("lang", "fr"))
+                .andExpect(jsonPath("$[?(@.id=='partido-republicano-eua')].caption").value("États-Unis"))
                 .andExpect(jsonPath("$[?(@.id=='partido-republicano-eua-new-deal')].caption")
-                        .value("Estados Unidos do New Deal · 1933–1945"))
+                        .value("États-Unis du New Deal · 1933–1945"))
                 .andExpect(jsonPath("$[?(@.id=='partido-republicano-eua')].imagePath")
                         .value("/parties/logos/partido-republicano-eua.png"));
     }
@@ -53,12 +53,12 @@ class CompareControllerTest {
     @Test
     void detailCarriesTheProfilesReligionsWithoutTheOnlyMarker() throws Exception {
         mockMvc.perform(get("/api/compare").param("type", "personality").param("id", "jose-antonio-primo-de-rivera")
-                        .param("v", CENTER).param("lang", "pt"))
+                        .param("v", CENTER).param("lang", "fr"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.religions[0]").value("catholic"));
         // "teocracia-judaica" so aparece com "only" no catalogo: o marcador nao sai na comparacao.
         mockMvc.perform(get("/api/compare").param("type", "ideology").param("id", "teocracia-judaica")
-                        .param("v", CENTER).param("lang", "pt"))
+                        .param("v", CENTER).param("lang", "fr"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.religions", not(hasItem("only"))))
                 .andExpect(jsonPath("$.religions", hasItem("judaism")));
@@ -68,7 +68,7 @@ class CompareControllerTest {
     void catalogListsEveryProfileRegardlessOfReligion() throws Exception {
         // Perfis "only" (so para uma religiao nos rankings) continuam achaveis na busca, com ou sem religiao no pedido.
         for (String religion : new String[] {null, "judaism", "christianity", "islam"}) {
-            var request = get("/api/compare/catalog").param("lang", "pt");
+            var request = get("/api/compare/catalog").param("lang", "fr");
             if (religion != null) {
                 request = request.param("religion", religion);
             }
@@ -81,7 +81,7 @@ class CompareControllerTest {
 
     @Test
     void ideologyHasNoImageAndCountryHasAFlag() throws Exception {
-        mockMvc.perform(get("/api/compare/catalog").param("lang", "en"))
+        mockMvc.perform(get("/api/compare/catalog").param("lang", "fr"))
                 .andExpect(jsonPath("$[?(@.type=='ideology')]").isNotEmpty())
                 .andExpect(jsonPath("$[?(@.type=='ideology' && @.imagePath != null)]", hasSize(0)))
                 .andExpect(jsonPath("$[?(@.type=='country' && @.imagePath != null)]").isNotEmpty());
@@ -90,7 +90,7 @@ class CompareControllerTest {
     @Test
     void comparesWithAPersonality() throws Exception {
         mockMvc.perform(get("/api/compare")
-                        .param("type", "personality").param("id", "joe-biden").param("v", CENTER).param("lang", "pt"))
+                        .param("type", "personality").param("id", "joe-biden").param("v", CENTER).param("lang", "fr"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.item.id").value("joe-biden"))
                 .andExpect(jsonPath("$.item.type").value("personality"))
@@ -117,7 +117,7 @@ class CompareControllerTest {
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.item.type").value("party"))
                 .andExpect(jsonPath("$.item.name").value("Vox"))
-                .andExpect(jsonPath("$.item.caption").value("Espanha"))
+                .andExpect(jsonPath("$.item.caption").value("Espagne"))
                 .andExpect(jsonPath("$.item.imagePath").value("/parties/logos/vox.png"))
                 .andExpect(jsonPath("$.vector.length()").value(12));
         mockMvc.perform(get("/api/compare").param("type", "party").param("id", "nobody").param("v", CENTER))
@@ -195,11 +195,11 @@ class CompareControllerTest {
 
     @Test
     void profilesRespectsLang() throws Exception {
-        mockMvc.perform(get("/api/compare/profiles").param("lang", "en")
+        mockMvc.perform(get("/api/compare/profiles").param("lang", "fr")
                         .param("items", "country:colombia,country:brasil"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.profiles[0].item.name").value("Colombia"))
-                .andExpect(jsonPath("$.profiles[1].item.name").value("Brazil"));
+                .andExpect(jsonPath("$.profiles[0].item.name").value("Colombie"))
+                .andExpect(jsonPath("$.profiles[1].item.name").value("Brésil"));
     }
 
     @Test

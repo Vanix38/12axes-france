@@ -21,6 +21,7 @@ import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
 
+// Produto so em frances: qualquer `lang` (ausente, "fr", "en", "pt", "de") serve o catalogo FR.
 @SpringBootTest
 @AutoConfigureMockMvc
 class QuizLocalizationTest {
@@ -34,45 +35,41 @@ class QuizLocalizationTest {
     private QuizDataService dataService;
 
     @Test
-    void quizInEnglishReturnsTranslatedAxesQuestionsAndOptions() throws Exception {
-        String body = mockMvc.perform(get("/api/quiz").param("lang", "en"))
-                .andExpect(status().isOk())
-                .andReturn().getResponse().getContentAsString(java.nio.charset.StandardCharsets.UTF_8);
-        QuizPayload quiz = objectMapper.readValue(body, QuizPayload.class);
-
-        assertThat(quiz.description()).contains("political axes");
-        assertThat(quiz.axes()).anySatisfy(axis -> assertThat(axis.label()).isEqualTo("Structure"));
-        assertThat(quiz.answerOptions()).anySatisfy(option -> assertThat(option.label()).isEqualTo("Strongly agree"));
-        assertThat(quiz.questions()).noneMatch(question -> question.text().contains("Brasil"));
-        assertThat(quiz.questions()).noneMatch(question -> question.text().contains("STF"));
-    }
-
-    @Test
-    void quizInPortugueseKeepsBrazilianReferences() throws Exception {
+    void quizDefaultsToFrenchAxesQuestionsAndOptions() throws Exception {
         String body = mockMvc.perform(get("/api/quiz"))
                 .andExpect(status().isOk())
                 .andReturn().getResponse().getContentAsString(java.nio.charset.StandardCharsets.UTF_8);
         QuizPayload quiz = objectMapper.readValue(body, QuizPayload.class);
 
-        assertThat(quiz.questions()).anyMatch(question -> question.text().contains("Brasil"));
-        assertThat(quiz.questions()).anyMatch(question -> question.text().contains("STF"));
+        assertThat(quiz.description()).contains("axes politiques");
+        assertThat(quiz.axes()).anySatisfy(axis -> assertThat(axis.label()).isEqualTo("Structure"));
+        assertThat(quiz.axes()).anySatisfy(axis -> assertThat(axis.leftPole()).isEqualTo("Fédéral"));
+        assertThat(quiz.answerOptions()).anySatisfy(option -> assertThat(option.label()).isEqualTo("Tout à fait d'accord"));
+        assertThat(quiz.questions()).noneMatch(question -> question.text().contains("Brasil"));
+        assertThat(quiz.questions()).noneMatch(question -> question.text().contains("STF"));
     }
 
     @Test
-    void everyQuestionAndEntityHasEnglishTranslation() {
-        assertThat(dataService.getQuestionsForLang("en"))
+    void everyQuestionAndEntityIsServedInFrench() {
+        assertThat(dataService.getQuestionsForLang("fr")).hasSize(240);
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .noneMatch(question -> question.text() == null || question.text().isBlank());
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "estrutura_01".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("gouvernement"));
+        assertThat(dataService.getQuestionsForLang("fr"))
                 .noneMatch(question -> question.text().contains("Brasil") || question.text().contains(" deveria "));
-        assertThat(dataService.getIdeologies("en")).hasSameSizeAs(dataService.getIdeologies());
-        assertThat(dataService.getCountries("en")).hasSameSizeAs(dataService.getCountries());
-        assertThat(dataService.getPersonalities("en")).hasSameSizeAs(dataService.getPersonalities());
-        assertThat(dataService.getCountries("en"))
-                .anySatisfy(country -> assertThat(country.name()).isEqualTo("Brazil"));
+        assertThat(dataService.getCountries("fr"))
+                .anySatisfy(country -> assertThat(country.name()).isEqualTo("Brésil"));
+        assertThat(dataService.getIdeologies("fr")).isNotEmpty();
+        assertThat(dataService.getPersonalities("fr")).isNotEmpty();
     }
 
     @Test
-    void resultsInEnglishReturnTranslatedAxesAndMatches() throws Exception {
+    void resultsReturnFrenchAxesIntensitiesAndMatches() throws Exception {
         QuizPayload quiz = objectMapper.readValue(
-                mockMvc.perform(get("/api/quiz").param("lang", "en"))
+                mockMvc.perform(get("/api/quiz"))
                         .andReturn().getResponse().getContentAsString(java.nio.charset.StandardCharsets.UTF_8),
                 QuizPayload.class);
 
@@ -84,7 +81,6 @@ class QuizLocalizationTest {
                 .toList();
 
         String body = mockMvc.perform(post("/api/results")
-                        .param("lang", "en")
                         .contentType(MediaType.APPLICATION_JSON)
                         .content(objectMapper.writeValueAsString(new ResultRequest(answers, "short"))))
                 .andExpect(status().isOk())
@@ -93,15 +89,17 @@ class QuizLocalizationTest {
 
         assertThat(result.axes()).anySatisfy(axis -> assertThat(axis.label()).isEqualTo("Structure"));
         assertThat(result.axes()).allSatisfy(axis -> assertThat(axis.intensity())
-                .isIn("Balanced", "Leaning", "Strong", "Very strong"));
-        assertThat(result.topMatch().longDescription()).contains("Compatibility indicates");
+                .isIn("Équilibré", "Incliné", "Fort", "Très fort"));
+        assertThat(result.topMatch().longDescription()).contains("La compatibilité indique");
     }
 
     @Test
-    void unknownLangFallsBackToPortuguese() throws Exception {
-        mockMvc.perform(get("/api/quiz").param("lang", "de"))
-                .andExpect(status().isOk())
-                .andExpect(jsonPath("$.description").value(org.hamcrest.Matchers.containsString("eixos políticos")));
+    void unknownOrLegacyLangFallsBackToFrench() throws Exception {
+        for (String lang : List.of("de", "en", "pt")) {
+            mockMvc.perform(get("/api/quiz").param("lang", lang))
+                    .andExpect(status().isOk())
+                    .andExpect(jsonPath("$.description").value(org.hamcrest.Matchers.containsString("axes politiques")));
+        }
     }
 
     @Test
@@ -113,14 +111,6 @@ class QuizLocalizationTest {
 
         assertThat(quiz.description()).contains("axes politiques");
         assertThat(quiz.axes()).anySatisfy(axis -> assertThat(axis.label()).isEqualTo("Structure"));
-        assertThat(quiz.axes()).anySatisfy(axis -> assertThat(axis.leftPole()).isEqualTo("Fédéral"));
         assertThat(quiz.answerOptions()).anySatisfy(option -> assertThat(option.label()).isEqualTo("Tout à fait d'accord"));
-        assertThat(dataService.getQuestionsForLang("fr")).hasSize(240);
-        assertThat(dataService.getQuestionsForLang("fr"))
-                .noneMatch(question -> question.text() == null || question.text().isBlank());
-        assertThat(dataService.getQuestionsForLang("fr"))
-                .filteredOn(question -> "estrutura_01".equals(question.id()))
-                .singleElement()
-                .satisfies(question -> assertThat(question.text()).contains("gouvernement"));
     }
 }
