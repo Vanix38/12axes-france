@@ -24,7 +24,12 @@ const ROOT = resolve(__dirname, '..');
 const DATA_DIR = resolve(ROOT, '../backend/src/main/resources/data');
 const CATALOGUE_ONLY = process.argv.includes('--catalogue-only');
 const DIST = join(ROOT, CATALOGUE_ONLY ? 'node_modules/.cache/catalogue-pages' : 'dist');
-const SITE = 'https://12axes.vercel.app';
+const SITE = (process.env.PUBLIC_SITE_URL || 'https://12axes.vercel.app').replace(/\/+$/, '');
+const PATH_PREFIX = (() => {
+  const raw = (process.env.VITE_BASE_PATH || '/').trim();
+  if (!raw || raw === '/') return '';
+  return raw.replace(/\/+$/, '');
+})();
 const GOOGLE_ANALYTICS_SNIPPET = `<!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-JF63DF6BNM"></script>
     <script>
@@ -65,13 +70,13 @@ const STR = {
   fr: {
     htmlLang: 'fr',
     ogLocale: 'fr_FR',
-    prefix: '',
+    prefix: PATH_PREFIX,
     home: 'Accueil',
     navBooks: 'Livres',
     navIdeologies: 'Idéologies',
     navCountries: 'Pays',
     navCompare: 'Comparer',
-    compareHref: '/compare',
+    compareHref: `${PATH_PREFIX}/compare`,
     navPersonalities: 'Personnalités',
     navParties: 'Partis',
     navWebView: 'Vue en toile',
@@ -281,8 +286,8 @@ writeFileSync(join(DIST, 'policy.css'), POLICY_CSS + SITE_HEADER_CSS);
 const treeFiles = writeTreeData(DATA_DIR, DIST);
 
 const today = new Date().toISOString().slice(0, 10);
-const sitemapUrls = ['/', ...allPaths]
-  .map((p) => `  <url><loc>${SITE}${p}</loc><lastmod>${today}</lastmod></url>`)
+const sitemapUrls = [`${PATH_PREFIX}/`, ...allPaths]
+  .map((p) => `  <url><loc>${SITE}${p === '/' ? '' : p}</loc><lastmod>${today}</lastmod></url>`)
   .join('\n');
 writeFileSync(
   join(DIST, 'sitemap.xml'),

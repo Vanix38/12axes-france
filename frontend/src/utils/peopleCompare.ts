@@ -1,9 +1,10 @@
 import { parseReligion, parseReligionList, type Religion } from './religion';
+import { publicPath } from './publicPath';
 import { parseShortResult } from './shortLinks';
 
 // Comparação entre duas pessoas: /compare/people?an=Você&a=65,32,...&bn=Julia&b=40,51,...
 // (a e b = % do polo esquerdo dos 12 eixos, na ordem de RESULT_URL_KEYS; ra e rb = religião, opcional).
-export const PEOPLE_COMPARE_PATH = '/compare/people';
+export const PEOPLE_COMPARE_PATH = publicPath('/compare/people');
 
 // URL de resultado compartilhável: /results?est=65&rep=32.5&... (uma chave por eixo, valor = % do polo
 // esquerdo, na mesma ordem de axes.json e dos ids de HOME_AXES).

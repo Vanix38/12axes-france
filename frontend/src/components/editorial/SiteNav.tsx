@@ -1,11 +1,12 @@
 import type { ReactNode } from 'react';
 import { catalogPathPrefix, t } from '../../i18n';
+import { comparePath } from '../../utils/compareUrl';
 import { PARTIES_ENABLED } from '../../utils/partyLogos';
 
 /** Links dos catálogos e da comparação, na mesma ordem do menu das páginas estáticas. */
 export function CatalogLinks({ current, showCompare = true }: { current?: 'compare'; showCompare?: boolean }) {
   const prefix = catalogPathPrefix();
-  const compareHref = '/compare';
+  const compareHref = comparePath();
   return (
     <>
       <a href={`${prefix}/books`}>{t.navBooks}</a>

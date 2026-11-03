@@ -18,6 +18,7 @@ import './styles/app.css';
 import './styles/results.css';
 import './styles/editorial.css';
 import './styles/motion.css';
+import { appPathname } from './utils/appPathname';
 
 // Depois de um deploy, uma aba aberta pede blocos com hash antigo que não existem mais.
 // Recarrega uma vez para pegar a versão nova; a trava evita laço se o bloco estiver mesmo quebrado.
@@ -37,7 +38,7 @@ window.addEventListener('vite:preloadError', (event) => {
 
 // Visualisation en toile des catalogues : /tree/...
 const TreePage = lazy(() => import('./tree/TreePage'));
-const TREE_ROUTE = /^\/tree(?:\/(ideologies|personalities|countries|parties))?\/?$/.exec(window.location.pathname);
+const TREE_ROUTE = /^\/tree(?:\/(ideologies|personalities|countries|parties))?\/?$/.exec(appPathname());
 
 const root = document.getElementById('root') as HTMLElement;
 protectTranslatedText(root);

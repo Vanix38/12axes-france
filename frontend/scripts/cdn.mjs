@@ -2,16 +2,23 @@
 // na Vercel todo pedido e todo byte entregue são cobrados, e o HTML só precisa dela porque o endereço do site é o dela.
 // VITE_ASSETS_CDN vazio (build local): nada muda, tudo continua relativo ao próprio site.
 const CDN = (process.env.VITE_ASSETS_CDN ?? '').trim().replace(/\/+$/, '');
-const SITE = 'https://12axes.vercel.app';
+const SITE = (process.env.PUBLIC_SITE_URL || 'https://12axes.vercel.app').replace(/\/+$/, '');
+const PATH_PREFIX = (() => {
+  const raw = (process.env.VITE_BASE_PATH || '/').trim();
+  if (!raw || raw === '/') return '';
+  return raw.replace(/\/+$/, '');
+})();
+const prefixed = (path) => `${PATH_PREFIX}${path}`;
 
 // Pastas de public/ que moram na CDN, mais o logo usado nas metatags de compartilhamento.
 const ASSET_DIRS = 'personalities/portraits|countries/flags|parties/logos|share-examples|candidates';
 
 // <link> dos ícones. Cada visita pede de 3 a 4 deles.
 export function iconLinks() {
-  return `<link rel="icon" type="image/x-icon" href="${CDN}/favicon.ico" sizes="any" />
-    <link rel="icon" type="image/png" sizes="32x32" href="${CDN}/favicon-32x32.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="${CDN}/apple-touch-icon.png" />`;
+  const icon = (file) => (CDN ? `${CDN}${file}` : prefixed(file));
+  return `<link rel="icon" type="image/x-icon" href="${icon('/favicon.ico')}" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="${icon('/favicon-32x32.png')}" />
+    <link rel="apple-touch-icon" sizes="180x180" href="${icon('/apple-touch-icon.png')}" />`;
 }
 
 // Se uma imagem da CDN falhar (ou ainda não existir lá, num deploy que a Vercel termina antes), tenta uma vez a cópia
@@ -40,7 +47,8 @@ export function cdnifyHtml(html) {
     // CSS das páginas de catálogo (ideologies.css, profile.css...), com volta ao próprio site se a CDN falhar.
     .replace(
       /<link rel="stylesheet" href="\/([A-Za-z0-9_-]+\.css)"/g,
-      (_match, file) => `<link rel="stylesheet" href="${CDN}/${file}" onerror="this.onerror=null;this.href='/${file}'"`
+      (_match, file) =>
+        `<link rel="stylesheet" href="${CDN}/${file}" onerror="this.onerror=null;this.href='${prefixed(`/${file}`)}'"`
     )
     .replace('</head>', `<script>${IMAGE_FALLBACK}</script></head>`);
 }

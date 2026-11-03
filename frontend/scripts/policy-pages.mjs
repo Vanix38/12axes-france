@@ -26,7 +26,7 @@ const contact = (locale) => (SUPPORT_EMAIL ? CONTACT[locale].email(SUPPORT_EMAIL
 // Cada página: título, resumo, e uma lista de seções [título, [parágrafos ou itens]]. Itens começando com "- " viram lista.
 const PAGES = {
   fr: {
-    report: (c) => ({
+    report: (c, p = '') => ({
       title: 'Rapport complet',
       lead: 'Une analyse approfondie de votre résultat politique, en achat unique, sans abonnement.',
       sections: [
@@ -42,7 +42,7 @@ const PAGES = {
         ['Prix', ['3,99 $ US, en paiement unique par résultat. Sans abonnement et sans renouvellement automatique. Les taxes locales, le cas échéant, sont calculées au moment du paiement.']],
         ['Comment vous le recevez', ['L’accès est débloqué sur ce site dès que le paiement est confirmé, sans compte ni mot de passe. Il couvre le résultat acheté.']],
         ['Paiement', ['Les commandes sont traitées par Paddle.com Market Limited (« Paddle »), notre Merchant of Record, qui accepte les cartes et d’autres moyens de paiement selon votre pays. 12 Axes ne reçoit ni ne conserve les données de carte.']],
-        ['Remboursement', ['Remboursement intégral sous 7 jours. Consultez la <a href="/refund">politique de remboursement</a> et les <a href="/terms">conditions d’utilisation</a>.']],
+        ['Remboursement', [`Remboursement intégral sous 7 jours. Consultez la <a href="${p}/refund">politique de remboursement</a> et les <a href="${p}/terms">conditions d’utilisation</a>.`]],
         ['Questions', [`Contactez-nous ${c}.`]]
       ]
     }),
@@ -127,7 +127,7 @@ export function policyPages(L, { site, gaSnippet, escapeHtml }) {
 
   return POLICY_SLUGS.map((slug) => {
     const basePath = `/${slug}`;
-    const page = PAGES[locale][slug](contact(locale));
+    const page = PAGES[locale][slug](contact(locale), prefix);
     const title = `${page.title} | 12 Axes`;
     const sections = page.sections
       .map(([heading, paragraphs]) => `<section><h2>${escapeHtml(heading)}</h2>${body(paragraphs, escapeHtml)}</section>`)

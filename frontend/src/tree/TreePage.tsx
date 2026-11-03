@@ -3,6 +3,8 @@ import { AxisRow } from '../components/results/AxesSection';
 import type { Axis, AxisResult } from '../types/quiz';
 import { ideologyColorByKey, SPECTRUM_ORDER, type IdeologyColorKey } from '../utils/ideologyColors';
 import { loadTreeData, peekTreeData, prefetchTreeData, TREE_KINDS, type TreeData, type TreeKind, type TreeLocale, type TreeNode } from './data';
+import { appPathname } from '../utils/appPathname';
+import { publicPathPrefix } from '../utils/publicPath';
 import '../../scripts/site-header.css';
 import './tree.css';
 
@@ -37,7 +39,7 @@ const STRINGS = {
 };
 
 function treePrefix(_locale: TreeLocale): string {
-  return '';
+  return publicPathPrefix();
 }
 
 function treeHtmlLang(_locale: TreeLocale): string {
@@ -135,7 +137,7 @@ export default function TreePage({ kind: initialKind, locale }: { kind: TreeKind
   );
   useEffect(() => {
     const onPop = () => {
-      const match = /\/tree\/(ideologies|personalities|countries|parties)\/?$/.exec(window.location.pathname);
+      const match = /\/tree\/(ideologies|personalities|countries|parties)\/?$/.exec(appPathname());
       setKind((match?.[1] as TreeKind | undefined) ?? 'ideologies');
     };
     window.addEventListener('popstate', onPop);

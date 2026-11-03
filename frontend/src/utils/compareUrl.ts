@@ -1,5 +1,6 @@
 import type { CompareType } from '../types/quiz';
 import { parseReligion, type Religion } from './religion';
+import { publicPath } from './publicPath';
 
 // Comparação entre perfis do catálogo: /compare?items=personality:alvaro-uribe,country:colombia
 // (mesmo formato "tipo:id" que GET /api/compare/profiles recebe). A página aceita de 2 a 3.
@@ -45,7 +46,7 @@ export function serializeCompareItems(refs: CompareRef[]): string {
 }
 
 export function comparePath(): string {
-  return '/compare';
+  return publicPath('/compare');
 }
 
 /** Link da comparação; a religião só entra quando há uma (ela filtra o seletor, não os perfis do link). */

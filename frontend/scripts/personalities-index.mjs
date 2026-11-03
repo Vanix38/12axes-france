@@ -98,7 +98,7 @@ export function catalogHead(L, { site, basePath, title, description, ogType, ogI
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400..800&family=Poppins:wght@400;500;600&display=swap" />
-    <link rel="stylesheet" href="${css}" />
+    <link rel="stylesheet" href="${L.s.prefix}${css}" />
     ${ld}
     ${gaSnippet}
   </head>`;

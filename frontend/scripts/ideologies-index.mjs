@@ -205,7 +205,7 @@ export function ideologiesIndexPage(L, { locale, site, gaSnippet, escapeHtml, pr
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400..800&family=Poppins:wght@400;500;600&display=swap" />
-    <link rel="stylesheet" href="/ideologies.css" />
+    <link rel="stylesheet" href="${prefix}/ideologies.css" />
     <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
     ${gaSnippet}
   </head>

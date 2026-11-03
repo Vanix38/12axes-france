@@ -28,6 +28,7 @@ import {
 } from './utils/quizProgress';
 import { InfoSheet } from './components/results/InfoSheet';
 import { RELIGION_ICONS, RELIGION_QUESTION_ICON } from './data/religionIcons';
+import { appPathname } from './utils/appPathname';
 
 type Screen = 'home' | 'variant' | 'quiz' | 'archetype' | 'results';
 
@@ -52,24 +53,16 @@ const QuestionCard = lazy(() =>
 );
 
 // Mantém compatibilidade com a rota direta antiga.
-const FULL_MODE =
-  typeof window !== 'undefined' &&
-  window.location.pathname.replace(/\/+$/, '').endsWith('/240questions');
+const FULL_MODE = typeof window !== 'undefined' && appPathname().endsWith('/240questions');
 
 const INITIAL_VARIANT: QuizVariant = FULL_MODE ? 'extreme' : 'short';
 
 // /compare (comparação entre perfis do catálogo) são uma página à parte,
 // carregada sob demanda: o catálogo inteiro só é baixado por quem abre essa rota.
-const COMPARE_MODE =
-  typeof window !== 'undefined' &&
-  ['/compare'].includes(
-    window.location.pathname.replace(/\.html$/, '').replace(/\/+$/, '') || '/'
-  );
+const COMPARE_MODE = typeof window !== 'undefined' && ['/compare'].includes(appPathname());
 
 // /compare/people: duas pessoas pelo link do resultado de cada uma (vetores na própria URL).
-const COMPARE_PEOPLE_MODE =
-  typeof window !== 'undefined' &&
-  (window.location.pathname.replace(/\.html$/, '').replace(/\/+$/, '') || '/') === PEOPLE_COMPARE_PATH;
+const COMPARE_PEOPLE_MODE = typeof window !== 'undefined' && appPathname() === PEOPLE_COMPARE_PATH;
 
 const ComparePeoplePage = lazy(() =>
   import('./components/compare/ComparePeoplePage').then((module) => ({ default: module.ComparePeoplePage }))
@@ -87,7 +80,7 @@ function parseSharedResultUrl(): number[] | null {
   if (typeof window === 'undefined') {
     return null;
   }
-  const path = window.location.pathname.replace(/\.html$/, '').replace(/\/+$/, '') || '/';
+  const path = appPathname();
   if (path === SHORT_RESULT_PATH) {
     // Link curto do QR code do cartão: /r?v=70-80-20-… (ver utils/shortLinks.ts).
     return parseShortResult(window.location.search)?.values ?? null;
@@ -437,9 +430,9 @@ function MainApp() {
   }
 
   function resetSharedUrl() {
-    const sharedPath = window.location.pathname.replace(/\.html$/, '').replace(/\/+$/, '');
+    const sharedPath = appPathname();
     if (sharedPath === '/results' || sharedPath === SHORT_RESULT_PATH) {
-      window.history.replaceState(null, '', '/');
+      window.history.replaceState(null, '', import.meta.env.BASE_URL);
     }
     setIsSharedView(false);
   }

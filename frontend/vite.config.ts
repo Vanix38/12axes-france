@@ -71,8 +71,13 @@ export default defineConfig(({ mode }) => {
   const proxyTarget = env.VITE_API_PROXY_TARGET || 'http://localhost:8080';
   // Commit em build: VERCEL_GIT_COMMIT_SHA na Vercel, CF_PAGES_COMMIT_SHA no Cloudflare Pages.
   const commitSha = (env.VERCEL_GIT_COMMIT_SHA || env.CF_PAGES_COMMIT_SHA || '').slice(0, 10);
+  const base =
+    env.VITE_BASE_PATH && env.VITE_BASE_PATH !== '/'
+      ? env.VITE_BASE_PATH.replace(/\/*$/, '/')
+      : '/';
 
   return {
+    base,
     plugins: [react(), asyncCssLinkPlugin(), assetFallbackPlugin((env.VITE_ASSETS_CDN || '').replace(/\/+$/, '')), iconCdnPlugin((env.VITE_ASSETS_CDN || '').replace(/\/+$/, '')), catalogueDevPlugin()],
     experimental: {
       // Com VITE_ASSETS_CDN, os arquivos de /assets (JS, CSS e fontes com hash) são pedidos a essa CDN e a hospedagem
