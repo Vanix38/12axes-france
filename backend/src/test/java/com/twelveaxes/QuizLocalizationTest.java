@@ -62,6 +62,16 @@ class QuizLocalizationTest {
                 .singleElement()
                 .satisfies(question -> assertThat(question.text()).containsAnyOf("État", "gouvernement", "collectivités"));
         assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "poder_09".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("gendarmerie"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "moral_05".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("Parcoursup"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .noneMatch(question -> question.text().contains("quotas fondés sur la race"));
+        assertThat(dataService.getQuestionsForLang("fr"))
                 .noneMatch(question -> question.text().contains("Brasil") || question.text().contains(" deveria "));
         assertThat(dataService.getCountries("fr"))
                 .anySatisfy(country -> assertThat(country.name()).isEqualTo("Brésil"));
