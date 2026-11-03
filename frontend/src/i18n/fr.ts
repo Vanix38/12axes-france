@@ -137,7 +137,7 @@ export const fr: Strings = {
   compareView: 'Voir',
   compareFieldCaption: 'Personnalité, pays ou idéologie',
   compareFullView: 'Voir la comparaison complète',
-  compareExamplePlaceholder: 'Ex. : Donald Trump',
+  compareExamplePlaceholder: 'Ex. : Emmanuel Macron',
   compareAxesTitle: 'Vos 12 axes',
   compareNoResults: 'Aucun profil trouvé.',
   compareLoading: 'Comparaison en cours…',
