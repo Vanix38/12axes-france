@@ -19,6 +19,8 @@ import org.springframework.test.web.servlet.MockMvc;
 
 class OriginEnforcementTest {
     private static final String ALLOWED_ORIGIN = "https://12axes.vercel.app";
+    /** GitHub Pages (Origin is host-only; app path is /12axes-france/ via VITE_BASE_PATH). */
+    private static final String GITHUB_PAGES_ORIGIN = "https://vanix38.github.io";
     private static final String CLONE_ORIGIN = "https://12axes.net";
     private static final String AXES_VECTOR = "50,50,50,50,50,50,50,50,50,50,50,50";
     private static final String BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/140.0 Safari/537.36";
@@ -39,6 +41,16 @@ class OriginEnforcementTest {
                             .header(HttpHeaders.USER_AGENT, BROWSER_UA)
                             .header(FETCH_SITE, "cross-site"))
                     .andExpect(status().isOk());
+        }
+
+        @Test
+        void allowsRequestFromGithubPagesOrigin() throws Exception {
+            mockMvc.perform(get("/api/quiz").param("variant", "short").param("lang", "fr")
+                            .header(HttpHeaders.ORIGIN, GITHUB_PAGES_ORIGIN)
+                            .header(HttpHeaders.USER_AGENT, BROWSER_UA)
+                            .header(FETCH_SITE, "cross-site"))
+                    .andExpect(status().isOk())
+                    .andExpect(header().string(HttpHeaders.ACCESS_CONTROL_ALLOW_ORIGIN, GITHUB_PAGES_ORIGIN));
         }
 
         @Test
@@ -107,6 +119,15 @@ class OriginEnforcementTest {
                             .header(HttpHeaders.ACCESS_CONTROL_REQUEST_METHOD, "POST"))
                     .andExpect(status().isOk())
                     .andExpect(header().string(HttpHeaders.ACCESS_CONTROL_ALLOW_ORIGIN, ALLOWED_ORIGIN));
+        }
+
+        @Test
+        void allowsCorsPreflightFromGithubPages() throws Exception {
+            mockMvc.perform(options("/api/quiz")
+                            .header(HttpHeaders.ORIGIN, GITHUB_PAGES_ORIGIN)
+                            .header(HttpHeaders.ACCESS_CONTROL_REQUEST_METHOD, "GET"))
+                    .andExpect(status().isOk())
+                    .andExpect(header().string(HttpHeaders.ACCESS_CONTROL_ALLOW_ORIGIN, GITHUB_PAGES_ORIGIN));
         }
     }
 

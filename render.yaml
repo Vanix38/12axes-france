@@ -7,7 +7,7 @@ services:
     healthCheckPath: /api/health
     envVars:
       - key: FRONTEND_ORIGINS
-        value: https://12axes.vercel.app,https://12axes.com.br,https://12axes.enzoxavier.com.br
+        value: https://12axes.vercel.app,https://12axes.com.br,https://12axes.enzoxavier.com.br,https://vanix38.github.io
       - key: API_ORIGIN_ENFORCEMENT
         value: "true"
       - key: API_REQUIRE_FETCH_METADATA
