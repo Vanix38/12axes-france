@@ -12000,5 +12000,56 @@
       "moral": 84.8,
       "tecnologia": 68.9
     }
+  },
+  {
+    "personalityId": "francois-fillon",
+    "vector": {
+      "estrutura": 15.2,
+      "representacao": 82.3,
+      "poder": 72.2,
+      "imigracao": 82.5,
+      "diplomacia": 50.5,
+      "intervencao": 30.5,
+      "economia": 30.3,
+      "controle": 21.8,
+      "comercio": 32.7,
+      "religiao": 43.8,
+      "moral": 8.9,
+      "tecnologia": 58.2
+    }
+  },
+  {
+    "personalityId": "benoit-hamon",
+    "vector": {
+      "estrutura": 35.5,
+      "representacao": 84.7,
+      "poder": 53.2,
+      "imigracao": 26.0,
+      "diplomacia": 16.9,
+      "intervencao": 69.6,
+      "economia": 88.1,
+      "controle": 88.9,
+      "comercio": 53.8,
+      "religiao": 90.5,
+      "moral": 75.2,
+      "tecnologia": 34.5
+    }
+  },
+  {
+    "personalityId": "jacques-cheminade",
+    "vector": {
+      "estrutura": 14.0,
+      "representacao": 77.5,
+      "poder": 56.8,
+      "imigracao": 75.2,
+      "diplomacia": 54.0,
+      "intervencao": 53.1,
+      "economia": 76.8,
+      "controle": 92.1,
+      "comercio": 81.2,
+      "religiao": 28.6,
+      "moral": 17.7,
+      "tecnologia": 67.5
+    }
   }
 ]

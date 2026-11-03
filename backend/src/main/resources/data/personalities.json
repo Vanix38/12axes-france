@@ -9862,5 +9862,48 @@
     "imageSourceUrl": "https://fr.wikipedia.org/wiki/Philippe_Poutou",
     "imageNote": "Retrato de Philippe Poutou via Wikimedia Commons.",
     "religions": []
+  },
+  {
+    "id": "francois-fillon",
+    "name": "François Fillon",
+    "role": "Candidato LR em 2017",
+    "category": "politico",
+    "lifespan": "1954–presente",
+    "description": "Primeiro-ministro de Sarkozy e candidato LR de 2017, defendeu austeridade fiscal, reforma trabalhista, ordem republicana, laicidade, firmeza contra terrorismo, europeísmo atlântico e direita conservadora antes do escândalo Penelope.",
+    "imagePath": "/personalities/portraits/francois-fillon.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Fillon",
+    "imageNote": "Retrato de François Fillon via Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "benoit-hamon",
+    "name": "Benoît Hamon",
+    "role": "Candidato PS em 2017",
+    "category": "politico",
+    "lifespan": "1967–presente",
+    "description": "Ex-ministro e candidato PS de 2017, defendeu renda básica universal, redução da jornada, ecologia política, primárias abertas, laicidade e socialismo renovado contra a austeridade de Hollande.",
+    "imagePath": "/personalities/portraits/benoit-hamon.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Beno%C3%AEt_Hamon",
+    "imageNote": "Retrato de Benoît Hamon via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "jacques-cheminade",
+    "name": "Jacques Cheminade",
+    "role": "Candidato S&P em 2017",
+    "category": "politico",
+    "lifespan": "1941–presente",
+    "description": "Candidato Solidarité et Progrès em 2017, defendeu grande projet infraestrutural, colonização espacial, oposição à globalização financeira, soberania industrial e linha larouchiana anti-Merkel.",
+    "imagePath": "/personalities/portraits/jacques-cheminade.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Jacques_Cheminade",
+    "imageNote": "Retrato de Jacques Cheminade via Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ]
   }
 ]

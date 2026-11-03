@@ -3840,5 +3840,107 @@
       "moral": 58.7,
       "tecnologia": 30.0
     }
+  },
+  {
+    "partyId": "front-national-2017",
+    "vector": {
+      "estrutura": 11.7,
+      "representacao": 63.2,
+      "poder": 66.3,
+      "imigracao": 88.4,
+      "diplomacia": 70.7,
+      "intervencao": 36.4,
+      "economia": 66.1,
+      "controle": 67.1,
+      "comercio": 91.9,
+      "religiao": 48.6,
+      "moral": 38.7,
+      "tecnologia": 57.1
+    }
+  },
+  {
+    "partyId": "en-marche-2017",
+    "vector": {
+      "estrutura": 14.0,
+      "representacao": 72.8,
+      "poder": 61.5,
+      "imigracao": 52.1,
+      "diplomacia": 57.4,
+      "intervencao": 49.4,
+      "economia": 45.8,
+      "controle": 32.5,
+      "comercio": 39.9,
+      "religiao": 83.3,
+      "moral": 71.7,
+      "tecnologia": 70.1
+    }
+  },
+  {
+    "partyId": "les-republicains-2017",
+    "vector": {
+      "estrutura": 20.0,
+      "representacao": 62.0,
+      "poder": 59.1,
+      "imigracao": 76.5,
+      "diplomacia": 55.2,
+      "intervencao": 28.1,
+      "economia": 24.4,
+      "controle": 24.2,
+      "comercio": 35.1,
+      "religiao": 65.2,
+      "moral": 25.6,
+      "tecnologia": 47.5
+    }
+  },
+  {
+    "partyId": "la-france-insoumise-2017",
+    "vector": {
+      "estrutura": 48.6,
+      "representacao": 88.2,
+      "poder": 34.1,
+      "imigracao": 17.6,
+      "diplomacia": 17.0,
+      "intervencao": 44.8,
+      "economia": 91.3,
+      "controle": 92.5,
+      "comercio": 86.0,
+      "religiao": 88.1,
+      "moral": 86.0,
+      "tecnologia": 26.4
+    }
+  },
+  {
+    "partyId": "partido-socialista-franca-2017",
+    "vector": {
+      "estrutura": 26.0,
+      "representacao": 69.2,
+      "poder": 66.3,
+      "imigracao": 47.4,
+      "diplomacia": 39.5,
+      "intervencao": 50.6,
+      "economia": 78.6,
+      "controle": 55.5,
+      "comercio": 36.0,
+      "religiao": 57.1,
+      "moral": 72.9,
+      "tecnologia": 54.8
+    }
+  },
+  {
+    "partyId": "solidarite-et-progres",
+    "vector": {
+      "estrutura": 12.9,
+      "representacao": 69.2,
+      "poder": 72.2,
+      "imigracao": 58.6,
+      "diplomacia": 47.9,
+      "intervencao": 38.7,
+      "economia": 67.9,
+      "controle": 74.6,
+      "comercio": 53.8,
+      "religiao": 46.4,
+      "moral": 52.2,
+      "tecnologia": 69.9
+    }
   }
 ]
