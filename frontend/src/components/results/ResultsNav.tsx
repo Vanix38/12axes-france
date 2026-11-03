@@ -2,10 +2,9 @@ import { useEffect, useState } from 'react';
 import { t } from '../../i18n';
 import { LockIcon } from './LockIcon';
 
-const SECTIONS = [
+const STATIC_SECTIONS = [
   { id: 'eixos-resultado', label: () => t.resultsNavAxes },
   { id: 'assinatura', label: () => t.resultsNavSignature },
-  { id: 'paises', label: () => t.resultsNavCountries },
   { id: 'personalidades', label: () => t.resultsNavPersonalities },
   { id: 'areas', label: () => t.resultsNavAreas },
   { id: 'livros', label: () => t.resultsNavBooks },
@@ -23,14 +22,30 @@ interface ResultsNavProps {
   hasCompass?: boolean;
   hasParties?: boolean;
   hasValues?: boolean;
+  /** Remplace l’entrée « Pays » (onglet France → présidentielle 2027). */
+  countriesNavId?: string;
+  countriesNavLabel?: () => string;
   /** Id da seção que abre a análise completa (a primeira seção paga, ou o convite); null quando não há compra nem acesso. */
   premiumTarget?: string | null;
   /** Sem acesso: o item "Análise completa" aparece apagado (com um cadeado) e leva ao convite. */
   premiumLocked?: boolean;
 }
 
-export function ResultsNav({ hasBooks = true, hasCompass = true, hasParties = true, hasValues = true, premiumTarget = null, premiumLocked = false }: ResultsNavProps) {
-  const sections = SECTIONS.filter(
+export function ResultsNav({
+  hasBooks = true,
+  hasCompass = true,
+  hasParties = true,
+  hasValues = true,
+  countriesNavId = 'paises',
+  countriesNavLabel = () => t.resultsNavCountries,
+  premiumTarget = null,
+  premiumLocked = false
+}: ResultsNavProps) {
+  const sections = [
+    ...STATIC_SECTIONS.slice(0, 2),
+    { id: countriesNavId, label: countriesNavLabel },
+    ...STATIC_SECTIONS.slice(2)
+  ].filter(
     ({ id }) =>
       (id !== 'livros' || hasBooks) &&
       (id !== 'bussola' || hasCompass) &&
@@ -38,7 +53,7 @@ export function ResultsNav({ hasBooks = true, hasCompass = true, hasParties = tr
       (id !== 'valores' || hasValues) &&
       (id !== 'analise-completa' || premiumTarget !== null)
   ).map((section) => (section.id === 'analise-completa' ? { ...section, id: premiumTarget as string } : section));
-  const [active, setActive] = useState(SECTIONS[0].id);
+  const [active, setActive] = useState('eixos-resultado');
   const observedIds = sections.map(({ id }) => id).join(',');
 
   useEffect(() => {

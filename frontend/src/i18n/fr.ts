@@ -526,6 +526,9 @@ export const fr: Strings = {
   resultsEyebrow: 'Analyse terminée',
   resultsH1Pre: 'Votre profil ',
   resultsH1Em: 'idéologique',
+  resultsPageTabsAria: 'Contexte du résultat',
+  resultsPageCurrentTab: 'Actuel',
+  resultsPageHistoricalTab: 'Historique',
   resultsLead: (count) =>
     `Analyse fondée sur ${count} réponses réparties sur 12 dimensions fondamentales de l’idéologie politique. Consultez votre position sur chaque axe et vos correspondances idéologiques.`,
   resultsLeadShared:
@@ -541,6 +544,11 @@ export const fr: Strings = {
   resultsNavAxes: '12 axes',
   resultsNavSignature: 'Singularité',
   resultsNavCountries: 'Pays',
+  resultsNavPresidentielle2027: 'Présidentielle 2027',
+  presidentielle2027SectionTitle: 'Pour qui voter en 2027 ?',
+  presidentielle2027Lead:
+    'Classement des candidats déclarés à l’élection présidentielle selon votre proximité sur les 12 axes (données du catalogue 12 Axes, hors sondages).',
+  presidentielle2027RankingTitle: 'Tous les candidats recensés',
   resultsNavPersonalities: 'Personnalités',
   resultsNavAreas: 'Domaines',
   resultsNavBooks: 'Livres',
@@ -781,6 +789,7 @@ export const fr: Strings = {
     profileEyebrow: 'Votre profil idéologique',
     headerLabel: (ideology) => `Rapport de profil politique · ${ideology}`,
     kpiCountry: 'Pays le plus proche',
+    kpiPresidentielle2027: 'Candidat 2027 le plus proche',
     kpiPersonality: 'Figure',
     kpiAxes: 'Axes analysés',
     kpiAnswered: (count) => `${count} questions répondues`,
