@@ -379,19 +379,19 @@
   },
   {
     "id": "poder_09",
-    "agree": "La loi restreint strictement qui peut posséder une arme à feu, avec peu de civils autorisés.",
-    "disagree": "Les civils ont un accès plus large aux armes à feu, avec moins de restrictions d'État.",
-    "agreeExample": "Royaume-Uni, qui a interdit la possession privée de la plupart des armes de poing en 1997.",
-    "disagreeExample": "États-Unis, dont la Cour suprême a jugé en 2008 que le Second Amendement protège le droit de garder une arme de poing à domicile.",
-    "note": "La question mesure à quel point l'État limite l'accès, pas si les armes sont bonnes ou mauvaises. Les progressistes qui s'opposent au contrôle étatique des armes, comme une partie de la gauche libertaire, ne sont pas d'accord."
+    "agree": "L'État renforce les contrôles, les saisies et les sanctions pénales contre la détention et le trafic illégaux d'armes à feu.",
+    "disagree": "Les contrôles et les peines pour armes illégales ne devraient pas être alourdis au-delà du cadre actuel.",
+    "agreeExample": "France, où la directive européenne « armes à feu » de 2017 a durci le marquage, la traçabilité et les contrôles en gendarmerie.",
+    "disagreeExample": "Pays où l'accent est mis sur la prévention sociale plutôt que sur le durcissement pénal, sans élargir les contrôles.",
+    "note": "La question porte sur la réponse sécuritaire de l'État (contrôles et répression du trafic), pas sur un « droit des civils à s'armer ». Ceux qui veulent moins d'État en général peuvent être en désaccord même s'ils condamnent les armes illégales."
   },
   {
     "id": "poder_10",
-    "agree": "Un adulte peut garder une arme à feu à domicile pour se défendre, sans avoir besoin d'une autorisation d'État difficile à obtenir.",
-    "disagree": "Garder une arme à feu à domicile est interdit ou fortement restreint.",
-    "agreeExample": "République tchèque, qui a ajouté le droit de se défendre avec une arme à sa Charte des droits fondamentaux en 2021.",
-    "disagreeExample": "Australie, où la légitime défense n'est pas acceptée comme motif pour un permis d'arme.",
-    "note": "La question mesure à quel point l'État limite l'accès, pas si les armes sont bonnes ou mauvaises."
+    "agree": "Filmer ou diffuser une intervention policière ne devrait pas exposer le citoyen à des poursuites, tant que le contenu reste factuel.",
+    "disagree": "L'État peut limiter ou sanctionner la diffusion d'images de forces de l'ordre pour protéger leur vie privée ou l'ordre public.",
+    "agreeExample": "France, où le Conseil constitutionnel a censuré en 2021 l'article 24 de la loi « sécurité globale » visant à pénaliser la diffusion d'images de policiers.",
+    "disagreeExample": "Espagne, où la diffusion d'images de forces de sécurité dans certains contextes peut relever de l'outrage ou entrave.",
+    "note": "La question mesure la liberté de contrôle citoyen face au pouvoir coercitif, pas le port d'armes. Ceux qui défendent la vie privée des agents mais acceptent le filmage sans poursuites automatiques peuvent hésiter au centre."
   },
   {
     "id": "poder_11",
@@ -1570,11 +1570,11 @@
   },
   {
     "id": "moral_05",
-    "agree": "Une partie des places à l'université est réservée selon la race, comme façon de réparer des inégalités historiques.",
-    "disagree": "Les places à l'université ne sont pas réservées selon la race.",
-    "agreeExample": "Brésil, dont la loi de quotas de 2012 réserve des places dans les universités fédérales aux étudiants noirs, métis et autochtones.",
-    "disagreeExample": "États-Unis, dont la Cour suprême a mis fin aux admissions tenant compte de la race en 2023.",
-    "note": "La question concerne les quotas fondés sur la race. Ceux qui soutiennent des quotas uniquement selon le revenu devraient penser seulement au critère racial. Ceux qui rejettent les quotas parce que l'État ne devrait pas traiter selon le groupe ne sont pas d'accord."
+    "agree": "L'accès à l'université ou aux grandes écoles peut favoriser explicitement les candidats issus de milieux défavorisés ou de territoires sous-représentés (ZEP, boursiers, cordées de la réussite, critères Parcoursup).",
+    "disagree": "L'accès à l'enseignement supérieur devrait reposer surtout sur le mérite scolaire, sans discrimination positive institutionnalisée.",
+    "agreeExample": "France, où Parcoursup intègre des critères de diversité sociale et où des programmes comme les cordées de la réussite orientent vers le supérieur.",
+    "disagreeExample": "Pays où l'admission repose quasi exclusivement sur les notes et concours, sans critère de origine sociale ou géographique.",
+    "note": "La question porte sur la discrimination positive sociale et territoriale, pas sur des quotas « race ». Ceux qui veulent seulement des bourses sans critère d'origine dans la sélection devraient penser au principe général de favoriser certains profils à l'admission."
   },
   {
     "id": "moral_06",
@@ -1593,11 +1593,11 @@
   },
   {
     "id": "moral_08",
-    "agree": "Je suis contre la réservation d'emplois du secteur public selon la race.",
-    "disagree": "Je suis favorable à la réservation d'emplois du secteur public selon la race.",
-    "agreeExample": "France, dont la Constitution exige l'égalité devant la loi sans distinction d'origine, de race ou de religion.",
-    "disagreeExample": "Brésil, dont la loi de 2025 réserve 30 % des places aux concours de la fonction publique aux candidats noirs, métis, autochtones et quilombolas.",
-    "note": "La question concerne les quotas fondés sur la race. Ceux qui soutiennent des quotas uniquement selon le revenu devraient penser seulement au critère racial."
+    "agree": "Les concours et nominations dans la fonction publique ne devraient pas imposer d'objectifs chiffrés de diversité ni de quotas par catégorie.",
+    "disagree": "Des objectifs chiffrés ou quotas sont acceptables dans la fonction publique pour corriger des déséquilibres de représentation.",
+    "agreeExample": "France, où l'article 6 de la Constitution consacre l'égalité devant la loi sans distinction d'origine et où les débats sur les « quotas » à l'ENA ou dans la haute fonction publique restent controversés.",
+    "disagreeExample": "Royaume-Uni, où le Civil Service publie des objectifs de diversité (genre, ethnicité) pour le recrutement, sans concours unique centralisé comme en France.",
+    "note": "La question vise les quotas ou objectifs chiffrés dans l'emploi public, pas la lutte contre les discriminations au cas par cas. Ceux qui soutiennent la transparence et les incitations sans chiffres obligatoires peuvent se situer au milieu."
   },
   {
     "id": "moral_09",
