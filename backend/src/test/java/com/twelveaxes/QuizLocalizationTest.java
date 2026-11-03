@@ -8,12 +8,15 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.twelveaxes.model.AnswerValue;
+import com.twelveaxes.model.QuestionHelp;
 import com.twelveaxes.model.QuizPayload;
 import com.twelveaxes.model.QuizResult;
 import com.twelveaxes.model.ResultRequest;
 import com.twelveaxes.model.SubmittedAnswer;
 import com.twelveaxes.service.QuizDataService;
 import java.util.List;
+import java.util.Objects;
+import java.util.stream.Stream;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
@@ -61,6 +64,65 @@ class QuizLocalizationTest {
                 .filteredOn(question -> "estrutura_01".equals(question.id()))
                 .singleElement()
                 .satisfies(question -> assertThat(question.text()).containsAnyOf("État", "gouvernement", "collectivités"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "poder_09".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("gendarmerie"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "moral_05".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("Parcoursup"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "economia_03".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("EDF"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "religiao_07".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("ostensibles"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "intervencao_01".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("France"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "imigracao_12".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("Ukraine"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "representacao_05".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("Conseil constitutionnel"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "representacao_12".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("française"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .noneMatch(question -> question.text().contains("quotas fondés sur la race"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> question.id().startsWith("representacao_"))
+                .noneMatch(question -> question.text().toLowerCase().contains("mon pays"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> question.id().startsWith("diplomacia_") || question.id().startsWith("comercio_"))
+                .noneMatch(question -> question.text().toLowerCase().contains("mon pays"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "diplomacia_07".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("dissuasion"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "comercio_11".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("agricole française"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> question.help() != null)
+                .allSatisfy(question -> assertThat(helpText(question.help())).doesNotContain("États-Unis"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> question.id().startsWith("diplomacia_")
+                        || question.id().startsWith("controle_")
+                        || question.id().startsWith("comercio_")
+                        || question.id().startsWith("tecnologia_")
+                        || question.id().startsWith("representacao_"))
+                .filteredOn(question -> question.help() != null)
+                .allSatisfy(question -> assertThat(helpText(question.help())).doesNotContain("États-Unis"));
         assertThat(dataService.getQuestionsForLang("fr"))
                 .noneMatch(question -> question.text().contains("Brasil") || question.text().contains(" deveria "));
         assertThat(dataService.getCountries("fr"))
@@ -115,5 +177,11 @@ class QuizLocalizationTest {
         assertThat(quiz.description()).contains("axes politiques");
         assertThat(quiz.axes()).anySatisfy(axis -> assertThat(axis.label()).isEqualTo("Structure"));
         assertThat(quiz.answerOptions()).anySatisfy(option -> assertThat(option.label()).isEqualTo("Tout à fait d'accord"));
+    }
+
+    private static String helpText(QuestionHelp help) {
+        return Stream.of(help.agree(), help.disagree(), help.note(), help.agreeExample(), help.disagreeExample())
+                .filter(Objects::nonNull)
+                .reduce("", String::concat);
     }
 }

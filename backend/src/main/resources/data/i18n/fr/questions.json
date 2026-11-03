@@ -81,83 +81,83 @@
   },
   {
     "id": "representacao_01",
-    "text": "Les élections libres doivent être maintenues même lorsqu'elles portent au pouvoir de mauvais gouvernements."
+    "text": "Les élections libres doivent être respectées même lorsqu'elles portent à la tête de l'État ou du gouvernement des majorités que l'on juge mauvaises."
   },
   {
     "id": "representacao_02",
-    "text": "En cas de crise grave, un dirigeant fort devrait pouvoir gouverner sans dépendre du pouvoir législatif."
+    "text": "En cas de crise grave (guerre, attentat, effondrement économique), le président devrait pouvoir gouverner par décrets sans l'accord préalable de l'Assemblée nationale."
   },
   {
     "id": "representacao_03",
-    "text": "L'opposition politique devrait avoir le droit de critiquer publiquement tout gouvernement."
+    "text": "L'opposition à l'Assemblée, au Sénat et dans la société civile doit pouvoir critiquer publiquement le gouvernement sans être punie."
   },
   {
     "id": "representacao_04",
-    "text": "Je préfère que les décisions soient prises par un petit groupe de dirigeants plutôt que le pouvoir soit réparti entre plusieurs institutions."
+    "text": "Je préfère concentrer les décisions au sommet (présidence, gouvernement restreint) plutôt que les répartir entre Assemblée, Sénat, Conseil constitutionnel et Conseil d'État."
   },
   {
     "id": "representacao_05",
-    "text": "Des juges indépendants devraient pouvoir annuler les décisions du gouvernement."
+    "text": "Le Conseil constitutionnel et les tribunaux administratifs devraient pouvoir annuler des décisions du gouvernement ou des lois votées par le Parlement."
   },
   {
     "id": "representacao_06",
-    "text": "Un bon dirigeant ne devrait pas être soumis à une limitation du nombre de mandats."
+    "text": "Un président ou un maire efficace ne devrait pas être limité à deux mandats (ou à un nombre fixe de mandats)."
   },
   {
     "id": "representacao_07",
-    "text": "Le suffrage secret et universel est non négociable, même pour les électeurs mal informés."
+    "text": "Le suffrage universel direct et secret reste non négociable, même si une partie des électeurs est peu informée."
   },
   {
     "id": "representacao_08",
-    "text": "Un dirigeant efficace devrait pouvoir rester au pouvoir sans faire face à des élections régulières."
+    "text": "Un dirigeant efficace (président de la République, premier ministre) devrait pouvoir rester au pouvoir sans affronter d'élections régulières."
   },
   {
     "id": "representacao_09",
-    "text": "Le peuple devrait pouvoir abroger des lois par référendum, sans passer par le pouvoir législatif."
+    "text": "Les citoyens devraient pouvoir abroger une loi ou imposer un texte par référendum, indépendamment du vote de l'Assemblée nationale."
   },
   {
     "id": "representacao_10",
-    "text": "Les dirigeants devraient être choisis selon leur compétence, la tradition ou la succession plutôt que par le vote populaire."
+    "text": "Les dirigeants devraient être choisis pour leur compétence ou leur légitimité institutionnelle plutôt que par le suffrage universel."
   },
   {
     "id": "representacao_11",
-    "text": "Les électeurs devraient pouvoir révoquer un mauvais responsable politique avant la fin de son mandat."
+    "text": "Les électeurs devraient pouvoir révoquer un président, un député ou un maire avant la fin de son mandat."
   },
   {
     "id": "representacao_12",
-    "text": "Je préférerais un régime autoritaire à la démocratie s'il accélérait le développement de mon pays."
+    "text": "Je préférerais un régime autoritaire stable à la démocratie parlementaire française si cela accélérait la modernisation économique du pays."
   },
   {
     "id": "representacao_13",
-    "text": "Je préfère l'alternance du pouvoir entre les partis à un même groupe qui gouverne pendant des décennies."
+    "text": "Je préfère l'alternance entre des familles politiques (majorité/opposition) à un même camp au pouvoir pendant des décennies."
   },
   {
     "id": "representacao_14",
-    "text": "Des experts sélectionnés pour leurs qualifications devraient gouverner sans être élus par le public."
+    "text": "Des experts (technocrates, hauts fonctionnaires) devraient gouverner la France sans passer par des élections populaires."
   },
   {
     "id": "representacao_15",
-    "text": "Ceux qui gouvernent devraient avoir le consentement et l'approbation des personnes affectées par leurs décisions."
+    "text": "Ceux qui gouvernent en France doivent avoir le consentement des citoyens affectés par leurs décisions."
   },
   {
     "id": "representacao_16",
-    "text": "Le droit de vote ne devrait pas être accordé à tous les adultes ; il devrait être restreint."
+    "text": "Le droit de vote ne devrait pas être accordé à tous les adultes : il pourrait exiger un niveau d'éducation, une naturalisation ancienne ou d'autres critères."
   },
   {
     "id": "representacao_17",
-    "text": "Je préférerais une société gouvernée par des assemblées populaires plutôt que par des dirigeants politiques."
+    "text": "Je préférerais une société où les lois sont adoptées par des assemblées citoyennes plutôt que par des élus professionnels à l'Assemblée nationale."
   },
   {
     "id": "representacao_18",
-    "text": "Gouverner efficacement compte davantage que garantir un espace à l'opposition."
+    "text": "Gouverner efficacement compte davantage que garantir à l'opposition parlementaire et médiatique un espace de critique."
   },
   {
     "id": "representacao_19",
-    "text": "Même un gouvernement élu à une très large majorité doit respecter tous les droits de l'opposition."
+    "text": "Même une majorité écrasante à l'Assemblée nationale doit respecter les droits de l'opposition (expression, amendements, commissions d'enquête)."
   },
   {
     "id": "representacao_20",
-    "text": "Je préfère un régime autoritaire stable à une démocratie instable."
+    "text": "Je préfère un régime autoritaire stable à une démocratie parlementaire instable (crises gouvernementales, blocages)."
   },
   {
     "id": "poder_01",
@@ -193,11 +193,11 @@
   },
   {
     "id": "poder_09",
-    "text": "L'accès des civils aux armes à feu devrait être sévèrement restreint par la loi."
+    "text": "Les contrôles en gendarmerie, les saisies et les peines pour détention ou trafic illégal d'armes à feu devraient être renforcés pour lutter contre la criminalité armée."
   },
   {
     "id": "poder_10",
-    "text": "Les adultes devraient être autorisés à détenir des armes à feu chez eux pour leur protection personnelle."
+    "text": "Les citoyens devraient pouvoir filmer et diffuser les interventions des forces de l'ordre sans risquer de poursuites pour diffamation ou atteinte à la vie privée."
   },
   {
     "id": "poder_11",
@@ -241,87 +241,87 @@
   },
   {
     "id": "imigracao_01",
-    "text": "Ceux qui immigrent dans un pays devraient apprendre la langue et adopter les coutumes locales."
+    "text": "Ceux qui s'installent en France devraient apprendre le français et respecter les principes républicains (laïcité, égalité, respect des lois)."
   },
   {
     "id": "imigracao_02",
-    "text": "Une société multiculturelle devrait accueillir plusieurs langues dans la vie quotidienne."
+    "text": "En France, plusieurs langues devraient coexister dans la vie quotidienne (services publics, médias, affichage), au-delà du seul français."
   },
   {
     "id": "imigracao_03",
-    "text": "Je soutiens la fermeture des frontières à l'immigration afin de préserver l'identité culturelle du pays."
+    "text": "Je soutiens une réduction drastique de l'immigration pour préserver l'identité culturelle française."
   },
   {
     "id": "imigracao_04",
-    "text": "Un pays devrait laisser les immigrants conserver leurs coutumes, même lorsqu'elles diffèrent des coutumes locales."
+    "text": "La France devrait laisser les personnes immigrées conserver leurs traditions, même lorsqu'elles diffèrent des usages républicains."
   },
   {
     "id": "imigracao_05",
-    "text": "Un pays devrait refuser l'entrée aux immigrants qui rejettent les coutumes locales."
+    "text": "La France devrait refuser l'entrée aux personnes qui rejettent la laïcité et les valeurs républicaines."
   },
   {
     "id": "imigracao_06",
-    "text": "Les immigrants ne devraient pas avoir à abandonner leurs coutumes pour bien vivre dans le pays."
+    "text": "Les personnes immigrées ne devraient pas avoir à renoncer à leurs coutumes pour vivre dignement en France."
   },
   {
     "id": "imigracao_07",
-    "text": "Je préfère préserver les traditions nationales plutôt que d'accueillir des coutumes étrangères."
+    "text": "Je préfère préserver les traditions républicaines et la culture historique de la France plutôt que d'accommoder des coutumes importées."
   },
   {
     "id": "imigracao_08",
-    "text": "La coexistence de différentes langues et cultures devrait être encouragée dans un pays."
+    "text": "La coexistence de différentes langues et cultures devrait être encouragée en France."
   },
   {
     "id": "imigracao_09",
-    "text": "Le pays devrait donner la préférence aux immigrants issus de cultures similaires à la sienne."
+    "text": "La France devrait favoriser l'immigration en provenance de la Francophonie et de l'Europe plutôt que de traiter toutes les origines à égalité."
   },
   {
     "id": "imigracao_10",
-    "text": "Les cultures apportées par les immigrants devraient avoir une place dans l'identité nationale d'un pays."
+    "text": "Les cultures apportées par l'immigration devraient faire partie de l'identité nationale française."
   },
   {
     "id": "imigracao_11",
-    "text": "Les personnes qui immigrent dans un pays devraient être tenues de s'adapter aux coutumes locales."
+    "text": "L'adaptation aux valeurs républicaines (langue, laïcité, respect des lois) devrait être exigée de toute personne immigrée."
   },
   {
     "id": "imigracao_12",
-    "text": "Mon pays devrait continuer à accueillir des immigrants provenant de pays confrontés à de graves crises."
+    "text": "La France devrait continuer à accueillir réfugiés et demandeurs d'asile fuyant des conflits graves (Ukraine, Syrie, Afghanistan, etc.)."
   },
   {
     "id": "imigracao_13",
-    "text": "La maîtrise de la langue principale du pays devrait être une priorité de la politique d'immigration."
+    "text": "La maîtrise du français devrait être une condition prioritaire pour obtenir un titre de séjour ou la naturalisation."
   },
   {
     "id": "imigracao_14",
-    "text": "Les immigrants ne devraient pas être jugés selon des coutumes attribuées à leur pays d'origine."
+    "text": "Les personnes immigrées ne devraient pas être jugées selon des stéréotypes liés à leur pays d'origine ou à leur religion."
   },
   {
     "id": "imigracao_15",
-    "text": "Les quartiers dont les résidents immigrés restent culturellement isolés créent des problèmes pour le pays."
+    "text": "Les quartiers où des populations immigrées restent séparées créent des problèmes d'intégration pour la République."
   },
   {
     "id": "imigracao_16",
-    "text": "Les enfants d'immigrants devraient aussi pouvoir étudier dans la langue de leurs parents dans des écoles bilingues."
+    "text": "Les enfants d'immigrés devraient pouvoir suivre un enseignement partiel dans la langue de leurs parents (écoles bilingues, cours de langue)."
   },
   {
     "id": "imigracao_17",
-    "text": "L'immigration devrait être limitée afin de préserver la culture prédominante du pays."
+    "text": "L'immigration devrait être limitée pour préserver la culture républicaine et la cohésion nationale."
   },
   {
     "id": "imigracao_18",
-    "text": "Les frontières devraient être ouvertes à toute personne pacifique."
+    "text": "Les frontières françaises devraient être ouvertes à toute personne pacifique, sans quotas ni sélection."
   },
   {
     "id": "imigracao_19",
-    "text": "Les immigrants qui rejettent les coutumes locales devraient perdre le droit de rester dans le pays."
+    "text": "Les personnes immigrées qui rejettent ouvertement les valeurs républicaines devraient perdre leur titre de séjour."
   },
   {
     "id": "imigracao_20",
-    "text": "Je préfère une identité de citoyen du monde à une identité nationale."
+    "text": "Je préfère une identité de citoyen européen ou du monde à une identité strictement française."
   },
   {
     "id": "diplomacia_01",
-    "text": "Un pays devrait maintenir des forces armées fortes pour obtenir le respect à l'étranger."
+    "text": "La France devrait maintenir des forces armées fortes (armée de terre, marine, armée de l'air, dissuasion) pour être respectée sur la scène internationale."
   },
   {
     "id": "diplomacia_02",
@@ -329,31 +329,31 @@
   },
   {
     "id": "diplomacia_03",
-    "text": "Mon pays devrait pouvoir lancer des frappes préventives contre des ennemis qui se préparent à attaquer."
+    "text": "La France devrait pouvoir lancer des frappes préventives contre des adversaires qui se préparent à l'attaquer, y compris hors du cadre strict de l'OTAN."
   },
   {
     "id": "diplomacia_04",
-    "text": "Je préfère éviter la guerre même lorsqu'elle pourrait profiter à mon pays."
+    "text": "Je préfère éviter la guerre même lorsqu'elle pourrait profiter à la France."
   },
   {
     "id": "diplomacia_05",
-    "text": "Mon pays devrait donner la priorité aux dépenses militaires même lorsque d'autres domaines ont besoin de ressources."
+    "text": "La France devrait donner la priorité aux dépenses militaires (LPM, crédits OPEX) même lorsque la santé, l'éducation ou d'autres budgets en ont besoin."
   },
   {
     "id": "diplomacia_06",
-    "text": "Le pays devrait rechercher des accords diplomatiques même s'il doit faire des concessions à ses adversaires."
+    "text": "La France devrait rechercher des accords diplomatiques même si cela implique des concessions envers des régimes hostiles."
   },
   {
     "id": "diplomacia_07",
-    "text": "Mon pays devrait développer des armes nucléaires."
+    "text": "La France devrait moderniser et renforcer sa dissuasion nucléaire (ogives, SNLE, Rafale porteurs) plutôt que réduire son arsenal."
   },
   {
     "id": "diplomacia_08",
-    "text": "Le pays devrait réduire ses dépenses militaires."
+    "text": "La France devrait réduire ses dépenses militaires et réallouer une partie du budget de la défense."
   },
   {
     "id": "diplomacia_09",
-    "text": "Le service militaire devrait être obligatoire pour préparer le pays à la guerre."
+    "text": "Le service national (SNU élargi ou service militaire) devrait redevenir obligatoire en France pour préparer la défense du pays."
   },
   {
     "id": "diplomacia_10",
@@ -361,7 +361,7 @@
   },
   {
     "id": "diplomacia_11",
-    "text": "Le pays devrait donner la priorité à la fabrication nationale d'armes pour sa défense."
+    "text": "La France devrait donner la priorité à la fabrication nationale d'armements (Dassault, Naval Group, Nexter) pour sa défense et l'export."
   },
   {
     "id": "diplomacia_12",
@@ -373,27 +373,27 @@
   },
   {
     "id": "diplomacia_14",
-    "text": "Mon pays devrait soutenir les tribunaux internationaux pour crimes de guerre, même lorsque des alliés sont jugés."
+    "text": "La France devrait soutenir la Cour pénale internationale pour les crimes de guerre, même lorsque des alliés ou des ressortissants français sont visés."
   },
   {
     "id": "diplomacia_15",
-    "text": "Mon pays devrait développer des armes autonomes létales."
+    "text": "La France devrait développer des armes autonomes létales (drones, systèmes d'IA) pour rester crédible au sein de l'OTAN."
   },
   {
     "id": "diplomacia_16",
-    "text": "Mon pays devrait dialoguer même avec des régimes hostiles avant de menacer une action militaire."
+    "text": "La France devrait dialoguer avec des régimes hostiles (Russie, Iran, etc.) avant de menacer une action militaire."
   },
   {
     "id": "diplomacia_17",
-    "text": "Mon pays devrait être prêt à déclencher une guerre si cela garantit ses intérêts vitaux."
+    "text": "La France devrait être prête à engager la guerre, seule ou en coalition, pour défendre ses intérêts vitaux (approvisionnements, sécurité européenne)."
   },
   {
     "id": "diplomacia_18",
-    "text": "Mon pays devrait abolir ses forces armées."
+    "text": "La France devrait abolir ses forces armées et reposer sa sécurité sur la diplomatie et la défense européenne."
   },
   {
     "id": "diplomacia_19",
-    "text": "Le pays devrait menacer d'une réponse militaire dévastatrice pour dissuader les attaques."
+    "text": "La France devrait menacer explicitement d'une réponse militaire dévastatrice, y compris nucléaire, pour dissuader toute agression."
   },
   {
     "id": "diplomacia_20",
@@ -401,119 +401,119 @@
   },
   {
     "id": "intervencao_01",
-    "text": "Aucun pays n'a le droit d'essayer de changer le gouvernement d'un autre pays."
+    "text": "La France n'a pas le droit de chercher à renverser ou imposer un régime à un autre État souverain."
   },
   {
     "id": "intervencao_02",
-    "text": "Mon pays devrait faire pression sur d'autres pays lorsque l'intérêt national est en jeu."
+    "text": "La France devrait faire pression (diplomatie, sanctions, économie) sur d'autres pays lorsque ses intérêts nationaux sont en jeu."
   },
   {
     "id": "intervencao_03",
-    "text": "Mon pays devrait éviter les alliances militaires qui pourraient l'entraîner dans des conflits à l'étranger."
+    "text": "La France devrait éviter les alliances militaires (OTAN, coalitions) qui pourraient l'entraîner automatiquement dans des guerres à l'étranger."
   },
   {
     "id": "intervencao_04",
-    "text": "La politique étrangère devrait donner la priorité à l'influence de mon pays sur ses voisins."
+    "text": "La politique étrangère française devrait prioriser l'influence de la France en Europe, au Maghreb et en Afrique francophone."
   },
   {
     "id": "intervencao_05",
-    "text": "Mon pays ne devrait pas envoyer de soldats à l'étranger, pas même pour des missions de maintien de la paix."
+    "text": "La France ne devrait pas envoyer de soldats à l'étranger, y compris pour des opérations de l'ONU ou de l'UE."
   },
   {
     "id": "intervencao_06",
-    "text": "Mon pays devrait exercer une pression diplomatique pour défendre ses intérêts à l'étranger."
+    "text": "La France devrait exercer une pression diplomatique pour défendre ses entreprises, ses ressortissants et ses intérêts à l'étranger."
   },
   {
     "id": "intervencao_07",
-    "text": "Mon pays ne devrait pas intervenir militairement, même pour arrêter un génocide dans un pays voisin."
+    "text": "Même face à un génocide dans un pays voisin, la France ne devrait pas intervenir militairement sans mandat international clair."
   },
   {
     "id": "intervencao_08",
-    "text": "Mon pays devrait être autorisé à imposer des sanctions lorsque ses intérêts sont menacés."
+    "text": "La France devrait pouvoir imposer des sanctions lorsque ses intérêts (énergie, sécurité, entreprises) sont menacés."
   },
   {
     "id": "intervencao_09",
-    "text": "Les conflits entre pays devraient être résolus par des organisations internationales, et non par les grandes puissances."
+    "text": "Les conflits internationaux devraient être réglés par l'ONU et le droit international, pas par des coalitions menées par les grandes puissances."
   },
   {
     "id": "intervencao_10",
-    "text": "Mon pays devrait exercer un leadership politique sur sa région."
+    "text": "La France devrait exercer un leadership politique en Europe et en Méditerranée."
   },
   {
     "id": "intervencao_11",
-    "text": "Mon pays devrait éviter les blocs qui exigent un alignement automatique avec d'autres puissances."
+    "text": "La France devrait éviter les blocs imposant un alignement automatique sur les décisions des États-Unis ou d'autres puissances."
   },
   {
     "id": "intervencao_12",
-    "text": "Mon pays devrait influencer les gouvernements voisins lorsque cela accroît sa sécurité."
+    "text": "La France devrait influencer les gouvernements du Sahel et du Maghreb lorsque cela renforce sa sécurité."
   },
   {
     "id": "intervencao_13",
-    "text": "Chaque nation devrait résoudre ses propres problèmes sans interférence extérieure."
+    "text": "Chaque nation devrait résoudre ses conflits sans ingérence extérieure, y compris celle de la France."
   },
   {
     "id": "intervencao_14",
-    "text": "Mon pays devrait être disposé à utiliser la force militaire pour protéger ses intérêts dans sa région."
+    "text": "La France devrait être prête à utiliser la force militaire pour protéger ses intérêts en Afrique ou en Méditerranée."
   },
   {
     "id": "intervencao_15",
-    "text": "Mon pays ne devrait pas imposer de sanctions aux pays dont il désapprouve les gouvernements."
+    "text": "La France ne devrait pas appliquer de sanctions unilatérales contre des pays dont elle désapprouve seulement le régime."
   },
   {
     "id": "intervencao_16",
-    "text": "Aucun traité international ne devrait compter davantage que l'intérêt national."
+    "text": "Aucun traité (UE, OTAN, accords internationaux) ne devrait primer sur l'intérêt national français lorsque les intérêts divergent."
   },
   {
     "id": "intervencao_17",
-    "text": "Mon pays devrait rester neutre dans les guerres, même sous la pression d'alliés."
+    "text": "La France devrait rester neutre dans les guerres entre tiers, même sous pression de ses alliés (États-Unis, UE)."
   },
   {
     "id": "intervencao_18",
-    "text": "La défense des intérêts nationaux devrait guider les actions de mon pays à l'étranger."
+    "text": "La défense des intérêts nationaux doit guider la diplomatie française avant toute autre considération."
   },
   {
     "id": "intervencao_19",
-    "text": "Mon pays ne devrait pas maintenir de bases militaires dans d'autres pays."
+    "text": "La France ne devrait pas maintenir de bases militaires permanentes à l'étranger (Djibouti, Émirats, Côte d'Ivoire, etc.)."
   },
   {
     "id": "intervencao_20",
-    "text": "Mon pays devrait faire pression sur les gouvernements voisins qui menacent ses citoyens."
+    "text": "La France devrait faire pression sur les gouvernements étrangers qui menacent ou discriminent ses ressortissants sur leur sol."
   },
   {
     "id": "economia_01",
-    "text": "Je soutiens une révolution pour redistribuer le pouvoir économique concentré entre les mains de quelques-uns."
+    "text": "Je soutiens des nationalisations ou des transferts massifs d'entreprises vers les salariés pour réduire la concentration du capital entre quelques grandes fortunes."
   },
   {
     "id": "economia_02",
-    "text": "Les services publics devraient être fournis par des entreprises privées lorsqu'il y a concurrence."
+    "text": "Lorsqu'il y a concurrence, des opérateurs privés devraient pouvoir assurer des services publics (télécoms, énergie, transport) plutôt que des monopoles publics."
   },
   {
     "id": "economia_03",
-    "text": "Les entreprises considérées comme stratégiquement importantes devraient rester sous contrôle public."
+    "text": "EDF, la SNCF, Orano et les autres entreprises stratégiques devraient rester sous contrôle public majoritaire."
   },
   {
     "id": "economia_04",
-    "text": "Les soins de santé devraient être assurés principalement par des entreprises privées."
+    "text": "La Sécurité sociale et l'hôpital public devraient céder la place à une assurance maladie et des cliniques principalement privées."
   },
   {
     "id": "economia_05",
-    "text": "Les grandes entreprises devraient appartenir à leurs travailleurs plutôt qu'à des propriétaires privés."
+    "text": "Les grandes entreprises devraient appartenir à leurs salariés (SCOP, participation) plutôt qu'à des actionnaires privés."
   },
   {
     "id": "economia_06",
-    "text": "Les routes et les prisons devraient pouvoir être gérées par des entreprises privées."
+    "text": "Autoroutes concédées, prisons ou hôpitaux publics devraient pouvoir être gérés par des sociétés privées plutôt que directement par l'État."
   },
   {
     "id": "economia_07",
-    "text": "Lorsque le marché exclut les pauvres, l'État devrait prendre directement en charge le service."
+    "text": "Lorsque le marché exclut les ménages modestes (logement, énergie, eau), l'État ou les collectivités devraient assurer le service directement."
   },
   {
     "id": "economia_08",
-    "text": "L'héritage familial devrait être protégé contre les politiques de redistribution de la richesse."
+    "text": "Les successions familiales et le patrimoine transmis devraient être protégés contre des prélèvements ou redistributions massifs."
   },
   {
     "id": "economia_09",
-    "text": "La santé, l'éducation et l'eau ne devraient pas fonctionner selon la logique du profit."
+    "text": "La Sécurité sociale, l'Éducation nationale et l'eau potable ne devraient pas fonctionner selon la logique du profit."
   },
   {
     "id": "economia_10",
@@ -521,43 +521,43 @@
   },
   {
     "id": "economia_11",
-    "text": "L'État devrait garantir un revenu minimum à chaque citoyen dans le besoin."
+    "text": "L'État devrait garantir un revenu minimum (RSA ou équivalent) à chaque personne en situation de besoin."
   },
   {
     "id": "economia_12",
-    "text": "La sécurité de l'emploi à vie des agents publics devrait être limitée ou supprimée."
+    "text": "Le statut de fonctionnaire titulaire (emploi à vie) devrait être réduit ou supprimé au profit d'une gestion plus souple du public."
   },
   {
     "id": "economia_13",
-    "text": "L'État devrait limiter le pouvoir des grandes entreprises privées."
+    "text": "L'État devrait limiter le pouvoir des grands groupes privés (concurrence, démantèlement, régulation sectorielle)."
   },
   {
     "id": "economia_14",
-    "text": "Les programmes d'aide financière directe devraient avoir une durée maximale."
+    "text": "Le RSA et les autres minima sociaux devraient être limités dans le temps pour inciter au retour à l'emploi."
   },
   {
     "id": "economia_15",
-    "text": "Mon pays devrait redistribuer les grands domaines ruraux par une réforme agraire."
+    "text": "La France devrait morceler ou exproprier les très grandes exploitations agricoles au profit de l'installation de jeunes agriculteurs."
   },
   {
     "id": "economia_16",
-    "text": "Les travailleurs devraient négocier les salaires directement avec les employeurs, sans syndicats."
+    "text": "Les salaires devraient être négociés directement entre salarié et employeur, sans mandat des syndicats."
   },
   {
     "id": "economia_17",
-    "text": "Les banques publiques devraient continuer à financer le développement du pays."
+    "text": "La Caisse des dépôts, Bpifrance et la Banque postale devraient continuer à financer l'industrie, le logement et les territoires."
   },
   {
     "id": "economia_18",
-    "text": "La propriété privée doit être respectée même lorsqu'elle génère une grande inégalité."
+    "text": "La propriété privée doit être respectée même lorsqu'elle génère une forte inégalité de patrimoine."
   },
   {
     "id": "economia_19",
-    "text": "Je préfère garder les entreprises d'État sous propriété publique même si elles pouvaient être vendues à leur valeur de marché."
+    "text": "Je préfère garder EDF, La Poste ou la SNCF sous contrôle public même si leur cession pourrait rapporter des recettes budgétaires."
   },
   {
     "id": "economia_20",
-    "text": "Les entreprises privées devraient avoir la priorité dans la gestion des services publics."
+    "text": "La gestion des services publics devrait privilégier la délégation au secteur privé (DSP, PPP) plutôt que l'exploitation directe par l'État."
   },
   {
     "id": "controle_01",
@@ -653,15 +653,15 @@
   },
   {
     "id": "comercio_04",
-    "text": "Mon pays devrait conclure des accords de libre-échange avec d'autres pays."
+    "text": "La France, au sein de l'UE, devrait conclure davantage d'accords de libre-échange (Mercosur, Indo-Pacifique, etc.)."
   },
   {
     "id": "comercio_05",
-    "text": "Mon pays devrait produire sur son territoire tout ce qu'il consomme, même si cela lui coûte beaucoup plus cher."
+    "text": "La France devrait viser l'autonomie en produisant sur son territoire tout ce qu'elle consomme, même si les prix en augmentent fortement."
   },
   {
     "id": "comercio_06",
-    "text": "Les produits étrangers devraient être soumis à peu de restrictions économiques à leur entrée dans le pays."
+    "text": "Les produits étrangers devraient être soumis à peu de restrictions économiques à leur entrée en France et dans l'Union européenne."
   },
   {
     "id": "comercio_07",
@@ -673,19 +673,19 @@
   },
   {
     "id": "comercio_09",
-    "text": "Il devrait être interdit aux entreprises étrangères de racheter les entreprises stratégiquement importantes de mon pays."
+    "text": "Il devrait être interdit aux entreprises étrangères de racheter des entreprises stratégiques françaises (énergie, défense, santé, télécoms)."
   },
   {
     "id": "comercio_10",
-    "text": "Mon pays devrait approfondir ses liens commerciaux avec d'autres pays."
+    "text": "La France devrait approfondir ses liens commerciaux avec l'UE et ses partenaires, même au-delà du marché unique."
   },
   {
     "id": "comercio_11",
-    "text": "La production alimentaire nationale devrait primer sur les importations bon marché."
+    "text": "La production agricole française (« France agricole », souveraineté alimentaire) devrait primer sur les importations bon marché."
   },
   {
     "id": "comercio_12",
-    "text": "Je suis favorable à ce que les investisseurs étrangers puissent investir plus facilement dans mon pays."
+    "text": "Je suis favorable à ce que les investisseurs étrangers puissent investir plus facilement en France, avec des règles allégées."
   },
   {
     "id": "comercio_13",
@@ -709,7 +709,7 @@
   },
   {
     "id": "comercio_18",
-    "text": "Les multinationales devraient être libres d'opérer dans mon pays, même si elles supplantent les entreprises locales."
+    "text": "Les multinationales devraient être libres d'opérer en France, même si elles supplantent les PME et les entreprises locales."
   },
   {
     "id": "comercio_19",
@@ -721,7 +721,7 @@
   },
   {
     "id": "religiao_01",
-    "text": "La religion est une affaire personnelle et ne devrait pas influencer les politiques publiques."
+    "text": "La religion est une affaire personnelle et ne devrait pas orienter les lois ni les politiques publiques de la République."
   },
   {
     "id": "religiao_02",
@@ -729,35 +729,35 @@
   },
   {
     "id": "religiao_03",
-    "text": "Les lois devraient être neutres et ne pas suivre les valeurs d'aucune religion."
+    "text": "Les lois de la République devraient rester laïques et indépendantes de toute Église ou culte."
   },
   {
     "id": "religiao_04",
-    "text": "Les lois du pays devraient refléter les valeurs de la religion majoritaire."
+    "text": "Les lois devraient davantage refléter les valeurs du catholicisme et des traditions chrétiennes historiques de la France."
   },
   {
     "id": "religiao_05",
-    "text": "Les églises et les temples devraient payer des impôts comme toute autre organisation."
+    "text": "Les associations cultuelles (églises, mosquées, temples) devraient payer l'impôt comme les autres organisations, sans régime dérogatoire."
   },
   {
     "id": "religiao_06",
-    "text": "La pratique religieuse devrait être encouragée dans la vie communautaire."
+    "text": "La pratique religieuse devrait être encouragée dans la vie des communes (fêtes, paroisses, associations)."
   },
   {
     "id": "religiao_07",
-    "text": "Les bâtiments publics, tels que les écoles et les tribunaux, ne devraient pas afficher de symboles religieux."
+    "text": "Dans les écoles publiques et les services de l'État, les signes ou tenues religieux ostensibles ne devraient pas être autorisés."
   },
   {
     "id": "religiao_08",
-    "text": "Mon pays devrait adopter officiellement une identité religieuse."
+    "text": "La France devrait abandonner la laïcité républicaine et reconnaître officiellement une religion d'État."
   },
   {
     "id": "religiao_09",
-    "text": "Les décisions politiques ne devraient pas être fondées sur des croyances religieuses."
+    "text": "Les décisions du gouvernement et du Parlement ne devraient pas reposer sur des arguments religieux."
   },
   {
     "id": "religiao_10",
-    "text": "Les traditions religieuses devraient être transmises aux générations futures."
+    "text": "Les traditions religieuses (cultes, rites, enseignements) devraient être transmises aux générations futures."
   },
   {
     "id": "religiao_11",
@@ -765,19 +765,19 @@
   },
   {
     "id": "religiao_12",
-    "text": "La société devrait laisser davantage de place à la foi religieuse."
+    "text": "La société française devrait laisser davantage de place à la foi et aux cultes dans la vie publique."
   },
   {
     "id": "religiao_13",
-    "text": "Les fêtes religieuses ne devraient pas être des jours fériés nationaux."
+    "text": "Les fêtes chrétiennes (Noël, Pâques, Ascension…) ne devraient plus être jours fériés légaux."
   },
   {
     "id": "religiao_14",
-    "text": "Le mariage devrait être reconnu comme une institution religieuse."
+    "text": "Le mariage devrait être reconnu avant tout comme institution religieuse, et non seulement comme contrat civil à la mairie."
   },
   {
     "id": "religiao_15",
-    "text": "Le mot « Dieu » ne devrait pas apparaître dans la constitution."
+    "text": "Le mot « Dieu » ne devrait pas apparaître dans la Constitution de la Ve République."
   },
   {
     "id": "religiao_16",
@@ -785,7 +785,7 @@
   },
   {
     "id": "religiao_17",
-    "text": "La religion ne devrait pas faire partie de l'éducation des jeunes enfants."
+    "text": "L'enseignement religieux confessionnel ne devrait pas avoir lieu dans les écoles publiques (hors cadres dérogatoires comme l'Alsace-Moselle)."
   },
   {
     "id": "religiao_18",
@@ -793,11 +793,11 @@
   },
   {
     "id": "religiao_19",
-    "text": "La morale publique devrait être fondée sur des principes qui ne dépendent pas de la croyance en Dieu."
+    "text": "La morale publique en France devrait reposer sur des principes laïques, valables indépendamment de la croyance en Dieu."
   },
   {
     "id": "religiao_20",
-    "text": "L'État devrait protéger la foi religieuse comme partie de l'identité nationale."
+    "text": "L'État devrait défendre le christianisme (ou le catholicisme) comme pilier de l'identité nationale française."
   },
   {
     "id": "moral_01",
@@ -817,7 +817,7 @@
   },
   {
     "id": "moral_05",
-    "text": "Je soutiens les quotas fondés sur la race dans les admissions à l'université."
+    "text": "Je soutiens des mesures de discrimination positive dans l'accès à l'enseignement supérieur (Parcoursup, grandes écoles) pour réduire les inégalités sociales et territoriales."
   },
   {
     "id": "moral_06",
@@ -829,7 +829,7 @@
   },
   {
     "id": "moral_08",
-    "text": "Je m'oppose aux quotas fondés sur la race pour les emplois de la fonction publique."
+    "text": "Je m'oppose aux objectifs chiffrés de diversité ou aux quotas dans les concours de la fonction publique et les nominations aux hautes fonctions."
   },
   {
     "id": "moral_09",
