@@ -1,0 +1,67 @@
+{
+  "_comment": "Présidentielle FR 2012 — 10 candidats parrainés. Nouveaux profils : Hollande, Sarkozy, Joly, Bayrou.",
+  "electionYear": 2012,
+  "batchSize": 6,
+  "existingCandidates": [
+    { "id": "marine-le-pen", "partyId": "front-national-2012" },
+    { "id": "jean-luc-melenchon", "partyId": "front-de-gauche-2012" },
+    { "id": "nicolas-dupont-aignan", "partyId": "debout-la-france" },
+    { "id": "philippe-poutou", "partyId": "npa-franca" },
+    { "id": "nathalie-arthaud", "partyId": "lutte-ouviere" },
+    { "id": "jacques-cheminade", "partyId": "solidarite-et-progres" }
+  ],
+  "candidates": [
+    {
+      "id": "francois-hollande",
+      "name": "François Hollande",
+      "role": {
+        "pt": "Candidato PS em 2012",
+        "en": "2012 PS presidential candidate",
+        "fr": "Candidat PS à la présidentielle 2012"
+      },
+      "lifespan": "1954–presente",
+      "religions": [],
+      "commonsTitle": "François Hollande",
+      "partyId": "partido-socialista-franca-2012"
+    },
+    {
+      "id": "nicolas-sarkozy",
+      "name": "Nicolas Sarkozy",
+      "role": {
+        "pt": "Presidente UMP em 2012",
+        "en": "2012 UMP incumbent president",
+        "fr": "Président sortant UMP en 2012"
+      },
+      "lifespan": "1955–presente",
+      "religions": ["catholic"],
+      "commonsTitle": "Nicolas Sarkozy",
+      "partyId": "ump-2012"
+    },
+    {
+      "id": "eva-joly",
+      "name": "Eva Joly",
+      "role": {
+        "pt": "Candidata EELV em 2012",
+        "en": "2012 EELV presidential candidate",
+        "fr": "Candidate EELV à la présidentielle 2012"
+      },
+      "lifespan": "1943–presente",
+      "religions": [],
+      "commonsTitle": "Eva Joly",
+      "partyId": "europe-ecologie-les-verts-2012"
+    },
+    {
+      "id": "francois-bayrou",
+      "name": "François Bayrou",
+      "role": {
+        "pt": "Candidato MoDem em 2012",
+        "en": "2012 MoDem presidential candidate",
+        "fr": "Candidat MoDem à la présidentielle 2012"
+      },
+      "lifespan": "1951–presente",
+      "religions": ["catholic"],
+      "commonsTitle": "François Bayrou",
+      "partyId": "mouvement-democrate-2012"
+    }
+  ]
+}

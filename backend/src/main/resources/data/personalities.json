@@ -9905,5 +9905,61 @@
     "religions": [
       "catholic"
     ]
+  },
+  {
+    "id": "francois-hollande",
+    "name": "François Hollande",
+    "role": "Candidato PS em 2012",
+    "category": "politico",
+    "lifespan": "1954–presente",
+    "description": "Primeiro-secretário do PS e candidato vencedor de 2012, defendeu justiça fiscal, emprego público, imposto de 75% sobre milionários, laicidade, europeísmo social e ruptura com o sarkozysmo antes do virage de austeridade no mandato.",
+    "imagePath": "/personalities/portraits/francois-hollande.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Hollande",
+    "imageNote": "Retrato de François Hollande via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "nicolas-sarkozy",
+    "name": "Nicolas Sarkozy",
+    "role": "Presidente UMP em 2012",
+    "category": "politico",
+    "lifespan": "1955–presente",
+    "description": "Presidente UMP candidato à reeleição em 2012, defendeu ordem republicana, reforma trabalhista, aliança franco-alemã (Merkozy), laicidade, firmeza migratória, atlantismo e direita reformista antes da derrota para Hollande.",
+    "imagePath": "/personalities/portraits/nicolas-sarkozy.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Nicolas_Sarkozy",
+    "imageNote": "Retrato de Nicolas Sarkozy via Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "eva-joly",
+    "name": "Eva Joly",
+    "role": "Candidata EELV em 2012",
+    "category": "politico",
+    "lifespan": "1943–presente",
+    "description": "Magistrada noruegues-francesa e candidata EELV de 2012, defendeu ecologia, justiça fiscal internacional, laicidade, antinuclearismo, transparência política e frente verde contra Sarkozy e Le Pen.",
+    "imagePath": "/personalities/portraits/eva-joly.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Eva_Joly",
+    "imageNote": "Retrato de Eva Joly via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "francois-bayrou",
+    "name": "François Bayrou",
+    "role": "Candidato MoDem em 2012",
+    "category": "politico",
+    "lifespan": "1951–presente",
+    "description": "Fundador do MoDem e candidato centrista de 2012 (~9%), defendeu equilíbrio fiscal, moral republicana, educação, laicidade, europeísmo moderado e terceira via entre PS e UMP.",
+    "imagePath": "/personalities/portraits/francois-bayrou.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Bayrou",
+    "imageNote": "Retrato de François Bayrou via Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ]
   }
 ]
