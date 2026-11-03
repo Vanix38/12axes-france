@@ -25,7 +25,9 @@ const DATA_DIR = resolve(ROOT, '../backend/src/main/resources/data');
 const CATALOGUE_ONLY = process.argv.includes('--catalogue-only');
 const DIST = join(ROOT, CATALOGUE_ONLY ? 'node_modules/.cache/catalogue-pages' : 'dist');
 const SITE = (process.env.PUBLIC_SITE_URL || 'https://12axes.vercel.app').replace(/\/+$/, '');
+// Dev catalogue cache (--catalogue-only) sert les URLs à la racine du serveur Vite, pas sous VITE_BASE_PATH.
 const PATH_PREFIX = (() => {
+  if (CATALOGUE_ONLY) return '';
   const raw = (process.env.VITE_BASE_PATH || '/').trim();
   if (!raw || raw === '/') return '';
   return raw.replace(/\/+$/, '');
