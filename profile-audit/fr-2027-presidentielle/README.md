@@ -1,6 +1,6 @@
 # Présidentielle française 2027 — pipeline `/new_personality`
 
-30 candidats déclarés/désignés absents du catalogue (hors Mélenchon et Zemmour déjà présents).
+26 candidats déclarés/désignés avec portrait Wikimedia Commons (hors Mélenchon et Zemmour déjà présents). Quatre candidats sans image Commons ont été exclus du catalogue.
 
 ## Fichiers
 
@@ -11,7 +11,7 @@
 ## Commandes (depuis la racine du repo)
 
 ```bash
-# Initialiser STATE.json.personality.pending (30 ids)
+# Initialiser STATE.json.personality.pending (26 ids)
 python3 profile-audit/fr-2027-presidentielle/batch.py init-state
 
 # Lot de 6 : métadonnées + portraits + entrée FR

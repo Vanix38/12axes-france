@@ -11696,23 +11696,6 @@
     }
   },
   {
-    "personalityId": "selma-labib",
-    "vector": {
-      "estrutura": 37.9,
-      "representacao": 84.0,
-      "poder": 25.4,
-      "imigracao": 9.3,
-      "diplomacia": 39.7,
-      "intervencao": 61.4,
-      "economia": 92.5,
-      "controle": 85.3,
-      "comercio": 64.5,
-      "religiao": 78.6,
-      "moral": 69.3,
-      "tecnologia": 36.9
-    }
-  },
-  {
     "personalityId": "francis-lalanne",
     "vector": {
       "estrutura": 30.7,
@@ -11931,57 +11914,6 @@
       "religiao": 65.2,
       "moral": 16.0,
       "tecnologia": 48.7
-    }
-  },
-  {
-    "personalityId": "benoit-mathieu",
-    "vector": {
-      "estrutura": 70.0,
-      "representacao": 83.5,
-      "poder": 31.8,
-      "imigracao": 54.5,
-      "diplomacia": 27.8,
-      "intervencao": 72.1,
-      "economia": 38.9,
-      "controle": 35.4,
-      "comercio": 52.0,
-      "religiao": 82.1,
-      "moral": 64.5,
-      "tecnologia": 41.7
-    }
-  },
-  {
-    "personalityId": "antoine-mikolajczak",
-    "vector": {
-      "estrutura": 53.3,
-      "representacao": 95.4,
-      "poder": 43.7,
-      "imigracao": 41.4,
-      "diplomacia": 44.3,
-      "intervencao": 38.7,
-      "economia": 54.4,
-      "controle": 61.6,
-      "comercio": 74.6,
-      "religiao": 78.6,
-      "moral": 65.7,
-      "tecnologia": 58.3
-    }
-  },
-  {
-    "personalityId": "manolo-mlekuz",
-    "vector": {
-      "estrutura": 67.6,
-      "representacao": 90.6,
-      "poder": 28.2,
-      "imigracao": 45.0,
-      "diplomacia": 27.8,
-      "intervencao": 68.6,
-      "economia": 46.0,
-      "controle": 45.0,
-      "comercio": 50.8,
-      "religiao": 78.6,
-      "moral": 68.1,
-      "tecnologia": 65.5
     }
   }
 ]

@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-11-03T08:41:05Z",
+  "lastUpdated": "2026-11-03T08:43:17Z",
   "personality": {
-    "totalProfiles": 697,
+    "totalProfiles": 693,
     "pending": [],
     "done": [
       "lenin",
@@ -697,11 +697,7 @@
       "marine-tondelier",
       "gabriel-attal",
       "david-lisnard",
-      "bruno-retailleau",
-      "selma-labib",
-      "manolo-mlekuz",
-      "benoit-mathieu",
-      "antoine-mikolajczak"
+      "bruno-retailleau"
     ],
     "lastUpdated": "2026-10-05T19:27:12Z",
     "audited": 509,
@@ -1316,7 +1312,7 @@
       "polonia-socialista"
     ]
   },
-  "totalProfiles": 1189,
+  "totalProfiles": 1185,
   "party": {
     "totalProfiles": 203,
     "pending": [],
