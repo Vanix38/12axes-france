@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-11-03T08:43:17Z",
+  "lastUpdated": "2026-11-03T08:50:42Z",
   "personality": {
     "totalProfiles": 693,
     "pending": [],
@@ -1315,7 +1315,21 @@
   "totalProfiles": 1185,
   "party": {
     "totalProfiles": 203,
-    "pending": [],
+    "pending": [
+      "lutte-ouviere",
+      "upr",
+      "partido-socialista-franca",
+      "les-ecologistes",
+      "les-ruches",
+      "debout-la-france",
+      "place-publique",
+      "revolution-permanente",
+      "parti-animaliste",
+      "horizons",
+      "les-patriotes",
+      "parti-comuniste-frances",
+      "debout"
+    ],
     "done": [
       "nsdap",
       "partido-republicano-eua",
@@ -1519,7 +1533,8 @@
       "forza-italia",
       "avante",
       "refah-partisi",
-      "partido-federalista-eua"
+      "partido-federalista-eua",
+      "solution-democratique"
     ]
   }
 }
