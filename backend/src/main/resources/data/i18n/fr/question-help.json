@@ -925,34 +925,34 @@
   },
   {
     "id": "economia_01",
-    "agree": "Une rupture révolutionnaire est acceptable pour retirer le pouvoir économique à quelques-uns et le redistribuer.",
-    "disagree": "Le pouvoir économique ne devrait pas être redistribué par la révolution, que ce soit parce que l'on préfère des réformes légales ou que l'on ne veut pas de redistribution.",
-    "agreeExample": "Mexique, dont la révolution de 1910 a mené à la réforme agraire inscrite dans sa Constitution de 1917.",
-    "disagreeExample": "Brésil, qui redistribue les revenus via Bolsa Família, créée par la loi en 2004.",
-    "note": "La question combine redistribution et révolution. Ceux qui veulent redistribuer par des moyens légaux devraient penser seulement à la redistribution."
+    "agree": "Des nationalisations ou des transferts massifs vers les salariés sont souhaitables pour réduire la concentration du capital.",
+    "disagree": "Le capital ne devrait pas être massivement nationalisé ou transféré ; on préfère le statu quo ou des réformes limitées.",
+    "agreeExample": "France, qui a nationalisé plusieurs banques et l'industrie en 1945-1946, puis EDF, GDF et autres secteurs stratégiques.",
+    "disagreeExample": "Royaume-Uni sous Thatcher, qui a privatisé British Telecom, British Gas et d'autres entreprises publiques dans les années 1980.",
+    "note": "La question mesure l'appétit pour une redistribution structurelle du capital (public ou salariés), pas seulement des impôts ou des prestations."
   },
   {
     "id": "economia_02",
-    "agree": "Là où il y a concurrence, comme dans les transports ou les télécoms, des entreprises privées fournissent le service à la place de l'État.",
-    "disagree": "Ces services restent à l'État, même lorsque des entreprises pourraient se faire concurrence.",
-    "agreeExample": "Royaume-Uni, qui a privatisé British Telecom en 1984 et British Gas en 1986.",
+    "agree": "Là où il y a concurrence (télécoms, énergie, transport), des opérateurs privés peuvent remplacer ou concurrencer les monopoles publics.",
+    "disagree": "Ces services restent sous contrôle public ou régulés sans ouverture à la concurrence privée.",
+    "agreeExample": "France, qui a ouvert les télécoms à la concurrence en 1998 et confié une partie du réseau ferroviaire à des opérateurs privés.",
     "disagreeExample": "Uruguay, où l'entreprise publique Antel détient encore le monopole des téléphones fixes.",
     "note": "La question compare l'État aux entreprises privées. Ceux qui veulent que la communauté ou les travailleurs eux-mêmes gèrent le service, sans État ni entreprise, peuvent répondre Neutre."
   },
   {
     "id": "economia_03",
-    "agree": "Les entreprises des secteurs vitaux, comme le pétrole, l'énergie et les télécoms, restent sous contrôle de l'État.",
-    "disagree": "Les entreprises de ces secteurs peuvent être privées, comme n'importe quelles autres.",
-    "agreeExample": "Norvège, dont l'État possède environ les deux tiers de la compagnie pétrolière Equinor.",
-    "disagreeExample": "Royaume-Uni, qui a vendu ses dernières actions de BP en 1987.",
+    "agree": "EDF, la SNCF, Orano et autres entreprises stratégiques restent sous contrôle public majoritaire.",
+    "disagree": "Ces entreprises peuvent être privatisées ou majoritairement privées comme n'importe quelle société cotée.",
+    "agreeExample": "France, où l'État détient encore des participations majoritaires ou stratégiques dans l'énergie, le nucléaire et le rail.",
+    "disagreeExample": "Royaume-Uni, qui a privatisé British Rail dans les années 1990.",
     "note": "Cela mesure le contrôle public des entreprises stratégiques. Ceux qui veulent un contrôle des travailleurs ou de la communauté, pas de l'État, devraient penser seulement à savoir s'ils restent hors des mains de propriétaires privés."
   },
   {
     "id": "economia_04",
-    "agree": "Des hôpitaux et assureurs privés fournissent la majeure partie des soins, l'État restant hors de la prestation.",
-    "disagree": "La majeure partie des soins est fournie par l'État, comme dans un service national de santé.",
+    "agree": "La Sécurité sociale et l'hôpital public cèdent la place à une assurance maladie et des cliniques principalement privées.",
+    "disagree": "La Sécurité sociale et l'hôpital public restent le socle de la prise en charge des soins.",
     "agreeExample": "États-Unis, où la plupart des gens obtiennent une assurance santé via des employeurs privés.",
-    "disagreeExample": "Royaume-Uni, dont le National Health Service fournit la plupart des soins gratuitement au moment de l'utilisation.",
+    "disagreeExample": "France, où l'Assurance maladie et les hôpitaux publics couvrent l'essentiel des soins, avec compléments privés optionnels.",
     "note": "La question compare l'État aux entreprises privées. Ceux qui veulent que la communauté ou les travailleurs eux-mêmes gèrent le service, sans État ni entreprise, peuvent répondre Neutre."
   },
   {
@@ -965,9 +965,9 @@
   },
   {
     "id": "economia_06",
-    "agree": "Des entreprises privées peuvent gérer routes, péages et prisons à la place de l'État.",
-    "disagree": "Les routes et les prisons sont gérées uniquement par l'État.",
-    "agreeExample": "Chili, qui a confié ses principales autoroutes à des concessionnaires privés depuis les années 1990.",
+    "agree": "Autoroutes concédées, prisons ou hôpitaux publics peuvent être gérés par des sociétés privées sous contrat.",
+    "disagree": "Ces infrastructures et services restent gérés directement par l'État ou ses établissements publics.",
+    "agreeExample": "France, où la majorité des autoroutes est exploitée par des sociétés concessionnaires privées depuis les années 1970.",
     "disagreeExample": "Allemagne, où les autoroutes sont gérées par l'entreprise publique Autobahn.",
     "note": "La question compare l'État aux entreprises privées. Ceux qui veulent que la communauté ou les travailleurs eux-mêmes gèrent le service, sans État ni entreprise, peuvent répondre Neutre."
   },
@@ -1027,17 +1027,19 @@
   },
   {
     "id": "economia_14",
-    "agree": "Les programmes d'aide en espèces ont une durée maximale, après laquelle la personne cesse de les recevoir.",
-    "disagree": "Les programmes d'aide en espèces n'ont pas de durée maximale et continuent aussi longtemps que le besoin dure.",
-    "agreeExample": "États-Unis, où l'aide fédérale en espèces est limitée à cinq ans sur une vie.",
-    "disagreeExample": "Allemagne, où le revenu de base n'a pas de durée maximale."
+    "agree": "Le RSA et les minima sociaux ont une durée maximale, après laquelle la personne cesse de les recevoir.",
+    "disagree": "Le RSA et les minima sociaux n'ont pas de plafond de durée tant que le besoin est avéré.",
+    "agreeExample": "États-Unis, où l'aide fédérale en espèces (TANF) est limitée à cinq ans sur une vie.",
+    "disagreeExample": "France, où le RSA n'a pas de durée maximale légale tant que les conditions d'attribution sont remplies.",
+    "note": "La question porte sur une limite dans le temps, pas sur l'existence même des minima sociaux."
   },
   {
     "id": "economia_15",
-    "agree": "Les grands domaines ruraux sont démantelés et remis à des familles sans terre par une réforme agraire.",
-    "disagree": "Les grands domaines ruraux ne sont pas redistribués par une réforme agraire.",
+    "agree": "Les très grandes exploitations agricoles sont morcelées ou expropriées au profit de jeunes agriculteurs ou de la SAFER.",
+    "disagree": "Les grandes propriétés agricoles ne sont pas redistribuées par une réforme agraire.",
     "agreeExample": "Japon, qui a acheté des terres aux propriétaires et les a vendues à leurs fermiers à partir de 1946.",
-    "disagreeExample": "Argentine, qui n'a jamais mené de réforme agraire redistributive."
+    "disagreeExample": "France, où la SAFER intervient au cas par cas mais où il n'existe pas de réforme agraire généralisée.",
+    "note": "La question mesure l'appétit pour une redistribution foncière, pas la régulation environnementale des exploitations."
   },
   {
     "id": "economia_16",
@@ -1049,10 +1051,11 @@
   },
   {
     "id": "economia_17",
-    "agree": "Les banques publiques continuent de financer le développement du pays.",
-    "disagree": "Le financement du développement est laissé aux banques privées, sans banques publiques.",
-    "agreeExample": "Allemagne, dont la banque publique KfW finance le logement, l'énergie et les petites entreprises.",
-    "disagreeExample": "États-Unis, qui n'ont pas de banque nationale de développement pour l'investissement intérieur."
+    "agree": "La Caisse des dépôts, Bpifrance et la Banque postale continuent de financer l'industrie, le logement et les territoires.",
+    "disagree": "Le financement de l'économie réelle devrait reposer surtout sur les banques commerciales privées.",
+    "agreeExample": "France, où Bpifrance et la Caisse des dépôts soutiennent PME, logement social et transition énergétique.",
+    "disagreeExample": "États-Unis, qui n'ont pas d'équivalent centralisé à Bpifrance pour l'investissement industriel.",
+    "note": "La question porte sur le rôle des banques publiques de développement, pas sur la Banque centrale."
   },
   {
     "id": "economia_18",
@@ -1063,17 +1066,17 @@
   },
   {
     "id": "economia_19",
-    "agree": "Les entreprises publiques restent sous contrôle public, même si elles pourraient être vendues à un bon prix.",
-    "disagree": "Les entreprises publiques peuvent être vendues à la valeur du marché.",
-    "agreeExample": "Uruguay, dont les électeurs ont rejeté la vente d'entreprises d'État lors d'un référendum de 1992.",
-    "disagreeExample": "Brésil, qui a vendu Embraer en 1994 et Vale en 1997.",
+    "agree": "EDF, La Poste, la SNCF et autres entreprises publiques restent sous contrôle public, même si une cession rapporterait des recettes.",
+    "disagree": "Ces entreprises peuvent être vendues à leur valeur de marché lorsque cela sert les finances publiques.",
+    "agreeExample": "France, où les gouvernements successifs ont maintenu EDF sous contrôle public avant la réouverture partielle du capital en 2005.",
+    "disagreeExample": "Royaume-Uni, qui a privatisé British Telecom, British Gas et British Airways dans les années 1980.",
     "note": "Cela mesure si les entreprises publiques devraient quitter le contrôle public. Ceux qui veulent qu'elles passent aux travailleurs, pas à des propriétaires privés, peuvent répondre Neutre."
   },
   {
     "id": "economia_20",
-    "agree": "Dans la gestion des services publics, la priorité est de les confier à des entreprises privées, pas à l'État.",
-    "disagree": "Dans la gestion des services publics, la priorité est de les garder à l'État.",
-    "agreeExample": "Chili, dont les réformes de 1981 ont confié les retraites et une grande part de l'assurance santé à des entreprises privées.",
+    "agree": "Les services publics devraient être confiés en priorité au secteur privé via délégations (DSP, PPP) plutôt qu'exploités directement par l'État.",
+    "disagree": "Les services publics devraient rester gérés directement par l'État ou ses établissements publics.",
+    "agreeExample": "France, où l'eau, l'assainissement ou les transports urbains sont souvent gérés par des entreprises privées en délégation de service public.",
     "disagreeExample": "Norvège, où les hôpitaux appartiennent à des trusts de santé publics depuis 2002.",
     "note": "La question compare l'État aux entreprises privées. Ceux qui veulent que la communauté ou les travailleurs eux-mêmes gèrent le service, sans État ni entreprise, peuvent répondre Neutre."
   },
@@ -1402,18 +1405,18 @@
   },
   {
     "id": "religiao_04",
-    "agree": "Les lois du pays reflètent les valeurs de la religion majoritaire, comme dans les jours fériés, les coutumes et les règles morales.",
-    "disagree": "Les lois du pays ne reflètent pas les valeurs de la religion majoritaire.",
-    "agreeExample": "Malte, dont la Constitution donne à l'Église catholique le devoir et le droit d'enseigner quels principes sont justes et injustes.",
-    "disagreeExample": "Inde, dont la Constitution se déclare État laïque.",
-    "note": "Même ceux qui n'ont pas la foi peuvent être d'accord, s'ils voient la religion comme une part de la tradition et de l'identité du pays."
+    "agree": "Les lois reflètent davantage le catholicisme et les traditions chrétiennes (moral, calendrier, famille) que la stricte neutralité laïque.",
+    "disagree": "Les lois restent laïques et n'alignent pas la République sur une religion majoritaire.",
+    "agreeExample": "Pologne, où l'Église catholique pèse fortement sur le débat législatif (IVG, éducation).",
+    "disagreeExample": "France, où la loi de 1905 sépare les cultes de l'État et où le mariage civil précède toute cérémonie religieuse.",
+    "note": "Même ceux qui n'ont pas la foi peuvent être d'accord, s'ils voient le christianisme comme socle culturel de la nation."
   },
   {
     "id": "religiao_05",
-    "agree": "Les églises et temples paient des impôts comme toute autre organisation, sans exemption spéciale.",
-    "disagree": "Les églises et temples bénéficient d'un traitement fiscal différent, comme une exonération d'impôt.",
+    "agree": "Les associations cultuelles paient l'impôt comme les autres organisations, sans régime dérogatoire (hors biens strictement cultuels).",
+    "disagree": "Les cultes conservent un régime fiscal et patrimonial dérogatoire (exonérations, conventions de 1905).",
     "agreeExample": "Italie, qui depuis 2012 prélève un impôt foncier sur les bâtiments d'église utilisés commercialement.",
-    "disagreeExample": "Brésil, dont la Constitution exonère d'impôts les lieux de culte.",
+    "disagreeExample": "France, où les associations cultuelles bénéficient d'exonérations et où l'État entretient certains édifices religieux (1905).",
     "note": "La question porte sur le rôle de l'État, pas sur votre foi personnelle. Ceux qui pensent que personne ne devrait payer certains impôts, églises ou non, devraient penser seulement à savoir si les églises ont un traitement spécial."
   },
   {
@@ -1426,18 +1429,18 @@
   },
   {
     "id": "religiao_07",
-    "agree": "Les écoles, tribunaux et autres bâtiments publics n'affichent pas de symboles religieux, comme des crucifix.",
-    "disagree": "Les bâtiments publics peuvent afficher des symboles religieux.",
-    "agreeExample": "Allemagne, dont la Cour constitutionnelle a jugé en 1995 que la Bavière ne pouvait pas exiger des crucifix dans les salles de classe.",
-    "disagreeExample": "Italie, où la Cour européenne des droits de l'homme a autorisé les crucifix dans les salles de classe en 2011.",
+    "agree": "Dans les écoles publiques et les services de l'État, les signes ou tenues religieux ostensibles sont interdits.",
+    "disagree": "Les agents ou élèves peuvent porter des signes religieux visibles dans les écoles publiques et services publics.",
+    "agreeExample": "France, dont la loi de 2004 interdit les signes religieux ostensibles à l'école publique.",
+    "disagreeExample": "Royaume-Uni, où de nombreuses écoles publiques autorisent le voile ou d'autres signes selon la direction.",
     "note": "La question porte sur le rôle de l'État, pas sur votre foi personnelle : une personne religieuse qui défend un État neutre peut être d'accord."
   },
   {
     "id": "religiao_08",
-    "agree": "L'État se déclare officiellement lié à une religion, comme dans une religion d'État.",
-    "disagree": "L'État n'adopte officiellement aucune religion.",
+    "agree": "La France abandonne la laïcité républicaine et reconnaît officiellement une religion d'État.",
+    "disagree": "La France reste un État laïc sans religion officielle.",
     "agreeExample": "Danemark, dont la Constitution fait de l'Église évangélique luthérienne l'église nationale.",
-    "disagreeExample": "Suède, dont l'église a cessé d'être l'église d'État en 2000.",
+    "disagreeExample": "France, dont la Constitution de 1958 et la loi de 1905 consacrent la laïcité et la séparation des cultes.",
     "note": "La question porte sur le rôle de l'État, pas sur votre foi personnelle : une personne religieuse qui défend un État neutre peut être en désaccord."
   },
   {
@@ -1474,26 +1477,26 @@
   },
   {
     "id": "religiao_13",
-    "agree": "Les fêtes religieuses, comme Noël et Pâques, ne devraient pas être des jours fériés nationaux.",
-    "disagree": "Les fêtes religieuses peuvent être des jours fériés nationaux.",
+    "agree": "Les fêtes chrétiennes (Noël, Pâques, Ascension…) ne devraient plus être jours fériés légaux.",
+    "disagree": "Les fêtes chrétiennes peuvent rester jours fériés légaux.",
     "agreeExample": "Uruguay, dont la loi de 1919 a renommé Noël « Jour de la famille » et la Semaine sainte « Semaine du tourisme ».",
-    "disagreeExample": "Brésil, où le 12 octobre, jour de Nossa Senhora Aparecida, est un jour férié national.",
+    "disagreeExample": "France, où le 25 décembre, le lundi de Pâques et l'Ascension restent des jours fériés légaux.",
     "note": "La question porte sur le rôle de l'État, pas sur votre foi personnelle : une personne religieuse qui défend un État neutre peut être d'accord."
   },
   {
     "id": "religiao_14",
-    "agree": "Le mariage est reconnu comme une institution religieuse, et la reconnaissance de l'État vient de la religion.",
-    "disagree": "Le mariage est un contrat civil, sans caractère religieux.",
-    "agreeExample": "Israël, où les mariages sont célébrés uniquement par des autorités religieuses.",
-    "disagreeExample": "Pays-Bas, où un mariage religieux ne peut pas précéder le mariage civil.",
+    "agree": "Le mariage est surtout une institution religieuse ; le contrat civil à la mairie n'en est qu'une formalité.",
+    "disagree": "Le mariage civil à la mairie est la seule reconnaissance légale, indépendamment de toute cérémonie religieuse.",
+    "agreeExample": "Israël, où les mariages sont célébrés uniquement par des autorités religieuses reconnues.",
+    "disagreeExample": "France, où le mariage civil à la mairie est obligatoire depuis 1792 et précède toute bénédiction.",
     "note": "Ceux qui veulent l'État hors du mariage, le laissant aux religions ou aux contrats privés, peuvent être d'accord."
   },
   {
     "id": "religiao_15",
-    "agree": "Le mot « Dieu » n'apparaît pas dans la constitution.",
-    "disagree": "Le mot « Dieu » peut apparaître dans la constitution.",
-    "agreeExample": "Portugal, dont la Constitution de 1976 ne mentionne pas Dieu.",
-    "disagreeExample": "Brésil, dont la Constitution de 1988 invoque la protection de Dieu dans son préambule.",
+    "agree": "Le mot « Dieu » n'apparaît pas dans la Constitution de la Ve République.",
+    "disagree": "Le mot « Dieu » pourrait figurer dans la Constitution ou son préambule.",
+    "agreeExample": "France, dont la Constitution de 1958 ne mentionne pas Dieu (contrairement au préambule de 1946).",
+    "disagreeExample": "Irlande, dont le préambule de 1937 invoque « le Nom du Très-Haut ».",
     "note": "La question porte sur le rôle de l'État, pas sur votre foi personnelle : une personne religieuse qui défend un État neutre peut être d'accord."
   },
   {
@@ -1530,10 +1533,10 @@
   },
   {
     "id": "religiao_20",
-    "agree": "L'État protège la foi religieuse comme part de l'identité nationale, par exemple dans la loi, l'enseignement ou les symboles.",
-    "disagree": "L'État ne protège pas la foi religieuse comme part de l'identité nationale.",
-    "agreeExample": "Pologne, dont la loi sur la radiodiffusion exige que les programmes respectent le « système de valeurs chrétien ».",
-    "disagreeExample": "Australie, dont la Constitution interdit au gouvernement fédéral d'établir une religion.",
+    "agree": "L'État défend le christianisme (ou le catholicisme) comme pilier de l'identité nationale, dans la loi, l'enseignement ou les symboles.",
+    "disagree": "L'État n'érige pas une religion au rang de pilier de l'identité nationale.",
+    "agreeExample": "Hongrie, dont la Constitution de 2011 reconnaît le rôle du christianisme dans la préservation de la nation.",
+    "disagreeExample": "France, où la laïcité interdit à l'État de favoriser un culte comme identité officielle.",
     "note": "Même ceux qui n'ont pas la foi peuvent être d'accord, s'ils voient la religion comme une part de la tradition et de l'identité du pays."
   },
   {
