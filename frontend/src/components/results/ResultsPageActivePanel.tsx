@@ -1,4 +1,5 @@
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useMemo } from 'react';
+import { filterResultsActiveTab } from '../../utils/filterResultsActiveTab';
 import { t } from '../../i18n';
 import { track } from '../../utils/analytics';
 import { Ring, ShareImageIcon } from '../editorial/primitives';
@@ -18,6 +19,7 @@ import { PoliticalValuesSection } from './PoliticalValuesSection';
 import { SharePreviewSection } from './SharePreviewSection';
 import { SignatureSection } from './SignatureSection';
 import type { ResultsPagePanelProps } from './resultsPagePanelProps';
+import { useFilteredAreaMatches } from './useFilteredAreaMatches';
 
 const PremiumReportSection = lazy(() => import('./premium/PremiumReportSection'));
 
@@ -49,6 +51,12 @@ export function ResultsPageActivePanel({
   onPremiumReport
 }: ResultsPagePanelProps) {
   const top = result.topMatch;
+  const view = useMemo(() => filterResultsActiveTab(result), [result]);
+  const areaMatches = useFilteredAreaMatches(shownReport, 'foreign');
+  const showPersonalities = view.personalityMatches.length > 0;
+  const showPartiesSection = showParties && (view.topPartyMatches?.length ?? 0) > 0;
+  const showIdeologies =
+    view.matches.length > 1 || (view.bottomIdeologyMatch !== undefined && view.bottomIdeologyMatch !== null);
 
   return (
     <>
@@ -80,34 +88,36 @@ export function ResultsPageActivePanel({
       />
 
       <CountriesSection
-        current={result.topCountryMatch}
-        historical={result.topHistoricalCountryMatch}
-        dimensions={result.countryDimensionMatches}
-        distant={result.bottomCountryMatches}
+        current={view.topCountryMatch}
+        historical={view.topHistoricalCountryMatch}
+        dimensions={view.countryDimensionMatches}
+        distant={view.bottomCountryMatches}
         axes={axes}
         results={axisResults}
       />
 
-      <PersonalitiesSection
-        top={result.topPersonalityMatch}
-        dimensions={result.dimensionMatches}
-        distant={result.bottomPersonalityMatches}
-        axes={axes}
-        results={axisResults}
-      />
+      {showPersonalities && view.topPersonalityMatch && (
+        <PersonalitiesSection
+          top={view.topPersonalityMatch}
+          dimensions={view.dimensionMatches}
+          distant={view.bottomPersonalityMatches}
+          axes={axes}
+          results={axisResults}
+        />
+      )}
 
       <AreasSection
-        generalMatches={result.personalityMatches}
-        areaMatches={shownReport?.personalitiesByArea ?? []}
+        generalMatches={view.personalityMatches}
+        areaMatches={areaMatches}
         axes={axes}
         results={axisResults}
         areaLocked={!hasPremium}
         onUnlock={salesOpen ? () => openPaywall('areas') : undefined}
       />
 
-      <BooksSection books={result.bookRecommendations} />
+      <BooksSection books={view.bookRecommendations} />
 
-      <SharePreviewSection result={result} quiz={quiz} axes={axes} religion={religion} isSharing={isSharing} onShare={onShare} />
+      <SharePreviewSection result={view} quiz={quiz} axes={axes} religion={religion} isSharing={isSharing} onShare={onShare} />
 
       {actions}
       {error && (
@@ -116,13 +126,13 @@ export function ResultsPageActivePanel({
         </p>
       )}
 
-      {showParties && (
+      {showPartiesSection && (
         <PartiesSection
-          current={result.topPartyMatch}
-          historical={result.topHistoricalPartyMatch}
-          top={result.topPartyMatches ?? []}
-          dimensions={result.partyDimensionMatches ?? []}
-          distant={result.bottomPartyMatches ?? []}
+          current={view.topPartyMatch}
+          historical={view.topHistoricalPartyMatch}
+          top={view.topPartyMatches ?? []}
+          dimensions={view.partyDimensionMatches ?? []}
+          distant={view.bottomPartyMatches ?? []}
           axes={axes}
           results={axisResults}
         />
@@ -130,7 +140,9 @@ export function ResultsPageActivePanel({
 
       <PoliticalValuesSection values={politicalValues} category={top.category} religion={religion} />
 
-      <IdeologiesSection others={result.matches.slice(1, 4)} distant={result.bottomIdeologyMatch} />
+      {showIdeologies && view.bottomIdeologyMatch && (
+        <IdeologiesSection others={view.matches.slice(1, 4)} distant={view.bottomIdeologyMatch} />
+      )}
 
       {compass && (
         <PoliticalCompassSection position={compass} category={top.category} moralAxis={axes.find((axis) => axis.id === 'moral')} />
@@ -166,8 +178,8 @@ export function ResultsPageActivePanel({
         results={axisResults}
         religion={religion}
         userCategory={top.category}
-        closest={result.topPersonalityMatch}
-        farthest={result.bottomPersonalityMatches?.[0] ?? null}
+        closest={view.topPersonalityMatch ?? null}
+        farthest={view.bottomPersonalityMatches?.[0] ?? null}
       />
     </>
   );

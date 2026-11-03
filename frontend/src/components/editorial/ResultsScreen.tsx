@@ -23,6 +23,8 @@ import { Tabs } from '../results/parts';
 import { ResultsPageActivePanel } from '../results/ResultsPageActivePanel';
 import { ResultsPageHistoricalPanel } from '../results/ResultsPageHistoricalPanel';
 import type { ResultsPagePanelProps } from '../results/resultsPagePanelProps';
+import { filterResultsActiveTab } from '../../utils/filterResultsActiveTab';
+import { filterResultsHistoricalTab } from '../../utils/filterResultsHistoricalTab';
 
 // Fork France: le rapport complet est gratuit pour tout le monde (VITE_PREMIUM_FREE=false pour le désactiver).
 const PREMIUM_FREE = import.meta.env.VITE_PREMIUM_FREE !== 'false';
@@ -47,6 +49,9 @@ interface ResultsScreenProps {
 export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, error, onShare, religion, onEditAnswers, premiumAnswers }: ResultsScreenProps) {
   const top = result.topMatch;
   const [pageTab, setPageTab] = useState<'current' | 'historical'>('current');
+  const filteredCurrent = useMemo(() => filterResultsActiveTab(result), [result]);
+  const filteredHistorical = useMemo(() => filterResultsHistoricalTab(result), [result]);
+  const filteredForNav = pageTab === 'current' ? filteredCurrent : filteredHistorical;
   const PAYWALL_ENABLED = useMemo(
     () =>
       paywallEnabled({
@@ -234,9 +239,9 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
           <ResultsNav
             premiumLocked={!hasPremium}
             premiumTarget={hasPremium ? 'premium-eixos' : SALES_OPEN ? 'relatorio-completo' : null}
-            hasBooks={(result.bookRecommendations?.length ?? 0) > 0}
+            hasBooks={(filteredForNav.bookRecommendations?.length ?? 0) > 0}
             hasCompass={compass !== null}
-            hasParties={showParties}
+            hasParties={showParties && (filteredForNav.topPartyMatches?.length ?? 0) > 0}
             hasValues={politicalValues.length > 0}
           />
         </aside>
