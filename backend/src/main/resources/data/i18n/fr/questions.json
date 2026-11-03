@@ -481,39 +481,39 @@
   },
   {
     "id": "economia_01",
-    "text": "Je soutiens une révolution pour redistribuer le pouvoir économique concentré entre les mains de quelques-uns."
+    "text": "Je soutiens des nationalisations ou des transferts massifs d'entreprises vers les salariés pour réduire la concentration du capital entre quelques grandes fortunes."
   },
   {
     "id": "economia_02",
-    "text": "Les services publics devraient être fournis par des entreprises privées lorsqu'il y a concurrence."
+    "text": "Lorsqu'il y a concurrence, des opérateurs privés devraient pouvoir assurer des services publics (télécoms, énergie, transport) plutôt que des monopoles publics."
   },
   {
     "id": "economia_03",
-    "text": "Les entreprises considérées comme stratégiquement importantes devraient rester sous contrôle public."
+    "text": "EDF, la SNCF, Orano et les autres entreprises stratégiques devraient rester sous contrôle public majoritaire."
   },
   {
     "id": "economia_04",
-    "text": "Les soins de santé devraient être assurés principalement par des entreprises privées."
+    "text": "La Sécurité sociale et l'hôpital public devraient céder la place à une assurance maladie et des cliniques principalement privées."
   },
   {
     "id": "economia_05",
-    "text": "Les grandes entreprises devraient appartenir à leurs travailleurs plutôt qu'à des propriétaires privés."
+    "text": "Les grandes entreprises devraient appartenir à leurs salariés (SCOP, participation) plutôt qu'à des actionnaires privés."
   },
   {
     "id": "economia_06",
-    "text": "Les routes et les prisons devraient pouvoir être gérées par des entreprises privées."
+    "text": "Autoroutes concédées, prisons ou hôpitaux publics devraient pouvoir être gérés par des sociétés privées plutôt que directement par l'État."
   },
   {
     "id": "economia_07",
-    "text": "Lorsque le marché exclut les pauvres, l'État devrait prendre directement en charge le service."
+    "text": "Lorsque le marché exclut les ménages modestes (logement, énergie, eau), l'État ou les collectivités devraient assurer le service directement."
   },
   {
     "id": "economia_08",
-    "text": "L'héritage familial devrait être protégé contre les politiques de redistribution de la richesse."
+    "text": "Les successions familiales et le patrimoine transmis devraient être protégés contre des prélèvements ou redistributions massifs."
   },
   {
     "id": "economia_09",
-    "text": "La santé, l'éducation et l'eau ne devraient pas fonctionner selon la logique du profit."
+    "text": "La Sécurité sociale, l'Éducation nationale et l'eau potable ne devraient pas fonctionner selon la logique du profit."
   },
   {
     "id": "economia_10",
@@ -521,43 +521,43 @@
   },
   {
     "id": "economia_11",
-    "text": "L'État devrait garantir un revenu minimum à chaque citoyen dans le besoin."
+    "text": "L'État devrait garantir un revenu minimum (RSA ou équivalent) à chaque personne en situation de besoin."
   },
   {
     "id": "economia_12",
-    "text": "La sécurité de l'emploi à vie des agents publics devrait être limitée ou supprimée."
+    "text": "Le statut de fonctionnaire titulaire (emploi à vie) devrait être réduit ou supprimé au profit d'une gestion plus souple du public."
   },
   {
     "id": "economia_13",
-    "text": "L'État devrait limiter le pouvoir des grandes entreprises privées."
+    "text": "L'État devrait limiter le pouvoir des grands groupes privés (concurrence, démantèlement, régulation sectorielle)."
   },
   {
     "id": "economia_14",
-    "text": "Les programmes d'aide financière directe devraient avoir une durée maximale."
+    "text": "Le RSA et les autres minima sociaux devraient être limités dans le temps pour inciter au retour à l'emploi."
   },
   {
     "id": "economia_15",
-    "text": "Mon pays devrait redistribuer les grands domaines ruraux par une réforme agraire."
+    "text": "La France devrait morceler ou exproprier les très grandes exploitations agricoles au profit de l'installation de jeunes agriculteurs."
   },
   {
     "id": "economia_16",
-    "text": "Les travailleurs devraient négocier les salaires directement avec les employeurs, sans syndicats."
+    "text": "Les salaires devraient être négociés directement entre salarié et employeur, sans mandat des syndicats."
   },
   {
     "id": "economia_17",
-    "text": "Les banques publiques devraient continuer à financer le développement du pays."
+    "text": "La Caisse des dépôts, Bpifrance et la Banque postale devraient continuer à financer l'industrie, le logement et les territoires."
   },
   {
     "id": "economia_18",
-    "text": "La propriété privée doit être respectée même lorsqu'elle génère une grande inégalité."
+    "text": "La propriété privée doit être respectée même lorsqu'elle génère une forte inégalité de patrimoine."
   },
   {
     "id": "economia_19",
-    "text": "Je préfère garder les entreprises d'État sous propriété publique même si elles pouvaient être vendues à leur valeur de marché."
+    "text": "Je préfère garder EDF, La Poste ou la SNCF sous contrôle public même si leur cession pourrait rapporter des recettes budgétaires."
   },
   {
     "id": "economia_20",
-    "text": "Les entreprises privées devraient avoir la priorité dans la gestion des services publics."
+    "text": "La gestion des services publics devrait privilégier la délégation au secteur privé (DSP, PPP) plutôt que l'exploitation directe par l'État."
   },
   {
     "id": "controle_01",
@@ -721,7 +721,7 @@
   },
   {
     "id": "religiao_01",
-    "text": "La religion est une affaire personnelle et ne devrait pas influencer les politiques publiques."
+    "text": "La religion est une affaire personnelle et ne devrait pas orienter les lois ni les politiques publiques de la République."
   },
   {
     "id": "religiao_02",
@@ -729,35 +729,35 @@
   },
   {
     "id": "religiao_03",
-    "text": "Les lois devraient être neutres et ne pas suivre les valeurs d'aucune religion."
+    "text": "Les lois de la République devraient rester laïques et indépendantes de toute Église ou culte."
   },
   {
     "id": "religiao_04",
-    "text": "Les lois du pays devraient refléter les valeurs de la religion majoritaire."
+    "text": "Les lois devraient davantage refléter les valeurs du catholicisme et des traditions chrétiennes historiques de la France."
   },
   {
     "id": "religiao_05",
-    "text": "Les églises et les temples devraient payer des impôts comme toute autre organisation."
+    "text": "Les associations cultuelles (églises, mosquées, temples) devraient payer l'impôt comme les autres organisations, sans régime dérogatoire."
   },
   {
     "id": "religiao_06",
-    "text": "La pratique religieuse devrait être encouragée dans la vie communautaire."
+    "text": "La pratique religieuse devrait être encouragée dans la vie des communes (fêtes, paroisses, associations)."
   },
   {
     "id": "religiao_07",
-    "text": "Les bâtiments publics, tels que les écoles et les tribunaux, ne devraient pas afficher de symboles religieux."
+    "text": "Dans les écoles publiques et les services de l'État, les signes ou tenues religieux ostensibles ne devraient pas être autorisés."
   },
   {
     "id": "religiao_08",
-    "text": "Mon pays devrait adopter officiellement une identité religieuse."
+    "text": "La France devrait abandonner la laïcité républicaine et reconnaître officiellement une religion d'État."
   },
   {
     "id": "religiao_09",
-    "text": "Les décisions politiques ne devraient pas être fondées sur des croyances religieuses."
+    "text": "Les décisions du gouvernement et du Parlement ne devraient pas reposer sur des arguments religieux."
   },
   {
     "id": "religiao_10",
-    "text": "Les traditions religieuses devraient être transmises aux générations futures."
+    "text": "Les traditions religieuses (cultes, rites, enseignements) devraient être transmises aux générations futures."
   },
   {
     "id": "religiao_11",
@@ -765,19 +765,19 @@
   },
   {
     "id": "religiao_12",
-    "text": "La société devrait laisser davantage de place à la foi religieuse."
+    "text": "La société française devrait laisser davantage de place à la foi et aux cultes dans la vie publique."
   },
   {
     "id": "religiao_13",
-    "text": "Les fêtes religieuses ne devraient pas être des jours fériés nationaux."
+    "text": "Les fêtes chrétiennes (Noël, Pâques, Ascension…) ne devraient plus être jours fériés légaux."
   },
   {
     "id": "religiao_14",
-    "text": "Le mariage devrait être reconnu comme une institution religieuse."
+    "text": "Le mariage devrait être reconnu avant tout comme institution religieuse, et non seulement comme contrat civil à la mairie."
   },
   {
     "id": "religiao_15",
-    "text": "Le mot « Dieu » ne devrait pas apparaître dans la constitution."
+    "text": "Le mot « Dieu » ne devrait pas apparaître dans la Constitution de la Ve République."
   },
   {
     "id": "religiao_16",
@@ -785,7 +785,7 @@
   },
   {
     "id": "religiao_17",
-    "text": "La religion ne devrait pas faire partie de l'éducation des jeunes enfants."
+    "text": "L'enseignement religieux confessionnel ne devrait pas avoir lieu dans les écoles publiques (hors cadres dérogatoires comme l'Alsace-Moselle)."
   },
   {
     "id": "religiao_18",
@@ -793,11 +793,11 @@
   },
   {
     "id": "religiao_19",
-    "text": "La morale publique devrait être fondée sur des principes qui ne dépendent pas de la croyance en Dieu."
+    "text": "La morale publique en France devrait reposer sur des principes laïques, valables indépendamment de la croyance en Dieu."
   },
   {
     "id": "religiao_20",
-    "text": "L'État devrait protéger la foi religieuse comme partie de l'identité nationale."
+    "text": "L'État devrait défendre le christianisme (ou le catholicisme) comme pilier de l'identité nationale française."
   },
   {
     "id": "moral_01",

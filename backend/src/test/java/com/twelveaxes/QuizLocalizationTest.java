@@ -70,6 +70,14 @@ class QuizLocalizationTest {
                 .singleElement()
                 .satisfies(question -> assertThat(question.text()).contains("Parcoursup"));
         assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "economia_03".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("EDF"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "religiao_07".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("ostensibles"));
+        assertThat(dataService.getQuestionsForLang("fr"))
                 .noneMatch(question -> question.text().contains("quotas fondés sur la race"));
         assertThat(dataService.getQuestionsForLang("fr"))
                 .noneMatch(question -> question.text().contains("Brasil") || question.text().contains(" deveria "));
