@@ -1,12 +1,9 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-11-03T10:31:47Z",
+  "lastUpdated": "2026-11-03T10:33:01Z",
   "personality": {
-    "totalProfiles": 719,
-    "pending": [
-      "lionel-jospin",
-      "christine-boutin"
-    ],
+    "totalProfiles": 721,
+    "pending": [],
     "done": [
       "lenin",
       "stalin",
@@ -720,6 +717,8 @@
       "frederic-nihous",
       "gerard-schivardi",
       "arlette-laguiller",
+      "lionel-jospin",
+      "christine-boutin",
       "robert-hue",
       "noel-mamere",
       "jean-saint-josse",
@@ -1341,17 +1340,10 @@
       "polonia-socialista"
     ]
   },
-  "totalProfiles": 1236,
+  "totalProfiles": 1242,
   "party": {
-    "totalProfiles": 253,
-    "pending": [
-      "les-verts-2002",
-      "chasse-peche-nature-traditions-2002",
-      "democratie-liberale-2002",
-      "mouvement-national-republicain-2002",
-      "parti-des-travailleurs-2002",
-      "pole-republicain-2002"
-    ],
+    "totalProfiles": 259,
+    "pending": [],
     "done": [
       "nsdap",
       "partido-republicano-eua",
@@ -1606,7 +1598,13 @@
       "union-democratique-francaise-2002",
       "ligue-communiste-revolutionnaire-2002",
       "mouvement-pour-la-france-2002",
-      "parti-comuniste-frances-2002"
+      "parti-comuniste-frances-2002",
+      "les-verts-2002",
+      "chasse-peche-nature-traditions-2002",
+      "democratie-liberale-2002",
+      "mouvement-national-republicain-2002",
+      "parti-des-travailleurs-2002",
+      "pole-republicain-2002"
     ]
   }
 }
