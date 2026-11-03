@@ -1922,5 +1922,40 @@
     "category": "Troisième position",
     "description": "Régime autoritaire, corporatiste et catholique de Dollfuss et de Schuschnigg (1934-1938) : parti unique (le Front patriotique), un Ständestaat inspiré de Quadragesimo Anno, répression des socialistes et des nazis, et défense d'une Autriche allemande, chrétienne et indépendante.",
     "phrase": "Je veux une Autriche chrétienne et indépendante sous un chancelier fort et un parti unique, avec des corporations catholiques qui remplacent le parlement, les partis et les syndicats."
+  },
+  {
+    "id": "gaullisme",
+    "name": "Gaullisme",
+    "category": "Droite",
+    "description": "Courant français fondé par Charles de Gaulle : souveraineté nationale, État fort et présidentialisme, économie mixte avec planification, laïcité républicaine, indépendance stratégique (nucléaire, OTAN) et Europe des nations coopérantes.",
+    "phrase": "Je veux une France souveraine et laïque, avec un président fort et une planification, une industrie protégée et une Europe des nations libres, non de tutelle."
+  },
+  {
+    "id": "radicalisme-republicain",
+    "name": "Radicalisme républicain",
+    "category": "Centre",
+    "description": "Tradition du Parti radical sous la IIIe République : laïcité combatrice, école publique laïque, petite propriété, impôt progressif, parlementarisme et assimilation républicaine, entre libéralisme anticlérical et réforme sociale modérée.",
+    "phrase": "Je veux la République laïque d'école publique, de petite propriété et de parlement, avec impôts progressifs et citoyens assimilés à la nation commune."
+  },
+  {
+    "id": "nationalisme-integral",
+    "name": "Nationalisme intégral",
+    "category": "Extrême droite",
+    "description": "Doctrine de l'Action française de Charles Maurras : nation organique et hiérarchique, monarchie héréditaire antiparlementaire, régionalisme contre le jacobinisme, protectionnisme et ordre catholique comme civilisation, avec antisémitisme et xénophobie explicites.",
+    "phrase": "Je veux la nation française hiérarchique et catholique sous monarchie héréditaire, provinces vivantes et économie protégée du capital apatride et du parlement."
+  },
+  {
+    "id": "solidarisme",
+    "name": "Solidarisme",
+    "category": "Centre",
+    "description": "Courant de Léon Bourgeois sous la IIIe République : devoir de solidarité entre citoyens, assurances sociales mutuelles, impôts progressifs et État régulateur corrigeant les inégalités sans abolir la propriété privée ni le parlementarisme.",
+    "phrase": "Je veux des citoyens liés par des devoirs mutuels, des assurances sociales et des impôts progressifs, avec parlement et propriété privée corrigée par la solidarité nationale."
+  },
+  {
+    "id": "dirigisme-republicain",
+    "name": "Dirigisme républicain",
+    "category": "Centre",
+    "description": "Modèle français de planification indicative et tutelle étatique : commissions, plans, nationalisations sélectives et champions industriels publics pour garantir la souveraineté productive, de l'après-guerre gaulliste au keynésianisme de François Mitterrand.",
+    "phrase": "Je veux un État républicain planificateur, avec des secteurs stratégiques nationaux, de grands groupes publics et un marché privé subordonné à la souveraineté industrielle."
   }
 ]

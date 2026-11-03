@@ -3508,5 +3508,57 @@
     "religions": [
       "catholic"
     ]
+  },
+  {
+    "id": "gaullisme",
+    "name": "Gaullisme",
+    "category": "Direita",
+    "description": "Corrente francesa fundada por Charles de Gaulle: soberania nacional, Estado forte e presidencialismo, economia mista com planejamento, laicidade republicana, independência estratégica (nuclear, OTAN) e Europa de nações cooperantes.",
+    "phrase": "Quero uma França soberana e laica, com presidente forte e planificação, indústria protegida e uma Europa de nações livres, não de tutela.",
+    "countryId": "franca-de-gaulle",
+    "personalityId": "charles-de-gaulle",
+    "religions": []
+  },
+  {
+    "id": "radicalisme-republicain",
+    "name": "Radicalismo Republicano",
+    "category": "Centro",
+    "description": "Tradição do Parti radical de la IIIe République: laicidade combativa, escola pública laica, pequena propriedade, imposto progressivo, parlamentarismo e assimilação republicana, entre liberalismo anticlerical e reforma social moderada.",
+    "phrase": "Quero a República laica de escola pública, pequena propriedade e parlamento, com impostos progressivos e cidadãos assimilados à nação comum.",
+    "countryId": "terceira-republica-francesa",
+    "personalityId": "voltaire",
+    "religions": []
+  },
+  {
+    "id": "nationalisme-integral",
+    "name": "Nacionalismo Integral",
+    "category": "Extrema Direita",
+    "description": "Doutrina da Action Française de Charles Maurras: nação orgânica e hierárquica, monarquia hereditária antiparlamentar, regionalismo contra o jacobinismo, protecionismo e ordem católica como civilização, com antissemitismo e xenofobia explícitos.",
+    "phrase": "Quero a nação francesa hierárquica e católica sob monarquia hereditária, províncias vivas e economia protegida do capital apátrida e do parlamento.",
+    "countryId": "terceira-republica-francesa",
+    "personalityId": "joseph-de-maistre",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "solidarisme",
+    "name": "Solidarismo",
+    "category": "Centro",
+    "description": "Corrente de Léon Bourgeois na IIIe République: dever de solidaridade entre cidadãos, seguros sociais mútuos, impostos progressivos e Estado regulador que corrige desigualdades sem abolir a propriedade privada nem o parlamentarismo.",
+    "phrase": "Quero cidadãos ligados por deveres mútuos, seguros sociais e impostos progressivos, com parlamento e propriedade privada corrigida pela solidaridade nacional.",
+    "countryId": "terceira-republica-francesa",
+    "personalityId": "jacques-chirac",
+    "religions": []
+  },
+  {
+    "id": "dirigisme-republicain",
+    "name": "Dirigisme Republicano",
+    "category": "Centro",
+    "description": "Modelo francês de planejamento indicativo e tutela estatal: comissões, planos, nacionalizações seletivas e campeões industriais públicos para garantir soberania produtiva, do pós-guerra gaullista ao keynesianismo de François Mitterrand.",
+    "phrase": "Quero um Estado republicano planificador, com setores estratégicos nacionais, grandes empresas públicas e mercado privado subordinado à soberania industrial.",
+    "countryId": "franca-de-gaulle",
+    "personalityId": "francois-mitterrand",
+    "religions": []
   }
 ]

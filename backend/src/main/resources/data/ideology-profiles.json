@@ -4656,5 +4656,90 @@
       "moral": 7.7,
       "tecnologia": 41.7
     }
+  },
+  {
+    "ideologyId": "gaullisme",
+    "vector": {
+      "estrutura": 17.3,
+      "representacao": 54.3,
+      "poder": 69.8,
+      "imigracao": 67.4,
+      "diplomacia": 64.8,
+      "intervencao": 50.7,
+      "economia": 56.8,
+      "controle": 68.8,
+      "comercio": 73.4,
+      "religiao": 52.7,
+      "moral": 23.8,
+      "tecnologia": 58.2
+    }
+  },
+  {
+    "ideologyId": "radicalisme-republicain",
+    "vector": {
+      "estrutura": 23.6,
+      "representacao": 70.4,
+      "poder": 28.2,
+      "imigracao": 74.8,
+      "diplomacia": 27.9,
+      "intervencao": 71.0,
+      "economia": 30.6,
+      "controle": 30.7,
+      "comercio": 25.8,
+      "religiao": 66.7,
+      "moral": 63.3,
+      "tecnologia": 67.7
+    }
+  },
+  {
+    "ideologyId": "nationalisme-integral",
+    "vector": {
+      "estrutura": 56.6,
+      "representacao": 9.0,
+      "poder": 75.7,
+      "imigracao": 98.0,
+      "diplomacia": 89.8,
+      "intervencao": 19.8,
+      "economia": 38.8,
+      "controle": 57.6,
+      "comercio": 81.6,
+      "religiao": 1.0,
+      "moral": 6.5,
+      "tecnologia": 34.5
+    }
+  },
+  {
+    "ideologyId": "solidarisme",
+    "vector": {
+      "estrutura": 24.8,
+      "representacao": 70.4,
+      "poder": 58.0,
+      "imigracao": 60.2,
+      "diplomacia": 42.1,
+      "intervencao": 47.1,
+      "economia": 41.7,
+      "controle": 43.6,
+      "comercio": 53.8,
+      "religiao": 63.6,
+      "moral": 41.9,
+      "tecnologia": 53.4
+    }
+  },
+  {
+    "ideologyId": "dirigisme-republicain",
+    "vector": {
+      "estrutura": 36.3,
+      "representacao": 76.9,
+      "poder": 46.0,
+      "imigracao": 51.9,
+      "diplomacia": 56.4,
+      "intervencao": 36.4,
+      "economia": 70.3,
+      "controle": 73.4,
+      "comercio": 49.0,
+      "religiao": 63.4,
+      "moral": 47.6,
+      "tecnologia": 65.3
+    }
   }
 ]
