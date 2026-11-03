@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-10-30T01:43:49Z",
+  "lastUpdated": "2026-11-03T08:52:57Z",
   "personality": {
-    "totalProfiles": 667,
+    "totalProfiles": 693,
     "pending": [],
     "done": [
       "lenin",
@@ -671,7 +671,33 @@
       "ulysses-guimaraes",
       "jose-serra",
       "paulo-maluf",
-      "aecio-neves"
+      "aecio-neves",
+      "nathalie-arthaud",
+      "francois-asselineau",
+      "delphine-batho",
+      "olivier-becht",
+      "xavier-bertrand",
+      "karim-bouamrane",
+      "juan-branco",
+      "bernard-cazeneuve",
+      "nicolas-dupont-aignan",
+      "sylvain-durif",
+      "clara-egger",
+      "raphael-glucksmann",
+      "francis-lalanne",
+      "edouard-philippe",
+      "mira-markovic",
+      "anasse-kazib",
+      "marine-le-pen",
+      "florian-philippot",
+      "gilles-platret",
+      "natacha-polony",
+      "fabien-roussel",
+      "francois-ruffin",
+      "marine-tondelier",
+      "gabriel-attal",
+      "david-lisnard",
+      "bruno-retailleau"
     ],
     "lastUpdated": "2026-10-05T19:27:12Z",
     "audited": 509,
@@ -1286,9 +1312,9 @@
       "polonia-socialista"
     ]
   },
-  "totalProfiles": 1189,
+  "totalProfiles": 1197,
   "party": {
-    "totalProfiles": 203,
+    "totalProfiles": 215,
     "pending": [],
     "done": [
       "nsdap",
@@ -1493,7 +1519,21 @@
       "forza-italia",
       "avante",
       "refah-partisi",
-      "partido-federalista-eua"
+      "partido-federalista-eua",
+      "solution-democratique",
+      "debout",
+      "lutte-ouviere",
+      "upr",
+      "partido-socialista-franca",
+      "les-ecologistes",
+      "les-ruches",
+      "debout-la-france",
+      "place-publique",
+      "revolution-permanente",
+      "parti-animaliste",
+      "horizons",
+      "les-patriotes",
+      "parti-comuniste-frances"
     ]
   }
 }

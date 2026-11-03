@@ -1216,5 +1216,89 @@
     "name": "Parti fédéraliste",
     "category": "Parti",
     "description": "Parti d'Alexander Hamilton et de John Adams, il domina le gouvernement américain jusqu'en 1801 : il défendait un État central fort, une banque nationale, le commerce et l'industrie, la proximité avec la Grande-Bretagne et les Alien and Sedition Acts, contre Jefferson."
+  },
+  {
+    "id": "lutte-ouviere",
+    "name": "Luta Operária (LO)",
+    "category": "Parti",
+    "description": "Trotskisme orthodoxe français fondé par Pierre Lambert, défend la révolution ouvrière, le parti de vanguard, l'opposition au réformisme syndical et électoral, l'internationalisme révolutionnaire et la laïcité combatrice."
+  },
+  {
+    "id": "upr",
+    "name": "União Popular Republicana (UPR)",
+    "category": "Parti",
+    "description": "Parti souverainiste de François Asselineau, défend le Frexit immédiat, la souveraineté nationale, la sortie de l'euro et de l'OTAN, l'opposition à l'UE fédérale et la réindustrialisation protectionniste."
+  },
+  {
+    "id": "partido-socialista-franca",
+    "name": "Partido Socialista (PS)",
+    "category": "Parti",
+    "description": "Parti de centre-gauche français, héritier du SFIO, défend la laïcité républicaine, l'Europe sociale, l'impôt progressif, les services publics et les alliances avec écologistes et sociaux-démocrates."
+  },
+  {
+    "id": "les-ecologistes",
+    "name": "Os Ecologistas",
+    "category": "Parti",
+    "description": "Parti écologiste français (ex-EELV), dirigé par Marine Tondelier, défend la transition écologique, la justice sociale, le féminisme, la laïcité et les alliances de centre-gauche au sein de la NUPES."
+  },
+  {
+    "id": "les-ruches",
+    "name": "Les Ruches",
+    "category": "Mouvement",
+    "description": "Mouvement citoyen de Juan Branco pour 2027, défend la souveraineté populaire, le contrôle citoyen des dirigeants, l'anti-oligarchie médiatique, la simplification institutionnelle et des réseaux de solidarité locaux."
+  },
+  {
+    "id": "debout-la-france",
+    "name": "Debout la France (DLF)",
+    "category": "Parti",
+    "description": "Parti souverainiste de Nicolas Dupont-Aignan, défend le Frexit, l'économie protectionniste, la famille traditionnelle, l'ordre républicain et l'opposition au globalisme financier."
+  },
+  {
+    "id": "solution-democratique",
+    "name": "Solution Démocratique (SD)",
+    "category": "Parti",
+    "description": "Parti transpartisan de Clara Egger, fondé en 2024, défend la démocratie directe, le référendum d'initiative citoyenne, le tirage au sort et la réforme constitutionnelle au-delà du clivage gauche-droite."
+  },
+  {
+    "id": "place-publique",
+    "name": "Place publique",
+    "category": "Parti",
+    "description": "Parti social-démocrate européiste de Raphaël Glucksmann, défend la solidarité avec l'Ukraine, l'industrie verte, la laïcité, les droits humains et un front contre les extrémismes."
+  },
+  {
+    "id": "revolution-permanente",
+    "name": "Révolution permanente",
+    "category": "Mouvement",
+    "description": "Courant trotskiste du NPA mené par Philippe Poutou/Anasse Kazib, défend la révolution ouvrière, l'internationalisme, l'opposition à l'UE capitaliste et l'indépendance vis-à-vis de la gauche institutionnelle."
+  },
+  {
+    "id": "parti-animaliste",
+    "name": "Parti animaliste",
+    "category": "Parti",
+    "description": "Parti français fondé en 2016, défend les droits des animaux dans la Constitution, le véganisme politique, l'écologie antispéciste et l'extension de la démocratie aux non-humains."
+  },
+  {
+    "id": "horizons",
+    "name": "Horizons",
+    "category": "Parti",
+    "description": "Parti de centre-droit d'Édouard Philippe, défend le pragmatisme républicain, la réforme du marché du travail, l'ordre, un européisme modéré et la distance avec le macronisme personnalisé."
+  },
+  {
+    "id": "les-patriotes",
+    "name": "Os Patriotas",
+    "category": "Parti",
+    "description": "Parti souverainiste de Florian Philippot, défend le Frexit, l'opposition à l'OTAN, le protectionnisme, l'euro-scepticisme radical et une droite nationale indépendante du RN."
+  },
+  {
+    "id": "parti-comuniste-frances",
+    "name": "Partido Comunista Francês (PCF)",
+    "category": "Parti",
+    "description": "Parti communiste français centenaire, dirigé par Fabien Roussel, défend les services publics, des salaires dignes, la laïcité, la paix et des alliances de gauche sans renoncer aux références communistes."
+  },
+  {
+    "id": "debout",
+    "name": "Debout !",
+    "category": "Mouvement",
+    "description": "Mouvement de François Ruffin, défend la justice sociale, l'antifascisme, la souveraineté alimentaire, l'opposition à l'ultra-libéralisme et des campagnes médiatiques de base contre les élites."
   }
 ]
