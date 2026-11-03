@@ -9795,5 +9795,72 @@
     "imageSourceUrl": "https://fr.wikipedia.org/wiki/Bruno_Retailleau",
     "imageNote": "Retrato de Bruno Retailleau via Wikimedia Commons.",
     "religions": []
+  },
+  {
+    "id": "anne-hidalgo",
+    "name": "Anne Hidalgo",
+    "role": "Prefeita de Paris e candidata PS",
+    "category": "politico",
+    "lifespan": "1959–presente",
+    "description": "Prefeita socialista de Paris e candidata de 2022, defendeu cidade sustentável, habitação acessível, laicidade republicana, Europa social e reformismo ecologista moderado após fracasso eleitoral histórico do PS.",
+    "imagePath": "/personalities/portraits/anne-hidalgo.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Anne_Hidalgo",
+    "imageNote": "Retrato de Anne Hidalgo via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "yannick-jadot",
+    "name": "Yannick Jadot",
+    "role": "Candidato EELV e eurodeputado",
+    "category": "politico",
+    "lifespan": "1967–presente",
+    "description": "Candidato EELV de 2022, defendeu ecologia europeia, justiça social, laicidade, aliança NUPES com a esquerda e industrialização verde, com discurso antinuclear e pró-refugiados.",
+    "imagePath": "/personalities/portraits/yannick-jadot.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Yannick_Jadot",
+    "imageNote": "Retrato de Yannick Jadot via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "jean-lassalle",
+    "name": "Jean Lassalle",
+    "role": "Deputado e candidato Resistons!",
+    "category": "politico",
+    "lifespan": "1957–presente",
+    "description": "Deputado rural e candidato Resistons! de 2022, defendeu Pyrenees, autonomia local, anti-macronismo popular, laicidade cristã rural, soberania alimentar e oposição à globalização.",
+    "imagePath": "/personalities/portraits/jean-lassalle.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Jean_Lassalle",
+    "imageNote": "Retrato de Jean Lassalle via Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "valerie-pecresse",
+    "name": "Valérie Pécresse",
+    "role": "Presidente da Île-de-France e candidata LR",
+    "category": "politico",
+    "lifespan": "1967–presente",
+    "description": "Candidata LR de 2022, defendeu ordem republicana, redução de dívida, trabalho como valor, laicidade, firmeza migratória, europeísmo atlântico e distanciamento do extremismo.",
+    "imagePath": "/personalities/portraits/valerie-pecresse.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Val%C3%A9rie_P%C3%A9cresse",
+    "imageNote": "Retrato de Valérie Pécresse via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "philippe-poutou",
+    "name": "Philippe Poutou",
+    "role": "Operário da Renault e candidato NPA",
+    "category": "politico",
+    "lifespan": "1967–presente",
+    "description": "Operário e porta-voz NPA, candidato anticapitalista de 2022, defendeu revolução operária, internacionalismo, oposição à OTAN e à UE neoliberal, antirracismo e autodefesa de classe.",
+    "imagePath": "/personalities/portraits/philippe-poutou.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Philippe_Poutou",
+    "imageNote": "Retrato de Philippe Poutou via Wikimedia Commons.",
+    "religions": []
   }
 ]

@@ -1,0 +1,62 @@
+{
+  "_comment": "Présidentielle FR 2022 — nouveaux profils personality à créer. Candidats déjà au catalogue : voir existingCandidates.",
+  "electionYear": 2022,
+  "batchSize": 6,
+  "existingCandidates": [
+    { "id": "nathalie-arthaud", "partyId": "lutte-ouviere" },
+    { "id": "francois-asselineau", "partyId": "upr" },
+    { "id": "nicolas-dupont-aignan", "partyId": "debout-la-france" },
+    { "id": "marine-le-pen", "partyId": "rassemblement-national-2022" },
+    { "id": "jean-luc-melenchon", "partyId": "la-france-insoumise-2022" },
+    { "id": "macron", "partyId": "la-republique-en-marche-2022" },
+    { "id": "fabien-roussel", "partyId": "parti-comuniste-frances" },
+    { "id": "eric-zemmour", "partyId": "reconquete-2022" }
+  ],
+  "candidates": [
+    {
+      "id": "anne-hidalgo",
+      "name": "Anne Hidalgo",
+      "role": { "pt": "Prefeita de Paris e candidata PS", "en": "Mayor of Paris and PS candidate", "fr": "Maire de Paris et candidate PS" },
+      "lifespan": "1959–presente",
+      "religions": [],
+      "commonsTitle": "Anne Hidalgo",
+      "partyId": "partido-socialista-franca-2022"
+    },
+    {
+      "id": "yannick-jadot",
+      "name": "Yannick Jadot",
+      "role": { "pt": "Candidato EELV e eurodeputado", "en": "EELV candidate and MEP", "fr": "Candidat EELV et député européen" },
+      "lifespan": "1967–presente",
+      "religions": [],
+      "commonsTitle": "Yannick Jadot",
+      "partyId": "europe-ecologie-les-verts-2022"
+    },
+    {
+      "id": "jean-lassalle",
+      "name": "Jean Lassalle",
+      "role": { "pt": "Deputado e candidato Resistons!", "en": "MP and Resistons! candidate", "fr": "Député et candidat Résistons !" },
+      "lifespan": "1957–presente",
+      "religions": ["catholic"],
+      "commonsTitle": "Jean Lassalle",
+      "partyId": "resistons"
+    },
+    {
+      "id": "valerie-pecresse",
+      "name": "Valérie Pécresse",
+      "role": { "pt": "Presidente da Île-de-France e candidata LR", "en": "Île-de-France president and LR candidate", "fr": "Présidente d'Île-de-France et candidate LR" },
+      "lifespan": "1967–presente",
+      "religions": [],
+      "commonsTitle": "Valérie Pécresse",
+      "partyId": "les-republicains-2022"
+    },
+    {
+      "id": "philippe-poutou",
+      "name": "Philippe Poutou",
+      "role": { "pt": "Operário da Renault e candidato NPA", "en": "Renault worker and NPA candidate", "fr": "Ouvrier chez Renault et candidat NPA" },
+      "lifespan": "1967–presente",
+      "religions": [],
+      "commonsTitle": "Philippe Poutou",
+      "partyId": "npa-franca"
+    }
+  ]
+}
