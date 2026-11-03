@@ -1,5 +1,6 @@
 import type { Axis } from '../types/quiz';
 import { assetUrl } from '../utils/assetUrl';
+import { publicPath } from '../utils/publicPath';
 import type { IdeologyColorKey } from '../utils/ideologyColors';
 import type { TreeLayout } from '../../scripts/tree-layout.mjs';
 
@@ -61,13 +62,13 @@ export function peekTreeData(kind: TreeKind, locale: TreeLocale): TreeData | nul
 
 /** O JSON da teia vem da CDN; se ela falhar (ou responder com a página inicial no lugar), usa a cópia do próprio site. */
 async function fetchTreeJson(key: string): Promise<Response> {
-  const path = `/tree-data/${key}.json`;
-  const remote = assetUrl(path);
-  if (remote !== path) {
+  const localPath = publicPath(`/tree-data/${key}.json`);
+  const remote = assetUrl(`/tree-data/${key}.json`);
+  if (remote !== localPath) {
     const response = await fetch(remote).catch(() => null);
     if (response?.ok && (response.headers.get('content-type') ?? '').includes('json')) return response;
   }
-  return fetch(path);
+  return fetch(localPath);
 }
 
 export function loadTreeData(kind: TreeKind, locale: TreeLocale): Promise<TreeData> {

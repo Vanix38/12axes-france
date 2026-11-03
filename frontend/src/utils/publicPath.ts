@@ -4,8 +4,11 @@ export function publicPathPrefix(): string {
   return base === '/' || base === '' ? '' : base;
 }
 
-/** Chemin absolu côté navigateur, avec le préfixe de déploiement si besoin. */
+/** Chemin absolu côté navigateur, avec le préfixe de déploiement si besoin (idempotent). */
 export function publicPath(path: string): string {
   const normalized = path.startsWith('/') ? path : `/${path}`;
-  return `${publicPathPrefix()}${normalized}`;
+  const prefix = publicPathPrefix();
+  if (!prefix) return normalized;
+  if (normalized === prefix || normalized.startsWith(`${prefix}/`)) return normalized;
+  return `${prefix}${normalized}`;
 }

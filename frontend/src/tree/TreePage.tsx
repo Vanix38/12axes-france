@@ -20,6 +20,7 @@ const STRINGS = {
     listView: 'Vue en liste',
     close: 'Fermer',
     loading: 'Construction de la toile…',
+    loadError: 'Impossible de charger la toile. Rechargez la page.',
     top: 'Autoritarisme',
     bottom: 'Anarchisme',
     left: 'Gauche',
@@ -175,7 +176,7 @@ export default function TreePage({ kind: initialKind, locale }: { kind: TreeKind
       ) : (
         <>
           <TreeHeader kind={kind} locale={locale} onNavigate={navigate} />
-          <p className="tree-loading">{failed ? 'Não foi possível carregar a teia. Recarregue a página.' : s.loading}</p>
+          <p className="tree-loading">{failed ? s.loadError : s.loading}</p>
         </>
       )}
     </div>
