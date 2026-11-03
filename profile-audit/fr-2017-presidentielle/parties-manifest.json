@@ -1,0 +1,95 @@
+{
+  "_comment": "Partis 2017 — profils historiques (2017) si ligne différente + Solidarité et Progrès. Réutiliser LO, UPR, DLF, NPA.",
+  "batchSize": 8,
+  "reusePartyByCandidate": {
+    "nathalie-arthaud": "lutte-ouviere",
+    "francois-asselineau": "upr",
+    "nicolas-dupont-aignan": "debout-la-france",
+    "philippe-poutou": "npa-franca"
+  },
+  "parties": [
+    {
+      "id": "front-national-2017",
+      "name": "Front National (FN) (2017)",
+      "nameFr": "Front national (2017)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "2011–2018",
+      "religions": [],
+      "commonsFile": "Logo Front National (2017).svg",
+      "logoCopyFrom": "rassemblement-national",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
+      "candidates": ["marine-le-pen"]
+    },
+    {
+      "id": "en-marche-2017",
+      "name": "En marche ! (2017)",
+      "nameFr": "En marche ! (2017)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "2016–2017",
+      "religions": [],
+      "commonsFile": "Logo En Marche !.svg",
+      "logoCopyFrom": "la-republique-en-marche-2022",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_En_Marche_!.svg",
+      "candidates": ["macron"]
+    },
+    {
+      "id": "les-republicains-2017",
+      "name": "Os Republicanos (LR) (2017)",
+      "nameFr": "Les Républicains (2017)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "2015–2017",
+      "religions": [],
+      "commonsFile": "Les Républicains - logo (France, 2023).svg",
+      "logoCopyFrom": "les-republicains",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Les_R%C3%A9publicains_-_logo_%28France%2C_2023%29.svg",
+      "candidates": ["francois-fillon"]
+    },
+    {
+      "id": "la-france-insoumise-2017",
+      "name": "A França Insubmissa (LFI) (2017)",
+      "nameFr": "La France insoumise (2017)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "2016–2017",
+      "religions": [],
+      "commonsFile": "Logo France Insoumise.svg",
+      "logoCopyFrom": "la-france-insoumise",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_France_Insoumise.svg",
+      "candidates": ["jean-luc-melenchon"]
+    },
+    {
+      "id": "partido-socialista-franca-2017",
+      "name": "Partido Socialista (PS) (2017)",
+      "nameFr": "Parti socialiste (2017)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "2012–2017",
+      "religions": [],
+      "commonsFile": "Le Parti socialiste wordmark.svg",
+      "logoCopyFrom": "partido-socialista-franca",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
+      "candidates": ["benoit-hamon"]
+    },
+    {
+      "id": "solidarite-et-progres",
+      "name": "Solidarité et Progrès (S&P)",
+      "nameFr": "Solidarité et Progrès",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": false,
+      "period": "",
+      "religions": [],
+      "commonsFile": "Logo solidarité & progrès.svg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_solidarit%C3%A9_%26_progr%C3%A8s.svg",
+      "candidates": ["jacques-cheminade"]
+    }
+  ]
+}

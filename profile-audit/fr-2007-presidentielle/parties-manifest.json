@@ -1,0 +1,130 @@
+{
+  "_comment": "Partis 2007 — profils historiques (2007). Réutiliser lutte-ouviere pour Laguiller.",
+  "batchSize": 10,
+  "reusePartyByCandidate": {
+    "arlette-laguiller": "lutte-ouviere"
+  },
+  "parties": [
+    {
+      "id": "partido-socialista-franca-2007",
+      "name": "Partido Socialista (PS) (2007)",
+      "nameFr": "Parti socialiste (2007)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "2005–2012",
+      "religions": [],
+      "commonsFile": "Le Parti socialiste wordmark.svg",
+      "logoCopyFrom": "partido-socialista-franca-2012",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
+      "candidates": ["segolene-royal"]
+    },
+    {
+      "id": "ump-2007",
+      "name": "União por um Movimento Popular (UMP) (2007)",
+      "nameFr": "Union pour un mouvement populaire (2007)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "2002–2012",
+      "religions": [],
+      "commonsFile": "French party UMP.svg",
+      "logoCopyFrom": "ump-2012",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_UMP.svg",
+      "candidates": ["nicolas-sarkozy"]
+    },
+    {
+      "id": "front-national-2007",
+      "name": "Front National (FN) (2007)",
+      "nameFr": "Front national (2007)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "2002–2011",
+      "religions": [],
+      "commonsFile": "Logo Front National (2017).svg",
+      "logoCopyFrom": "front-national-2012",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
+      "candidates": ["jean-marie-le-pen"]
+    },
+    {
+      "id": "union-democratique-francaise-2007",
+      "name": "União Democrática Francesa (UDF) (2007)",
+      "nameFr": "Union pour la démocratie française (2007)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1978–2007",
+      "religions": [],
+      "commonsFile": "French party UDF.svg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_UDF.svg",
+      "candidates": ["francois-bayrou"]
+    },
+    {
+      "id": "parti-comuniste-frances-2007",
+      "name": "Partido Comunista Francês (PCF) (2007)",
+      "nameFr": "Parti communiste français (2007)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "2003–2010",
+      "religions": [],
+      "commonsFile": "Logo du Parti communiste français (2018)-étoile.svg",
+      "logoCopyFrom": "parti-comuniste-frances",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_du_Parti_communiste_fran%C3%A7ais_(2018)-%C3%A9toile.svg",
+      "candidates": ["marie-george-buffet"]
+    },
+    {
+      "id": "ligue-communiste-revolutionnaire-2007",
+      "name": "Liga Comunista Revolucionária (LCR) (2007)",
+      "nameFr": "Ligue communiste révolutionnaire (2007)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1974–2009",
+      "religions": [],
+      "commonsFile": "Logo LCR rouge.png",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_LCR_rouge.png",
+      "candidates": ["olivier-besancenot"]
+    },
+    {
+      "id": "mouvement-pour-la-france-2007",
+      "name": "Movimento pela França (MPF) (2007)",
+      "nameFr": "Mouvement pour la France (2007)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1994–2015",
+      "religions": ["catholic"],
+      "commonsFile": "French party MPF.svg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_MPF.svg",
+      "candidates": ["philippe-de-villiers"]
+    },
+    {
+      "id": "chasse-peche-nature-traditions-2007",
+      "name": "Caça, Pesca, Nature e Tradições (CPNT) (2007)",
+      "nameFr": "Chasse, pêche, nature et traditions (2007)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1989–2008",
+      "religions": [],
+      "commonsFile": "French party CPNT.svg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_CPNT.svg",
+      "candidates": ["frederic-nihous"]
+    },
+    {
+      "id": "parti-des-travailleurs-2007",
+      "name": "Partido dos Trabalhadores (PT) (2007)",
+      "nameFr": "Parti des travailleurs (2007)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "2002–2016",
+      "religions": [],
+      "commonsFile": "Logo Parti des travailleurs.png",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_Parti_des_travailleurs.png",
+      "candidates": ["gerard-schivardi"]
+    }
+  ]
+}
