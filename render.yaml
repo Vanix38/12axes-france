@@ -3,7 +3,9 @@ services:
     name: 12axes-backend
     runtime: docker
     rootDir: backend
-    plan: starter
+    # Plan gratuit (0,1 CPU / 512 Mo) — pas de carte bancaire pour déployer via Blueprint.
+    # L’ancien `starter` (= 0.5c-512mb, ~7 $/mois) exige un moyen de paiement.
+    plan: free
     healthCheckPath: /api/health
     envVars:
       - key: FRONTEND_ORIGINS
