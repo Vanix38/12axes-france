@@ -78,6 +78,14 @@ class QuizLocalizationTest {
                 .singleElement()
                 .satisfies(question -> assertThat(question.text()).contains("ostensibles"));
         assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "intervencao_01".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("France"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "imigracao_12".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("Ukraine"));
+        assertThat(dataService.getQuestionsForLang("fr"))
                 .noneMatch(question -> question.text().contains("quotas fondés sur la race"));
         assertThat(dataService.getQuestionsForLang("fr"))
                 .noneMatch(question -> question.text().contains("Brasil") || question.text().contains(" deveria "));
