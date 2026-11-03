@@ -12119,5 +12119,124 @@
       "moral": 45.6,
       "tecnologia": 58.3
     }
+  },
+  {
+    "personalityId": "segolene-royal",
+    "vector": {
+      "estrutura": 27.1,
+      "representacao": 84.7,
+      "poder": 24.6,
+      "imigracao": 67.6,
+      "diplomacia": 39.5,
+      "intervencao": 35.1,
+      "economia": 67.9,
+      "controle": 68.6,
+      "comercio": 56.2,
+      "religiao": 85.7,
+      "moral": 76.4,
+      "tecnologia": 70.2
+    }
+  },
+  {
+    "personalityId": "olivier-besancenot",
+    "vector": {
+      "estrutura": 49.8,
+      "representacao": 74.5,
+      "poder": 37.3,
+      "imigracao": 23.6,
+      "diplomacia": 49.2,
+      "intervencao": 84.0,
+      "economia": 81.8,
+      "controle": 81.8,
+      "comercio": 53.8,
+      "religiao": 86.9,
+      "moral": 77.6,
+      "tecnologia": 61.0
+    }
+  },
+  {
+    "personalityId": "marie-george-buffet",
+    "vector": {
+      "estrutura": 22.4,
+      "representacao": 87.0,
+      "poder": 59.1,
+      "imigracao": 49.0,
+      "diplomacia": 33.7,
+      "intervencao": 57.9,
+      "economia": 68.7,
+      "controle": 92.5,
+      "comercio": 69.3,
+      "religiao": 73.8,
+      "moral": 52.2,
+      "tecnologia": 51.2
+    }
+  },
+  {
+    "personalityId": "philippe-de-villiers",
+    "vector": {
+      "estrutura": 35.5,
+      "representacao": 76.3,
+      "poder": 56.8,
+      "imigracao": 86.0,
+      "diplomacia": 52.9,
+      "intervencao": 46.0,
+      "economia": 43.5,
+      "controle": 63.6,
+      "comercio": 87.1,
+      "religiao": 46.2,
+      "moral": 23.2,
+      "tecnologia": 52.6
+    }
+  },
+  {
+    "personalityId": "frederic-nihous",
+    "vector": {
+      "estrutura": 68.8,
+      "representacao": 70.4,
+      "poder": 37.7,
+      "imigracao": 51.7,
+      "diplomacia": 27.8,
+      "intervencao": 69.8,
+      "economia": 49.4,
+      "controle": 58.8,
+      "comercio": 86.0,
+      "religiao": 52.0,
+      "moral": 48.0,
+      "tecnologia": 26.4
+    }
+  },
+  {
+    "personalityId": "gerard-schivardi",
+    "vector": {
+      "estrutura": 70.0,
+      "representacao": 65.6,
+      "poder": 34.1,
+      "imigracao": 26.0,
+      "diplomacia": 43.2,
+      "intervencao": 85.2,
+      "economia": 90.5,
+      "controle": 78.1,
+      "comercio": 50.2,
+      "religiao": 89.3,
+      "moral": 83.6,
+      "tecnologia": 58.3
+    }
+  },
+  {
+    "personalityId": "arlette-laguiller",
+    "vector": {
+      "estrutura": 40.2,
+      "representacao": 78.1,
+      "poder": 43.2,
+      "imigracao": 40.2,
+      "diplomacia": 45.6,
+      "intervencao": 66.2,
+      "economia": 65.1,
+      "controle": 54.4,
+      "comercio": 37.1,
+      "religiao": 72.6,
+      "moral": 64.5,
+      "tecnologia": 57.4
+    }
   }
 ]
