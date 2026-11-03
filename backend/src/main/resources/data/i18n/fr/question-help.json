@@ -163,7 +163,7 @@
     "id": "representacao_01",
     "agree": "Le résultat d'une élection libre doit être respecté, même lorsque les électeurs choisissent un gouvernement que vous jugez mauvais.",
     "disagree": "Lorsqu'une élection produit un mauvais gouvernement, il est acceptable de limiter ou d'annuler le résultat.",
-    "agreeExample": "États-Unis, où Al Gore a concédé l'élection de 2000 après que la Cour suprême a arrêté le recomptage en Floride.",
+    "agreeExample": "France, où la victoire de Jacques Chirac au second tour de 2002 (82 %) a été reconnue après le premier tour marqué par l'extrême droite.",
     "disagreeExample": "Roumanie, dont la Cour constitutionnelle a annulé le premier tour de l'élection présidentielle de 2024.",
     "note": "Cela mesure si le peuple a le dernier mot, même quand il a tort. Ceux qui rejettent les élections parce qu'ils rejettent l'État devraient penser seulement à savoir si le peuple, et non une élite ou un tribunal, doit décider."
   },
@@ -178,22 +178,22 @@
     "id": "representacao_03",
     "agree": "Toute personne ou parti d'opposition peut critiquer publiquement le gouvernement sans être puni.",
     "disagree": "Le gouvernement peut interdire ou punir certains types de critiques, par exemple au nom de l'ordre ou de la sécurité.",
-    "agreeExample": "États-Unis, où la Cour suprême a jugé en 1964 que les responsables publics doivent prouver la malice réelle pour gagner un procès en diffamation.",
-    "disagreeExample": "Allemagne, où depuis 2021 l'insulte publique à un politicien peut valoir jusqu'à trois ans de prison.",
+    "agreeExample": "France, où l'opposition parlementaire et les syndicats critiquent ouvertement le gouvernement sans perdre leur mandat.",
+    "disagreeExample": "France, où l'outrage et certaines injures envers des élus peuvent être poursuies (loi de 1881 sur la presse).",
     "note": "Cela mesure la liberté de l'opposition de critiquer le pouvoir. Ceux qui soutiennent un gouvernement révolutionnaire ou un parti unique et pensent que la critique doit être limitée ne sont pas d'accord."
   },
   {
     "id": "representacao_04",
     "agree": "Un petit groupe de dirigeants prend des décisions rapidement, sans avoir besoin de l'approbation de plusieurs pouvoirs.",
     "disagree": "Le pouvoir est partagé entre des institutions qui se limitent mutuellement, comme le législatif, les tribunaux et le président.",
-    "agreeExample": "Royaume-Uni, où un cabinet avec une majorité aux Communes peut faire passer presque n'importe quelle loi.",
-    "disagreeExample": "États-Unis, où le Congrès, le président et les tribunaux se contrôlent mutuellement."
+    "agreeExample": "France, où une forte majorité à l'Assemblée peut faire adopter rapidement des réformes sous la Ve République.",
+    "disagreeExample": "France, où le Conseil constitutionnel, le Sénat et le Conseil d'État peuvent freiner ou censurer des projets de loi."
   },
   {
     "id": "representacao_05",
     "agree": "Des tribunaux indépendants peuvent annuler des décisions du gouvernement élu.",
     "disagree": "Les décisions du gouvernement élu ne peuvent pas être annulées par des juges non élus.",
-    "agreeExample": "Allemagne, dont la Cour constitutionnelle a annulé un transfert budgétaire de 60 milliards d'euros en 2023.",
+    "agreeExample": "France, où le Conseil constitutionnel a censuré des articles de la loi « sécurité globale » en 2021.",
     "disagreeExample": "Pays-Bas, dont la Constitution interdit aux juges de contrôler la constitutionnalité des lois.",
     "note": "La question traite les juges indépendants comme un frein au gouvernement. Ceux qui placent la volonté majoritaire au-dessus des tribunaux et ceux qui font confiance aux juges pour limiter le pouvoir répondent de côtés opposés."
   },
@@ -202,14 +202,14 @@
     "agree": "Si un dirigeant est bon, il ou elle peut être réélu sans limite de mandats.",
     "disagree": "Il y a une limite de mandats pour tout dirigeant, aussi bon soit-il.",
     "agreeExample": "Allemagne, où les chanceliers n'ont pas de limite de mandats et Helmut Kohl a servi 16 ans.",
-    "disagreeExample": "États-Unis, dont le 22e amendement limite les présidents à deux mandats.",
+    "disagreeExample": "France, où la révision constitutionnelle de 2008 limite le président à deux mandats consécutifs.",
     "note": "La question mesure les limites de mandats, pas l'existence d'élections. Ceux qui acceptent des élections régulières mais soutiennent un dirigeant populaire longtemps peuvent être d'accord. Ceux qui se méfient de tout pouvoir prolongé, comme beaucoup de libertariens, tendent à être en désaccord."
   },
   {
     "id": "representacao_07",
     "agree": "Tout adulte a droit au vote secret, y compris les mal informés.",
     "disagree": "Le vote peut être restreint à certains groupes ou cesser d'être secret.",
-    "agreeExample": "Australie, où le vote secret a été introduit en 1856 et s'appelle encore le bulletin australien.",
+    "agreeExample": "France, où le suffrage universel masculin date de 1848 et le vote des femmes de 1944, avec isoloir obligatoire.",
     "disagreeExample": "Suisse, où le canton d'Appenzell Rhodes-Intérieures vote encore à main levée dans une assemblée en plein air.",
     "note": "Si vous refusez de voter par principe, parce que vous ne reconnaissez pas l'État, pensez seulement à la façon dont les décisions devraient être prises s'il y avait un vote."
   },
@@ -225,8 +225,8 @@
     "id": "representacao_09",
     "agree": "Le public peut annuler une loi par un vote direct en référendum, sans passer par le législatif.",
     "disagree": "Les lois ne changent que par décision des représentants élus, pas par un vote direct sur chaque loi.",
-    "agreeExample": "Suisse, où 50 000 signatures imposent un vote national sur toute nouvelle loi.",
-    "disagreeExample": "Allemagne, dont la Loi fondamentale n'autorise aucun référendum national sur les lois ordinaires.",
+    "agreeExample": "France, où le référendum d'initiative partagée (RIP) permet de demander un vote sur une loi après un million de signatures.",
+    "disagreeExample": "France, où la plupart des lois ordinaires ne peuvent être abrogées que par vote du Parlement, le référendum restant exceptionnel.",
     "note": "Être en désaccord ici ne signifie pas s'opposer à la participation publique, seulement aux votes directs sur des lois précises."
   },
   {
@@ -241,22 +241,22 @@
     "id": "representacao_11",
     "agree": "Les électeurs peuvent destituer un politicien avant la fin du mandat, par exemple par un référendum de révocation.",
     "disagree": "Le politicien sert jusqu'au bout du mandat, même s'il est mal noté, et ne part qu'à la fin.",
-    "agreeExample": "Californie, qui a révoqué le gouverneur Gray Davis par vote populaire en 2003.",
-    "disagreeExample": "Brésil, où les électeurs n'ont aucun moyen de révoquer un élu avant la fin du mandat."
+    "agreeExample": "Italie, où certaines régions prévoient la révocation du gouverneur par pétition populaire.",
+    "disagreeExample": "France, où un député ou un maire ne peut être révoqué par les électeurs avant la fin du mandat (sauf démission ou incompatibilité)."
   },
   {
     "id": "representacao_12",
-    "agree": "Si cela accélérait le développement de mon pays, un régime autoritaire serait meilleur que la démocratie.",
-    "disagree": "La démocratie devrait être maintenue, même si le développement est plus lent.",
-    "agreeExample": "Corée du Sud sous Park Chung-hee, de 1961 à 1979, un gouvernement dirigé par les militaires qui a industrialisé le pays rapidement.",
-    "disagreeExample": "Corée du Sud depuis 1987, devenue une économie à haut revenu en tant que démocratie.",
+    "agree": "Si cela accélérait la modernisation économique, un régime autoritaire stable serait préférable à la démocratie parlementaire française.",
+    "disagree": "La démocratie parlementaire devrait être maintenue, même si la modernisation est plus lente.",
+    "agreeExample": "Espagne franquiste (1939-1975), qui a industrialisé le pays avant la transition démocratique.",
+    "disagreeExample": "France, où la croissance et l'innovation se sont développées sous des régimes démocratiques depuis 1945.",
     "note": "Ceux qui rejettent à la fois le pouvoir autoritaire et la démocratie représentative, par exemple en préférant une société sans État, peuvent répondre Neutre."
   },
   {
     "id": "representacao_13",
     "agree": "Il vaut mieux que différents partis se succèdent au pouvoir plutôt que le même groupe gouverne pendant des décennies.",
     "disagree": "Le même groupe peut gouverner pendant des décennies, tant que les électeurs continuent de le choisir.",
-    "agreeExample": "Royaume-Uni, où le pouvoir alterne entre le Labour et les Conservateurs depuis 1945.",
+    "agreeExample": "France, où l'alternance entre gauche et droite au pouvoir s'est installée après 1981 (Mitterrand, puis Chirac, Sarkozy, Hollande, Macron).",
     "disagreeExample": "Japon, où le Parti libéral-démocrate a gouverné sans interruption de 1955 à 1993.",
     "note": "Cela mesure une préférence pour l'alternance, pas la légitimité de l'élection. Ceux qui rejettent les partis et la politique en général devraient penser seulement à savoir si le pouvoir doit changer de mains."
   },
@@ -264,14 +264,14 @@
     "id": "representacao_14",
     "agree": "Ceux qui gouvernent sont des experts choisis au mérite, comme dans une technocratie, sans besoin de vote populaire.",
     "disagree": "Ceux qui gouvernent doivent avoir été élus par le public.",
-    "agreeExample": "Italie, où le cabinet de Mario Monti en 2011 était entièrement composé d'experts non élus.",
-    "disagreeExample": "Irlande, où le Premier ministre et presque tous les ministres doivent être des membres élus du parlement."
+    "agreeExample": "Italie, où le gouvernement Monti (2011-2013) était composé de technocrates non élus.",
+    "disagreeExample": "France, où le président et le gouvernement doivent reposer sur une légitimité élective (élection présidentielle et législatives)."
   },
   {
     "id": "representacao_15",
     "agree": "Ceux qui gouvernent n'ont d'autorité qu'avec le consentement des personnes touchées par leurs décisions.",
     "disagree": "Ceux qui gouvernent peuvent décider sans dépendre de l'approbation des personnes touchées.",
-    "agreeExample": "États-Unis, dont la Déclaration d'indépendance dit que les gouvernements tirent leurs pouvoirs du consentement des gouvernés.",
+    "agreeExample": "France, dont la Déclaration des droits de l'homme et du citoyen de 1789 lie la souveraineté au consentement des gouvernés.",
     "disagreeExample": "Cité du Vatican, où le pape détient le plein pouvoir législatif, exécutif et judiciaire.",
     "note": "Ceux qui rejettent tout gouvernement (comme les anarchistes) devraient penser seulement à la suite : si quelqu'un décide, l'approbation des personnes touchées est-elle nécessaire ?"
   },
@@ -302,8 +302,8 @@
     "id": "representacao_19",
     "agree": "Même avec une majorité écrasante, le gouvernement ne peut pas retirer à l'opposition ses droits, comme parler, s'organiser et se présenter aux élections.",
     "disagree": "Un gouvernement avec une majorité écrasante peut limiter les droits de l'opposition.",
-    "agreeExample": "Allemagne, dont la Loi fondamentale interdit à toute majorité de modifier la dignité humaine ou la démocratie elle-même.",
-    "disagreeExample": "Nouvelle-Zélande, où les tribunaux ne peuvent pas invalider une loi qui viole la Bill of Rights Act.",
+    "agreeExample": "France, où le Conseil constitutionnel protège les droits de l'opposition et le pluralisme politique même face à une large majorité.",
+    "disagreeExample": "Hongrie, où des lois ont restreint les médias et les ONG d'opposition malgré des majorités électives larges.",
     "note": "L'affirmation protège l'opposition contre la majorité, pas le gouvernement. Ceux qui pensent que la volonté d'une majorité révolutionnaire justifie de réprimer les adversaires ne sont pas d'accord."
   },
   {
@@ -311,7 +311,7 @@
     "agree": "Un régime autoritaire stable est meilleur qu'une démocratie instable.",
     "disagree": "Une démocratie instable est meilleure qu'un régime autoritaire stable.",
     "agreeExample": "Brunéi, gouverné par le même sultan depuis 1967.",
-    "disagreeExample": "Italie, qui a eu 68 gouvernements depuis 1946.",
+    "disagreeExample": "France sous la IVe République, marquée par de fréquents changements de gouvernement avant la Ve République en 1958.",
     "note": "Ceux qui rejettent à la fois le pouvoir autoritaire et la démocratie représentative, par exemple en préférant une société sans État, peuvent répondre Neutre."
   },
   {
@@ -342,8 +342,8 @@
     "id": "poder_04",
     "agree": "Personne n'est puni par l'État pour avoir exprimé une opinion, même considérée comme offensante.",
     "disagree": "L'État peut limiter ou punir certaines opinions offensantes, comme les discours de haine.",
-    "agreeExample": "États-Unis, où le discours haineux est protégé sauf s'il incite à une action illégale imminente, comme jugé en 1969.",
-    "disagreeExample": "Canada, où promouvoir volontairement la haine contre un groupe identifiable est un crime.",
+    "agreeExample": "France, où la satire et la caricature politique (presse d'opinion) sont une tradition ancienne, sous réserve des limites pénales.",
+    "disagreeExample": "France, où l'injure, la diffamation et la provocation à la haine peuvent être poursuies (loi de 1881, loi Pleven).",
     "note": "Cela mesure si l'État peut punir des opinions. Ceux qui acceptent que des entreprises ou des communautés modèrent le contenu, mais pas que l'État le punisse, sont d'accord."
   },
   {
@@ -351,7 +351,7 @@
     "agree": "Des caméras de reconnaissance faciale se répandent dans les rues pour identifier des suspects, même au prix de la vie privée.",
     "disagree": "Les caméras de reconnaissance faciale ne sont pas étendues, afin de protéger la vie privée des personnes dans la rue.",
     "agreeExample": "Royaume-Uni, où la police de Londres utilise des caméras de reconnaissance faciale en direct dans la rue.",
-    "disagreeExample": "San Francisco, qui a interdit aux agences municipales d'utiliser la reconnaissance faciale en 2019.",
+    "disagreeExample": "France, où la CNIL et les autorités locales ont encadré ou suspendu des expérimentations de reconnaissance faciale (Nice, Metz).",
     "note": "La question mesure la surveillance d'État face à la vie privée. Ceux qui acceptent des caméras seulement d'entreprises ou de la communauté, pas du gouvernement, ne sont pas d'accord."
   },
   {
@@ -420,8 +420,8 @@
     "id": "poder_14",
     "agree": "Lorsque la culpabilité est incertaine, l'État acquitte, même si certains coupables sont libérés.",
     "disagree": "Lorsque la culpabilité est incertaine, l'État peut condamner, pour empêcher des coupables d'être libérés.",
-    "agreeExample": "États-Unis, dont la Cour suprême a jugé en 2020 qu'un jury doit être unanime pour condamner pour un crime grave.",
-    "disagreeExample": "Angleterre, où un jury peut condamner à la majorité de 10 contre 2."
+    "agreeExample": "France, où le principe « in dubio pro reo » impose l'acquittement lorsque le doute persiste devant une cour d'assises.",
+    "disagreeExample": "Royaume-Uni, où un jury peut condamner à la majorité de 10 contre 2 dans certains procès."
   },
   {
     "id": "poder_15",
@@ -442,8 +442,8 @@
     "id": "poder_17",
     "agree": "Le gouvernement peut ordonner la suppression de comptes qui diffusent de fausses informations.",
     "disagree": "Le gouvernement ne peut pas supprimer des comptes en raison de ce qu'ils publient.",
-    "agreeExample": "Brésil, où le tribunal électoral peut ordonner aux plateformes de retirer du contenu électoral faux en quelques heures.",
-    "disagreeExample": "États-Unis, dont la Cour suprême a jugé en 2012 que les fausses déclarations ne sont pas automatiquement hors de la protection de la liberté d'expression.",
+    "agreeExample": "France, où la loi Avia (censurée en partie en 2020) et le DSA européen encadrent la retrait de contenus illicites en ligne.",
+    "disagreeExample": "France, où le Conseil constitutionnel a censuré des dispositions pénalisant trop largement la diffusion de contenus sur internet.",
     "note": "La question porte sur la suppression de comptes par le gouvernement. Ceux qui acceptent la modération par des entreprises privées, mais pas par le gouvernement, devraient être en désaccord."
   },
   {
@@ -458,14 +458,14 @@
     "id": "poder_19",
     "agree": "Les suspects de terrorisme peuvent être détenus sans procès jusqu'à ce que la menace soit passée.",
     "disagree": "Les suspects de terrorisme ne peuvent être emprisonnés qu'après un procès.",
-    "agreeExample": "États-Unis, qui détiennent certains détenus de Guantánamo depuis plus de 20 ans sans procès.",
+    "agreeExample": "France, où la loi antiterroriste permet une rétention de sûreté ou une rétention préventive dans des cadres stricts pour certains profils.",
     "disagreeExample": "Royaume-Uni, dont la Chambre des lords a jugé en 2004 que détenir indéfiniment sans procès des suspects terroristes étrangers était illégal."
   },
   {
     "id": "poder_20",
     "agree": "La police ne peut forcer personne à déverrouiller son propre téléphone, même lorsqu'un crime est suspecté.",
     "disagree": "La police peut forcer quelqu'un à déverrouiller son téléphone, par exemple avec une ordonnance du tribunal.",
-    "agreeExample": "Pennsylvanie, dont la Cour suprême a jugé en 2019 que forcer un suspect à révéler un code viole le droit au silence.",
+    "agreeExample": "France, où le droit au silence et le refus de s'autoincriminer limitent les contraintes sur le déverrouillage d'un téléphone.",
     "disagreeExample": "Royaume-Uni, où refuser de divulguer un mot de passe sous notification légale est un crime."
   },
   {

@@ -86,7 +86,18 @@ class QuizLocalizationTest {
                 .singleElement()
                 .satisfies(question -> assertThat(question.text()).contains("Ukraine"));
         assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "representacao_05".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("Conseil constitutionnel"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "representacao_12".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("française"));
+        assertThat(dataService.getQuestionsForLang("fr"))
                 .noneMatch(question -> question.text().contains("quotas fondés sur la race"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> question.id().startsWith("representacao_"))
+                .noneMatch(question -> question.text().toLowerCase().contains("mon pays"));
         assertThat(dataService.getQuestionsForLang("fr"))
                 .noneMatch(question -> question.text().contains("Brasil") || question.text().contains(" deveria "));
         assertThat(dataService.getCountries("fr"))
