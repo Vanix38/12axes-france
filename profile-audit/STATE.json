@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-11-03T10:33:01Z",
+  "lastUpdated": "2026-11-03T10:42:57Z",
   "personality": {
-    "totalProfiles": 721,
+    "totalProfiles": 723,
     "pending": [],
     "done": [
       "lenin",
@@ -725,7 +725,9 @@
       "alain-madelin",
       "bruno-megret",
       "daniel-gluckstein",
-      "jean-pierre-chevenement"
+      "jean-pierre-chevenement",
+      "edouard-balladur",
+      "dominique-voynet"
     ],
     "lastUpdated": "2026-10-05T19:27:12Z",
     "audited": 509,
@@ -1340,9 +1342,9 @@
       "polonia-socialista"
     ]
   },
-  "totalProfiles": 1242,
+  "totalProfiles": 1248,
   "party": {
-    "totalProfiles": 259,
+    "totalProfiles": 265,
     "pending": [],
     "done": [
       "nsdap",
@@ -1604,7 +1606,14 @@
       "democratie-liberale-2002",
       "mouvement-national-republicain-2002",
       "parti-des-travailleurs-2002",
-      "pole-republicain-2002"
+      "pole-republicain-2002",
+      "parti-comuniste-frances-1995",
+      "rassemblement-pour-la-republique-1995",
+      "partido-socialista-franca-1995",
+      "union-democratique-francaise-1995",
+      "front-national-1995",
+      "mouvement-pour-la-france-1995",
+      "les-verts-1995"
     ]
   }
 }

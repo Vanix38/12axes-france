@@ -4418,5 +4418,124 @@
       "moral": 50.0,
       "tecnologia": 46.4
     }
+  },
+  {
+    "partyId": "rassemblement-pour-la-republique-1995",
+    "vector": {
+      "estrutura": 12.9,
+      "representacao": 64.4,
+      "poder": 62.7,
+      "imigracao": 72.1,
+      "diplomacia": 57.6,
+      "intervencao": 57.9,
+      "economia": 47.1,
+      "controle": 58.8,
+      "comercio": 55.4,
+      "religiao": 55.1,
+      "moral": 38.1,
+      "tecnologia": 44.0
+    }
+  },
+  {
+    "partyId": "partido-socialista-franca-1995",
+    "vector": {
+      "estrutura": 23.6,
+      "representacao": 85.9,
+      "poder": 38.9,
+      "imigracao": 78.3,
+      "diplomacia": 29.0,
+      "intervencao": 56.7,
+      "economia": 72.7,
+      "controle": 62.7,
+      "comercio": 68.1,
+      "religiao": 92.9,
+      "moral": 52.6,
+      "tecnologia": 49.9
+    }
+  },
+  {
+    "partyId": "union-democratique-francaise-1995",
+    "vector": {
+      "estrutura": 22.4,
+      "representacao": 71.6,
+      "poder": 65.1,
+      "imigracao": 67.1,
+      "diplomacia": 52.6,
+      "intervencao": 58.9,
+      "economia": 39.9,
+      "controle": 42.0,
+      "comercio": 31.5,
+      "religiao": 58.0,
+      "moral": 38.4,
+      "tecnologia": 48.8
+    }
+  },
+  {
+    "partyId": "front-national-1995",
+    "vector": {
+      "estrutura": 4.5,
+      "representacao": 76.3,
+      "poder": 81.8,
+      "imigracao": 82.5,
+      "diplomacia": 71.9,
+      "intervencao": 38.8,
+      "economia": 47.0,
+      "controle": 52.9,
+      "comercio": 88.3,
+      "religiao": 14.0,
+      "moral": 7.7,
+      "tecnologia": 21.7
+    }
+  },
+  {
+    "partyId": "parti-comuniste-frances-1995",
+    "vector": {
+      "estrutura": 26.0,
+      "representacao": 84.7,
+      "poder": 46.0,
+      "imigracao": 58.1,
+      "diplomacia": 12.3,
+      "intervencao": 72.1,
+      "economia": 88.9,
+      "controle": 87.7,
+      "comercio": 89.5,
+      "religiao": 88.1,
+      "moral": 57.4,
+      "tecnologia": 46.4
+    }
+  },
+  {
+    "partyId": "mouvement-pour-la-france-1995",
+    "vector": {
+      "estrutura": 67.6,
+      "representacao": 81.1,
+      "poder": 65.1,
+      "imigracao": 74.1,
+      "diplomacia": 58.1,
+      "intervencao": 63.3,
+      "economia": 45.9,
+      "controle": 63.6,
+      "comercio": 71.7,
+      "religiao": 30.7,
+      "moral": 18.4,
+      "tecnologia": 26.2
+    }
+  },
+  {
+    "partyId": "les-verts-1995",
+    "vector": {
+      "estrutura": 65.2,
+      "representacao": 74.0,
+      "poder": 46.0,
+      "imigracao": 29.5,
+      "diplomacia": 17.0,
+      "intervencao": 69.8,
+      "economia": 65.5,
+      "controle": 62.7,
+      "comercio": 50.2,
+      "religiao": 90.5,
+      "moral": 65.7,
+      "tecnologia": 27.6
+    }
   }
 ]

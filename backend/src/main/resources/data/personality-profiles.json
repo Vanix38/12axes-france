@@ -12391,5 +12391,39 @@
       "moral": 80.0,
       "tecnologia": 18.1
     }
+  },
+  {
+    "personalityId": "edouard-balladur",
+    "vector": {
+      "estrutura": 10.5,
+      "representacao": 84.7,
+      "poder": 65.1,
+      "imigracao": 84.0,
+      "diplomacia": 36.0,
+      "intervencao": 54.1,
+      "economia": 46.0,
+      "controle": 45.0,
+      "comercio": 46.0,
+      "religiao": 80.1,
+      "moral": 21.4,
+      "tecnologia": 53.6
+    }
+  },
+  {
+    "personalityId": "dominique-voynet",
+    "vector": {
+      "estrutura": 31.9,
+      "representacao": 94.2,
+      "poder": 36.5,
+      "imigracao": 23.6,
+      "diplomacia": 11.1,
+      "intervencao": 81.7,
+      "economia": 67.9,
+      "controle": 81.7,
+      "comercio": 81.2,
+      "religiao": 89.3,
+      "moral": 70.5,
+      "tecnologia": 12.1
+    }
   }
 ]

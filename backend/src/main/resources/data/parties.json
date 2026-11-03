@@ -3702,7 +3702,9 @@
     "countryId": "franca",
     "historical": true,
     "period": "2002–2011",
-    "religions": ["catholic"]
+    "religions": [
+      "catholic"
+    ]
   },
   {
     "id": "union-democratique-francaise-2002",
@@ -3844,6 +3846,108 @@
     "countryId": "franca",
     "historical": true,
     "period": "2002",
+    "religions": []
+  },
+  {
+    "id": "rassemblement-pour-la-republique-1995",
+    "name": "Rally for the Republic (RPR) (1995)",
+    "category": "Partido",
+    "description": "RPR na candidatura Chirac 1995 (~20,8%), defendeu gaullismo, ordem republicana, coesão social, laicidade e frente de direita contra Jospin no segundo turno.",
+    "logoPath": "/parties/logos/rassemblement-pour-la-republique-1995.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_RPR.svg",
+    "logoNote": "Símbolo oficial de Rally for the Republic (RPR) (1995) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "franca",
+    "historical": true,
+    "period": "1976–2002",
+    "religions": []
+  },
+  {
+    "id": "partido-socialista-franca-1995",
+    "name": "Partido Socialista (PS) (1995)",
+    "category": "Partido",
+    "description": "PS na candidatura Jospin 1995 (~23,5%, 1er tour), defendeu justiça social, emprego, laicidade, reforma do Estado e social-democracia antes da derrota no segundo turno.",
+    "logoPath": "/parties/logos/partido-socialista-franca-1995.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
+    "logoNote": "Símbolo oficial de Partido Socialista (PS) (1995) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "franca",
+    "historical": true,
+    "period": "1994–1997",
+    "religions": []
+  },
+  {
+    "id": "union-democratique-francaise-1995",
+    "name": "União Democrática Francesa (UDF) (1995)",
+    "category": "Partido",
+    "description": "UDF na candidatura Balladur 1995 (~18,5%), PM sortant, defendeu liberalização moderada, estabilidade, laicidade, europeísmo e direita de gestão face à rupture Chirac.",
+    "logoPath": "/parties/logos/union-democratique-francaise-1995.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_UDF.svg",
+    "logoNote": "Símbolo oficial de União Democrática Francesa (UDF) (1995) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "franca",
+    "historical": true,
+    "period": "1978–2007",
+    "religions": []
+  },
+  {
+    "id": "front-national-1995",
+    "name": "Front National (FN) (1995)",
+    "category": "Partido",
+    "description": "FN de Jean-Marie Le Pen em 1995 (~15,1%), defendeu preferência nacional, imigração restrita, ordem, euroceticismo e linha identitária antes do score de 2002.",
+    "logoPath": "/parties/logos/front-national-1995.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
+    "logoNote": "Símbolo oficial de Front National (FN) (1995) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "franca",
+    "historical": true,
+    "period": "1995–2002",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "parti-comuniste-frances-1995",
+    "name": "Partido Comunista Francês (PCF) (1995)",
+    "category": "Partido",
+    "description": "PCF na candidatura Hue 1995 (~8,6%), defendeu comunismo renovado, justiça social, laicidade, antifascismo e frente de esquerda contra a ultra-direita.",
+    "logoPath": "/parties/logos/parti-comuniste-frances-1995.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_du_Parti_communiste_fran%C3%A7ais_(2018)-%C3%A9toile.svg",
+    "logoNote": "Símbolo oficial de Partido Comunista Francês (PCF) (1995) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "franca",
+    "historical": true,
+    "period": "1994–2003",
+    "religions": []
+  },
+  {
+    "id": "mouvement-pour-la-france-1995",
+    "name": "Movimento pela França (MPF) (1995)",
+    "category": "Partido",
+    "description": "MPF de Philippe de Villiers 1995 (~4,7%), primeira candidatura presidencial, defendeu soberania, tradição, euroceticismo e identidade cristã.",
+    "logoPath": "/parties/logos/mouvement-pour-la-france-1995.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_MPF.svg",
+    "logoNote": "Símbolo oficial de Movimento pela França (MPF) (1995) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "franca",
+    "historical": true,
+    "period": "1994–2015",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "les-verts-1995",
+    "name": "Os Verdes (Les Verts) (1995)",
+    "category": "Partido",
+    "description": "Les Verts na candidatura Voynet 1995 (~3,3%), defendeu ecologia política, laicidade, paz, alterglobalismo nascente e direitos civis antes de Mamère 2002.",
+    "logoPath": "/parties/logos/les-verts-1995.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_Les_Verts.svg",
+    "logoNote": "Símbolo oficial de Os Verdes (Les Verts) (1995) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "franca",
+    "historical": true,
+    "period": "1984–2010",
     "religions": []
   }
 ]

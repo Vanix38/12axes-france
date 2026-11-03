@@ -10173,5 +10173,31 @@
     "imageSourceUrl": "https://fr.wikipedia.org/wiki/Daniel_Gluckstein",
     "imageNote": "Retrato de Daniel Gluckstein via Wikimedia Commons.",
     "religions": []
+  },
+  {
+    "id": "edouard-balladur",
+    "name": "Édouard Balladur",
+    "role": "Candidato UDF em 1995",
+    "category": "politico",
+    "lifespan": "1929–2018",
+    "description": "Primeiro-ministro e candidato UDF de 1995 (~18,5%), defendeu liberalização moderada, ordem republicana, laicidade, europeísmo e direita de governo antes da derrota face a Chirac e Jospin.",
+    "imagePath": "/personalities/portraits/edouard-balladur.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/%C3%89douard_Balladur",
+    "imageNote": "Retrato de Édouard Balladur via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "dominique-voynet",
+    "name": "Dominique Voynet",
+    "role": "Candidata Les Verts 1995",
+    "category": "politico",
+    "lifespan": "1958–presente",
+    "description": "Senadora e candidata Les Verts de 1995 (~3,3%), defendeu ecologia política, laicidade, paz, direitos civis e uma esquerda verde antes da carreira ministerial e da fusão EELV.",
+    "imagePath": "/personalities/portraits/dominique-voynet.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Dominique_Voynet",
+    "imageNote": "Retrato de Dominique Voynet via Wikimedia Commons.",
+    "religions": []
   }
 ]
