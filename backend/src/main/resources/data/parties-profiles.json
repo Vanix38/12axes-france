@@ -4197,5 +4197,226 @@
       "moral": 83.6,
       "tecnologia": 58.3
     }
+  },
+  {
+    "partyId": "rassemblement-pour-la-republique-2002",
+    "vector": {
+      "estrutura": 12.9,
+      "representacao": 77.5,
+      "poder": 60.3,
+      "imigracao": 60.2,
+      "diplomacia": 47.4,
+      "intervencao": 57.4,
+      "economia": 44.9,
+      "controle": 52.1,
+      "comercio": 49.6,
+      "religiao": 50.3,
+      "moral": 44.0,
+      "tecnologia": 44.0
+    }
+  },
+  {
+    "partyId": "partido-socialista-franca-2002",
+    "vector": {
+      "estrutura": 21.2,
+      "representacao": 88.2,
+      "poder": 43.7,
+      "imigracao": 83.1,
+      "diplomacia": 24.0,
+      "intervencao": 66.0,
+      "economia": 84.6,
+      "controle": 78.1,
+      "comercio": 75.2,
+      "religiao": 92.9,
+      "moral": 51.4,
+      "tecnologia": 45.1
+    }
+  },
+  {
+    "partyId": "front-national-2002",
+    "vector": {
+      "estrutura": 6.9,
+      "representacao": 75.1,
+      "poder": 84.1,
+      "imigracao": 94.4,
+      "diplomacia": 92.1,
+      "intervencao": 30.5,
+      "economia": 44.7,
+      "controle": 55.2,
+      "comercio": 97.9,
+      "religiao": 9.3,
+      "moral": 0.6,
+      "tecnologia": 15.7
+    }
+  },
+  {
+    "partyId": "union-democratique-francaise-2002",
+    "vector": {
+      "estrutura": 35.5,
+      "representacao": 78.7,
+      "poder": 49.6,
+      "imigracao": 57.6,
+      "diplomacia": 49.0,
+      "intervencao": 38.7,
+      "economia": 50.8,
+      "controle": 52.1,
+      "comercio": 47.2,
+      "religiao": 63.9,
+      "moral": 34.9,
+      "tecnologia": 51.2
+    }
+  },
+  {
+    "partyId": "ligue-communiste-revolutionnaire-2002",
+    "vector": {
+      "estrutura": 49.8,
+      "representacao": 78.1,
+      "poder": 32.5,
+      "imigracao": 24.8,
+      "diplomacia": 21.8,
+      "intervencao": 87.6,
+      "economia": 86.5,
+      "controle": 80.6,
+      "comercio": 55.0,
+      "religiao": 91.7,
+      "moral": 76.4,
+      "tecnologia": 61.0
+    }
+  },
+  {
+    "partyId": "mouvement-pour-la-france-2002",
+    "vector": {
+      "estrutura": 67.6,
+      "representacao": 81.1,
+      "poder": 68.7,
+      "imigracao": 87.2,
+      "diplomacia": 61.7,
+      "intervencao": 44.3,
+      "economia": 57.9,
+      "controle": 67.1,
+      "comercio": 89.9,
+      "religiao": 30.7,
+      "moral": 18.4,
+      "tecnologia": 26.2
+    }
+  },
+  {
+    "partyId": "parti-comuniste-frances-2002",
+    "vector": {
+      "estrutura": 21.2,
+      "representacao": 90.6,
+      "poder": 53.2,
+      "imigracao": 36.0,
+      "diplomacia": 17.0,
+      "intervencao": 78.1,
+      "economia": 79.8,
+      "controle": 87.7,
+      "comercio": 87.1,
+      "religiao": 81.0,
+      "moral": 68.9,
+      "tecnologia": 36.9
+    }
+  },
+  {
+    "partyId": "les-verts-2002",
+    "vector": {
+      "estrutura": 59.3,
+      "representacao": 74.0,
+      "poder": 38.9,
+      "imigracao": 12.9,
+      "diplomacia": 19.4,
+      "intervencao": 72.1,
+      "economia": 51.2,
+      "controle": 74.6,
+      "comercio": 77.6,
+      "religiao": 90.5,
+      "moral": 69.3,
+      "tecnologia": 24.0
+    }
+  },
+  {
+    "partyId": "chasse-peche-nature-traditions-2002",
+    "vector": {
+      "estrutura": 78.3,
+      "representacao": 87.0,
+      "poder": 22.2,
+      "imigracao": 51.7,
+      "diplomacia": 15.9,
+      "intervencao": 87.6,
+      "economia": 56.6,
+      "controle": 54.0,
+      "comercio": 93.1,
+      "religiao": 47.2,
+      "moral": 6.3,
+      "tecnologia": 1.4
+    }
+  },
+  {
+    "partyId": "democratie-liberale-2002",
+    "vector": {
+      "estrutura": 10.5,
+      "representacao": 84.7,
+      "poder": 40.1,
+      "imigracao": 80.5,
+      "diplomacia": 37.1,
+      "intervencao": 51.8,
+      "economia": 14.9,
+      "controle": 11.1,
+      "comercio": 19.6,
+      "religiao": 81.3,
+      "moral": 54.8,
+      "tecnologia": 59.4
+    }
+  },
+  {
+    "partyId": "mouvement-national-republicain-2002",
+    "vector": {
+      "estrutura": 4.5,
+      "representacao": 85.9,
+      "poder": 79.4,
+      "imigracao": 94.4,
+      "diplomacia": 63.6,
+      "intervencao": 37.6,
+      "economia": 21.0,
+      "controle": 29.5,
+      "comercio": 96.0,
+      "religiao": 71.2,
+      "moral": 1.8,
+      "tecnologia": 28.6
+    }
+  },
+  {
+    "partyId": "parti-des-travailleurs-2002",
+    "vector": {
+      "estrutura": 76.0,
+      "representacao": 65.0,
+      "poder": 30.1,
+      "imigracao": 29.5,
+      "diplomacia": 24.2,
+      "intervencao": 88.8,
+      "economia": 94.9,
+      "controle": 84.1,
+      "comercio": 58.6,
+      "religiao": 91.7,
+      "moral": 75.2,
+      "tecnologia": 44.3
+    }
+  },
+  {
+    "partyId": "pole-republicain-2002",
+    "vector": {
+      "estrutura": 34.3,
+      "representacao": 88.2,
+      "poder": 61.5,
+      "imigracao": 87.6,
+      "diplomacia": 46.2,
+      "intervencao": 40.7,
+      "economia": 68.5,
+      "controle": 79.0,
+      "comercio": 89.5,
+      "religiao": 94.4,
+      "moral": 50.0,
+      "tecnologia": 46.4
+    }
   }
 ]

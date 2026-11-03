@@ -4865,5 +4865,104 @@
     "imageSourceName": "Wikimedia Commons",
     "imageSourceUrl": "https://fr.wikipedia.org/wiki/Arlette_Laguiller",
     "imageNote": "Portrait de Arlette Laguiller via Wikimedia Commons."
+  },
+  {
+    "id": "lionel-jospin",
+    "name": "Lionel Jospin",
+    "role": "Candidat PS à la présidentielle 2002",
+    "lifespan": "1937–présent",
+    "description": "Premier ministre PS et favori de 2002, il a défendu le plein emploi, la réduction du temps de travail, la laïcité, la réforme de l'État, l'européisme social et une gauche modérée avant l'élimination au premier tour.",
+    "imagePath": "/personalities/portraits/lionel-jospin.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Lionel_Jospin",
+    "imageNote": "Portrait de Lionel Jospin via Wikimedia Commons."
+  },
+  {
+    "id": "christine-boutin",
+    "name": "Christine Boutin",
+    "role": "Candidate 2002 sans étiquette",
+    "lifespan": "1945–présent",
+    "description": "Candidate conservatrice sans étiquette en 2002, elle a défendu la famille, l'opposition au mariage homosexuel, une laïcité à consonance chrétienne, l'ordre moral et les droits de la famille traditionnelle.",
+    "imagePath": "/personalities/portraits/christine-boutin.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Christine_Boutin",
+    "imageNote": "Portrait de Christine Boutin via Wikimedia Commons."
+  },
+  {
+    "id": "jean-pierre-chevenement",
+    "name": "Jean-Pierre Chevènement",
+    "role": "Candidat Pôle républicain 2002",
+    "lifespan": "1939–2020",
+    "description": "Fondateur du Pôle républicain et candidat de 2002, il a défendu le républicanisme laïque, la souveraineté nationale, l'opposition à l'OTAN, le service militaire et une gauche souverainiste contre la mondialisation.",
+    "imagePath": "/personalities/portraits/jean-pierre-chevenement.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Jean-Pierre_Chev%C3%A8nement",
+    "imageNote": "Portrait de Jean-Pierre Chevènement via Wikimedia Commons."
+  },
+  {
+    "id": "robert-hue",
+    "name": "Robert Hue",
+    "role": "Candidat PCF à la présidentielle 2002",
+    "lifespan": "1946–présent",
+    "description": "Secrétaire général du PCF et candidat de 2002 (~3,4 %), il a défendu le communisme renouvelé, la justice sociale, la laïcité, l'antifascisme, la paix et une alliance de gauche contre Chirac et Le Pen.",
+    "imagePath": "/personalities/portraits/robert-hue.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Robert_Hue",
+    "imageNote": "Portrait de Robert Hue via Wikimedia Commons."
+  },
+  {
+    "id": "noel-mamere",
+    "name": "Noël Mamère",
+    "role": "Candidat Les Verts à la présidentielle 2002",
+    "lifespan": "1948–présent",
+    "description": "Député et candidat Les Verts de 2002 (~5,3 %), il a défendu l'écologie politique, l'altermondialisme, la laïcité, les droits civiques, l'opposition à la guerre et une gauche verte avant la fusion EELV.",
+    "imagePath": "/personalities/portraits/noel-mamere.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/No%C3%ABl_Mam%C3%A8re",
+    "imageNote": "Portrait de Noël Mamère via Wikimedia Commons."
+  },
+  {
+    "id": "jean-saint-josse",
+    "name": "Jean Saint-Josse",
+    "role": "Candidat CPNT à la présidentielle 2002",
+    "lifespan": "1948–présent",
+    "description": "Président du CPNT et candidat de 2002 (~4,2 %), il a défendu la chasse, la pêche, la ruralité, les traditions locales, l'autonomie territoriale et l'opposition à la bureaucratie européenne.",
+    "imagePath": "/personalities/portraits/jean-saint-josse.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Jean_Saint-Josse",
+    "imageNote": "Portrait de Jean Saint-Josse via Wikimedia Commons."
+  },
+  {
+    "id": "alain-madelin",
+    "name": "Alain Madelin",
+    "role": "Candidat Démocratie libérale 2002",
+    "lifespan": "1946–présent",
+    "description": "Leader de Démocratie libérale et candidat de 2002 (~3,9 %), il a défendu le libéralisme économique, la réduction de l'État, la flexibilité du travail, la laïcité et une droite pro-marché.",
+    "imagePath": "/personalities/portraits/alain-madelin.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Alain_Madelin",
+    "imageNote": "Portrait de Alain Madelin via Wikimedia Commons."
+  },
+  {
+    "id": "bruno-megret",
+    "name": "Bruno Mégret",
+    "role": "Candidat MNR à la présidentielle 2002",
+    "lifespan": "1949–présent",
+    "description": "Fondateur du MNR et dissident du FN, candidat de 2002 (~2,3 %), il a défendu l'identité nationale, l'immigration restrictive, l'ordre républicain et une extrême droite stratégique après la rupture avec Le Pen.",
+    "imagePath": "/personalities/portraits/bruno-megret.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Bruno_M%C3%A9gret",
+    "imageNote": "Portrait de Bruno Mégret via Wikimedia Commons."
+  },
+  {
+    "id": "daniel-gluckstein",
+    "name": "Daniel Gluckstein",
+    "role": "Candidat Parti des travailleurs 2002",
+    "lifespan": "1953–présent",
+    "description": "Porte-parole du Parti des travailleurs en 2002 (~0,5 %), il a défendu l'autogestion ouvrière, l'opposition à l'UE capitaliste, la laïcité, la paix et une gauche trotskiste indépendante du PCF.",
+    "imagePath": "/personalities/portraits/daniel-gluckstein.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Daniel_Gluckstein",
+    "imageNote": "Portrait de Daniel Gluckstein via Wikimedia Commons."
   }
 ]

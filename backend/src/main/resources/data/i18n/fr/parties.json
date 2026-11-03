@@ -1480,5 +1480,83 @@
     "name": "Parti des travailleurs (2007)",
     "category": "Parti",
     "description": "Parti des travailleurs de Schivardi 2007, défendait l'autogestion, les services publics locaux, l'opposition à la précarisation et une gauche ouvrière indépendante."
+  },
+  {
+    "id": "rassemblement-pour-la-republique-2002",
+    "name": "Rassemblement pour la République (2002)",
+    "category": "Parti",
+    "description": "RPR lors de la réélection Chirac 2002, défendait le gaullisme, l'ordre républicain, l'européisme pragmatique, la laïcité et un front anti-Le Pen au second tour après le choc du 21 avril."
+  },
+  {
+    "id": "partido-socialista-franca-2002",
+    "name": "Parti socialiste (2002)",
+    "category": "Parti",
+    "description": "PS lors de la campagne Jospin 2002, défendait les 35 heures, le plein emploi, la laïcité, la réforme de l'État et la social-démocratie avant l'élimination historique au premier tour."
+  },
+  {
+    "id": "front-national-2002",
+    "name": "Front national (2002)",
+    "category": "Parti",
+    "description": "FN de Jean-Marie Le Pen en 2002 (~16,9 %), défendait la préférence nationale, l'immigration zéro, l'euro-scepticisme, l'ordre et une ligne identitaire qualifiée au second tour."
+  },
+  {
+    "id": "union-democratique-francaise-2002",
+    "name": "Union pour la démocratie française (2002)",
+    "category": "Parti",
+    "description": "UDF de Bayrou 2002 (~6,8 %), défendait le centre chrétien-libéral, la morale républicaine, l'éducation, la laïcité et la troisième voie avant le score fort de 2007."
+  },
+  {
+    "id": "ligue-communiste-revolutionnaire-2002",
+    "name": "Ligue communiste révolutionnaire (2002)",
+    "category": "Parti",
+    "description": "LCR de Besancenot 2002 (~4,3 %), trotskiste révolutionnaire, défendait l'anticapitalisme, l'internationalisme, la 6e République et l'opposition à l'UE néolibérale."
+  },
+  {
+    "id": "mouvement-pour-la-france-2002",
+    "name": "Mouvement pour la France (2002)",
+    "category": "Parti",
+    "description": "MPF de Philippe de Villiers 2002 (~4,2 %), défendait la souveraineté, l'identité chrétienne, l'euro-scepticisme, la tradition et l'opposition à la Turquie dans l'UE."
+  },
+  {
+    "id": "parti-comuniste-frances-2002",
+    "name": "Parti communiste français (2002)",
+    "category": "Parti",
+    "description": "PCF lors de la candidature Hue 2002 (~3,4 %), défendait le communisme renouvelé, l'antifascisme, la laïcité, la paix, les services publics et un front anti-Chirac/Le Pen."
+  },
+  {
+    "id": "les-verts-2002",
+    "name": "Les Verts (2002)",
+    "category": "Parti",
+    "description": "Les Verts lors de la candidature Mamère 2002 (~5,3 %), défendait l'écologie politique, l'altermondialisme, la laïcité, la paix et les droits civiques avant la fusion EELV."
+  },
+  {
+    "id": "chasse-peche-nature-traditions-2002",
+    "name": "Chasse, pêche, nature et traditions (2002)",
+    "category": "Parti",
+    "description": "CPNT de Saint-Josse 2002 (~4,2 %), défendait la ruralité, la chasse/la pêche, les traditions, l'autonomie locale et l'opposition à la bureaucratie européenne."
+  },
+  {
+    "id": "democratie-liberale-2002",
+    "name": "Démocratie libérale (2002)",
+    "category": "Parti",
+    "description": "Démocratie libérale de Madelin 2002 (~3,9 %), défendait le libéralisme économique, la baisse des impôts, la flexibilité du travail, la laïcité et une droite pro-marché dissidente de l'UDF."
+  },
+  {
+    "id": "mouvement-national-republicain-2002",
+    "name": "Mouvement national républicain (2002)",
+    "category": "Parti",
+    "description": "MNR de Mégret 2002 (~2,3 %), dissidence du FN, défendait l'identité nationale, l'immigration restrictive, l'ordre républicain et une extrême droite stratégique."
+  },
+  {
+    "id": "parti-des-travailleurs-2002",
+    "name": "Parti des travailleurs (2002)",
+    "category": "Parti",
+    "description": "Parti des travailleurs de Gluckstein 2002 (~0,5 %), défendait l'autogestion, l'opposition à l'UE capitaliste, la laïcité et une gauche ouvrière trotskiste indépendante."
+  },
+  {
+    "id": "pole-republicain-2002",
+    "name": "Pôle républicain (2002)",
+    "category": "Mouvement",
+    "description": "Pôle républicain de Chevènement 2002 (~5,7 %), alliance MDC et alliés, défendait le républicanisme laïque, la souveraineté, l'opposition à l'OTAN et une gauche nationale."
   }
 ]
