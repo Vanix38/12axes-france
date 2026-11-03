@@ -231,10 +231,14 @@ function buildLocaleContext(locale) {
 }
 
 function writePage(prefix, { basePath, html }) {
-  const file = join(DIST, `${(prefix + basePath).replace(/^\//, '')}.html`);
+  // DIST est déjà la racine du site publié (ex. artefact GitHub Pages sous /repo/).
+  // Le préfixe URL (VITE_BASE_PATH) sert aux href/canonical, pas au chemin fichier —
+  // sinon les pages finissent en /repo/repo/ideologies.html.
+  const file = join(DIST, `${basePath.replace(/^\//, '')}.html`);
   mkdirSync(dirname(file), { recursive: true });
   writeFileSync(file, cdnifyHtml(html));
-  return prefix + basePath;
+  void prefix;
+  return basePath;
 }
 
 // ── Rotas do app servidas como arquivos físicos ────────────────────────────
@@ -288,7 +292,8 @@ writeFileSync(join(DIST, 'policy.css'), POLICY_CSS + SITE_HEADER_CSS);
 const treeFiles = writeTreeData(DATA_DIR, DIST);
 
 const today = new Date().toISOString().slice(0, 10);
-const sitemapUrls = [`${PATH_PREFIX}/`, ...allPaths]
+// SITE inclut déjà le préfixe GitHub Pages (…/repo) ; allPaths sont des chemins racine (/ideologies…).
+const sitemapUrls = [`/`, ...allPaths]
   .map((p) => `  <url><loc>${SITE}${p === '/' ? '' : p}</loc><lastmod>${today}</lastmod></url>`)
   .join('\n');
 writeFileSync(

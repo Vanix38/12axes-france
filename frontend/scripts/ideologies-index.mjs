@@ -1,4 +1,4 @@
-// Página /ideologies : catálogo agrupado por espectro, com busca,
+﻿// Página /ideologies : catálogo agrupado por espectro, com busca,
 // filtro por espectro e a "faixa" de 12 ícones de polo que resume o vetor de cada
 // ideologia. Tem layout e CSS próprios (ideologies.css), separados do pages.css
 // das páginas de detalhe.
@@ -168,7 +168,7 @@ export function ideologiesIndexPage(L, { locale, site, gaSnippet, escapeHtml, pr
     .join('');
 
   const basePath = '/ideologies';
-  const url = `${site}${prefix}${basePath}`;
+  const url = `${site}${basePath}`;
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',

@@ -1,4 +1,4 @@
-// Página /parties/:id: perfil de um partido, movimento, casa dinástica ou
+﻿// Página /parties/:id: perfil de um partido, movimento, casa dinástica ou
 // organização, com o logo oficial 1:1 e o país associado. Mesma lógica das páginas de
 // país e personalidade: o vetor do perfil é comparado com ideologias, personalidades e
 // outros partidos pela fórmula do backend (profile-match.mjs).
@@ -167,8 +167,8 @@ export function partyPage(L, party, ctx) {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: '12 Axes', item: `${site}/` },
-        { '@type': 'ListItem', position: 2, name: L.s.navParties, item: `${site}${prefix}/parties` },
-        { '@type': 'ListItem', position: 3, name: title, item: `${site}${prefix}${basePath}` }
+        { '@type': 'ListItem', position: 2, name: L.s.navParties, item: `${site}/parties` },
+        { '@type': 'ListItem', position: 3, name: title, item: `${site}${basePath}` }
       ]
     },
     {
@@ -177,7 +177,7 @@ export function partyPage(L, party, ctx) {
       headline: L.s.partyHeadline(title),
       description,
       inLanguage: L.s.htmlLang,
-      mainEntityOfPage: `${site}${prefix}${basePath}`,
+      mainEntityOfPage: `${site}${basePath}`,
       author: { '@type': 'Organization', name: '12 Axes', url: `${site}/` }
     }
   ];

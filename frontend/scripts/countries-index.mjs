@@ -1,4 +1,4 @@
-// Página /countries : países atuais e regimes históricos
+﻿// Página /countries : países atuais e regimes históricos
 // agrupados por época, com busca, filtro, bandeira e a faixa de 12 ícones de polo.
 // Reaproveita o CSS do catálogo de personalidades e troca o retrato pela bandeira.
 import { siteHeader } from './site-header.mjs';
@@ -147,7 +147,7 @@ export function countriesIndexPage(L, { locale, site, gaSnippet, escapeHtml, pro
     name: L.s.countriesIndexHeading,
     description,
     inLanguage: L.s.htmlLang,
-    url: `${site}${prefix}${basePath}`
+    url: `${site}${basePath}`
   };
   const scriptStrings = JSON.stringify({ found: t.found, clear: t.clear });
   const fmt = new Intl.NumberFormat(L.s.htmlLang);

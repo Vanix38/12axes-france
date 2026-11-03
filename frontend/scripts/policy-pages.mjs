@@ -1,4 +1,4 @@
-// Páginas de política (/terms, /privacy, /refund e /report): termos do relatório pago, privacidade e reembolso.
+﻿// Páginas de política (/terms, /privacy, /refund e /report): termos do relatório pago, privacidade e reembolso.
 // Aparecem no rodapé do site e são o endereço das políticas da loja que o checkout da AbacatePay pode pedir.
 // SUPPORT_EMAIL (variável de ambiente do build; padrão: o e-mail do projeto) é o contato publicado nas páginas; vazio, a página
 // manda o pedido pela página de contato do projeto no GitHub, que é pública: não é canal para dados de pagamento.
@@ -139,7 +139,7 @@ export function policyPages(L, { site, gaSnippet, escapeHtml }) {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
       name: title,
-      url: `${site}${prefix}${basePath}`,
+      url: `${site}${basePath}`,
       inLanguage: L.s.htmlLang,
       isPartOf: { '@type': 'WebSite', name: '12 Axes', url: site }
     };

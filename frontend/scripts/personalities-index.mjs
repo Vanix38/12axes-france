@@ -1,4 +1,4 @@
-// Página /personalities : catálogo agrupado por área de
+﻿// Página /personalities : catálogo agrupado por área de
 // atuação, com busca, filtro por área, retrato e a "faixa" de 12 ícones de polo.
 // Reaproveita o CSS do catálogo de ideologias e soma os estilos do card com foto.
 import { siteHeader } from './site-header.mjs';
@@ -72,7 +72,7 @@ export function initials(name) {
 
 // <head> comum às páginas de catálogo com a identidade nova (papel/floresta).
 export function catalogHead(L, { site, basePath, title, description, ogType, ogImage, css, jsonLd, gaSnippet, escapeHtml }) {
-  const url = `${site}${L.s.prefix}${basePath}`;
+  const url = `${site}${basePath}`;
   const ld = jsonLd.map((block) => `<script type="application/ld+json">${JSON.stringify(block)}</script>`).join('\n    ');
   return `<head>
     <meta charset="UTF-8" />
@@ -155,7 +155,7 @@ export function personalitiesIndexPage(L, { locale, site, gaSnippet, escapeHtml,
     name: L.s.personalitiesIndexHeading,
     description,
     inLanguage: L.s.htmlLang,
-    url: `${site}${prefix}${basePath}`
+    url: `${site}${basePath}`
   };
   const scriptStrings = JSON.stringify({ found: t.found, clear: t.clear, count: t.count });
 

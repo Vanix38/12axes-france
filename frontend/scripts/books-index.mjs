@@ -1,4 +1,4 @@
-// Página /books : catálogo de livros e obras das personalidades,
+﻿// Página /books : catálogo de livros e obras das personalidades,
 // agrupado por área de atuação, com busca, filtro, capa/autor, ano e a faixa de 12 ícones de polo.
 import { siteHeader } from './site-header.mjs';
 import { ARROW, IDEOLOGIES_CSS } from './ideologies-index.mjs';
@@ -193,7 +193,7 @@ export function booksIndexPage(L, { locale, site, gaSnippet, escapeHtml, profile
     '@type': 'CollectionPage',
     name: title,
     description,
-    url: `${site}${prefix}${basePath}`,
+    url: `${site}${basePath}`,
     inLanguage: L.s.htmlLang,
     isPartOf: { '@type': 'WebSite', name: '12 Axes', url: site },
     numberOfItems: n

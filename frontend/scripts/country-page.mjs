@@ -1,4 +1,4 @@
-// Página /countries/:id: perfil de um país ou regime histórico com
+﻿// Página /countries/:id: perfil de um país ou regime histórico com
 // a identidade nova. Mesma lógica das páginas de personalidade e ideologia: o
 // vetor do país é comparado com ideologias, personalidades e outros países
 // pela fórmula do backend (profile-match.mjs).
@@ -176,8 +176,8 @@ export function countryPage(L, country, ctx) {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: '12 Axes', item: `${site}/` },
-        { '@type': 'ListItem', position: 2, name: L.s.navCountries, item: `${site}${prefix}/countries` },
-        { '@type': 'ListItem', position: 3, name, item: `${site}${prefix}${basePath}` }
+        { '@type': 'ListItem', position: 2, name: L.s.navCountries, item: `${site}/countries` },
+        { '@type': 'ListItem', position: 3, name, item: `${site}${basePath}` }
       ]
     },
     {
@@ -186,7 +186,7 @@ export function countryPage(L, country, ctx) {
       headline: L.s.countryHeadline(name),
       description,
       inLanguage: L.s.htmlLang,
-      mainEntityOfPage: `${site}${prefix}${basePath}`,
+      mainEntityOfPage: `${site}${basePath}`,
       author: { '@type': 'Organization', name: '12 Axes', url: `${site}/` }
     }
   ];

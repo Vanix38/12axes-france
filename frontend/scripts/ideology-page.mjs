@@ -1,4 +1,4 @@
-// Página /ideologies/:id: perfil de uma ideologia com a identidade
+﻿// Página /ideologies/:id: perfil de uma ideologia com a identidade
 // nova. Mesma lógica da página de personalidade — o vetor da ideologia é
 // comparado com personalidades, países e outras ideologias pela fórmula do
 // backend — mais o hero com as referências e a frase que a resume.
@@ -198,8 +198,8 @@ export function ideologyPage(L, ideology, ctx) {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: '12 Axes', item: `${site}/` },
-        { '@type': 'ListItem', position: 2, name: L.s.navIdeologies, item: `${site}${prefix}/ideologies` },
-        { '@type': 'ListItem', position: 3, name, item: `${site}${prefix}${basePath}` }
+        { '@type': 'ListItem', position: 2, name: L.s.navIdeologies, item: `${site}/ideologies` },
+        { '@type': 'ListItem', position: 3, name, item: `${site}${basePath}` }
       ]
     },
     {
@@ -208,7 +208,7 @@ export function ideologyPage(L, ideology, ctx) {
       headline: L.s.ideologyHeadline(name),
       description,
       inLanguage: L.s.htmlLang,
-      mainEntityOfPage: `${site}${prefix}${basePath}`,
+      mainEntityOfPage: `${site}${basePath}`,
       author: { '@type': 'Organization', name: '12 Axes', url: `${site}/` }
     }
   ];

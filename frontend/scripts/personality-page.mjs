@@ -1,4 +1,4 @@
-// Página /personalities/:id: perfil de uma personalidade com a
+﻿// Página /personalities/:id: perfil de uma personalidade com a
 // identidade nova, na mesma lógica da tela de resultados do quiz — o vetor da
 // pessoa faz o papel do "usuário" e é comparado com ideologias, outras
 // personalidades e países pela mesma fórmula do backend (profile-match.mjs).
@@ -257,8 +257,8 @@ export function personalityPage(L, personality, ctx) {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: '12 Axes', item: `${site}/` },
-        { '@type': 'ListItem', position: 2, name: L.s.navPersonalities, item: `${site}${prefix}/personalities` },
-        { '@type': 'ListItem', position: 3, name, item: `${site}${prefix}${basePath}` }
+        { '@type': 'ListItem', position: 2, name: L.s.navPersonalities, item: `${site}/personalities` },
+        { '@type': 'ListItem', position: 3, name, item: `${site}${basePath}` }
       ]
     },
     {
@@ -266,7 +266,7 @@ export function personalityPage(L, personality, ctx) {
       '@type': 'ProfilePage',
       mainEntity: { '@type': 'Person', name, description },
       inLanguage: L.s.htmlLang,
-      url: `${site}${prefix}${basePath}`
+      url: `${site}${basePath}`
     }
   ];
 

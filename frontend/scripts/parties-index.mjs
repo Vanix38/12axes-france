@@ -1,4 +1,4 @@
-// Página /parties : partidos, movimentos, casas dinásticas e organizações
+﻿// Página /parties : partidos, movimentos, casas dinásticas e organizações
 // agrupados por tipo, com busca, filtro, logo 1:1, país associado e a faixa de 12 ícones
 // de polo. Reaproveita o CSS do catálogo de personalidades e troca o retrato pelo logo.
 import { siteHeader } from './site-header.mjs';
@@ -104,7 +104,7 @@ export function partiesIndexPage(L, { locale, site, gaSnippet, escapeHtml, profi
     name: L.s.partiesIndexHeading,
     description,
     inLanguage: L.s.htmlLang,
-    url: `${site}${prefix}${basePath}`
+    url: `${site}${basePath}`
   };
   const scriptStrings = JSON.stringify({ found: t.found, clear: t.clear });
 
