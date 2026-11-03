@@ -313,6 +313,10 @@ export interface Strings {
   resultsNavAxes: string;
   resultsNavSignature: string;
   resultsNavCountries: string;
+  resultsNavPresidentielle2027: string;
+  presidentielle2027SectionTitle: string;
+  presidentielle2027Lead: string;
+  presidentielle2027RankingTitle: string;
   resultsNavParties: string;
   resultsNavPersonalities: string;
   resultsNavAreas: string;
@@ -456,6 +460,7 @@ export interface Strings {
     profileEyebrow: string;
     headerLabel: (ideology: string) => string;
     kpiCountry: string;
+    kpiPresidentielle2027: string;
     kpiPersonality: string;
     kpiAxes: string;
     kpiAnswered: (count: number) => string;

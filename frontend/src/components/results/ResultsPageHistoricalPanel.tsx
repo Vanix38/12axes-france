@@ -8,7 +8,8 @@ import { AxesSection } from './AxesSection';
 import { BooksSection } from './BooksSection';
 import { ComparePersonSection } from './ComparePersonSection';
 import { CompareSection } from './CompareSection';
-import { CountriesSection } from './CountriesSection';
+import { Presidential2027Section } from './Presidential2027Section';
+import { rankPresidentielle2027 } from '../../data/rankPresidentielle2027';
 import { IdeologiesSection } from './IdeologiesSection';
 import { PartiesSection } from './PartiesSection';
 import { PaywallSection } from './PaywallSection';
@@ -55,7 +56,7 @@ export function ResultsPageHistoricalPanel({
   const areaMatches = shownReport?.personalitiesByArea ?? [];
   const showPersonalities = view.personalityMatches.length > 0;
   const showPartiesSection = showParties && (view.topPartyMatches?.length ?? 0) > 0;
-  const showCountries = Boolean(view.topCountryMatch && view.topHistoricalCountryMatch);
+  const presidentielle2027 = useMemo(() => rankPresidentielle2027(axes, axisResults), [axes, axisResults]);
   const showIdeologies =
     view.matches.length > 1 || (view.bottomIdeologyMatch !== undefined && view.bottomIdeologyMatch !== null);
 
@@ -88,16 +89,7 @@ export function ResultsPageHistoricalPanel({
         results={axisResults}
       />
 
-      {showCountries && view.topCountryMatch && view.topHistoricalCountryMatch && (
-        <CountriesSection
-          current={view.topCountryMatch}
-          historical={view.topHistoricalCountryMatch}
-          dimensions={view.countryDimensionMatches}
-          distant={view.bottomCountryMatches}
-          axes={axes}
-          results={axisResults}
-        />
-      )}
+      <Presidential2027Section matches={presidentielle2027} />
 
       {showPersonalities && view.topPersonalityMatch && (
         <PersonalitiesSection

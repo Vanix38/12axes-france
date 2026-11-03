@@ -26,6 +26,7 @@ import type { ResultsPagePanelProps } from '../results/resultsPagePanelProps';
 import { filterResultsActiveTab } from '../../utils/filterResultsActiveTab';
 import { filterResultsHistoricalTab } from '../../utils/filterResultsHistoricalTab';
 import { filterPremiumReport } from '../../utils/filterPremiumReport';
+import { rankPresidentielle2027 } from '../../data/rankPresidentielle2027';
 
 // Fork France: le rapport complet est gratuit pour tout le monde (VITE_PREMIUM_FREE=false pour le désactiver).
 const PREMIUM_FREE = import.meta.env.VITE_PREMIUM_FREE !== 'false';
@@ -116,6 +117,10 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     return filterPremiumReport(premiumReportRaw, premiumScope);
   }, [hasPremium, premiumReportRaw, premiumScope]);
   const pdfResult = pageTab === 'current' ? filteredCurrent : filteredHistorical;
+  const presidentielle2027 = useMemo(
+    () => (pageTab === 'historical' ? rankPresidentielle2027(axes, axisResults) : []),
+    [pageTab, axes, axisResults]
+  );
 
   const handlePdf = () => {
     const action = pdfButtonAction(SALES_OPEN, hasPremium);
@@ -252,6 +257,10 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             hasCompass={compass !== null}
             hasParties={showParties && (filteredForNav.topPartyMatches?.length ?? 0) > 0}
             hasValues={politicalValues.length > 0}
+            countriesNavId={pageTab === 'historical' ? 'presidentielle-2027' : 'paises'}
+            countriesNavLabel={
+              pageTab === 'historical' ? () => t.resultsNavPresidentielle2027 : () => t.resultsNavCountries
+            }
           />
         </aside>
       </div>
@@ -265,6 +274,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
               answeredCount={quiz ? quiz.questions.length : null}
               religion={religion}
               premium={hasPremium ? shownReport : null}
+              presidentielle2027={presidentielle2027.length > 0 ? presidentielle2027 : undefined}
             />
           </div>,
           document.body
