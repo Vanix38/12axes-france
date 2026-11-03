@@ -119,9 +119,9 @@ class QuizFlowAutomationTest {
                 Map.entry("tecnologia", Pole.LEFT)
         )));
 
-        assertThat(authoritarianTraditional.topMatch().category()).isEqualTo("Far-Right");
+        assertThat(authoritarianTraditional.topMatch().category()).isEqualTo("Extrême droite");
         assertThat(libertarianProfile.topMatch().category())
-                .isIn("Libertarian", "Anarchist");
+                .isIn("Libertarien", "Anarchiste");
         assertThat(authoritarianTraditional.topMatch().ideologyId())
                 .isNotEqualTo(libertarianProfile.topMatch().ideologyId());
     }
