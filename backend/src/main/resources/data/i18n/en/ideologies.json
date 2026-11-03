@@ -1,0 +1,37 @@
+[
+  {
+    "id": "macronisme",
+    "name": "Macronism",
+    "category": "Center",
+    "description": "Current around centrist Emmanuel Macron: Jupiterian presidentialism and rule-by-decree reforms, integrated European market, labour flexibilisation, selective public investment and progressive secularism against extremes.",
+    "phrase": "I want to reform France through a Jupiterian presidency, an integrated European market, flexible labour and progressive secularism against the extremes."
+  },
+  {
+    "id": "souveranisme-de-gauche-francais",
+    "name": "French left sovereignism",
+    "category": "Left",
+    "description": "Current of Jean-Luc Mélenchon and La France insoumise: constituent Sixth Republic, ecological planning, protectionism, uncompromising secularism, gradual NATO exit and popular sovereignty against European elites.",
+    "phrase": "I want a constituent Sixth Republic, ecological planning, uncompromising secularism and a sovereign France free from Atlantic tutelage."
+  },
+  {
+    "id": "populisme-national-francais",
+    "name": "French national populism",
+    "category": "Far-Right",
+    "description": "Current of the Rassemblement national (Marine Le Pen): national preference, immigration referendum, republican order, Euroscepticism, social protection for nationals and secularism against Islamism, distinct from Hungarian illiberalism.",
+    "phrase": "I want national preference, a referendum on immigration, republican order and social protection for the French against elites and globalisation."
+  },
+  {
+    "id": "social-liberalisme-francais",
+    "name": "French social liberalism",
+    "category": "Center",
+    "description": "Radical-social and Bayrouist tradition: market and small property with progressive taxes, social insurance, republican secularism and centrist coalitions, distinct from Nordic social democracy.",
+    "phrase": "I want a market with progressive taxes, social insurance and republican secularism, correcting inequality without Nordic Keynesianism."
+  },
+  {
+    "id": "communisme-francais",
+    "name": "French communism",
+    "category": "Radical Left",
+    "description": "PCF tradition: republican and electoral path, strong public services, sectoral nationalisations, militant secularism and workers' pacifism, distinct from Marxist-Leninist vanguard party dictatorship.",
+    "phrase": "I want communism by republican and electoral means, with strong public services, militant secularism and distance from Leninist dictatorship."
+  }
+]

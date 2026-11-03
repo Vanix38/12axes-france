@@ -1,6 +1,6 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-11-03T14:31:58Z",
+  "lastUpdated": "2026-11-03T14:39:54Z",
   "personality": {
     "totalProfiles": 723,
     "pending": [],
@@ -734,7 +734,7 @@
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 276,
+    "totalProfiles": 281,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1017,7 +1017,12 @@
       "radicalisme-republicain",
       "nationalisme-integral",
       "solidarisme",
-      "dirigisme-republicain"
+      "dirigisme-republicain",
+      "macronisme",
+      "souveranisme-de-gauche-francais",
+      "populisme-national-francais",
+      "social-liberalisme-francais",
+      "communisme-francais"
     ]
   },
   "country": {

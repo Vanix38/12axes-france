@@ -3560,5 +3560,55 @@
     "countryId": "franca-de-gaulle",
     "personalityId": "francois-mitterrand",
     "religions": []
+  },
+  {
+    "id": "macronisme",
+    "name": "Macronisme",
+    "category": "Centro",
+    "description": "Corrente do centrista Emmanuel Macron: presidencialismo jupitérien e reformas por decreto, mercado europeu integrado, flexibilização trabalhista, investimento público seletivo e laicidade progressista contra extremos.",
+    "phrase": "Quero reformar a França por um presidente jupitérien, mercado europeu integrado, trabalho flexível e laicidade progressista contra os extremos.",
+    "countryId": "franca",
+    "personalityId": "macron",
+    "religions": []
+  },
+  {
+    "id": "souveranisme-de-gauche-francais",
+    "name": "Souveranisme de Gauche Francês",
+    "category": "Esquerda",
+    "description": "Corrente de Jean-Luc Mélenchon e da França Insubmissa: 6ª República constituinte, planejamento ecológico, protecionismo, laicidade intransigente, saída gradual da Otan e soberania popular contra elites europeias.",
+    "phrase": "Quero a 6ª República constituinte, planejamento ecológico, laicidade intransigente e uma França soberana fora da tutela atlântica.",
+    "countryId": "franca",
+    "personalityId": "jean-luc-melenchon",
+    "religions": []
+  },
+  {
+    "id": "populisme-national-francais",
+    "name": "Populismo Nacional Francês",
+    "category": "Extrema Direita",
+    "description": "Corrente do Rassemblement national (Marine Le Pen): preferência nacional, referendo sobre imigração, ordem republicana, euroceticismo, proteção social para nacionais e laicidade contra islamismo, distinta do iliberalismo húngaro.",
+    "phrase": "Quero preferência nacional, referendo sobre imigração, ordem republicana e proteção social dos franceses contra elites e globalização.",
+    "countryId": "franca",
+    "personalityId": "marine-le-pen",
+    "religions": []
+  },
+  {
+    "id": "social-liberalisme-francais",
+    "name": "Social-Liberalisme Francês",
+    "category": "Centro",
+    "description": "Tradição radical-social e bayrouiste: mercado e pequena propriedade com impostos progressivos, seguros sociais, laicidade republicana e coalizões centristas, distinta da social-democracia nórdica.",
+    "phrase": "Quero mercado com impostos progressivos, seguros sociais e laicidade republicana, corrigindo desigualdades sem o keynesianismo nórdico.",
+    "countryId": "franca",
+    "personalityId": "francois-bayrou",
+    "religions": []
+  },
+  {
+    "id": "communisme-francais",
+    "name": "Comunismo Francês",
+    "category": "Esquerda Radical",
+    "description": "Tradição do PCF: via republicana e eleitoral, serviços públicos fortes, nacionalizações setoriais, laicidade combativa e pacifismo operário, distinta da ditadura de partido de vanguarda marxista-leninista.",
+    "phrase": "Quero comunismo por via republicana e eleitoral, com serviços públicos fortes, laicidade combativa e distância da ditadura leninista.",
+    "countryId": "franca",
+    "personalityId": "fabien-roussel",
+    "religions": []
   }
 ]
