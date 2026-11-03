@@ -526,6 +526,9 @@ export const fr: Strings = {
   resultsEyebrow: 'Analyse terminée',
   resultsH1Pre: 'Votre profil ',
   resultsH1Em: 'idéologique',
+  resultsPageTabsAria: 'Contexte du résultat',
+  resultsPageCurrentTab: 'Actuel',
+  resultsPageHistoricalTab: 'Historique',
   resultsLead: (count) =>
     `Analyse fondée sur ${count} réponses réparties sur 12 dimensions fondamentales de l’idéologie politique. Consultez votre position sur chaque axe et vos correspondances idéologiques.`,
   resultsLeadShared:

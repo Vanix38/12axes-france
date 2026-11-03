@@ -1,39 +1,28 @@
-import { lazy, Suspense, useEffect, useMemo, useState, type CSSProperties } from 'react';
+import { useEffect, useMemo, useState, type CSSProperties } from 'react';
 import { createPortal } from 'react-dom';
 import { t } from '../../i18n';
 import type { Axis, AxisResult, PremiumReport, QuizPayload, QuizResult } from '../../types/quiz';
 import { catStyle } from '../../utils/ideologyColors';
 import { PdfReport } from '../report/PdfReport';
 import '../../styles/report.css';
-import { BooksSection } from '../results/BooksSection';
-import { AreasSection } from '../results/AreasSection';
-import { AxesSection } from '../results/AxesSection';
-import { CompareSection } from '../results/CompareSection';
-import { ComparePersonSection } from '../results/ComparePersonSection';
-import { CountriesSection } from '../results/CountriesSection';
-import { IdeologiesSection } from '../results/IdeologiesSection';
-import { PartiesSection } from '../results/PartiesSection';
-import { PersonalitiesSection } from '../results/PersonalitiesSection';
-import { PoliticalCompassSection } from '../results/PoliticalCompassSection';
-import { PhraseSection } from '../results/PhraseSection';
 import { ResultsNav } from '../results/ResultsNav';
-import { SharePreviewSection } from '../results/SharePreviewSection';
-import { SignatureSection } from '../results/SignatureSection';
-import { PoliticalValuesSection } from '../results/PoliticalValuesSection';
-import { computeCompass } from '../../utils/politicalCompass';
-import { PARTIES_ENABLED } from '../../utils/partyLogos';
-import type { SavedAnswers } from '../../utils/quizProgress';
-import type { Religion } from '../../utils/religion';
 import { PaywallModal } from '../results/PaywallModal';
 import { UnlockCelebration } from '../results/UnlockCelebration';
-import { PaywallSection } from '../results/PaywallSection';
 import { PreviewSwitch } from '../results/PreviewSwitch';
 import { usePremiumAccess } from '../results/usePremiumAccess';
-import { CsvIcon, DownloadIcon, Ring, ShareImageIcon } from './primitives';
+import { CsvIcon, DownloadIcon, ShareImageIcon } from './primitives';
 import { track } from '../../utils/analytics';
 import { pdfButtonAction } from '../../utils/pdfAccess';
 import { paywallEnabled, paywallMode, salesOpen } from '../../utils/paywallFlag';
 import { downloadRankingXlsx } from '../../utils/rankingXlsx';
+import { computeCompass } from '../../utils/politicalCompass';
+import { PARTIES_ENABLED } from '../../utils/partyLogos';
+import type { SavedAnswers } from '../../utils/quizProgress';
+import type { Religion } from '../../utils/religion';
+import { Tabs } from '../results/parts';
+import { ResultsPageActivePanel } from '../results/ResultsPageActivePanel';
+import { ResultsPageHistoricalPanel } from '../results/ResultsPageHistoricalPanel';
+import type { ResultsPagePanelProps } from '../results/resultsPagePanelProps';
 
 // Fork France: le rapport complet est gratuit pour tout le monde (VITE_PREMIUM_FREE=false pour le désactiver).
 const PREMIUM_FREE = import.meta.env.VITE_PREMIUM_FREE !== 'false';
@@ -41,7 +30,6 @@ const PREMIUM_FREE = import.meta.env.VITE_PREMIUM_FREE !== 'false';
 const PREMIUM_DEV_OPEN = !PREMIUM_FREE && import.meta.env.VITE_PREMIUM_DEV_OPEN === 'true';
 // Paywall désactivé en mode gratuit. Sinon: VITE_PAYWALL_EN_ENABLED (true / preview / paused).
 const PAYWALL_MODE = PREMIUM_FREE ? 'off' : paywallMode(import.meta.env.VITE_PAYWALL_EN_ENABLED);
-const PremiumReportSection = lazy(() => import('../results/premium/PremiumReportSection'));
 
 interface ResultsScreenProps {
   result: QuizResult;
@@ -52,14 +40,13 @@ interface ResultsScreenProps {
   error: string | null;
   onShare: () => void;
   religion?: Religion | null;
-  /** Abre a edição das respostas; só vem quando este navegador guardou as respostas deste resultado. */
   onEditAnswers?: () => void;
-  /** Respostas deste resultado, quando este navegador as tem: o relatório pago usa para mostrar o que mais pesou em cada eixo. */
   premiumAnswers?: SavedAnswers | null;
 }
 
 export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, error, onShare, religion, onEditAnswers, premiumAnswers }: ResultsScreenProps) {
   const top = result.topMatch;
+  const [pageTab, setPageTab] = useState<'current' | 'historical'>('current');
   const PAYWALL_ENABLED = useMemo(
     () =>
       paywallEnabled({
@@ -75,7 +62,6 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
       }),
     []
   );
-  // Com as vendas pausadas o relatório segue aberto a quem pagou (PAYWALL_ENABLED), mas ninguém vê a compra (SALES_OPEN).
   const SALES_OPEN = useMemo(
     () =>
       salesOpen({
@@ -96,24 +82,17 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
   const politicalValues = result.politicalValues ?? [];
   const compass = computeCompass(axisResults);
   const [printingPdf, setPrintingPdf] = useState(false);
-  // Identidade do resultado para o relatório pago: os 12 valores, na ordem dos eixos.
   const premiumVector = useMemo(() => result.axes.map((axis) => axis.leftPercent), [result]);
-  // O relatório pago, quando carregado: de lá vêm a aba "Área de atuação" e o ranking da planilha.
   const [premiumReport, setPremiumReport] = useState<PremiumReport | null>(null);
-  // Só em desenvolvimento (PREMIUM_DEV_OPEN): alterna entre a página paga e a grátis (com o convite), para ajustar o layout
-  // dos dois lados sem pagar. Também aceita ?preview=free no endereço.
   const [preview, setPreview] = useState<'paid' | 'free'>(() =>
     new URLSearchParams(window.location.search).get('preview') === 'free' ? 'free' : 'paid'
   );
   const previewAsFree = PREMIUM_DEV_OPEN && preview === 'free';
   const realAccess = usePremiumAccess(premiumVector, PAYWALL_ENABLED && (!PREMIUM_DEV_OPEN || previewAsFree));
-  // Na pré-visualização grátis o acesso é sempre "sem acesso", mesmo que haja um token guardado.
-  // Mas o estado de "sem acesso" real (compra em andamento, erro do pagamento) continua valendo, para o convite mostrar o que aconteceu.
   const access = previewAsFree
     ? { ...realAccess, state: realAccess.state.status === 'locked' ? realAccess.state : { status: 'locked' as const, problem: null, busy: false } }
     : realAccess;
   const [paywallOpen, setPaywallOpen] = useState(false);
-  // Comemoração na volta do pagamento. Para ver sem pagar: em desenvolvimento (npm run dev, ou o backend com PREMIUM_DEV_OPEN), abrir o resultado com ?celebrate=1.
   const [celebrationClosed, setCelebrationClosed] = useState(false);
   const devCelebrate = (import.meta.env.DEV || PREMIUM_DEV_OPEN) && new URLSearchParams(window.location.search).get('celebrate') === '1';
   const celebrating = (access.justPaid || devCelebrate) && !celebrationClosed;
@@ -125,7 +104,6 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
   const hasPremium = PREMIUM_FREE || (PREMIUM_DEV_OPEN && !previewAsFree) || premiumToken !== null;
   const shownReport = hasPremium ? premiumReport : null;
 
-  // O PDF é do Relatório completo: sem acesso (e com a compra ligada), o botão abre o modal de compra em vez de imprimir.
   const handlePdf = () => {
     const action = pdfButtonAction(SALES_OPEN, hasPremium);
     track('pdf_export_click', { locked: action === 'openModal' });
@@ -133,8 +111,6 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     else setPrintingPdf(true);
   };
 
-  // O relatório é montado fora da tela; quando imagens e fontes carregam, o diálogo de
-  // impressão do navegador gera o PDF. O título da aba vira o nome sugerido do arquivo.
   useEffect(() => {
     if (!printingPdf) {
       return;
@@ -147,11 +123,9 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     };
     (async () => {
       const images = Array.from(document.querySelectorAll<HTMLImageElement>('.rp-root img'));
-      // O relatório fica fora da tela, e imagens "lazy" fora da tela nunca carregam: sem isto a espera abaixo não termina.
       images.forEach((img) => {
         img.loading = 'eager';
       });
-      // Teto de 12 s: uma imagem que não chega não pode travar a geração do PDF.
       await Promise.race([
         Promise.allSettled(images.map((img) => (img.complete ? Promise.resolve() : img.decode()))),
         new Promise((resolve) => setTimeout(resolve, 12000))
@@ -170,7 +144,6 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     };
   }, [printingPdf]);
 
-  // Compartilhar, baixar o PDF e exportar a planilha: logo depois do cartão do resultado e, com acesso, de novo no fim.
   const actions = (
     <div className="e-actions">
       <button className="e-btn e-btn-primary" type="button" onClick={onShare} disabled={isSharing}>
@@ -187,6 +160,33 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     </div>
   );
 
+  const panelProps: ResultsPagePanelProps = {
+    result,
+    quiz,
+    axes,
+    axisResults,
+    religion,
+    onEditAnswers,
+    isSharing,
+    error,
+    onShare,
+    showParties,
+    politicalValues,
+    compass,
+    shownReport,
+    hasPremium,
+    salesOpen: SALES_OPEN,
+    openPaywall,
+    actions,
+    premiumAnswers,
+    premiumVector,
+    premiumToken,
+    premiumDevOpen: PREMIUM_DEV_OPEN,
+    previewAsFree,
+    access,
+    onPremiumReport: setPremiumReport
+  };
+
   return (
     <main className="ed e-res" id="resultados" style={catStyle(top.category) as CSSProperties}>
       <div className="e-wrap e-res-grid">
@@ -199,122 +199,46 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
             </h1>
           </header>
 
-          <article className="e-panel e-top">
-            <div className="e-top-head">
-              <div>
-                <span className="e-tag e-tag-solid">{top.category}</span>
-                <h2 className={top.name.length >= 18 ? 'e-long-name' : undefined}>{top.name}</h2>
-              </div>
-              <Ring pct={top.compatibility} size={120} stroke={6} />
-            </div>
-            <PhraseSection match={top} />
-          </article>
+          <Tabs
+            label={t.resultsPageTabsAria}
+            value={pageTab}
+            onChange={setPageTab}
+            options={[
+              { value: 'current', label: t.resultsPageCurrentTab },
+              { value: 'historical', label: t.resultsPageHistoricalTab }
+            ]}
+          />
 
-          <AxesSection axes={axes} results={axisResults} religion={religion} onEditAnswers={onEditAnswers} />
-
-          <div className="e-actions">
-            <button className="e-btn e-btn-ghost" type="button" onClick={onShare} disabled={isSharing}>
-              {isSharing ? t.generatingPng : t.saveOrShare} <ShareImageIcon />
-            </button>
+          <div role="tabpanel" id="results-page-current" hidden={pageTab !== 'current'}>
+            {pageTab === 'current' && <ResultsPageActivePanel {...panelProps} />}
+          </div>
+          <div role="tabpanel" id="results-page-historical" hidden={pageTab !== 'historical'}>
+            {pageTab === 'historical' && <ResultsPageHistoricalPanel {...panelProps} />}
           </div>
 
-          <SignatureSection unusual={result.mostUnusualAxis} common={result.mostCommonAxis} tension={result.axisTension} axes={axes} results={axisResults} />
-
-          <CountriesSection
-            current={result.topCountryMatch}
-            historical={result.topHistoricalCountryMatch}
-            dimensions={result.countryDimensionMatches}
-            distant={result.bottomCountryMatches}
-            axes={axes}
-            results={axisResults}
-          />
-
-          <PersonalitiesSection
-            top={result.topPersonalityMatch}
-            dimensions={result.dimensionMatches}
-            distant={result.bottomPersonalityMatches}
-            axes={axes}
-            results={axisResults}
-          />
-
-          <AreasSection
-            generalMatches={result.personalityMatches}
-            areaMatches={shownReport?.personalitiesByArea ?? []}
-            axes={axes}
-            results={axisResults}
-            areaLocked={!hasPremium}
-            onUnlock={SALES_OPEN ? () => openPaywall('areas') : undefined}
-          />
-
-          <BooksSection books={result.bookRecommendations} />
-
-          {/* Cartão do resultado e as ações (compartilhar, PDF, planilha): logo depois dos livros. */}
-          <SharePreviewSection result={result} quiz={quiz} axes={axes} religion={religion} isSharing={isSharing} onShare={onShare} />
-
-          {actions}
-          {error && <p className="inline-error" role="alert">{error}</p>}
-
-          {showParties && (
-            <PartiesSection
-              current={result.topPartyMatch}
-              historical={result.topHistoricalPartyMatch}
-              top={result.topPartyMatches ?? []}
-              dimensions={result.partyDimensionMatches ?? []}
-              distant={result.bottomPartyMatches ?? []}
-              axes={axes}
-              results={axisResults}
+          {celebrating && (
+            <UnlockCelebration
+              name={top.name}
+              category={top.category}
+              token={premiumToken ?? (devCelebrate ? 'token-de-teste' : null)}
+              onClose={() => setCelebrationClosed(true)}
             />
           )}
-
-          <PoliticalValuesSection values={politicalValues} category={top.category} religion={religion} />
-
-          <IdeologiesSection others={result.matches.slice(1, 4)} distant={result.bottomIdeologyMatch} />
-
-          {compass && <PoliticalCompassSection position={compass} category={top.category} moralAxis={axes.find((axis) => axis.id === 'moral')} />}
-
-          {hasPremium ? (
-            <Suspense fallback={null}>
-              <PremiumReportSection
-                vector={premiumVector}
-                answers={premiumAnswers ?? null}
-                token={premiumToken}
-                religion={religion ?? null}
-                axes={axes}
-                results={axisResults}
-                devOpen={PREMIUM_DEV_OPEN && !previewAsFree}
-                onReport={(report) => {
-                  setPremiumReport(report);
-                  if (report) track('premium_report_view');
-                }}
-                onDenied={access.revoke}
-              />
-            </Suspense>
-          ) : (
-            SALES_OPEN && <PaywallSection access={access} onOpen={() => openPaywall('section')} />
-          )}
-
-          {hasPremium && actions}
-
-          {celebrating && <UnlockCelebration name={top.name} category={top.category} token={premiumToken ?? (devCelebrate ? 'token-de-teste' : null)} onClose={() => setCelebrationClosed(true)} />}
 
           {paywallOpen && !hasPremium && SALES_OPEN && <PaywallModal access={access} category={top.category} onClose={() => setPaywallOpen(false)} />}
 
           {PREMIUM_DEV_OPEN && <PreviewSwitch value={preview} onChange={setPreview} />}
-
-          <ComparePersonSection axes={axes} results={axisResults} religion={religion} />
-
-          <CompareSection
-            axes={axes}
-            results={axisResults}
-            religion={religion}
-            userCategory={top.category}
-            closest={result.topPersonalityMatch}
-            farthest={result.bottomPersonalityMatches?.[0] ?? null}
-          />
         </div>
 
         <aside className="e-side" aria-label={t.resultsSummaryAria}>
-          <ResultsNav premiumLocked={!hasPremium} premiumTarget={hasPremium ? 'premium-eixos' : SALES_OPEN ? 'relatorio-completo' : null} hasBooks={(result.bookRecommendations?.length ?? 0) > 0} hasCompass={compass !== null} hasParties={showParties} hasValues={politicalValues.length > 0} />
+          <ResultsNav
+            premiumLocked={!hasPremium}
+            premiumTarget={hasPremium ? 'premium-eixos' : SALES_OPEN ? 'relatorio-completo' : null}
+            hasBooks={(result.bookRecommendations?.length ?? 0) > 0}
+            hasCompass={compass !== null}
+            hasParties={showParties}
+            hasValues={politicalValues.length > 0}
+          />
         </aside>
       </div>
       {printingPdf && pdfButtonAction(SALES_OPEN, hasPremium) === 'print' &&

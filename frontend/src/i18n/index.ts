@@ -297,6 +297,9 @@ export interface Strings {
   resultsEyebrow: string;
   resultsH1Pre: string;
   resultsH1Em: string;
+  resultsPageTabsAria: string;
+  resultsPageCurrentTab: string;
+  resultsPageHistoricalTab: string;
   resultsLead: (count: number) => string;
   resultsLeadShared: string;
   resultsSummaryAria: string;
