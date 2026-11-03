@@ -1,9 +1,12 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-11-03T10:17:14Z",
+  "lastUpdated": "2026-11-03T10:31:47Z",
   "personality": {
-    "totalProfiles": 712,
-    "pending": [],
+    "totalProfiles": 719,
+    "pending": [
+      "lionel-jospin",
+      "christine-boutin"
+    ],
     "done": [
       "lenin",
       "stalin",
@@ -716,7 +719,14 @@
       "philippe-de-villiers",
       "frederic-nihous",
       "gerard-schivardi",
-      "arlette-laguiller"
+      "arlette-laguiller",
+      "robert-hue",
+      "noel-mamere",
+      "jean-saint-josse",
+      "alain-madelin",
+      "bruno-megret",
+      "daniel-gluckstein",
+      "jean-pierre-chevenement"
     ],
     "lastUpdated": "2026-10-05T19:27:12Z",
     "audited": 509,
@@ -1331,10 +1341,17 @@
       "polonia-socialista"
     ]
   },
-  "totalProfiles": 1230,
+  "totalProfiles": 1236,
   "party": {
-    "totalProfiles": 247,
-    "pending": [],
+    "totalProfiles": 253,
+    "pending": [
+      "les-verts-2002",
+      "chasse-peche-nature-traditions-2002",
+      "democratie-liberale-2002",
+      "mouvement-national-republicain-2002",
+      "parti-des-travailleurs-2002",
+      "pole-republicain-2002"
+    ],
     "done": [
       "nsdap",
       "partido-republicano-eua",
@@ -1582,7 +1599,14 @@
       "ligue-communiste-revolutionnaire-2007",
       "mouvement-pour-la-france-2007",
       "chasse-peche-nature-traditions-2007",
-      "parti-des-travailleurs-2007"
+      "parti-des-travailleurs-2007",
+      "rassemblement-pour-la-republique-2002",
+      "partido-socialista-franca-2002",
+      "front-national-2002",
+      "union-democratique-francaise-2002",
+      "ligue-communiste-revolutionnaire-2002",
+      "mouvement-pour-la-france-2002",
+      "parti-comuniste-frances-2002"
     ]
   }
 }
