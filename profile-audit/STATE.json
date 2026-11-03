@@ -1,6 +1,10 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
+<<<<<<< HEAD
   "lastUpdated": "2026-11-03T13:00:18Z",
+=======
+  "lastUpdated": "2026-11-03T14:39:54Z",
+>>>>>>> origin/cursor/fr-2002-candidates-parties-dbbf
   "personality": {
     "totalProfiles": 763,
     "pending": [],
@@ -774,7 +778,7 @@
     "unanswered": 0
   },
   "ideology": {
-    "totalProfiles": 271,
+    "totalProfiles": 281,
     "pending": [
       "quilombismo",
       "democracia-intervencionista",
@@ -1052,7 +1056,17 @@
       "colonialismo",
       "desenvolvimentismo",
       "social-democracia-conservadora",
-      "austrofascismo"
+      "austrofascismo",
+      "gaullisme",
+      "radicalisme-republicain",
+      "nationalisme-integral",
+      "solidarisme",
+      "dirigisme-republicain",
+      "macronisme",
+      "souveranisme-de-gauche-francais",
+      "populisme-national-francais",
+      "social-liberalisme-francais",
+      "communisme-francais"
     ]
   },
   "country": {
