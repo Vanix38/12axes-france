@@ -273,7 +273,7 @@ export const fr: Strings = {
   peoplePageLoading: 'Comparaison en cours…',
   axisExplanations: {
     estrutura:
-      'Mesure si vous préférez un pouvoir réparti entre États, villes et communautés locales ou un État national unitaire avec des lois et un commandement plus uniformes.',
+      'Mesure si vous préférez la décentralisation (régions, départements, communes, statuts particuliers) ou l’unité républicaine avec des lois et un commandement plus uniformes depuis Paris.',
     representacao:
       'Compare la confiance dans les élections, l’opposition et les institutions démocratiques avec une préférence pour un leadership fort, la technocratie, la monarchie ou des régimes autoritaires.',
     poder:
@@ -298,7 +298,7 @@ export const fr: Strings = {
       'Mesure l’enthousiasme pour la technologie, l’IA, l’ingénierie génétique et le développement technique face à une prudence biologique, environnementale et préservationniste.'
   },
   homeAxes: {
-    estrutura: { label: 'Structure', leftPole: 'Fédéral', rightPole: 'Unitaire' },
+    estrutura: { label: 'Structure', leftPole: 'Décentralisé', rightPole: 'Unitaire' },
     representacao: { label: 'Représentation', leftPole: 'Démocratie', rightPole: 'Autocratie' },
     poder: { label: 'Pouvoir', leftPole: 'Sécurité', rightPole: 'Liberté' },
     imigracao: { label: 'Immigration', leftPole: 'Assimilation', rightPole: 'Multiculturalisme' },

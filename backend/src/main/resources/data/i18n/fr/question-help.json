@@ -1,158 +1,163 @@
 [
   {
     "id": "estrutura_01",
-    "agree": "Les États et les villes décident seuls des transports locaux, de l'urbanisme et de la police, sans demander l'accord du gouvernement national.",
-    "disagree": "Le gouvernement national peut intervenir et a le dernier mot sur les affaires locales.",
-    "agreeExample": "Suisse, où les cantons fixent leurs propres impôts, écoles et police.",
-    "disagreeExample": "France, où un préfet nommé par le gouvernement central représente l'État dans chaque département.",
-    "note": "Cette question mesure combien de pouvoir reste aux gouvernements locaux. Ceux qui veulent un État minimal, ou aucun État, sont aussi d'accord : l'essentiel est d'enlever du pouvoir au centre."
+    "agree": "Régions, départements et communes décident seuls de leurs compétences (transport, urbanisme, équipements) avec peu de tutelle de l'État.",
+    "disagree": "Le gouvernement et les préfets peuvent imposer leurs choix sur les affaires locales.",
+    "agreeExample": "Allemagne, où les Länder gèrent une large part de l'éducation, de la police et de la fiscalité.",
+    "disagreeExample": "France actuelle, où le préfet représente l'État dans le département et contrôle l'action des collectivités.",
+    "note": "La question mesure le pouvoir des collectivités face à Paris. Ceux qui veulent un État minimal peuvent être d'accord pour la même raison : moins de centre."
   },
   {
     "id": "estrutura_02",
-    "agree": "Une loi nationale s'applique de la même façon partout, et aucune région ne peut adopter une règle différente simplement parce qu'elle le préfère.",
-    "disagree": "Chaque région peut adopter des règles différentes des autres, selon ce que préfère sa population locale.",
-    "agreeExample": "Brésil, où le droit pénal et civil est fédéral et identique dans tous les États.",
-    "disagreeExample": "États-Unis, où chaque État rédige son propre code pénal.",
-    "note": "La question mesure qui décide : le pays entier ou chaque région. Si vous voulez peu de lois mais les mêmes partout, pensez seulement à qui fait les règles."
+    "agree": "Une loi républicaine s'applique partout pareil ; aucune collectivité ne déroge par simple préférence locale.",
+    "disagree": "Chaque région ou commune peut adopter des règles différentes selon sa population.",
+    "agreeExample": "Code civil et Code pénal unique sur tout le territoire métropolitain et outre-mer.",
+    "disagreeExample": "Suisse, où les cantons ont des règles très différentes sur bien des sujets.",
+    "note": "Il s'agit de qui fait la loi : la République une ou chaque territoire. Peu de lois mais les mêmes partout = côté unitaire."
   },
   {
     "id": "estrutura_03",
-    "agree": "Les affaires locales, comme les déchets, la circulation urbaine et l'usage des sols, sont réglementées par les gouvernements municipaux et régionaux, pas par le gouvernement national.",
-    "disagree": "Le gouvernement national peut aussi voter des lois sur ces affaires locales.",
-    "agreeExample": "Canada, où les provinces font leurs propres lois sur la santé, l'éducation et la propriété.",
-    "disagreeExample": "Royaume-Uni, où le Parlement à Londres fait les lois pour l'Angleterre, qui n'a pas de parlement propre.",
-    "note": "Cela mesure quel niveau de gouvernement fait la loi. Ceux qui veulent peu de lois, ou aucune, peuvent être d'accord si le pouvoir local l'emporte sur le pouvoir central."
+    "agree": "Déchets, voirie et aménagement relèvent des maires et des intercommunalités, pas du seul Parlement national.",
+    "disagree": "Le gouvernement national peut aussi légiférer directement sur ces sujets locaux.",
+    "agreeExample": "Compétences « déchets » et « voirie » des communes en droit français actuel, lorsqu'elles ne sont pas recentralisées.",
+    "disagreeExample": "Décisions nationales imposées aux communes sur la gestion des déchets ou les ZFE sans marge locale.",
+    "note": "Mesure quel échelon décide. Moins de lois mais locales = côté décentralisé."
   },
   {
     "id": "estrutura_04",
-    "agree": "Toutes les écoles du pays enseignent le même contenu de base, fixé au niveau national.",
-    "disagree": "Chaque région, ou même chaque ville, fixe le programme de ses écoles.",
-    "agreeExample": "Japon, où le ministère de l'Éducation fixe les lignes directrices du programme pour toutes les écoles.",
-    "disagreeExample": "États-Unis, où chaque État fixe ses propres normes scolaires.",
-    "note": "La question porte sur qui fixe le programme. Ceux qui veulent une école libre, privée ou à domicile, sans programme imposé, sont du côté du désaccord."
+    "agree": "Socle commun et programmes nationaux (Éducation nationale) pour toutes les écoles publiques.",
+    "disagree": "Chaque académie ou région fixe des programmes scolaires différents.",
+    "agreeExample": "France : ministère de l'Éducation nationale, programmes nationaux et concours de recrutement.",
+    "disagreeExample": "Allemagne, où les Länder définissent leurs programmes et recrutent leurs enseignants.",
+    "note": "Qui fixe le programme, pas école privée ou à domicile : le désaccord va vers plus de mosaïque territoriale."
   },
   {
     "id": "estrutura_05",
-    "agree": "Chaque État rédige sa propre constitution, et le gouvernement national ne peut pas y opposer son veto.",
-    "disagree": "Le gouvernement national fixe des limites que les règles fondamentales de chaque État doivent respecter.",
-    "agreeExample": "États-Unis, où chaque État a sa propre constitution.",
-    "disagreeExample": "Espagne, où le statut d'autonomie de chaque région doit être approuvé par le parlement national."
+    "agree": "Corse, Polynésie ou Nouvelle-Calédonie pourraient adapter leurs règles fondamentales au-delà du statut actuel.",
+    "disagree": "Paris fixe un plafond strict : aucune collectivité ne sort du cadre constitutionnel national.",
+    "agreeExample": "Statut de autonomia de la Catalogne ou de la Corse (Assemblée de Corse, compétences élargies).",
+    "disagreeExample": "Contrôle du Conseil constitutionnel sur les lois organiques et statuts.",
+    "note": "Autonomie « constitutionnelle » locale, pas indépendance totale : c'est le pôle décentralisé."
   },
   {
     "id": "estrutura_06",
-    "agree": "Une seule force de police, sous commandement national, opère dans tout le pays.",
-    "disagree": "Chaque région conserve et commande sa propre police, indépendante du gouvernement national.",
-    "agreeExample": "Irlande, dont la Garda Síochána est la seule force de police pour tout le pays.",
-    "disagreeExample": "Allemagne, où chacun des 16 Länder gère sa propre police.",
-    "note": "Cela mesure si le commandement de la police est national ou régional. Ceux qui veulent une police privée, communautaire, ou aucune police, sont du côté du désaccord."
+    "agree": "Une seule chaîne de commandement : Police nationale et gendarmerie sur tout le territoire.",
+    "disagree": "Chaque région aurait sa propre police, indépendante du ministère de l'Intérieur.",
+    "agreeExample": "France : pas de « police régionale » séparée comme en Espagne (Mossos) ou en Allemagne (Landespolizei).",
+    "disagreeExample": "Allemagne, où chaque Land commande sa police.",
+    "note": "Commandement national ou régional de la force publique, pas privatisation de la police."
   },
   {
     "id": "estrutura_07",
-    "agree": "La plupart des impôts que vous payez restent dans la région ou la commune où ils ont été collectés, pour y être dépensés.",
-    "disagree": "Une grande part des impôts va au gouvernement central, qui les redistribue entre les régions, y compris des plus riches vers les plus pauvres.",
-    "agreeExample": "Pays basque, qui collecte ses propres impôts et verse à Madrid une quote-part fixe, le cupo.",
-    "disagreeExample": "Brésil, où le gouvernement fédéral reverse une part de ses recettes fiscales aux États plus pauvres via le Fonds de participation des États."
+    "agree": "Les impôts locaux perçus sur un territoire y restent, avec moins de péréquation vers le centre.",
+    "disagree": "Une large part est centralisée puis redistribuée (péréquation, dotations, poids de l'impôt national).",
+    "agreeExample": "Modèle où la fiscalité locale garderait l'essentiel de la TFPB ou de la CET, sans dotation globale massive.",
+    "disagreeExample": "France : TVA et impôt sur le revenu national, dotations aux collectivités, péréquation horizontale et verticale.",
+    "note": "Qui décide et qui garde l'argent, pas le niveau d'impôt en soi."
   },
   {
     "id": "estrutura_08",
-    "agree": "Une autorité centrale coordonne la santé publique, avec les mêmes règles et protocoles dans chaque région.",
-    "disagree": "Les régions et les communes organisent la santé publique à leur façon, avec leurs propres règles et priorités.",
-    "agreeExample": "Nouvelle-Zélande, qui a fusionné ses 20 conseils de santé de district en un seul service national en 2022.",
-    "disagreeExample": "Espagne, où chacune des 17 régions gère son propre service de santé.",
-    "note": "La question mesure qui coordonne les soins, pas s'ils doivent être publics. Ceux qui préfèrent des soins privés ou communautaires, sans commandement central, sont du côté du désaccord."
+    "agree": "Ministère de la Santé et ARS imposent les mêmes règles et priorités sur tout le territoire.",
+    "disagree": "Chaque région organise l'offre de soins avec des règles très différentes.",
+    "agreeExample": "Pilotage national des hôpitaux publics, stratégies vaccinales ou plans « hôpital » coordonnés depuis Paris.",
+    "disagreeExample": "Espagne : communautés autonomes gèrent leur système de santé (SNS décentralisé).",
+    "note": "Qui coordonne les soins publics, pas privé contre public."
   },
   {
     "id": "estrutura_09",
-    "agree": "Si une majorité dans une région vote pour l'indépendance, elle peut quitter le pays.",
-    "disagree": "Aucune région ne peut partir uniquement par son propre vote, même avec une majorité locale en faveur.",
-    "agreeExample": "Royaume-Uni, qui a laissé l'Écosse tenir un référendum d'indépendance en 2014.",
-    "disagreeExample": "Espagne, dont le Tribunal constitutionnel a jugé illégal le référendum catalan de 2017.",
-    "note": "Cela mesure le droit d'une région à faire sécession. Ceux qui défendent la sécession pour quelque raison que ce soit, jusqu'aux villes ou aux individus, sont d'accord."
+    "agree": "Une région peut organiser un référendum d'autodétermination reconnu par l'État (Corse, Kanaky, etc.).",
+    "disagree": "Aucun territoire ne peut se séparer ou quitter la République par vote local seul.",
+    "agreeExample": "Nouvelle-Calédonie : référendums d'autodétermination prévus par les accords de Nouméa.",
+    "disagreeExample": "Position juridique française : indivisibilité de la République, pas de sécession unilatérale.",
+    "note": "Extrême du pôle décentralisé : autodétermination, pas seulement plus de compétences."
   },
   {
     "id": "estrutura_10",
-    "agree": "Toutes les régions suivent les mêmes règles fiscales nationales, pour éviter les guerres fiscales entre elles.",
-    "disagree": "Chaque région fixe librement ses propres impôts, même si cela crée une concurrence entre régions.",
-    "agreeExample": "Brésil, dont la réforme fiscale de 2023 remplace les taxes de vente étatiques et municipales par une taxe unique sous une seule loi nationale.",
-    "disagreeExample": "Suisse, où chaque canton fixe ses propres taux d'impôt sur le revenu.",
-    "note": "Cela mesure qui fixe les règles fiscales, pas le niveau des impôts. Ceux qui veulent baisser ou supprimer les impôts devraient penser seulement à qui détient le pouvoir de décider."
+    "agree": "Cadre fiscal national strict pour impôts locaux et régionaux, pour éviter la concurrence entre territoires.",
+    "disagree": "Chaque région fixe librement ses taux, même en créant un dumping fiscal.",
+    "agreeExample": "Plafonds légaux sur les taux de taxe professionnelle ou harmonisation après réforme de la fiscalité locale.",
+    "disagreeExample": "Suisse ou certains États fédéraux où les cantons/États fixent librement l'impôt sur le revenu.",
+    "note": "Unité des règles du jeu fiscal, pas niveau global des prélèvements."
   },
   {
     "id": "estrutura_11",
-    "agree": "Les peuples autochtones et traditionnels se gouvernent selon leurs propres règles sur leurs territoires.",
-    "disagree": "Les mêmes lois nationales s'appliquent partout dans le pays, y compris sur ces territoires.",
-    "agreeExample": "Bolivie, dont la Constitution de 2009 permet aux peuples autochtones de gouverner leurs propres territoires.",
-    "disagreeExample": "Japon, qui a reconnu les Aïnous comme peuple autochtone en 2019 sans leur accorder l'autonomie.",
-    "note": "La question mesure qui fait les règles : le territoire ou le pays. Elle ne mesure pas ce que vous pensez de ces peuples."
+    "agree": "En outre-mer et territoires à statut particulier, les populations appliquent leurs propres règles sur leurs terres.",
+    "disagree": "Le droit national s'applique partout de la même façon, y compris outre-mer.",
+    "agreeExample": "Statuts de la Polynésie française, de la Nouvelle-Calédonie ou coutume kanak.",
+    "disagreeExample": "Extension stricte du code civil métropolitain sans marge locale.",
+    "note": "Autonomie territoriale, pas votre opinion sur une culture donnée."
   },
   {
     "id": "estrutura_12",
-    "agree": "Le droit du travail est le même dans chaque région.",
-    "disagree": "Chaque région peut avoir des règles du travail différentes, comme la durée du travail, le salaire minimum ou les congés.",
-    "agreeExample": "Mexique, dont la loi fédérale du travail s'applique dans tous les États.",
-    "disagreeExample": "États-Unis, où les États fixent leurs propres salaires minimums au-dessus du fédéral.",
-    "note": "Cela mesure si la règle est unique ou varie selon la région. Ceux qui veulent peu ou pas de régulation du travail, en laissant tout au contrat libre, sont du côté du désaccord."
+    "agree": "Le Code du travail est identique partout, sans dérogations régionales.",
+    "disagree": "Chaque région pourrait avoir durée du travail, SMIC ou congés différents.",
+    "agreeExample": "France : code unique ; pas de SMIC régional comme aux États-Unis.",
+    "disagreeExample": "États-Unis, où les États peuvent fixer un salaire minimum supérieur au fédéral.",
+    "note": "Uniformité sociale vs patchwork : peu de droit du travail = plutôt désaccord (mosaïque)."
   },
   {
     "id": "estrutura_13",
-    "agree": "Une ville peut voter des lois qui contredisent les lois nationales, comme ses propres règles sur les drogues, les armes ou le commerce.",
-    "disagree": "Aucune loi municipale ne peut contredire la loi nationale.",
-    "agreeExample": "Denver, qui a voté en 2019 pour faire de l'usage de psilocybine sa priorité d'application la plus basse alors que cela restait illégal au niveau fédéral.",
-    "disagreeExample": "Brésil, où les villes ne peuvent pas faire leurs propres lois sur les drogues ou les armes, qui sont fédérales."
+    "agree": "Les communes peuvent expérimenter des règles locales, même en tension avec certaines lois nationales.",
+    "disagree": "Aucune décision municipale ne peut contredire la loi nationale.",
+    "agreeExample": "Territoires d'expérimentation ou « communes libres » évoqués dans certains débats politiques.",
+    "disagreeExample": "Principe de légalité : le maire ne peut pas déroger à la loi.",
+    "note": "Municipalisme fort vs primauté de la loi républicaine."
   },
   {
     "id": "estrutura_14",
-    "agree": "Le président tranche dans les conflits avec les gouverneurs, et les États doivent se conformer.",
-    "disagree": "Les gouverneurs ont leur propre autonomie, et le président n'a pas le pouvoir de trancher le conflit en sa faveur.",
-    "agreeExample": "Royaume-Uni, qui a suspendu le gouvernement dévolu d'Irlande du Nord de 2002 à 2007.",
-    "disagreeExample": "États-Unis, où les gouverneurs sont élus et le président ne peut pas les destituer.",
-    "note": "La question mesure le pouvoir du centre sur les régions, pas si le président est bon ou élu. Ceux qui rejettent tout dirigeant fort devraient penser seulement à cette relation."
+    "agree": "En conflit préfet vs exécutif local, l'autorité de l'État (préfet / gouvernement) prévaut.",
+    "disagree": "Le maire ou le président de région tranche sans subir la tutelle.",
+    "agreeExample": "Réserve de l'administration : le préfet peut déférer les actes illégaux des collectivités.",
+    "disagreeExample": "Modèle où les exécutifs locaux élus ne seraient pas rappelés à l'ordre par l'État.",
+    "note": "Tutelle administrative française vs autonomie des élus locaux."
   },
   {
     "id": "estrutura_15",
-    "agree": "Le pays est une union d'États forts avec leurs propres pouvoirs politiques, comme les États-Unis ou l'Allemagne.",
-    "disagree": "Le pays est gouverné de façon plus centralisée, avec des États dépendant du gouvernement central, comme la France.",
-    "agreeExample": "Belgique, divisée en trois régions avec leurs propres parlements et gouvernements.",
-    "disagreeExample": "Portugal, qui n'a pas de gouvernements régionaux sur le continent."
+    "agree": "La France devrait devenir un État fédéral ou quasi fédéral de régions très autonomes.",
+    "disagree": "La France doit rester un État unitaire centralisé, avec Paris comme centre décisionnel.",
+    "agreeExample": "Projets de VIe République régionalisée ou comparaison avec l'Allemagne fédérale.",
+    "disagreeExample": "Tradition jacobine : loi unique, préfets, ministères sectoriels à Paris.",
+    "note": "Vision d'ensemble de l'architecture de l'État, pas un parti unique."
   },
   {
     "id": "estrutura_16",
-    "agree": "Le gouvernement national peut annuler des lois votées par les États et les villes qu'il juge contraires à l'intérêt national.",
-    "disagree": "Les lois des États et des villes restent en vigueur, même lorsque le gouvernement national n'est pas d'accord.",
-    "agreeExample": "Espagne, où le gouvernement central peut suspendre une loi régionale en la contestant devant le Tribunal constitutionnel.",
-    "disagreeExample": "États-Unis, où Washington ne peut pas opposer son veto aux lois des États et seuls les tribunaux peuvent les invalider.",
-    "note": "La question porte sur l'annulation de lois locales pour l'intérêt national. Si vous n'annuleriez une loi locale que pour protéger des droits individuels, pensez seulement au critère de l'intérêt national."
+    "agree": "Le gouvernement peut annuler ou suspendre des actes régionaux ou municipaux contraires à l'intérêt national.",
+    "disagree": "Les décisions locales restent valides même si Paris désapprouve.",
+    "agreeExample": "Recours pour excès de pouvoir, défense de l'intérêt national, suspension de délibérations.",
+    "disagreeExample": "Modèle où seuls les tribunaux, et non l'exécutif, invalideraient les actes locaux.",
+    "note": "Renforcement du centre exécutif, pas seulement contrôle juridictionnel."
   },
   {
     "id": "estrutura_17",
-    "agree": "Les régions à forte identité culturelle, comme le Sud ou le Nord-Est, ont plus d'autonomie politique que les autres.",
-    "disagree": "Toutes les régions ont le même degré d'autonomie, indépendamment de la culture.",
-    "agreeExample": "Italie, qui accorde à cinq régions, dont la Vallée d'Aoste bilingue, une autonomie spéciale.",
-    "disagreeExample": "Allemagne, où les 16 Länder ont les mêmes pouvoirs.",
-    "note": "Cela mesure si l'autonomie doit varier d'une région à l'autre, pas la valeur d'une culture particulière. Ceux qui veulent une large autonomie égale pour tous ne sont pas d'accord, car l'affirmation consiste à en donner davantage à certaines."
+    "agree": "Corse, Alsace, Bretagne ou outre-mer auraient plus d'autonomie que les régions « standard ».",
+    "disagree": "Toutes les régions métropolitaines et ultramarines ont le même statut et les mêmes pouvoirs.",
+    "agreeExample": "Corse (collectivité à statut particulier), Alsace (collectivité européenne), autonomies outre-mer.",
+    "disagreeExample": "Réforme régionale de 2016 : régions métropolitaines largement homogènes.",
+    "note": "Autonomie différenciée, pas jugement sur une identité culturelle."
   },
   {
     "id": "estrutura_18",
-    "agree": "Aucune région ne peut faire sécession, même si la plupart de sa population locale le souhaite.",
-    "disagree": "Une région peut faire sécession si la population locale le soutient.",
-    "agreeExample": "États-Unis, dont la Cour suprême a jugé dans Texas v. White (1869) que les États ne peuvent pas quitter l'Union.",
-    "disagreeExample": "Canada, dont la Cour suprême a jugé en 1998 qu'un vote clair pour la sécession obligerait à négocier.",
-    "note": "Ici, être d'accord est le côté unitaire, l'opposé de la question sur le droit de sécession. Ceux qui défendent la sécession devraient être en désaccord."
+    "agree": "L'indépendance d'une région est impossible, même après un vote local majoritaire.",
+    "disagree": "Une région pourrait devenir indépendante si les habitants le veulent clairement.",
+    "agreeExample": "Article 1er de la Constitution : République indivisible, laïque, démocratique et sociale.",
+    "disagreeExample": "Débat corse, catalan ou écossais sur la validité d'un référendum local.",
+    "note": "Ici « d'accord » = pôle unitaire (opposé à la question 09)."
   },
   {
     "id": "estrutura_19",
-    "agree": "L'enseignement public est géré par les gouvernements municipaux, avec des écoles et des systèmes scolaires communaux.",
-    "disagree": "L'enseignement public est géré par le gouvernement national ou régional, pas par les gouvernements municipaux.",
-    "agreeExample": "Suède, où les communes gèrent les écoles depuis 1991.",
-    "disagreeExample": "France, où le ministère national embauche et rémunère les enseignants.",
-    "note": "Cela mesure quel niveau de gouvernement gère l'enseignement, pas s'il doit être public. Ceux qui préfèrent des écoles privées ou communautaires, sans État central, sont aussi d'accord."
+    "agree": "Communes ou intercommunalités recrutent et paient les enseignants, pas l'Éducation nationale.",
+    "disagree": "L'État ou la région reste employeur unique des professeurs du public.",
+    "agreeExample": "Suède ou Finlande : municipalités employeuses des enseignants.",
+    "disagreeExample": "France : fonctionnaires de l'État affectés dans les académies.",
+    "note": "Qui emploie les profs du public, pas école privée ou hors contrat."
   },
   {
     "id": "estrutura_20",
-    "agree": "Les gouverneurs et les maires sont les exécutants des décisions du gouvernement central sur les affaires locales.",
-    "disagree": "Les gouverneurs et les maires décident seuls des affaires locales.",
-    "agreeExample": "Pays-Bas, où les maires sont nommés par le gouvernement national, pas élus.",
-    "disagreeExample": "Allemagne, où les communes ont l'autonomie garantie par la Loi fondamentale et élisent leurs maires."
+    "agree": "Maires et présidents de région appliquent les orientations du gouvernement dans leurs compétences.",
+    "disagree": "Les exécutifs locaux choisissent seuls le contenu de leurs politiques dans le champ légal.",
+    "agreeExample": "Circulaires ministérielles, objectifs nationaux imposés aux collectivités (logement, transition écologique).",
+    "disagreeExample": "Maires « mandatés » uniquement par leurs électeurs, sans directive politique de Paris.",
+    "note": "Exécutifs locaux comme relais du centre vs autonomie politique locale."
   },
   {
     "id": "representacao_01",
