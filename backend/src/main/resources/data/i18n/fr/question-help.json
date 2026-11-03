@@ -470,9 +470,9 @@
   },
   {
     "id": "imigracao_01",
-    "agree": "Ceux qui immigrent devraient apprendre la langue locale et adopter les coutumes du pays, comme façon de s'intégrer.",
-    "disagree": "Ceux qui immigrent peuvent conserver leur langue et leurs coutumes, sans devoir adopter celles du pays.",
-    "agreeExample": "Pays-Bas, où les nouveaux arrivants doivent réussir un examen d'intégration civique pour rester.",
+    "agree": "Ceux qui s'installent en France apprennent le français et respectent les principes républicains (laïcité, égalité).",
+    "disagree": "Ceux qui s'installent en France peuvent conserver leur langue et leurs coutumes sans devoir adopter les usages républicains.",
+    "agreeExample": "France, où le contrat d'intégration républicaine et les tests de langue conditionnent certains titres de séjour.",
     "disagreeExample": "Canada, avec une politique officielle de multiculturalisme depuis 1971.",
     "note": "La question mesure ce que l'on attend des personnes déjà présentes dans le pays, pas combien devraient entrer. Ceux qui soutiennent des frontières ouvertes mais attendent que les immigrés s'intègrent d'eux-mêmes sont d'accord."
   },
@@ -532,10 +532,11 @@
   },
   {
     "id": "imigracao_09",
-    "agree": "En sélectionnant les immigrés, le pays préfère les personnes issues de cultures similaires à la sienne.",
-    "disagree": "Le pays traite de la même façon les immigrés de toute culture dans la sélection.",
-    "agreeExample": "Espagne, qui accorde la citoyenneté aux Latino-Américains après 2 ans de résidence.",
-    "disagreeExample": "États-Unis, dont la loi d'immigration de 1965 a mis fin aux quotas par origine nationale."
+    "agree": "La France favorise l'immigration depuis la Francophonie et l'Europe plutôt que de traiter toutes les origines à égalité.",
+    "disagree": "La France sélectionne les immigrés sans favoriser une zone culturelle ou linguistique.",
+    "agreeExample": "Québec, qui sélectionne ses propres immigrés économiques et favorise les francophones.",
+    "disagreeExample": "Canada fédéral, dont le système de points depuis 1967 ne sélectionne plus selon l'origine nationale.",
+    "note": "La question porte sur une préférence culturelle ou linguistique dans la sélection, pas sur l'immigration familiale ou humanitaire."
   },
   {
     "id": "imigracao_10",
@@ -554,11 +555,11 @@
   },
   {
     "id": "imigracao_12",
-    "agree": "Le pays continue d'accueillir des immigrés venus de pays en crise et accepte de vivre aux côtés de leurs cultures.",
-    "disagree": "Le pays réduit ou cesse d'accueillir ces immigrés.",
-    "agreeExample": "Ouganda, qui donne aux réfugiés des terres et le droit de travailler.",
-    "disagreeExample": "Japon, qui a reconnu 303 réfugiés en 2023 sur environ 13 800 demandes.",
-    "note": "La question lie l'accueil des immigrés à la coexistence entre cultures, et ne mesure pas le coût économique ni la sécurité."
+    "agree": "La France continue d'accueillir réfugiés et demandeurs d'asile fuyant des conflits graves.",
+    "disagree": "La France réduit ou cesse d'accueillir ces réfugiés et demandeurs d'asile.",
+    "agreeExample": "France, qui a activé la protection temporaire pour les réfugiés ukrainiens en 2022 et accueille des demandeurs d'asile syriens ou afghans.",
+    "disagreeExample": "Pologne, qui a construit une barrière à la frontière biélorusse en 2021 pour limiter les entrées.",
+    "note": "La question porte sur l'accueil des personnes fuyant des conflits, pas sur l'immigration économique ni les quotas annuels."
   },
   {
     "id": "imigracao_13",
@@ -775,10 +776,10 @@
   },
   {
     "id": "intervencao_01",
-    "agree": "Aucun pays ne peut tenter de renverser ou remplacer le gouvernement d'un autre, que ce soit par des sanctions, le financement d'opposants ou un coup d'État.",
-    "disagree": "Dans certains cas, comme des dictatures brutales, un pays peut tenter de changer le gouvernement d'un autre.",
-    "agreeExample": "Mexique, dont la doctrine Estrada de 1930 refuse de porter un jugement sur les gouvernements des autres pays.",
-    "disagreeExample": "Tanzanie, qui a envahi l'Ouganda en 1979 et renversé Idi Amin.",
+    "agree": "La France ne cherche pas à renverser ou imposer un régime à un autre État souverain.",
+    "disagree": "Dans certains cas, la France peut chercher à changer le gouvernement d'un autre pays.",
+    "agreeExample": "France, dont la Charte des Nations unies et la pratique diplomatique post-coloniale condamnent le changement de régime par la force.",
+    "disagreeExample": "France et Royaume-Uni, qui ont mené une intervention en Libye en 2011 ayant contribué à la chute du régime de Kadhafi.",
     "note": "La question mesure le droit d'intervenir dans un autre pays. Ceux qui soutiennent le renversement d'un gouvernement pour des raisons idéologiques ou d'intérêt devraient être en désaccord, même s'ils le trouvent légitime."
   },
   {
@@ -791,10 +792,10 @@
   },
   {
     "id": "intervencao_03",
-    "agree": "Le pays évite les alliances militaires, comme l'OTAN, qui pourraient l'entraîner dans les guerres d'autres pays.",
-    "disagree": "Le pays rejoint des alliances militaires, même en sachant qu'elles pourraient l'impliquer dans les guerres d'autrui.",
-    "agreeExample": "Autriche, qui reste hors de l'OTAN en vertu de sa loi de neutralité de 1955.",
-    "disagreeExample": "Finlande, qui a rejoint l'OTAN en 2023."
+    "agree": "La France évite les alliances qui l'entraînent automatiquement dans les guerres d'autres pays (OTAN, coalitions).",
+    "disagree": "La France accepte des alliances militaires même si elles peuvent l'impliquer dans des conflits extérieurs.",
+    "agreeExample": "France, qui a quitté le commandement intégré de l'OTAN en 1966 tout en restant membre de l'alliance.",
+    "disagreeExample": "France, membre de l'OTAN et engagée aux côtés de l'alliance en Afghanistan de 2001 à 2021."
   },
   {
     "id": "intervencao_04",
@@ -805,10 +806,10 @@
   },
   {
     "id": "intervencao_05",
-    "agree": "Le pays n'envoie pas de soldats à l'étranger, même dans des missions de maintien de la paix de l'ONU.",
-    "disagree": "Le pays peut envoyer des soldats à l'étranger, par exemple dans des missions de maintien de la paix.",
-    "agreeExample": "Japon, dont les forces n'ont pas participé au maintien de la paix de l'ONU jusqu'à ce qu'une loi de 1992 le permette.",
-    "disagreeExample": "Brésil, qui a dirigé le volet militaire de la mission de l'ONU en Haïti de 2004 à 2017.",
+    "agree": "La France n'envoie pas de soldats à l'étranger, y compris pour des opérations ONU ou UE.",
+    "disagree": "La France envoie des soldats à l'étranger, y compris pour le maintien de la paix ou des opérations extérieures.",
+    "agreeExample": "Costa Rica, qui a abolitionné son armée en 1949.",
+    "disagreeExample": "France, qui a mené des opérations au Sahel (Barkhane), au Mali (Serval) et en ex-Yougoslavie sous mandat ou en coalition.",
     "note": "La question inclut les missions de maintien de la paix. Ceux qui n'acceptent que le maintien de la paix sous mandat international, mais pas d'autre action à l'étranger, peuvent répondre Neutre."
   },
   {
@@ -844,24 +845,26 @@
   },
   {
     "id": "intervencao_10",
-    "agree": "Le pays cherche à être le leader politique de sa région.",
-    "disagree": "Le pays ne cherche pas à diriger politiquement sa région.",
-    "agreeExample": "Nigeria, qui a dirigé la force régionale de maintien de la paix d'Afrique de l'Ouest dans les années 1990.",
-    "disagreeExample": "Japon, dont la doctrine Fukuda de 1977 s'engageait à traiter les nations d'Asie du Sud-Est comme des partenaires égaux, non comme une puissance militaire."
+    "agree": "La France cherche un leadership politique en Europe et en Méditerranée.",
+    "disagree": "La France ne cherche pas à diriger politiquement sa région.",
+    "agreeExample": "France, qui a cofondé l'Union européenne et pèse sur les dossiers de défense et de voisinage (Maghreb, Afrique).",
+    "disagreeExample": "Luxembourg, qui participe à l'UE sans viser un leadership régional.",
+    "note": "La question mesure l'ambition d'influence régionale, pas seulement la puissance militaire."
   },
   {
     "id": "intervencao_11",
-    "agree": "Le pays évite les blocs qui l'obligent à suivre automatiquement la position d'une grande puissance.",
-    "disagree": "Le pays rejoint des blocs, même si cela l'oblige à s'aligner sur d'autres puissances.",
-    "agreeExample": "Inde, membre fondateur du Mouvement des non-alignés en 1961.",
-    "disagreeExample": "Pologne, qui a rejoint l'OTAN en 1999 et l'UE en 2004."
+    "agree": "La France évite les blocs imposant un alignement automatique sur les États-Unis ou d'autres puissances.",
+    "disagree": "La France accepte des blocs même si elle doit s'aligner sur d'autres puissances.",
+    "agreeExample": "France, qui a maintenu une distance vis-à-vis de la guerre en Irak en 2003 malgré la pression américaine.",
+    "disagreeExample": "Pologne, alignée étroitement sur les États-Unis au sein de l'OTAN depuis 1999."
   },
   {
     "id": "intervencao_12",
-    "agree": "Le pays influence les gouvernements voisins, par exemple par la pression ou le soutien à des alliés, lorsque cela accroît sa sécurité.",
-    "disagree": "Le pays n'influence pas les gouvernements voisins, même pour accroître sa sécurité.",
-    "agreeExample": "Inde, qui a envoyé des troupes aux Maldives en 1988, à la demande de son gouvernement, pour arrêter un coup d'État.",
-    "disagreeExample": "Brésil, dont la Constitution fait de la non-intervention un principe de ses relations extérieures."
+    "agree": "La France influence les gouvernements du Sahel et du Maghreb lorsque cela renforce sa sécurité.",
+    "disagree": "La France n'influence pas les gouvernements voisins, même pour sa sécurité.",
+    "agreeExample": "France, qui a soutenu militairement et diplomatiquement des régimes au Sahel dans le cadre de la lutte antiterroriste.",
+    "disagreeExample": "Suisse, qui limite son action extérieure à la médiation humanitaire et à la représentation d'intérêts.",
+    "note": "La question mesure l'ingérence politique ou militaire au nom de la sécurité nationale."
   },
   {
     "id": "intervencao_13",
@@ -873,10 +876,11 @@
   },
   {
     "id": "intervencao_14",
-    "agree": "Le pays est prêt à utiliser la force militaire pour sécuriser ses intérêts dans la région.",
-    "disagree": "Le pays n'utilise pas la force militaire pour sécuriser ses intérêts dans la région.",
-    "agreeExample": "Australie, qui a dirigé la force internationale au Timor oriental en 1999.",
-    "disagreeExample": "Brésil, qui n'a pas mené de guerre contre ses voisins depuis 1870."
+    "agree": "La France est prête à utiliser la force militaire pour protéger ses intérêts en Afrique ou en Méditerranée.",
+    "disagree": "La France n'utilise pas la force militaire pour sécuriser ses intérêts régionaux.",
+    "agreeExample": "France, qui a lancé l'opération Serval au Mali en 2013 puis Barkhane au Sahel.",
+    "disagreeExample": "Allemagne, qui limite strictement l'emploi de ses forces armées à l'étranger dans le cadre constitutionnel.",
+    "note": "La question porte sur l'usage de la force hors frontières pour des intérêts nationaux, pas sur la légitime défense."
   },
   {
     "id": "intervencao_15",
@@ -888,10 +892,10 @@
   },
   {
     "id": "intervencao_16",
-    "agree": "Aucun traité international ne peut primer sur l'intérêt national, et le pays peut l'ignorer si nécessaire.",
-    "disagree": "Un traité international peut l'emporter sur l'intérêt national du moment.",
-    "agreeExample": "États-Unis, qui se sont retirés de l'accord de Paris sur le climat en 2017, citant leur économie.",
-    "disagreeExample": "Pays-Bas, dont la Constitution permet aux traités de primer sur les lois néerlandaises contradictoires.",
+    "agree": "Aucun traité (UE, OTAN, accords internationaux) ne prime sur l'intérêt national français lorsque les intérêts divergent.",
+    "disagree": "La France respecte ses traités même lorsqu'ils contraignent l'intérêt national du moment.",
+    "agreeExample": "Royaume-Uni, qui a quitté l'Union européenne en 2020 pour reprendre le contrôle de sa politique commerciale et migratoire.",
+    "disagreeExample": "France, membre de l'UE, où le droit de l'Union prime sur le droit national dans les domaines de compétence transférée.",
     "note": "Ceux qui se méfient à la fois des traités et des intérêts de l'État, plaçant les droits individuels au-dessus des deux, ne se rangent d'aucun côté : Neutre est possible."
   },
   {
@@ -917,11 +921,11 @@
   },
   {
     "id": "intervencao_20",
-    "agree": "Le pays fait pression sur les gouvernements voisins qui menacent ses citoyens qui y vivent.",
-    "disagree": "Le pays ne fait pas pression sur les gouvernements voisins, même s'ils menacent ses citoyens.",
-    "agreeExample": "Hongrie, qui a bloqué les réunions de la Commission OTAN-Ukraine à partir de 2017 à cause d'une loi linguistique ukrainienne touchant les Hongrois ethniques.",
+    "agree": "La France fait pression sur des gouvernements étrangers qui menacent ou discriminent ses ressortissants.",
+    "disagree": "La France ne fait pas pression sur d'autres gouvernements, même s'ils menacent ses ressortissants.",
+    "agreeExample": "France, qui a rappelé son ambassadeur au Mali en 2022 lors de tensions autour de la présence militaire et des ressortissants.",
     "disagreeExample": "Mexique, dont la Constitution interdit l'intervention dans les affaires d'autres pays.",
-    "note": "La question porte sur la pression pour protéger les propres citoyens du pays. Ceux qui protègent les droits de quiconque, pas seulement des compatriotes, devraient penser seulement au cas des citoyens du pays."
+    "note": "La question porte sur la pression pour protéger les ressortissants français, pas sur l'aide humanitaire générale."
   },
   {
     "id": "economia_01",

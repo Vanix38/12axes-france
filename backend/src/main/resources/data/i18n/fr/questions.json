@@ -241,83 +241,83 @@
   },
   {
     "id": "imigracao_01",
-    "text": "Ceux qui immigrent dans un pays devraient apprendre la langue et adopter les coutumes locales."
+    "text": "Ceux qui s'installent en France devraient apprendre le français et respecter les principes républicains (laïcité, égalité, respect des lois)."
   },
   {
     "id": "imigracao_02",
-    "text": "Une société multiculturelle devrait accueillir plusieurs langues dans la vie quotidienne."
+    "text": "En France, plusieurs langues devraient coexister dans la vie quotidienne (services publics, médias, affichage), au-delà du seul français."
   },
   {
     "id": "imigracao_03",
-    "text": "Je soutiens la fermeture des frontières à l'immigration afin de préserver l'identité culturelle du pays."
+    "text": "Je soutiens une réduction drastique de l'immigration pour préserver l'identité culturelle française."
   },
   {
     "id": "imigracao_04",
-    "text": "Un pays devrait laisser les immigrants conserver leurs coutumes, même lorsqu'elles diffèrent des coutumes locales."
+    "text": "La France devrait laisser les personnes immigrées conserver leurs traditions, même lorsqu'elles diffèrent des usages républicains."
   },
   {
     "id": "imigracao_05",
-    "text": "Un pays devrait refuser l'entrée aux immigrants qui rejettent les coutumes locales."
+    "text": "La France devrait refuser l'entrée aux personnes qui rejettent la laïcité et les valeurs républicaines."
   },
   {
     "id": "imigracao_06",
-    "text": "Les immigrants ne devraient pas avoir à abandonner leurs coutumes pour bien vivre dans le pays."
+    "text": "Les personnes immigrées ne devraient pas avoir à renoncer à leurs coutumes pour vivre dignement en France."
   },
   {
     "id": "imigracao_07",
-    "text": "Je préfère préserver les traditions nationales plutôt que d'accueillir des coutumes étrangères."
+    "text": "Je préfère préserver les traditions républicaines et la culture historique de la France plutôt que d'accommoder des coutumes importées."
   },
   {
     "id": "imigracao_08",
-    "text": "La coexistence de différentes langues et cultures devrait être encouragée dans un pays."
+    "text": "La coexistence de différentes langues et cultures devrait être encouragée en France."
   },
   {
     "id": "imigracao_09",
-    "text": "Le pays devrait donner la préférence aux immigrants issus de cultures similaires à la sienne."
+    "text": "La France devrait favoriser l'immigration en provenance de la Francophonie et de l'Europe plutôt que de traiter toutes les origines à égalité."
   },
   {
     "id": "imigracao_10",
-    "text": "Les cultures apportées par les immigrants devraient avoir une place dans l'identité nationale d'un pays."
+    "text": "Les cultures apportées par l'immigration devraient faire partie de l'identité nationale française."
   },
   {
     "id": "imigracao_11",
-    "text": "Les personnes qui immigrent dans un pays devraient être tenues de s'adapter aux coutumes locales."
+    "text": "L'adaptation aux valeurs républicaines (langue, laïcité, respect des lois) devrait être exigée de toute personne immigrée."
   },
   {
     "id": "imigracao_12",
-    "text": "Mon pays devrait continuer à accueillir des immigrants provenant de pays confrontés à de graves crises."
+    "text": "La France devrait continuer à accueillir réfugiés et demandeurs d'asile fuyant des conflits graves (Ukraine, Syrie, Afghanistan, etc.)."
   },
   {
     "id": "imigracao_13",
-    "text": "La maîtrise de la langue principale du pays devrait être une priorité de la politique d'immigration."
+    "text": "La maîtrise du français devrait être une condition prioritaire pour obtenir un titre de séjour ou la naturalisation."
   },
   {
     "id": "imigracao_14",
-    "text": "Les immigrants ne devraient pas être jugés selon des coutumes attribuées à leur pays d'origine."
+    "text": "Les personnes immigrées ne devraient pas être jugées selon des stéréotypes liés à leur pays d'origine ou à leur religion."
   },
   {
     "id": "imigracao_15",
-    "text": "Les quartiers dont les résidents immigrés restent culturellement isolés créent des problèmes pour le pays."
+    "text": "Les quartiers où des populations immigrées restent séparées créent des problèmes d'intégration pour la République."
   },
   {
     "id": "imigracao_16",
-    "text": "Les enfants d'immigrants devraient aussi pouvoir étudier dans la langue de leurs parents dans des écoles bilingues."
+    "text": "Les enfants d'immigrés devraient pouvoir suivre un enseignement partiel dans la langue de leurs parents (écoles bilingues, cours de langue)."
   },
   {
     "id": "imigracao_17",
-    "text": "L'immigration devrait être limitée afin de préserver la culture prédominante du pays."
+    "text": "L'immigration devrait être limitée pour préserver la culture républicaine et la cohésion nationale."
   },
   {
     "id": "imigracao_18",
-    "text": "Les frontières devraient être ouvertes à toute personne pacifique."
+    "text": "Les frontières françaises devraient être ouvertes à toute personne pacifique, sans quotas ni sélection."
   },
   {
     "id": "imigracao_19",
-    "text": "Les immigrants qui rejettent les coutumes locales devraient perdre le droit de rester dans le pays."
+    "text": "Les personnes immigrées qui rejettent ouvertement les valeurs républicaines devraient perdre leur titre de séjour."
   },
   {
     "id": "imigracao_20",
-    "text": "Je préfère une identité de citoyen du monde à une identité nationale."
+    "text": "Je préfère une identité de citoyen européen ou du monde à une identité strictement française."
   },
   {
     "id": "diplomacia_01",
@@ -401,83 +401,83 @@
   },
   {
     "id": "intervencao_01",
-    "text": "Aucun pays n'a le droit d'essayer de changer le gouvernement d'un autre pays."
+    "text": "La France n'a pas le droit de chercher à renverser ou imposer un régime à un autre État souverain."
   },
   {
     "id": "intervencao_02",
-    "text": "Mon pays devrait faire pression sur d'autres pays lorsque l'intérêt national est en jeu."
+    "text": "La France devrait faire pression (diplomatie, sanctions, économie) sur d'autres pays lorsque ses intérêts nationaux sont en jeu."
   },
   {
     "id": "intervencao_03",
-    "text": "Mon pays devrait éviter les alliances militaires qui pourraient l'entraîner dans des conflits à l'étranger."
+    "text": "La France devrait éviter les alliances militaires (OTAN, coalitions) qui pourraient l'entraîner automatiquement dans des guerres à l'étranger."
   },
   {
     "id": "intervencao_04",
-    "text": "La politique étrangère devrait donner la priorité à l'influence de mon pays sur ses voisins."
+    "text": "La politique étrangère française devrait prioriser l'influence de la France en Europe, au Maghreb et en Afrique francophone."
   },
   {
     "id": "intervencao_05",
-    "text": "Mon pays ne devrait pas envoyer de soldats à l'étranger, pas même pour des missions de maintien de la paix."
+    "text": "La France ne devrait pas envoyer de soldats à l'étranger, y compris pour des opérations de l'ONU ou de l'UE."
   },
   {
     "id": "intervencao_06",
-    "text": "Mon pays devrait exercer une pression diplomatique pour défendre ses intérêts à l'étranger."
+    "text": "La France devrait exercer une pression diplomatique pour défendre ses entreprises, ses ressortissants et ses intérêts à l'étranger."
   },
   {
     "id": "intervencao_07",
-    "text": "Mon pays ne devrait pas intervenir militairement, même pour arrêter un génocide dans un pays voisin."
+    "text": "Même face à un génocide dans un pays voisin, la France ne devrait pas intervenir militairement sans mandat international clair."
   },
   {
     "id": "intervencao_08",
-    "text": "Mon pays devrait être autorisé à imposer des sanctions lorsque ses intérêts sont menacés."
+    "text": "La France devrait pouvoir imposer des sanctions lorsque ses intérêts (énergie, sécurité, entreprises) sont menacés."
   },
   {
     "id": "intervencao_09",
-    "text": "Les conflits entre pays devraient être résolus par des organisations internationales, et non par les grandes puissances."
+    "text": "Les conflits internationaux devraient être réglés par l'ONU et le droit international, pas par des coalitions menées par les grandes puissances."
   },
   {
     "id": "intervencao_10",
-    "text": "Mon pays devrait exercer un leadership politique sur sa région."
+    "text": "La France devrait exercer un leadership politique en Europe et en Méditerranée."
   },
   {
     "id": "intervencao_11",
-    "text": "Mon pays devrait éviter les blocs qui exigent un alignement automatique avec d'autres puissances."
+    "text": "La France devrait éviter les blocs imposant un alignement automatique sur les décisions des États-Unis ou d'autres puissances."
   },
   {
     "id": "intervencao_12",
-    "text": "Mon pays devrait influencer les gouvernements voisins lorsque cela accroît sa sécurité."
+    "text": "La France devrait influencer les gouvernements du Sahel et du Maghreb lorsque cela renforce sa sécurité."
   },
   {
     "id": "intervencao_13",
-    "text": "Chaque nation devrait résoudre ses propres problèmes sans interférence extérieure."
+    "text": "Chaque nation devrait résoudre ses conflits sans ingérence extérieure, y compris celle de la France."
   },
   {
     "id": "intervencao_14",
-    "text": "Mon pays devrait être disposé à utiliser la force militaire pour protéger ses intérêts dans sa région."
+    "text": "La France devrait être prête à utiliser la force militaire pour protéger ses intérêts en Afrique ou en Méditerranée."
   },
   {
     "id": "intervencao_15",
-    "text": "Mon pays ne devrait pas imposer de sanctions aux pays dont il désapprouve les gouvernements."
+    "text": "La France ne devrait pas appliquer de sanctions unilatérales contre des pays dont elle désapprouve seulement le régime."
   },
   {
     "id": "intervencao_16",
-    "text": "Aucun traité international ne devrait compter davantage que l'intérêt national."
+    "text": "Aucun traité (UE, OTAN, accords internationaux) ne devrait primer sur l'intérêt national français lorsque les intérêts divergent."
   },
   {
     "id": "intervencao_17",
-    "text": "Mon pays devrait rester neutre dans les guerres, même sous la pression d'alliés."
+    "text": "La France devrait rester neutre dans les guerres entre tiers, même sous pression de ses alliés (États-Unis, UE)."
   },
   {
     "id": "intervencao_18",
-    "text": "La défense des intérêts nationaux devrait guider les actions de mon pays à l'étranger."
+    "text": "La défense des intérêts nationaux doit guider la diplomatie française avant toute autre considération."
   },
   {
     "id": "intervencao_19",
-    "text": "Mon pays ne devrait pas maintenir de bases militaires dans d'autres pays."
+    "text": "La France ne devrait pas maintenir de bases militaires permanentes à l'étranger (Djibouti, Émirats, Côte d'Ivoire, etc.)."
   },
   {
     "id": "intervencao_20",
-    "text": "Mon pays devrait faire pression sur les gouvernements voisins qui menacent ses citoyens."
+    "text": "La France devrait faire pression sur les gouvernements étrangers qui menacent ou discriminent ses ressortissants sur leur sol."
   },
   {
     "id": "economia_01",
