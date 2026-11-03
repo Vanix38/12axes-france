@@ -654,25 +654,25 @@
   },
   {
     "id": "diplomacia_05",
-    "agree": "Le pays place les dépenses militaires avant la santé, l'éducation et d'autres domaines, même lorsque les ressources manquent.",
-    "disagree": "La santé, l'éducation et d'autres domaines passent avant les dépenses militaires.",
-    "agreeExample": "États-Unis, qui dépensent plus pour leur armée que les six pays suivants réunis.",
-    "disagreeExample": "Japon, qui a maintenu les dépenses de défense autour de 1 % du PIB de 1976 jusqu'en 2022.",
+    "agree": "La France place les dépenses militaires avant la santé, l'éducation et d'autres domaines, même lorsque les ressources manquent.",
+    "disagree": "La santé, l'éducation et d'autres domaines passent avant les dépenses militaires en France.",
+    "agreeExample": "France, dont la loi de programmation militaire 2024-2030 prévoit plus de 400 milliards d'euros de crédits défense sur dix ans.",
+    "disagreeExample": "Allemagne, qui a longtemps maintenu la défense autour de 1,2 % du PIB avant le fonds spécial de 2022.",
     "note": "La question compare les dépenses militaires aux autres domaines. Ceux qui veulent réduire les dépenses dans tous les domaines, y compris l'armée, devraient penser seulement à ce qui passe en premier."
   },
   {
     "id": "diplomacia_06",
-    "agree": "Le pays conclut des accords avec des adversaires et accepte de céder sur certains points pour éviter un conflit.",
-    "disagree": "Le pays ne cède pas aux adversaires juste pour conclure un accord.",
-    "agreeExample": "Colombie, qui a accordé aux FARC dix sièges au Congrès dans l'accord de paix de 2016.",
-    "disagreeExample": "États-Unis, dont la politique officielle est de ne faire aucune concession aux preneurs d'otages."
+    "agree": "La France conclut des accords avec des adversaires et accepte de céder sur certains points pour éviter un conflit.",
+    "disagree": "La France ne cède pas aux adversaires juste pour conclure un accord.",
+    "agreeExample": "France, qui a signé les accords d'Évian en 1962 mettant fin à la guerre d'Algérie avec des concessions mutuelles.",
+    "disagreeExample": "France, qui refuse souvent de négocier directement avec certains groupes terroristes sans conditions préalables."
   },
   {
     "id": "diplomacia_07",
-    "agree": "Le pays développe des armes nucléaires, comme moyen de dissuasion et source de puissance.",
-    "disagree": "Le pays ne développe pas d'armes nucléaires.",
-    "agreeExample": "France, qui a construit sa propre dissuasion nucléaire et testé sa première bombe en 1960.",
-    "disagreeExample": "Brésil, dont la Constitution n'autorise l'activité nucléaire qu'à des fins pacifiques.",
+    "agree": "La France modernise et renforce sa dissuasion nucléaire (ogives, sous-marins, porteurs) plutôt que de réduire son arsenal.",
+    "disagree": "La France ne cherche pas à renforcer son arsenal nucléaire et privilégie le désarmement ou la stabilisation.",
+    "agreeExample": "France, qui prévoit le successeur des SNLE Le Triomphant et modernise les ogives dans le cadre de la LPM.",
+    "disagreeExample": "Nouvelle-Zélande, qui a interdit les armes nucléaires sur son territoire et rejoint le Traité de Tlatelolco.",
     "note": "Ceux qui y sont opposés par méfiance envers le pouvoir de l'État, non par pacifisme, comme beaucoup de libertariens, ne sont pas non plus d'accord."
   },
   {
@@ -685,10 +685,10 @@
   },
   {
     "id": "diplomacia_09",
-    "agree": "Tout jeune passe par un service militaire obligatoire, afin que le pays soit préparé à la guerre.",
-    "disagree": "Le service militaire n'est pas obligatoire.",
-    "agreeExample": "Finlande, où le service militaire ou civil est obligatoire pour les hommes.",
-    "disagreeExample": "Royaume-Uni, qui a appelé ses derniers conscrits en 1960.",
+    "agree": "Tout jeune passe par un service national ou militaire obligatoire, afin que la France soit préparée à la défense.",
+    "disagree": "Le service national ou militaire n'est pas obligatoire en France.",
+    "agreeExample": "France, qui a relancé le Service national universel (SNU) en 2021, volontaire puis progressivement étendu.",
+    "disagreeExample": "France entre 2001 et 2021, sans conscription ni service obligatoire pour la majorité des jeunes.",
     "note": "La question porte sur l'obligation. Ceux qui soutiennent des forces armées fortes composées uniquement de volontaires ne sont pas d'accord."
   },
   {
@@ -700,10 +700,10 @@
   },
   {
     "id": "diplomacia_11",
-    "agree": "Le pays donne la priorité à la fabrication de ses propres armes pour la défense, même si cela coûte plus cher.",
-    "disagree": "Le pays peut acheter des armes à d'autres pays pour la défense.",
-    "agreeExample": "Suède, qui construit ses propres avions de chasse Gripen.",
-    "disagreeExample": "Australie, qui achète ses avions de chasse F-35 aux États-Unis.",
+    "agree": "La France donne la priorité à la fabrication nationale d'armements pour la défense, même si cela coûte plus cher.",
+    "disagree": "La France peut acheter des armes à l'étranger pour compléter son industrie.",
+    "agreeExample": "France, qui développe le Rafale, des frégates FREMM et des sous-marins Barracuda chez Dassault, Naval Group et Nexter.",
+    "disagreeExample": "Pologne, qui achète des chars sud-coréens K2 et des avions F-35 américains plutôt que de tout produire localement.",
     "note": "La question mesure la priorité donnée à la production d'armes nationales. Ceux qui préfèrent acheter auprès de qui vend le moins cher, par conviction de libre marché et non par pacifisme, devraient penser seulement à cette priorité."
   },
   {
@@ -718,31 +718,31 @@
     "id": "diplomacia_13",
     "agree": "L'État peut espionner d'autres pays, y compris des alliés, pour protéger l'intérêt national.",
     "disagree": "L'État n'espionne pas d'autres pays.",
-    "agreeExample": "États-Unis, dont l'agence de renseignement a surveillé le téléphone de la chancelière allemande, comme révélé en 2013.",
-    "disagreeExample": "Pays du Five Eyes, qui par convention de longue date ne s'espionnent pas mutuellement.",
+    "agreeExample": "France, dont la DGSE mène des opérations de renseignement à l'étranger, y compris dans des États partenaires.",
+    "disagreeExample": "Costa Rica, qui n'a pas de service de renseignement extérieur depuis l'abolition de son armée.",
     "note": "Ceux qui rejettent l'espionnage par méfiance envers toute surveillance d'État, comme beaucoup de libertariens, ne sont pas non plus d'accord."
   },
   {
     "id": "diplomacia_14",
-    "agree": "Le pays soutient les tribunaux internationaux qui jugent les crimes de guerre, même lorsqu'ils jugent des alliés.",
-    "disagree": "Le pays ne soutient pas les tribunaux internationaux qui pourraient juger ses alliés ou lui-même.",
-    "agreeExample": "Royaume-Uni, qui accepte que la Cour pénale internationale puisse juger des soldats britanniques.",
-    "disagreeExample": "États-Unis, dont la loi de 2002 autorise l'usage de la force pour libérer des Américains détenus par la Cour pénale internationale.",
+    "agree": "La France soutient les tribunaux internationaux qui jugent les crimes de guerre, même lorsqu'ils visent des alliés ou des ressortissants français.",
+    "disagree": "La France ne soutient pas les tribunaux internationaux qui pourraient juger ses soldats ou ses alliés.",
+    "agreeExample": "France, membre de la Cour pénale internationale depuis 2000 et partisane des enquêtes sur l'Ukraine.",
+    "disagreeExample": "États-Unis, qui ne reconnaissent pas la CPI et ont adopté des lois pour protéger leurs ressortissants.",
     "note": "Ceux qui rejettent les tribunaux internationaux par défense de la souveraineté nationale, non par soutien à la guerre, devraient penser seulement à savoir s'il faut soutenir ces tribunaux."
   },
   {
     "id": "diplomacia_15",
-    "agree": "Le pays développe des armes létales autonomes, comme des drones qui choisissent des cibles avec l'intelligence artificielle.",
-    "disagree": "Le pays ne développe pas d'armes létales autonomes.",
-    "agreeExample": "États-Unis, dont la politique de 2023 autorise les armes autonomes après un examen de haut niveau.",
-    "disagreeExample": "Autriche, qui a mené les efforts de l'ONU pour un traité interdisant les armes autonomes."
+    "agree": "La France développe des armes létales autonomes, comme des drones ou systèmes d'IA capables de sélectionner des cibles.",
+    "disagree": "La France ne développe pas d'armes létales autonomes.",
+    "agreeExample": "France, qui expérimente des drones de combat (projet nEUROn) et participe aux débats OTAN sur l'IA militaire.",
+    "disagreeExample": "Autriche, qui a mené les efforts de l'ONU pour un traité interdisant les armes autonomes létales."
   },
   {
     "id": "diplomacia_16",
-    "agree": "Le pays dialogue même avec des gouvernements hostiles avant de les menacer militairement.",
-    "disagree": "Le pays peut menacer un gouvernement hostile sans d'abord tenter de dialoguer.",
-    "agreeExample": "États-Unis, dont le président a rencontré le dirigeant nord-coréen lors de sommets en 2018 et 2019.",
-    "disagreeExample": "États-Unis, dont le président a qualifié l'Iran, l'Irak et la Corée du Nord d'axe du mal en 2002."
+    "agree": "La France dialogue même avec des gouvernements hostiles avant de les menacer militairement.",
+    "disagree": "La France peut menacer un gouvernement hostile sans d'abord tenter de dialoguer.",
+    "agreeExample": "France, dont la présidence a maintenu des canaux avec la Russie après 2022 tout en soutenant l'Ukraine.",
+    "disagreeExample": "France, qui a rompu la coopération militaire bilatérale avec la Russie dès 2014 sans sommet préalable."
   },
   {
     "id": "diplomacia_17",
@@ -1112,8 +1112,8 @@
     "id": "controle_04",
     "agree": "Les entreprises et les travailleurs fixent les conditions de travail entre eux, et le gouvernement intervient le moins possible.",
     "disagree": "Le gouvernement fixe des règles pour les relations de travail, comme la durée du travail et les droits.",
-    "agreeExample": "États-Unis, où la plupart des emplois sont « at-will » (« à volonté »), c'est-à-dire résiliables sans motif.",
-    "disagreeExample": "France, dont le code du travail fixe une semaine légale de 35 heures.",
+    "agreeExample": "Royaume-Uni, où la plupart des contrats de travail peuvent être rompus avec un préavis court sans motif économique obligatoire.",
+    "disagreeExample": "France, dont le code du travail fixe une semaine légale de 35 heures et encadre les licenciements.",
     "note": "La question compare le gouvernement au marché. Ceux qui rejettent les deux, par exemple en favorisant une coordination volontaire entre les travailleurs eux-mêmes, peuvent répondre Neutre."
   },
   {
@@ -1134,7 +1134,7 @@
     "id": "controle_07",
     "agree": "L'État utilise l'argent public pour soutenir des secteurs industriels considérés comme stratégiques, comme les semi-conducteurs ou la défense.",
     "disagree": "L'État ne subventionne pas les industries, stratégiques ou non.",
-    "agreeExample": "États-Unis, dont le CHIPS Act de 2022 a réservé environ 52 milliards de dollars à la fabrication de puces.",
+    "agreeExample": "France, dont le plan France 2030 et l'European Chips Act financent usines de puces et filières batteries.",
     "disagreeExample": "Nouvelle-Zélande, qui a supprimé la plupart des subventions agricoles en 1984.",
     "note": "Cela mesure la politique industrielle. Ceux qui rejettent les subventions à toute entreprise, au nom du libre marché, ne sont pas d'accord."
   },
@@ -1157,8 +1157,8 @@
     "id": "controle_10",
     "agree": "Le gouvernement ne gèle pas les prix, même lorsque l'inflation est très élevée.",
     "disagree": "Le gouvernement peut geler les prix pour contenir une inflation élevée.",
-    "agreeExample": "Allemagne de l'Ouest, dont la réforme monétaire de 1948 a levé la plupart des contrôles des prix.",
-    "disagreeExample": "États-Unis, dont le président a gelé salaires et prix pendant 90 jours en 1971."
+    "agreeExample": "Union européenne, qui a laissé la BCE relever les taux en 2022-2023 plutôt que d'imposer des plafonnements généralisés.",
+    "disagreeExample": "France, qui a imposé en 2022 un plafonnement à 4 % des hausses de loyer dans les zones tendues."
   },
   {
     "id": "controle_11",
@@ -1188,15 +1188,15 @@
     "id": "controle_14",
     "agree": "L'État évite de créer de nouvelles règles sur l'activité économique, même lorsqu'il y a des appels à la régulation.",
     "disagree": "L'État peut créer de nouvelles règles sur l'activité économique lorsqu'il le juge nécessaire.",
-    "agreeExample": "États-Unis, dont un décret de 2017 exigeait deux règles abrogées pour chaque nouvelle règle.",
-    "disagreeExample": "Union européenne, qui a adopté le règlement sur l'IA en 2024."
+    "agreeExample": "Royaume-Uni, qui a supprimé des centaines de règles héritées de l'UE après le Brexit pour alléger la charge administrative.",
+    "disagreeExample": "France, qui a renforcé la loi climat et le devoir de vigilance des multinationales dans les années 2020."
   },
   {
     "id": "controle_15",
     "agree": "En récession, le gouvernement dépense davantage pour relancer l'économie, même si la dette publique augmente.",
     "disagree": "En récession, le gouvernement évite de dépenser davantage, afin de ne pas augmenter la dette.",
-    "agreeExample": "États-Unis, qui ont adopté un plan de relance de 787 milliards de dollars en 2009.",
-    "disagreeExample": "Royaume-Uni, qui a réduit les dépenses publiques à partir de 2010, après la crise financière."
+    "agreeExample": "France, qui a déployé le plan de relance « France relance » d'environ 100 milliards d'euros après la crise Covid.",
+    "disagreeExample": "Zone euro, soumise au pacte de stabilité et à la règle d'or budgétaire, qui limite les déficits structurels."
   },
   {
     "id": "controle_16",
@@ -1240,7 +1240,7 @@
     "id": "comercio_01",
     "agree": "Le gouvernement prélève des droits de douane sur les biens importés pour protéger l'industrie nationale chaque fois que c'est nécessaire.",
     "disagree": "L'industrie nationale n'est pas protégée par des droits de douane, et le commerce reste ouvert.",
-    "agreeExample": "États-Unis, qui ont imposé des droits de 25 % sur les importations d'acier en 2018.",
+    "agreeExample": "Union européenne, qui a imposé des droits de sauvegarde sur l'acier et l'aluminium importés en 2018.",
     "disagreeExample": "Singapour, qui prélève des droits d'importation sur presque rien.",
     "note": "Cela mesure l'usage des droits de douane pour protéger l'industrie. Ceux qui défendent le libre-échange unilatéral, sans accords ni droits, ne sont pas d'accord."
   },
@@ -1255,15 +1255,15 @@
     "id": "comercio_03",
     "agree": "Le pays limite les importations pour protéger les emplois industriels, même si les produits deviennent plus chers.",
     "disagree": "Les importations ne sont pas limitées, même si certains emplois industriels sont perdus.",
-    "agreeExample": "États-Unis, qui ont obtenu que le Japon limite ses exportations de voitures à partir de 1981.",
+    "agreeExample": "France, qui a obtenu que l'UE impose des quotas sur l'importation de volailles ukrainiennes en 2024.",
     "disagreeExample": "Nouvelle-Zélande, qui a progressivement supprimé les licences d'importation entre 1984 et 1992."
   },
   {
     "id": "comercio_04",
-    "agree": "Le pays cherche des accords de libre-échange avec d'autres pays pour réduire les droits entre eux.",
-    "disagree": "Le pays ne cherche pas d'accords de libre-échange.",
-    "agreeExample": "Chili, qui a des accords commerciaux avec plus de 60 économies.",
-    "disagreeExample": "Inde, qui a quitté les négociations commerciales du RCEP en 2019.",
+    "agree": "La France, via l'UE, cherche des accords de libre-échange avec d'autres blocs pour réduire les droits.",
+    "disagree": "La France ne cherche pas de nouveaux accords de libre-échange au-delà du cadre actuel.",
+    "agreeExample": "Union européenne, qui négocie ou applique des accords avec le Canada (CETA), le Japon et le Mercosur.",
+    "disagreeExample": "France, où des agriculteurs et élus ont contesté l'accord UE-Mercosur en 2024.",
     "note": "La question mesure l'ouverture du commerce entre pays. Ceux qui soutiennent la coopération internationale mais s'opposent au libre marché mondial devraient penser seulement à l'ouverture commerciale. Ceux qui préfèrent ouvrir le commerce seuls, sans traités, sont d'accord."
   },
   {
@@ -1284,7 +1284,7 @@
     "id": "comercio_07",
     "agree": "Le gouvernement restreint les biens importés qui menacent l'industrie et les emplois locaux.",
     "disagree": "Le gouvernement ne limite pas les importations, même si elles menacent l'industrie et les emplois locaux.",
-    "agreeExample": "États-Unis, qui ont imposé des droits de sauvegarde sur les machines à laver et panneaux solaires importés en 2018.",
+    "agreeExample": "France, qui soutient les mesures européennes limitant les importations de véhicules électriques chinois bon marché.",
     "disagreeExample": "Chili, qui prélève le même droit de 6 % sur presque toutes les importations."
   },
   {
@@ -1306,14 +1306,14 @@
     "id": "comercio_10",
     "agree": "Le pays développe ses liens commerciaux, avec plus d'accords et de partenariats avec d'autres pays.",
     "disagree": "Le pays n'approfondit pas l'intégration commerciale avec d'autres pays.",
-    "agreeExample": "Vietnam, qui a des accords commerciaux avec l'UE et les membres du CPTPP.",
-    "disagreeExample": "États-Unis, qui se sont retirés du TPP en 2017."
+    "agreeExample": "France, qui a renforcé ses partenariats commerciaux avec l'Inde et l'Indo-Pacifique dans les années 2020.",
+    "disagreeExample": "Royaume-Uni, qui a quitté le marché unique de l'UE en 2021 pour négocier seul ses accords."
   },
   {
     "id": "comercio_11",
     "agree": "La production alimentaire nationale a la priorité sur les importations moins chères, pour sécuriser l'approvisionnement.",
     "disagree": "Les aliments importés moins chers ont la priorité sur la production nationale.",
-    "agreeExample": "Suisse, dont les électeurs ont ajouté la sécurité alimentaire à la Constitution en 2017.",
+    "agreeExample": "France, dont la loi EGalim et les états généraux de l'alimentation renforcent le « manger français » et les circuits courts.",
     "disagreeExample": "Singapour, qui importe plus de 90 % de sa nourriture."
   },
   {
@@ -1328,7 +1328,7 @@
     "id": "comercio_13",
     "agree": "Lorsque les gouvernements et les entreprises publiques achètent des biens et services, ils préfèrent les entreprises nationales.",
     "disagree": "Les gouvernements et les entreprises publiques achètent auprès de qui offre le meilleur prix ou la meilleure qualité, sans préférence pour les entreprises nationales.",
-    "agreeExample": "États-Unis, dont le Buy American Act de 1933 favorise les biens américains dans les achats fédéraux.",
+    "agreeExample": "France, dont la loi Sapin II et les marchés publics réservent des quotas aux PME et favorisent les entreprises nationales.",
     "disagreeExample": "Union européenne, dont les règles ouvrent les marchés publics aux soumissionnaires de tout État membre."
   },
   {
@@ -1381,7 +1381,7 @@
     "agree": "L'économie mondiale devient plus intégrée, grâce à davantage de commerce entre pays.",
     "disagree": "L'intégration économique mondiale n'est pas approfondie.",
     "agreeExample": "Membres du RCEP, le plus grand bloc commercial, en vigueur depuis 2022.",
-    "disagreeExample": "États-Unis, qui ont relevé les droits sur la plupart de leurs partenaires commerciaux en 2025.",
+    "disagreeExample": "France, qui a imposé des droits antidumping sur certains produits chinois et soutenu la clause miroir agricole à Bruxelles.",
     "note": "La question mesure l'ouverture du commerce entre pays. Ceux qui soutiennent la coopération internationale mais s'opposent au libre marché mondial devraient penser seulement à l'ouverture commerciale."
   },
   {
@@ -1713,7 +1713,7 @@
     "id": "tecnologia_02",
     "agree": "Je préfère une vie simple, proche de la nature et avec peu de technologie, à une vie entourée de technologie.",
     "disagree": "Je préfère une vie avec beaucoup de technologie, comme l'automatisation, les applications et les appareils, à une vie simple et naturelle.",
-    "agreeExample": "Communautés amish aux États-Unis, qui limitent les voitures et internet à domicile.",
+    "agreeExample": "Certaines communautés en France (monastères, intentional communities) limitent volontairement écrans et voitures.",
     "disagreeExample": "Estonie, où presque tous les services publics sont en ligne.",
     "note": "C'est une question personnelle sur le mode de vie, pas sur ce que l'État devrait faire."
   },
@@ -1730,7 +1730,7 @@
     "agree": "Les technologies qui altèrent le corps, l'esprit ou la reproduction humains, comme le clonage ou la modification génétique, devraient avoir des limites légales.",
     "disagree": "Ces technologies ne devraient pas avoir de limites légales ; chacun décide s'il les utilise.",
     "agreeExample": "Australie, qui a interdit le clonage humain par la loi depuis 2002.",
-    "disagreeExample": "États-Unis, qui n'ont pas de loi fédérale interdisant le clonage humain.",
+    "disagreeExample": "Royaume-Uni, où le clonage reproductif humain est interdit mais certaines recherches sur embryons sont autorisées.",
     "note": "La question porte sur la limitation par la loi. Ceux qui rejettent ces technologies par conviction personnelle mais pensent que l'État ne devrait pas les interdire ne sont pas d'accord."
   },
   {
@@ -1750,10 +1750,10 @@
   },
   {
     "id": "tecnologia_07",
-    "agree": "L'exploitation minière peut être autorisée dans des zones protégées de l'Amazonie, même avec un certain impact environnemental.",
-    "disagree": "L'exploitation minière ne peut pas être autorisée dans des zones protégées de l'Amazonie, en raison de l'impact environnemental.",
-    "agreeExample": "Brésil, qui a ouvert la réserve minérale Renca en Amazonie à l'exploitation privée en 2017.",
-    "disagreeExample": "Brésil, qui a abrogé ce décret le mois suivant après des manifestations.",
+    "agree": "L'exploitation minière peut être autorisée dans des forêts ou parcs protégés, même avec un certain impact environnemental.",
+    "disagree": "L'exploitation minière ne peut pas être autorisée dans des forêts ou parcs protégés, en raison de l'impact environnemental.",
+    "agreeExample": "France, où des projets de mines (lithium, or) en Guyane ou en métropole suscitent des débats sur les zones Natura 2000.",
+    "disagreeExample": "France, qui a classé de nouvelles réserves naturelles et renforcé l'interdiction d'extraire dans certains parcs nationaux.",
     "note": "La question mesure si le développement économique peut avoir un impact sur la nature. Ceux qui soutiennent l'exploitation minière seulement avec propriété privée et responsabilité des dommages peuvent être d'accord."
   },
   {
@@ -1776,22 +1776,22 @@
     "agree": "Dans la lutte contre le réchauffement climatique, la priorité est de consommer moins de ressources naturelles, plutôt que de compter sur de nouvelles technologies.",
     "disagree": "Dans la lutte contre le réchauffement climatique, réduire la consommation de ressources n'est pas la priorité ; la technologie et l'énergie propre passent en premier.",
     "agreeExample": "Amsterdam, qui a adopté le modèle de l'économie du doughnut en 2020.",
-    "disagreeExample": "États-Unis, dont l'Inflation Reduction Act de 2022 finance l'énergie propre avec des crédits d'impôt.",
+    "disagreeExample": "France, dont le plan France 2030 et MaPrimeRénov' financent la rénovation énergétique et les industries vertes.",
     "note": "La question porte sur la façon de lutter contre le réchauffement climatique, pas sur son existence. Ceux qui rejettent ce postulat peuvent répondre Neutre."
   },
   {
     "id": "tecnologia_11",
     "agree": "L'humanité devrait investir dans l'exploration d'autres planètes, comme Mars.",
     "disagree": "L'humanité ne devrait pas investir dans l'exploration d'autres planètes.",
-    "agreeExample": "États-Unis en 1966, lorsque la NASA a reçu environ 4 % du budget fédéral.",
-    "disagreeExample": "États-Unis aujourd'hui, où la NASA reçoit moins de 0,5 % des dépenses fédérales."
+    "agreeExample": "France, via le CNES et l'ESA, qui participent à ExoMars et à l'exploration martienne.",
+    "disagreeExample": "France, où le budget civil du CNES représente une fraction modeste du budget de l'État par rapport aux dépenses sociales."
   },
   {
     "id": "tecnologia_12",
-    "agree": "L'exploitation minière en Amazonie devrait être interdite, même si elle utilise une technologie à faible impact.",
-    "disagree": "L'exploitation minière en Amazonie peut être autorisée si elle utilise une technologie à faible impact.",
+    "agree": "L'exploitation minière dans les forêts protégées devrait être interdite, même avec une technologie à faible impact.",
+    "disagree": "L'exploitation minière dans les forêts protégées peut être autorisée si elle utilise une technologie à faible impact.",
     "agreeExample": "Costa Rica, qui a interdit les nouvelles mines métalliques à ciel ouvert en 2010.",
-    "disagreeExample": "Brésil, dont la Constitution permet l'exploitation minière sur les terres autochtones si le Congrès l'autorise.",
+    "disagreeExample": "France, où certains projets miniers en zones forestières avancent sous conditions strictes d'étude d'impact.",
     "note": "Cela mesure si l'interdiction est absolue ou dépend de la technologie utilisée. Ceux qui acceptent l'exploitation sous des règles strictes ne sont pas d'accord."
   },
   {
@@ -1807,15 +1807,15 @@
     "agree": "Modifier les gènes d'embryons pour augmenter l'intelligence devrait être interdit.",
     "disagree": "Modifier les gènes d'embryons pour augmenter l'intelligence devrait être autorisé.",
     "agreeExample": "France, dont le Code civil interdit de modifier des traits génétiques afin d'altérer les descendants d'une personne.",
-    "disagreeExample": "États-Unis, qui n'ont pas d'interdiction fédérale de modifier les embryons, bien que le Congrès empêche la FDA d'examiner de telles demandes.",
+    "disagreeExample": "Royaume-Uni, où la modification d'embryons à des fins non thérapeutiques reste largement interdite.",
     "note": "La question porte sur l'interdiction par la loi. Ceux qui y sont opposés par conviction personnelle mais pensent que l'État ne devrait pas l'interdire ne sont pas d'accord."
   },
   {
     "id": "tecnologia_15",
     "agree": "Des personnes en bonne santé peuvent recevoir des implants cérébraux pour renforcer leur mémoire ou leur capacité de raisonnement.",
     "disagree": "Les implants cérébraux pour renforcer les capacités mentales de personnes en bonne santé ne devraient pas être autorisés.",
-    "agreeExample": "États-Unis, où 13 % ont dit que des puces cérébrales généralisées permettant de traiter l'information plus vite seraient bonnes pour la société (Pew, 2022).",
-    "disagreeExample": "États-Unis, où 56 % ont dit qu'elles seraient mauvaises pour la société.",
+    "agreeExample": "Union européenne, où une minorité se dit favorable à des interfaces cerveau-machine généralisées (Eurobaromètre sur l'IA, 2023).",
+    "disagreeExample": "France, où le Comité consultatif national d'éthique alerte sur les risques d'« amélioration » cognitive non médicale.",
     "note": "Cela mesure seulement l'amélioration de personnes en bonne santé, pas l'usage médical. Ceux qui n'acceptent les implants que pour traiter une maladie ne sont pas d'accord."
   },
   {
@@ -1854,8 +1854,8 @@
     "id": "tecnologia_20",
     "agree": "Je suis contre les implants artificiels, comme les prothèses ou exosquelettes, qui donnent à des personnes en bonne santé des capacités physiques au-dessus de la normale.",
     "disagree": "Je suis favorable aux implants artificiels qui donnent à des personnes en bonne santé des capacités physiques au-dessus de la normale.",
-    "agreeExample": "États-Unis, où 24 % ont dit que des exosquelettes généralisés donnant aux travailleurs une force supplémentaire seraient mauvais pour la société (Pew, 2022).",
-    "disagreeExample": "États-Unis, où 33 % ont dit qu'ils seraient bons pour la société.",
+    "agreeExample": "France, où des sondages Ifop montrent une majorité méfiante envers des prothèses de performance pour personnes valides.",
+    "disagreeExample": "Allemagne, où des entreprises testent des exosquelettes industriels pour réduire la pénibilité, distincts des « super-pouvoirs ».",
     "note": "Cela mesure seulement l'amélioration de personnes en bonne santé, pas l'usage médical. Ceux qui n'acceptent les implants que pour traiter un handicap ou une maladie sont d'accord avec « Je suis contre »."
   }
 ]
