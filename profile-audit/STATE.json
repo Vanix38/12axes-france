@@ -1,9 +1,14 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-11-03T08:52:57Z",
+  "lastUpdated": "2026-11-03T08:58:16Z",
   "personality": {
     "totalProfiles": 693,
-    "pending": [],
+    "pending": [
+      "anne-hidalgo",
+      "yannick-jadot",
+      "jean-lassalle",
+      "philippe-poutou"
+    ],
     "done": [
       "lenin",
       "stalin",
@@ -697,7 +702,8 @@
       "marine-tondelier",
       "gabriel-attal",
       "david-lisnard",
-      "bruno-retailleau"
+      "bruno-retailleau",
+      "valerie-pecresse"
     ],
     "lastUpdated": "2026-10-05T19:27:12Z",
     "audited": 509,
@@ -1312,10 +1318,20 @@
       "polonia-socialista"
     ]
   },
-  "totalProfiles": 1197,
+  "totalProfiles": 1199,
   "party": {
-    "totalProfiles": 215,
-    "pending": [],
+    "totalProfiles": 217,
+    "pending": [
+      "rassemblement-national-2022",
+      "la-republique-en-marche-2022",
+      "europe-ecologie-les-verts-2022",
+      "les-republicains-2022",
+      "la-france-insoumise-2022",
+      "reconquete-2022",
+      "partido-socialista-franca-2022",
+      "npa-franca",
+      "resistons"
+    ],
     "done": [
       "nsdap",
       "partido-republicano-eua",

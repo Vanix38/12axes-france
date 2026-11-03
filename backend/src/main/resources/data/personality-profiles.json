@@ -11915,5 +11915,90 @@
       "moral": 16.0,
       "tecnologia": 48.7
     }
+  },
+  {
+    "personalityId": "anne-hidalgo",
+    "vector": {
+      "estrutura": 50.0,
+      "representacao": 50.0,
+      "poder": 50.0,
+      "imigracao": 50.0,
+      "diplomacia": 50.0,
+      "intervencao": 50.0,
+      "economia": 50.0,
+      "controle": 50.0,
+      "comercio": 50.0,
+      "religiao": 50.0,
+      "moral": 50.0,
+      "tecnologia": 50.0
+    }
+  },
+  {
+    "personalityId": "yannick-jadot",
+    "vector": {
+      "estrutura": 50.0,
+      "representacao": 50.0,
+      "poder": 50.0,
+      "imigracao": 50.0,
+      "diplomacia": 50.0,
+      "intervencao": 50.0,
+      "economia": 50.0,
+      "controle": 50.0,
+      "comercio": 50.0,
+      "religiao": 50.0,
+      "moral": 50.0,
+      "tecnologia": 50.0
+    }
+  },
+  {
+    "personalityId": "jean-lassalle",
+    "vector": {
+      "estrutura": 50.0,
+      "representacao": 50.0,
+      "poder": 50.0,
+      "imigracao": 50.0,
+      "diplomacia": 50.0,
+      "intervencao": 50.0,
+      "economia": 50.0,
+      "controle": 50.0,
+      "comercio": 50.0,
+      "religiao": 50.0,
+      "moral": 50.0,
+      "tecnologia": 50.0
+    }
+  },
+  {
+    "personalityId": "valerie-pecresse",
+    "vector": {
+      "estrutura": 34.3,
+      "representacao": 82.3,
+      "poder": 63.9,
+      "imigracao": 78.9,
+      "diplomacia": 55.2,
+      "intervencao": 28.1,
+      "economia": 42.5,
+      "controle": 48.5,
+      "comercio": 38.9,
+      "religiao": 70.0,
+      "moral": 37.5,
+      "tecnologia": 54.6
+    }
+  },
+  {
+    "personalityId": "philippe-poutou",
+    "vector": {
+      "estrutura": 50.0,
+      "representacao": 50.0,
+      "poder": 50.0,
+      "imigracao": 50.0,
+      "diplomacia": 50.0,
+      "intervencao": 50.0,
+      "economia": 50.0,
+      "controle": 50.0,
+      "comercio": 50.0,
+      "religiao": 50.0,
+      "moral": 50.0,
+      "tecnologia": 50.0
+    }
   }
 ]
