@@ -11696,6 +11696,23 @@
     }
   },
   {
+    "personalityId": "selma-labib",
+    "vector": {
+      "estrutura": 37.9,
+      "representacao": 84.0,
+      "poder": 25.4,
+      "imigracao": 9.3,
+      "diplomacia": 39.7,
+      "intervencao": 61.4,
+      "economia": 92.5,
+      "controle": 85.3,
+      "comercio": 64.5,
+      "religiao": 78.6,
+      "moral": 69.3,
+      "tecnologia": 36.9
+    }
+  },
+  {
     "personalityId": "francis-lalanne",
     "vector": {
       "estrutura": 30.7,
@@ -11715,18 +11732,18 @@
   {
     "personalityId": "marine-le-pen",
     "vector": {
-      "estrutura": 50.0,
-      "representacao": 50.0,
-      "poder": 50.0,
-      "imigracao": 50.0,
-      "diplomacia": 50.0,
-      "intervencao": 50.0,
-      "economia": 50.0,
-      "controle": 50.0,
-      "comercio": 50.0,
-      "religiao": 50.0,
-      "moral": 50.0,
-      "tecnologia": 50.0
+      "estrutura": 17.6,
+      "representacao": 82.3,
+      "poder": 63.9,
+      "imigracao": 96.0,
+      "diplomacia": 62.9,
+      "intervencao": 38.3,
+      "economia": 63.1,
+      "controle": 79.3,
+      "comercio": 90.7,
+      "religiao": 76.5,
+      "moral": 35.7,
+      "tecnologia": 57.0
     }
   },
   {
@@ -11766,125 +11783,176 @@
   {
     "personalityId": "florian-philippot",
     "vector": {
-      "estrutura": 50.0,
-      "representacao": 50.0,
-      "poder": 50.0,
-      "imigracao": 50.0,
-      "diplomacia": 50.0,
-      "intervencao": 50.0,
-      "economia": 50.0,
-      "controle": 50.0,
-      "comercio": 50.0,
-      "religiao": 50.0,
-      "moral": 50.0,
-      "tecnologia": 50.0
+      "estrutura": 21.2,
+      "representacao": 87.0,
+      "poder": 36.5,
+      "imigracao": 85.2,
+      "diplomacia": 49.8,
+      "intervencao": 65.7,
+      "economia": 68.5,
+      "controle": 77.9,
+      "comercio": 90.7,
+      "religiao": 65.8,
+      "moral": 38.1,
+      "tecnologia": 25.2
     }
   },
   {
     "personalityId": "gilles-platret",
     "vector": {
-      "estrutura": 50.0,
-      "representacao": 50.0,
-      "poder": 50.0,
-      "imigracao": 50.0,
-      "diplomacia": 50.0,
-      "intervencao": 50.0,
-      "economia": 50.0,
-      "controle": 50.0,
-      "comercio": 50.0,
-      "religiao": 50.0,
-      "moral": 50.0,
-      "tecnologia": 50.0
+      "estrutura": 15.2,
+      "representacao": 82.3,
+      "poder": 74.6,
+      "imigracao": 98.0,
+      "diplomacia": 77.9,
+      "intervencao": 23.3,
+      "economia": 43.5,
+      "controle": 52.9,
+      "comercio": 88.3,
+      "religiao": 70.0,
+      "moral": 8.9,
+      "tecnologia": 63.0
     }
   },
   {
     "personalityId": "natacha-polony",
     "vector": {
-      "estrutura": 50.0,
-      "representacao": 50.0,
-      "poder": 50.0,
-      "imigracao": 50.0,
-      "diplomacia": 50.0,
-      "intervencao": 50.0,
-      "economia": 50.0,
-      "controle": 50.0,
-      "comercio": 50.0,
-      "religiao": 50.0,
-      "moral": 50.0,
-      "tecnologia": 50.0
+      "estrutura": 15.2,
+      "representacao": 89.4,
+      "poder": 38.9,
+      "imigracao": 62.6,
+      "diplomacia": 40.9,
+      "intervencao": 82.9,
+      "economia": 52.0,
+      "controle": 56.9,
+      "comercio": 63.9,
+      "religiao": 71.8,
+      "moral": 54.8,
+      "tecnologia": 41.7
     }
   },
   {
     "personalityId": "fabien-roussel",
     "vector": {
-      "estrutura": 50.0,
-      "representacao": 50.0,
-      "poder": 50.0,
-      "imigracao": 50.0,
-      "diplomacia": 50.0,
-      "intervencao": 50.0,
-      "economia": 50.0,
-      "controle": 50.0,
-      "comercio": 50.0,
-      "religiao": 50.0,
-      "moral": 50.0,
-      "tecnologia": 50.0
+      "estrutura": 22.4,
+      "representacao": 87.0,
+      "poder": 41.3,
+      "imigracao": 60.5,
+      "diplomacia": 36.0,
+      "intervencao": 55.3,
+      "economia": 81.0,
+      "controle": 90.0,
+      "comercio": 80.0,
+      "religiao": 86.9,
+      "moral": 65.7,
+      "tecnologia": 54.6
     }
   },
   {
     "personalityId": "francois-ruffin",
     "vector": {
-      "estrutura": 50.0,
-      "representacao": 50.0,
-      "poder": 50.0,
-      "imigracao": 50.0,
-      "diplomacia": 50.0,
-      "intervencao": 50.0,
-      "economia": 50.0,
-      "controle": 50.0,
-      "comercio": 50.0,
-      "religiao": 50.0,
-      "moral": 50.0,
-      "tecnologia": 50.0
+      "estrutura": 64.0,
+      "representacao": 87.0,
+      "poder": 31.8,
+      "imigracao": 33.1,
+      "diplomacia": 19.4,
+      "intervencao": 74.5,
+      "economia": 75.8,
+      "controle": 74.7,
+      "comercio": 84.1,
+      "religiao": 85.7,
+      "moral": 80.0,
+      "tecnologia": 38.0
     }
   },
   {
     "personalityId": "marine-tondelier",
     "vector": {
-      "estrutura": 50.0,
-      "representacao": 50.0,
-      "poder": 50.0,
-      "imigracao": 50.0,
-      "diplomacia": 50.0,
-      "intervencao": 50.0,
-      "economia": 50.0,
-      "controle": 50.0,
-      "comercio": 50.0,
-      "religiao": 50.0,
-      "moral": 50.0,
-      "tecnologia": 50.0
+      "estrutura": 49.8,
+      "representacao": 84.7,
+      "poder": 38.9,
+      "imigracao": 21.2,
+      "diplomacia": 27.6,
+      "intervencao": 44.6,
+      "economia": 76.2,
+      "controle": 79.3,
+      "comercio": 81.2,
+      "religiao": 81.0,
+      "moral": 76.4,
+      "tecnologia": 12.1
     }
   },
   {
     "personalityId": "gabriel-attal",
     "vector": {
-      "estrutura": 50.0,
-      "representacao": 50.0,
-      "poder": 50.0,
-      "imigracao": 50.0,
-      "diplomacia": 50.0,
-      "intervencao": 50.0,
-      "economia": 50.0,
-      "controle": 50.0,
-      "comercio": 50.0,
-      "religiao": 50.0,
-      "moral": 50.0,
-      "tecnologia": 50.0
+      "estrutura": 10.5,
+      "representacao": 84.7,
+      "poder": 58.0,
+      "imigracao": 62.9,
+      "diplomacia": 43.1,
+      "intervencao": 30.3,
+      "economia": 55.6,
+      "controle": 47.3,
+      "comercio": 37.7,
+      "religiao": 77.4,
+      "moral": 66.9,
+      "tecnologia": 66.5
     }
   },
   {
     "personalityId": "david-lisnard",
     "vector": {
+      "estrutura": 64.0,
+      "representacao": 72.8,
+      "poder": 61.5,
+      "imigracao": 72.1,
+      "diplomacia": 54.0,
+      "intervencao": 32.9,
+      "economia": 31.5,
+      "controle": 27.8,
+      "comercio": 36.3,
+      "religiao": 73.0,
+      "moral": 51.2,
+      "tecnologia": 58.3
+    }
+  },
+  {
+    "personalityId": "bruno-retailleau",
+    "vector": {
+      "estrutura": 20.0,
+      "representacao": 81.1,
+      "poder": 67.5,
+      "imigracao": 87.2,
+      "diplomacia": 54.0,
+      "intervencao": 32.9,
+      "economia": 44.9,
+      "controle": 47.3,
+      "comercio": 61.5,
+      "religiao": 65.2,
+      "moral": 16.0,
+      "tecnologia": 48.7
+    }
+  },
+  {
+    "personalityId": "benoit-mathieu",
+    "vector": {
+      "estrutura": 70.0,
+      "representacao": 83.5,
+      "poder": 31.8,
+      "imigracao": 54.5,
+      "diplomacia": 27.8,
+      "intervencao": 72.1,
+      "economia": 38.9,
+      "controle": 35.4,
+      "comercio": 52.0,
+      "religiao": 82.1,
+      "moral": 64.5,
+      "tecnologia": 41.7
+    }
+  },
+  {
+    "personalityId": "antoine-mikolajczak",
+    "vector": {
       "estrutura": 50.0,
       "representacao": 50.0,
       "poder": 50.0,
@@ -11900,20 +11968,20 @@
     }
   },
   {
-    "personalityId": "bruno-retailleau",
+    "personalityId": "manolo-mlekuz",
     "vector": {
-      "estrutura": 50.0,
-      "representacao": 50.0,
-      "poder": 50.0,
-      "imigracao": 50.0,
-      "diplomacia": 50.0,
-      "intervencao": 50.0,
-      "economia": 50.0,
-      "controle": 50.0,
-      "comercio": 50.0,
-      "religiao": 50.0,
-      "moral": 50.0,
-      "tecnologia": 50.0
+      "estrutura": 67.6,
+      "representacao": 90.6,
+      "poder": 28.2,
+      "imigracao": 45.0,
+      "diplomacia": 27.8,
+      "intervencao": 68.6,
+      "economia": 46.0,
+      "controle": 45.0,
+      "comercio": 50.8,
+      "religiao": 78.6,
+      "moral": 68.1,
+      "tecnologia": 65.5
     }
   }
 ]

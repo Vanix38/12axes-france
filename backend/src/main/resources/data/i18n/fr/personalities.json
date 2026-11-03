@@ -4515,6 +4515,17 @@
     "imageNote": "Portrait de Anasse Kazib via Wikimedia Commons."
   },
   {
+    "id": "selma-labib",
+    "name": "Selma Labib",
+    "role": "Porte-parole NPA-Révolutionnaires",
+    "lifespan": "1996–présent",
+    "description": "Porte-parole du NPA-Révolutionnaires et candidate 2027, elle défend un anticapitalisme révolutionnaire, un féminisme de classe, l'autodéfense ouvrière, l'antiracisme et une rupture avec le réformisme électoral de la gauche.",
+    "imagePath": "/personalities/portraits/selma-labib.jpg",
+    "imageSourceName": "NPA-Révolutionnaires",
+    "imageSourceUrl": "https://npa-revolutionnaires.org/europeennes2024/nos-candidats/1-selma-labib/",
+    "imageNote": "Portrait de campagne de Selma Labib (NPA-Révolutionnaires, 2024)."
+  },
+  {
     "id": "francis-lalanne",
     "name": "Francis Lalanne",
     "role": "Chanteur candidat citoyen",
@@ -4656,5 +4667,38 @@
     "imageSourceName": "Wikimedia Commons",
     "imageSourceUrl": "https://fr.wikipedia.org/wiki/Bruno_Retailleau",
     "imageNote": "Portrait de Bruno Retailleau via Wikimedia Commons."
+  },
+  {
+    "id": "benoit-mathieu",
+    "name": "Benoît Mathieu",
+    "role": "Candidat citoyen à vélo",
+    "lifespan": "1999–présent",
+    "description": "Candidat citoyen 2027 parcourant la France à vélo, il défend la proximité avec les maires, la démocratie de base, la transparence des parrainages et une campagne anti-élite sans programme partisan fixe.",
+    "imagePath": "/personalities/portraits/benoit-mathieu.jpg",
+    "imageSourceName": "France Télévisions",
+    "imageSourceUrl": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/correze/brive/le-defi-le-plus-fou-de-toute-ma-vie-cet-ingenieur-sillonne-la-france-a-velo-pour-devenir-president-de-la-republique-3396664.html",
+    "imageNote": "Portrait de Benoît Mathieu (© FTV / Charles de Quillacq) via Franceinfo."
+  },
+  {
+    "id": "antoine-mikolajczak",
+    "name": "Antoine Mikolajczak",
+    "role": "Candidat du parti Équinoxe",
+    "lifespan": "1998–présent",
+    "description": "Jeune candidat Équinoxe 2027, il défend une écologie pragmatique, la participation civique, une réforme institutionnelle modérée, un européisme vert et une campagne de parrainages innovante hors grandes familles politiques.",
+    "imagePath": "/personalities/portraits/antoine-mikolajczak.jpg",
+    "imageSourceName": "Parti Équinoxe",
+    "imageSourceUrl": "https://parti-equinoxe.fr/qui-est-antoine-mikolajczak/",
+    "imageNote": "Portrait officiel de campagne (Parti Équinoxe, juillet 2026) ; pas de portrait sur Wikimedia Commons."
+  },
+  {
+    "id": "manolo-mlekuz",
+    "name": "Manolo Mlekuz",
+    "role": "Candidat jeune Trajectoire",
+    "lifespan": "2006–présent",
+    "description": "Candidat de 20 ans de Trajectoire en 2027, il défend une antipolitique performative, un tour national en van, une démocratie expérimentale, un scepticisme institutionnel et une campagne virale de parrainages citoyens.",
+    "imagePath": "/personalities/portraits/manolo-mlekuz.jpg",
+    "imageSourceName": "VL Média",
+    "imageSourceUrl": "https://www.vl-media.fr/candidat-a-la-presidentielle-a-20-ans-manolo-mlekuz-est-face-aux-jeunes/",
+    "imageNote": "Capture de l'émission Face aux jeunes (VL Média, août 2026) ; pas de portrait sur Wikimedia Commons."
   }
 ]

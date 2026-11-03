@@ -9584,7 +9584,9 @@
     "imageSourceName": "Wikimedia Commons",
     "imageSourceUrl": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
     "imageNote": "Retrato de Sylvain Durif via Wikimedia Commons.",
-    "religions": ["other"]
+    "religions": [
+      "other"
+    ]
   },
   {
     "id": "clara-egger",
@@ -9623,6 +9625,19 @@
     "imageSourceName": "Wikimedia Commons",
     "imageSourceUrl": "https://fr.wikipedia.org/wiki/Anasse_Kazib",
     "imageNote": "Retrato de Anasse Kazib via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "selma-labib",
+    "name": "Selma Labib",
+    "role": "Porta-voz NPA-Révolutionnaires",
+    "category": "politico",
+    "lifespan": "1996–presente",
+    "description": "Porta-voz do NPA-Révolutionnaires e candidata de 2027, defende anticapitalismo revolucionário, feminismo de classe, autodefesa operária, antirracismo e ruptura com reformismos eleitorais da esquerda.",
+    "imagePath": "/personalities/portraits/selma-labib.jpg",
+    "imageSourceName": "NPA-Révolutionnaires",
+    "imageSourceUrl": "https://npa-revolutionnaires.org/europeennes2024/nos-candidats/1-selma-labib/",
+    "imageNote": "Retrato de campanha de Selma Labib (NPA-Révolutionnaires, 2024).",
     "religions": []
   },
   {
@@ -9792,6 +9807,45 @@
     "imageSourceName": "Wikimedia Commons",
     "imageSourceUrl": "https://fr.wikipedia.org/wiki/Bruno_Retailleau",
     "imageNote": "Retrato de Bruno Retailleau via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "benoit-mathieu",
+    "name": "Benoît Mathieu",
+    "role": "Candidato cidadão de bicicleta",
+    "category": "politico",
+    "lifespan": "1999–presente",
+    "description": "Candidato cidadão de 2027 que percorre a França de bicicleta, defende proximidade com prefeitos, democracia de base, transparência dos parrainages e campanha anti-elite sem programa partidário fixo.",
+    "imagePath": "/personalities/portraits/benoit-mathieu.jpg",
+    "imageSourceName": "France Télévisions",
+    "imageSourceUrl": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/correze/brive/le-defi-le-plus-fou-de-toute-ma-vie-cet-ingenieur-sillonne-la-france-a-velo-pour-devenir-president-de-la-republique-3396664.html",
+    "imageNote": "Retrato de Benoît Mathieu (© FTV / Charles de Quillacq) via Franceinfo.",
+    "religions": []
+  },
+  {
+    "id": "antoine-mikolajczak",
+    "name": "Antoine Mikolajczak",
+    "role": "Candidato do partido Équinoxe",
+    "category": "politico",
+    "lifespan": "1998–presente",
+    "description": "Candidato jovem do Équinoxe em 2027, defende ecologia pragmática, participação cívica, reforma institucional moderada, europeísmo verde e campanha de parrainages inovadora fora das grandes famílias políticas.",
+    "imagePath": "/personalities/portraits/antoine-mikolajczak.jpg",
+    "imageSourceName": "Parti Équinoxe",
+    "imageSourceUrl": "https://parti-equinoxe.fr/qui-est-antoine-mikolajczak/",
+    "imageNote": "Portrait officiel de campagne (Parti Équinoxe, juillet 2026) ; pas de portrait sur Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "manolo-mlekuz",
+    "name": "Manolo Mlekuz",
+    "role": "Candidato jovem Trajectoire",
+    "category": "politico",
+    "lifespan": "2006–presente",
+    "description": "Candidato de 20 anos do Trajectoire em 2027, defende antipolítica performativa, viagem nacional em van, democracia experimental, ceticismo às instituições e campanha viral de parrainages cidadãos.",
+    "imagePath": "/personalities/portraits/manolo-mlekuz.jpg",
+    "imageSourceName": "VL Média",
+    "imageSourceUrl": "https://www.vl-media.fr/candidat-a-la-presidentielle-a-20-ans-manolo-mlekuz-est-face-aux-jeunes/",
+    "imageNote": "Captura da entrevista Face aux jeunes (VL Média, agosto de 2026); não há retrato no Wikimedia Commons.",
     "religions": []
   }
 ]

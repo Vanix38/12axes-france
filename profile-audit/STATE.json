@@ -1,23 +1,10 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-11-03T08:31:59Z",
+  "lastUpdated": "2026-11-03T08:41:02Z",
   "personality": {
-    "totalProfiles": 683,
+    "totalProfiles": 696,
     "pending": [
-      "selma-labib",
-      "marine-le-pen",
-      "benoit-mathieu",
-      "antoine-mikolajczak",
-      "manolo-mlekuz",
-      "florian-philippot",
-      "gilles-platret",
-      "natacha-polony",
-      "fabien-roussel",
-      "francois-ruffin",
-      "marine-tondelier",
-      "gabriel-attal",
-      "david-lisnard",
-      "bruno-retailleau"
+      "antoine-mikolajczak"
     ],
     "done": [
       "lenin",
@@ -702,7 +689,20 @@
       "francis-lalanne",
       "edouard-philippe",
       "mira-markovic",
-      "anasse-kazib"
+      "anasse-kazib",
+      "marine-le-pen",
+      "florian-philippot",
+      "gilles-platret",
+      "natacha-polony",
+      "fabien-roussel",
+      "francois-ruffin",
+      "marine-tondelier",
+      "gabriel-attal",
+      "david-lisnard",
+      "bruno-retailleau",
+      "selma-labib",
+      "manolo-mlekuz",
+      "benoit-mathieu"
     ],
     "lastUpdated": "2026-10-05T19:27:12Z",
     "audited": 509,
