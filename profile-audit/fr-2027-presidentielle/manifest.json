@@ -1,0 +1,246 @@
+{
+  "_comment": "Candidatures déclarées/désignées présidentielle FR 2027 — métadonnées pour /new_personality. Source: Wikipédia oct. 2026 + recensements presse.",
+  "batchSize": 6,
+  "candidates": [
+    {
+      "id": "nathalie-arthaud",
+      "name": "Nathalie Arthaud",
+      "role": { "pt": "Porta-voz da Lutte Ouvrière", "en": "Spokesperson of Lutte Ouvrière", "fr": "Porte-parole de Lutte ouvrière" },
+      "lifespan": "1970–presente",
+      "religions": [],
+      "commonsTitle": "Nathalie Arthaud"
+    },
+    {
+      "id": "francois-asselineau",
+      "name": "François Asselineau",
+      "role": { "pt": "Presidente da UPR", "en": "President of UPR", "fr": "Président de l'UPR" },
+      "lifespan": "1957–presente",
+      "religions": [],
+      "commonsTitle": "François Asselineau"
+    },
+    {
+      "id": "delphine-batho",
+      "name": "Delphine Batho",
+      "role": { "pt": "Ex-ministra da Ecologia", "en": "Former ecology minister", "fr": "Ex-ministre de l'Écologie" },
+      "lifespan": "1972–presente",
+      "religions": [],
+      "commonsTitle": "Delphine Batho"
+    },
+    {
+      "id": "olivier-becht",
+      "name": "Olivier Becht",
+      "role": { "pt": "Deputado e ex-ministro", "en": "MP and former minister", "fr": "Député et ex-ministre" },
+      "lifespan": "1976–presente",
+      "religions": [],
+      "commonsTitle": "Olivier Becht"
+    },
+    {
+      "id": "xavier-bertrand",
+      "name": "Xavier Bertrand",
+      "role": { "pt": "Presidente da região Hauts-de-France", "en": "President of Hauts-de-France", "fr": "Président des Hauts-de-France" },
+      "lifespan": "1965–presente",
+      "religions": [],
+      "commonsTitle": "Xavier Bertrand"
+    },
+    {
+      "id": "karim-bouamrane",
+      "name": "Karim Bouamrane",
+      "role": { "pt": "Prefeito de Saint-Ouen", "en": "Mayor of Saint-Ouen", "fr": "Maire de Saint-Ouen" },
+      "lifespan": "1972–presente",
+      "religions": [],
+      "commonsTitle": "Karim Bouamrane"
+    },
+    {
+      "id": "juan-branco",
+      "name": "Juan Branco",
+      "role": { "pt": "Autor e ativista Les Ruches", "en": "Author and Les Ruches activist", "fr": "Auteur et militant Les Ruches" },
+      "lifespan": "1985–presente",
+      "religions": [],
+      "commonsTitle": "Juan Branco"
+    },
+    {
+      "id": "bernard-cazeneuve",
+      "name": "Bernard Cazeneuve",
+      "role": { "pt": "Ex-primeiro-ministro da França", "en": "Former French prime minister", "fr": "Ex-Premier ministre de France" },
+      "lifespan": "1963–presente",
+      "religions": [],
+      "commonsTitle": "Bernard Cazeneuve"
+    },
+    {
+      "id": "nicolas-dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "role": { "pt": "Fundador de Debout la France", "en": "Founder of Debout la France", "fr": "Fondateur de Debout la France" },
+      "lifespan": "1961–presente",
+      "religions": [],
+      "commonsTitle": "Nicolas Dupont-Aignan"
+    },
+    {
+      "id": "sylvain-durif",
+      "name": "Sylvain Durif",
+      "role": { "pt": "Candidato cidadão sem partido", "en": "Independent citizen candidate", "fr": "Candidat citoyen sans étiquette" },
+      "lifespan": "1969–presente",
+      "religions": [],
+      "commonsTitle": "Sylvain Durif"
+    },
+    {
+      "id": "clara-egger",
+      "name": "Clara Egger",
+      "role": { "pt": "Fundadora Solution démocratique", "en": "Founder of Solution démocratique", "fr": "Fondatrice Solution démocratique" },
+      "lifespan": "1990–presente",
+      "religions": [],
+      "commonsTitle": "Clara Egger"
+    },
+    {
+      "id": "raphael-glucksmann",
+      "name": "Raphaël Glucksmann",
+      "role": { "pt": "Eurodeputado Place publique", "en": "MEP from Place publique", "fr": "Député européen Place publique" },
+      "lifespan": "1979–presente",
+      "religions": [],
+      "commonsTitle": "Raphaël Glucksmann"
+    },
+    {
+      "id": "anasse-kazib",
+      "name": "Anasse Kazib",
+      "role": { "pt": "Porta-voz Révolution permanente", "en": "Spokesperson Révolution permanente", "fr": "Porte-parole Révolution permanente" },
+      "lifespan": "1986–presente",
+      "religions": [],
+      "commonsTitle": "Anasse Kazib"
+    },
+    {
+      "id": "selma-labib",
+      "name": "Selma Labib",
+      "role": { "pt": "Porta-voz NPA-Révolutionnaires", "en": "Spokesperson NPA-Révolutionnaires", "fr": "Porte-parole NPA-Révolutionnaires" },
+      "lifespan": "1996–presente",
+      "religions": [],
+      "commonsTitle": "Selma Labib NPA"
+    },
+    {
+      "id": "francis-lalanne",
+      "name": "Francis Lalanne",
+      "role": { "pt": "Cantor candidato cidadão", "en": "Singer citizen candidate", "fr": "Chanteur candidat citoyen" },
+      "lifespan": "1958–presente",
+      "religions": [],
+      "commonsTitle": "Francis Lalanne"
+    },
+    {
+      "id": "marine-le-pen",
+      "name": "Marine Le Pen",
+      "role": { "pt": "Líder do Rassemblement national", "en": "Leader of Rassemblement national", "fr": "Présidente du Rassemblement national" },
+      "lifespan": "1968–presente",
+      "religions": [],
+      "commonsTitle": "Marine Le Pen"
+    },
+    {
+      "id": "mira-markovic",
+      "name": "Mira Markovic",
+      "role": { "pt": "Cofundadora Parti animaliste", "en": "Co-founder Parti animaliste", "fr": "Cofondatrice Parti animaliste" },
+      "lifespan": "1978–presente",
+      "religions": [],
+      "commonsTitle": "Mira Markovic"
+    },
+    {
+      "id": "benoit-mathieu",
+      "name": "Benoît Mathieu",
+      "role": { "pt": "Candidato cidadão de bicicleta", "en": "Citizen cyclist candidate", "fr": "Candidat citoyen à vélo" },
+      "lifespan": "1999–presente",
+      "religions": [],
+      "commonsTitle": "Benoît Mathieu"
+    },
+    {
+      "id": "antoine-mikolajczak",
+      "name": "Antoine Mikolajczak",
+      "role": { "pt": "Candidato do partido Équinoxe", "en": "Équinoxe party candidate", "fr": "Candidat du parti Équinoxe" },
+      "lifespan": "1998–presente",
+      "religions": [],
+      "commonsTitle": "Antoine Mikolajczak"
+    },
+    {
+      "id": "manolo-mlekuz",
+      "name": "Manolo Mlekuz",
+      "role": { "pt": "Candidato jovem Trajectoire", "en": "Young Trajectoire candidate", "fr": "Candidat jeune Trajectoire" },
+      "lifespan": "2006–presente",
+      "religions": [],
+      "commonsTitle": "Manolo Mlekuz"
+    },
+    {
+      "id": "edouard-philippe",
+      "name": "Édouard Philippe",
+      "role": { "pt": "Ex-primeiro-ministro Horizons", "en": "Former PM, Horizons leader", "fr": "Ex-Premier ministre Horizons" },
+      "lifespan": "1970–presente",
+      "religions": [],
+      "commonsTitle": "Édouard Philippe"
+    },
+    {
+      "id": "florian-philippot",
+      "name": "Florian Philippot",
+      "role": { "pt": "Presidente dos Patriotas", "en": "President of Les Patriotes", "fr": "Président des Patriotes" },
+      "lifespan": "1981–presente",
+      "religions": [],
+      "commonsTitle": "Florian Philippot"
+    },
+    {
+      "id": "gilles-platret",
+      "name": "Gilles Platret",
+      "role": { "pt": "Prefeito de Chalon-sur-Saône", "en": "Mayor of Chalon-sur-Saône", "fr": "Maire de Chalon-sur-Saône" },
+      "lifespan": "1973–presente",
+      "religions": [],
+      "commonsTitle": "Gilles Platret"
+    },
+    {
+      "id": "natacha-polony",
+      "name": "Natacha Polony",
+      "role": { "pt": "Jornalista candidata cidadã", "en": "Journalist citizen candidate", "fr": "Journaliste candidate citoyenne" },
+      "lifespan": "1974–presente",
+      "religions": [],
+      "commonsTitle": "Natacha Polony"
+    },
+    {
+      "id": "fabien-roussel",
+      "name": "Fabien Roussel",
+      "role": { "pt": "Secretário-geral do PCF", "en": "PCF national secretary", "fr": "Secrétaire national du PCF" },
+      "lifespan": "1968–presente",
+      "religions": [],
+      "commonsTitle": "Fabien Roussel"
+    },
+    {
+      "id": "francois-ruffin",
+      "name": "François Ruffin",
+      "role": { "pt": "Deputado fundador Debout !", "en": "MP, founder of Debout !", "fr": "Député fondateur Debout !" },
+      "lifespan": "1975–presente",
+      "religions": [],
+      "commonsTitle": "François Ruffin"
+    },
+    {
+      "id": "marine-tondelier",
+      "name": "Marine Tondelier",
+      "role": { "pt": "Secretária nacional Les Écologistes", "en": "National secretary Les Écologistes", "fr": "Secrétaire nationale Les Écologistes" },
+      "lifespan": "1986–presente",
+      "religions": [],
+      "commonsTitle": "Marine Tondelier"
+    },
+    {
+      "id": "gabriel-attal",
+      "name": "Gabriel Attal",
+      "role": { "pt": "Ex-primeiro-ministro Renaissance", "en": "Former PM, Renaissance", "fr": "Ex-Premier ministre Renaissance" },
+      "lifespan": "1989–presente",
+      "religions": [],
+      "commonsTitle": "Gabriel Attal"
+    },
+    {
+      "id": "david-lisnard",
+      "name": "David Lisnard",
+      "role": { "pt": "Prefeito de Cannes", "en": "Mayor of Cannes", "fr": "Maire de Cannes" },
+      "lifespan": "1968–presente",
+      "religions": [],
+      "commonsTitle": "David Lisnard"
+    },
+    {
+      "id": "bruno-retailleau",
+      "name": "Bruno Retailleau",
+      "role": { "pt": "Presidente dos Republicanos", "en": "President of Les Républicains", "fr": "Président des Républicains" },
+      "lifespan": "1960–presente",
+      "religions": [],
+      "commonsTitle": "Bruno Retailleau"
+    }
+  ]
+}
