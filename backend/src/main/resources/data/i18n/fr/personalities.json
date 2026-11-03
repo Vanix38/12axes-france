@@ -4656,5 +4656,60 @@
     "imageSourceName": "Wikimedia Commons",
     "imageSourceUrl": "https://fr.wikipedia.org/wiki/Bruno_Retailleau",
     "imageNote": "Portrait de Bruno Retailleau via Wikimedia Commons."
+  },
+  {
+    "id": "anne-hidalgo",
+    "name": "Anne Hidalgo",
+    "role": "Maire de Paris et candidate PS",
+    "lifespan": "1959–présent",
+    "description": "Maire socialiste de Paris et candidate 2022, elle a défendu une ville durable, le logement abordable, la laïcité républicaine, une Europe sociale et un réformisme écologiste modéré après l'effondrement électoral historique du PS.",
+    "imagePath": "/personalities/portraits/anne-hidalgo.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Anne_Hidalgo",
+    "imageNote": "Portrait de Anne Hidalgo via Wikimedia Commons."
+  },
+  {
+    "id": "yannick-jadot",
+    "name": "Yannick Jadot",
+    "role": "Candidat EELV et député européen",
+    "lifespan": "1967–présent",
+    "description": "Candidat EELV 2022, il a défendu l'écologie européenne, la justice sociale, la laïcité, l'alliance NUPES avec la gauche et une industrie verte, avec un discours antinucléaire et pro-réfugiés.",
+    "imagePath": "/personalities/portraits/yannick-jadot.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Yannick_Jadot",
+    "imageNote": "Portrait de Yannick Jadot via Wikimedia Commons."
+  },
+  {
+    "id": "jean-lassalle",
+    "name": "Jean Lassalle",
+    "role": "Député et candidat Résistons !",
+    "lifespan": "1957–présent",
+    "description": "Député rural et candidat Résistons ! 2022, il a défendu les Pyrénées, l'autonomie locale, l'anti-macronisme populaire, la laïcité chrétienne rurale, la souveraineté alimentaire et l'opposition à la mondialisation.",
+    "imagePath": "/personalities/portraits/jean-lassalle.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Jean_Lassalle",
+    "imageNote": "Portrait de Jean Lassalle via Wikimedia Commons."
+  },
+  {
+    "id": "valerie-pecresse",
+    "name": "Valérie Pécresse",
+    "role": "Présidente d'Île-de-France et candidate LR",
+    "lifespan": "1967–présent",
+    "description": "Candidate LR 2022, elle a défendu l'ordre républicain, la réduction de la dette, le travail comme valeur, la laïcité, la fermeté migratoire, l'européisme atlantique et la distance avec l'extrémisme.",
+    "imagePath": "/personalities/portraits/valerie-pecresse.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Val%C3%A9rie_P%C3%A9cresse",
+    "imageNote": "Portrait de Valérie Pécresse via Wikimedia Commons."
+  },
+  {
+    "id": "philippe-poutou",
+    "name": "Philippe Poutou",
+    "role": "Ouvrier chez Renault et candidat NPA",
+    "lifespan": "1967–présent",
+    "description": "Ouvrier et porte-parole du NPA, candidat anticapitaliste 2022, il a défendu la révolution ouvrière, l'internationalisme, l'opposition à l'OTAN et à l'UE néolibérale, l'antiracisme et l'autodéfense de classe.",
+    "imagePath": "/personalities/portraits/philippe-poutou.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Philippe_Poutou",
+    "imageNote": "Portrait de Philippe Poutou via Wikimedia Commons."
   }
 ]

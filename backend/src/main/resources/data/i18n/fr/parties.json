@@ -1300,5 +1300,59 @@
     "name": "Debout !",
     "category": "Mouvement",
     "description": "Mouvement de François Ruffin, défend la justice sociale, l'antifascisme, la souveraineté alimentaire, l'opposition à l'ultra-libéralisme et des campagnes médiatiques de base contre les élites."
+  },
+  {
+    "id": "rassemblement-national-2022",
+    "name": "Rassemblement national (2022)",
+    "category": "Parti",
+    "description": "RN lors de la campagne présidentielle 2022 avec Marine Le Pen, défendait la préférence nationale, un référendum sur l'immigration, un euro-scepticisme dur, l'ordre républicain et une protection sociale sélective, avant la modération ultérieure de Bardella."
+  },
+  {
+    "id": "la-republique-en-marche-2022",
+    "name": "La République en Marche (2022)",
+    "category": "Parti",
+    "description": "LREM de Macron en 2022, au pouvoir, défendait la réforme du travail, la baisse des impôts, l'européisme, le soutien à l'Ukraine après février 2022, la réforme des retraites reportée et le centrisme libéral."
+  },
+  {
+    "id": "europe-ecologie-les-verts-2022",
+    "name": "Europe Écologie Les Verts (2022)",
+    "category": "Parti",
+    "description": "EELV de Yannick Jadot en 2022, dans l'alliance NUPES, défendait l'écologie, l'antinucléaire, la justice sociale, la laïcité et un front unique contre Macron et l'extrême droite."
+  },
+  {
+    "id": "les-republicains-2022",
+    "name": "Les Républicains (2022)",
+    "category": "Parti",
+    "description": "LR lors de la candidature Valérie Pécresse 2022, défendait l'austérité, le travail, l'ordre, la laïcité, l'européisme et la droite gaulliste contre Macron et Le Pen."
+  },
+  {
+    "id": "la-france-insoumise-2022",
+    "name": "La France insoumise (2022)",
+    "category": "Parti",
+    "description": "LFI de Mélenchon en 2022, tête de la NUPES, défendait la VIe République, le plan écologique, la sortie de l'OTAN, la rupture avec les traités UE et 22 % au premier tour."
+  },
+  {
+    "id": "reconquete-2022",
+    "name": "Reconquête (2022)",
+    "category": "Parti",
+    "description": "Reconquête de Zemmour lors de sa première présidentielle 2022, défendait la remigration, l'identité chrétienne, l'anti-islam, la souveraineté et 7 % au premier tour."
+  },
+  {
+    "id": "partido-socialista-franca-2022",
+    "name": "Parti socialiste (2022)",
+    "category": "Parti",
+    "description": "PS lors du désastre présidentiel 2022 avec Anne Hidalgo (~1,7 %), défendait l'européisme social, l'écologie urbaine, la laïcité et le réformisme avant la recomposition post-2024."
+  },
+  {
+    "id": "npa-franca",
+    "name": "Nouveau Parti anticapitaliste (NPA)",
+    "category": "Parti",
+    "description": "NPA de Philippe Poutou en 2022, trotskiste révolutionnaire, défend la révolution ouvrière, l'internationalisme, l'opposition à l'OTAN/UE néolibérale et une candidature de classe."
+  },
+  {
+    "id": "resistons",
+    "name": "Résistons !",
+    "category": "Parti",
+    "description": "Parti de Jean Lassalle, candidat 2022, défend les Pyrénées, l'autonomisme rural, l'anti-élite parisienne, la laïcité chrétienne périphérique et la souveraineté alimentaire."
   }
 ]
