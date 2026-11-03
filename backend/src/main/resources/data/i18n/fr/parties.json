@@ -1600,5 +1600,257 @@
     "name": "Les Verts (1995)",
     "category": "Parti",
     "description": "Les Verts lors de la candidature Voynet 1995 (~3,3 %), défendait l'écologie politique, la laïcité, la paix, l'altermondialisme naissant et les droits civiques avant Mamère 2002."
+  },
+  {
+    "id": "partido-socialista-franca-1988",
+    "name": "Parti socialiste (1988)",
+    "category": "Parti",
+    "description": "PS lors de la réélection Mitterrand 1988 (~34,1 %), défendait la cohabitation, la justice sociale, la laïcité, la paix et la continuité réformiste avant la victoire au second tour contre Chirac."
+  },
+  {
+    "id": "rassemblement-pour-la-republique-1988",
+    "name": "Rassemblement pour la République (1988)",
+    "category": "Parti",
+    "description": "RPR lors de la candidature Chirac 1988 (~19,9 %), premier ministre sortant, défendait le gaullisme, l'ordre républicain, la cohésion sociale, la laïcité et la rupture avec Mitterrand au second tour."
+  },
+  {
+    "id": "union-democratique-francaise-1988",
+    "name": "Union pour la démocratie française (1988)",
+    "category": "Parti",
+    "description": "UDF lors de la candidature Barre 1988 (~16,6 %), ancien premier ministre, défendait la stabilité, l'ordre moral républicain, la libéralisation modérée, la laïcité et un centre-droit de gestion."
+  },
+  {
+    "id": "front-national-1988",
+    "name": "Front national (1988)",
+    "category": "Parti",
+    "description": "FN de Jean-Marie Le Pen en 1988 (~14,4 %), défendait la préférence nationale, l'immigration restrictive, l'ordre, l'euro-scepticisme et une ligne identitaire avant le score de 1995."
+  },
+  {
+    "id": "parti-comuniste-frances-1988",
+    "name": "Parti communiste français (1988)",
+    "category": "Parti",
+    "description": "PCF lors de la candidature Lajoinie 1988 (~6,8 %), défendait le communisme renouvelé, l'antifascisme, la laïcité, la paix et les services publics contre Le Pen et la cohabitation."
+  },
+  {
+    "id": "les-verts-1988",
+    "name": "Les Verts (1988)",
+    "category": "Parti",
+    "description": "Les Verts lors de la candidature Waechter 1988 (~3,8 %), première grande campagne verte présidentielle, défendait l'écologie politique, la laïcité, la paix et le régionalisme avant Voynet 1995."
+  },
+  {
+    "id": "nouvelle-gauche-socialiste-ecologiste-1988",
+    "name": "Nouvelle gauche socialiste écologiste (1988)",
+    "category": "Parti",
+    "description": "NGSEA de Juquin 1988 (~2,1 %), dissidence rénovatrice du PCF, défendait l'écologie, la démocratie interne, la laïcité, l'antifascisme et une gauche communiste alternative."
+  },
+  {
+    "id": "parti-des-travailleurs-1988",
+    "name": "Parti des travailleurs (1988)",
+    "category": "Parti",
+    "description": "Parti des travailleurs de Boussel 1988 (~0,4 %), trotskisme lambertiste, défendait l'autogestion, l'opposition à l'OTAN/UE, la laïcité et la révolution ouvrière indépendante du PCF."
+  },
+  {
+    "id": "partido-socialista-franca-1981",
+    "name": "Parti socialiste (1981)",
+    "category": "Parti",
+    "description": "PS lors de la candidature Mitterrand 1981 (~26,2 %), défendait les 110 propositions, la justice sociale, la laïcité, l'autogestion partielle, la paix et l'alternance avant la victoire au second tour."
+  },
+  {
+    "id": "rassemblement-pour-la-republique-1981",
+    "name": "Rassemblement pour la République (1981)",
+    "category": "Parti",
+    "description": "RPR lors de la candidature Chirac 1981 (~18,0 %), défendait le gaullisme, la cohésion sociale, l'ordre républicain, la laïcité et l'opposition à Giscard avant l'élimination au premier tour."
+  },
+  {
+    "id": "union-democratique-francaise-1981",
+    "name": "Union pour la démocratie française (1981)",
+    "category": "Parti",
+    "description": "UDF lors de la réélection Giscard 1981 (~28,9 %), défendait la libéralisation modérée, la modernisation, l'Europe, la laïcité et la continuité réformiste avant la défaite au second tour."
+  },
+  {
+    "id": "parti-comuniste-frances-1981",
+    "name": "Parti communiste français (1981)",
+    "category": "Parti",
+    "description": "PCF lors de la candidature Marchais 1981 (~15,4 %), défendait le communisme, le front populaire, la laïcité, l'antifascisme, la paix et les services publics contre Giscard et l'ultra-droite."
+  },
+  {
+    "id": "mouvement-radical-de-gauche-1981",
+    "name": "Mouvement des radicaux de gauche (1981)",
+    "category": "Parti",
+    "description": "MRG lors de la candidature Crépeau 1981 (~2,1 %), défendait le radicalisme républicain, l'autogestion, la laïcité, une écologie précoce et une gauche alternative entre PS et PCF."
+  },
+  {
+    "id": "parti-socialiste-unifie-1981",
+    "name": "Parti socialiste unifié (1981)",
+    "category": "Parti",
+    "description": "PSU lors de la candidature Bouchardeau 1981 (~1,2 %), défendait le socialisme autogestionnaire, l'écologie, l'antimilitarisme, la laïcité et une gauche indépendante."
+  },
+  {
+    "id": "mouvement-ecologiste-independant-1981",
+    "name": "Mouvement écologiste indépendant (1981)",
+    "category": "Mouvement",
+    "description": "MEI lors de la candidature Lalonde 1981 (~3,3 %), première grande campagne verte présidentielle, défendait l'écologie politique, la laïcité, la paix et l'indépendance vis-à-vis du PS."
+  },
+  {
+    "id": "partido-socialista-franca-1974",
+    "name": "Parti socialiste (1974)",
+    "category": "Parti",
+    "description": "PS lors de la candidature Mitterrand 1974 (~43,3 %), défendait le programme commun de 1972, la justice sociale, la laïcité, la paix, les nationalisations et l'alternance avant la défaite au second tour."
+  },
+  {
+    "id": "federation-nationale-republicains-independants-1974",
+    "name": "Fédération nationale des républicains indépendants (1974)",
+    "category": "Parti",
+    "description": "FNRI lors de la candidature Giscard 1974 (~32,6 %), défendait la libéralisation modérée, la modernisation sociale, l'Europe, la laïcité et le « changement dans la continuité » avant la victoire au second tour."
+  },
+  {
+    "id": "union-pour-democratie-republique-1974",
+    "name": "Union pour la démocratie républicaine (1974)",
+    "category": "Parti",
+    "description": "UDR lors de la candidature Chaban-Delmas 1974 (~15,1 %), défendait le gaullisme social, la « nouvelle société », la participation, la laïcité et la continuité pompidolienne avant l'élimination."
+  },
+  {
+    "id": "front-national-1974",
+    "name": "Front national (1974)",
+    "category": "Parti",
+    "description": "FN de Jean-Marie Le Pen en 1974 (~0,75 %), défendait l'ordre, l'anticommunisme, l'immigration restrictive, la morale traditionnelle et une ligne identitaire naissante."
+  },
+  {
+    "id": "ligue-communiste-revolutionnaire-1974",
+    "name": "Ligue communiste révolutionnaire (1974)",
+    "category": "Parti",
+    "description": "LCR/FCR lors de la candidature Krivine 1974 (~0,36 %), défendait la révolution ouvrière, l'autogestion, l'internationalisme, la laïcité, l'antifascisme et l'opposition au PCF."
+  },
+  {
+    "id": "ecologie-politique-1974",
+    "name": "Écologie politique (1974)",
+    "category": "Mouvement",
+    "description": "Nébuleuse écologiste autour de Dumont 1974 (~1,3 %), défendait l'écologie politique, la sobriété, l'autonomie alimentaire, la laïcité, la paix et une rupture avec le productivisme."
+  },
+  {
+    "id": "mouvement-democrate-socialiste-france-1974",
+    "name": "Mouvement démocrate socialiste de France (1974)",
+    "category": "Parti",
+    "description": "MDSF lors de la candidature Muller 1974 (~0,69 %), défendait la social-démocratie autonome, la décentralisation, l'Europe politique, la laïcité et une troisième voie face au programme commun."
+  },
+  {
+    "id": "parti-federaliste-europeen-1974",
+    "name": "Parti fédéraliste européen (1974)",
+    "category": "Parti",
+    "description": "PFE lors de la candidature Héraud 1974 (~0,08 %), défendait le fédéralisme européen, les autonomies régionales, la laïcité, la paix et le dépassement de l'État-nation."
+  },
+  {
+    "id": "mouvement-federaliste-europeen-1974",
+    "name": "Mouvement fédéraliste européen (1974)",
+    "category": "Mouvement",
+    "description": "MFE lors de la candidature Sebag 1974 (~0,16 %), défendait le fédéralisme libertaire, un Parlement européen élu, les autonomies, la participation économique et la laïcité."
+  },
+  {
+    "id": "union-pour-democratie-republique-1969",
+    "name": "Union pour la démocratie républicaine (1969)",
+    "category": "Parti",
+    "description": "UDR lors de la candidature Pompidou 1969 (~44,5 %), défendait la continuité gaulliste post-Mai 68, la modernisation, la cohésion nationale, la laïcité et l'indépendance stratégique avant la victoire présidentielle."
+  },
+  {
+    "id": "centre-democrate-1969",
+    "name": "Centre démocrate (1969)",
+    "category": "Parti",
+    "description": "Centre démocrate lors de la candidature Poher 1969 (~23,3 %), défendait l'européisme, l'ordre républicain, la laïcité, l'opposition au référendum d'avril et une troisième voie entre gaullisme et gauche."
+  },
+  {
+    "id": "section-francaise-internationale-ouvriere-1969",
+    "name": "Section française de l'Internationale ouvrière (1969)",
+    "category": "Parti",
+    "description": "SFIO lors de la candidature Defferre 1969 (~5,5 %), défendait le socialisme réformiste, le front de gauche, la laïcité, l'autonomie locale et la modernisation du parti avant la fusion dans le PS."
+  },
+  {
+    "id": "parti-comuniste-frances-1969",
+    "name": "Parti communiste français (1969)",
+    "category": "Parti",
+    "description": "PCF lors de la candidature Duclos 1969 (~21,3 %), défendait le communisme, le front populaire, la laïcité, l'antifascisme, la paix et les services publics sans accord avec la SFIO."
+  },
+  {
+    "id": "ligue-communiste-1969",
+    "name": "Ligue communiste (1969)",
+    "category": "Parti",
+    "description": "Ligue communiste lors de la candidature Krivine 1969 (~1,05 %), première campagne présidentielle trotskiste, défendait la révolution ouvrière, l'autogestion, l'internationalisme et l'opposition au PCF."
+  },
+  {
+    "id": "parti-socialiste-unifie-1969",
+    "name": "Parti socialiste unifié (1969)",
+    "category": "Parti",
+    "description": "PSU lors de la candidature Rocard 1969 (~3,6 %), défendait le socialisme autogestionnaire, une écologie précoce, l'antimilitarisme, la laïcité et une gauche indépendante."
+  },
+  {
+    "id": "union-pour-la-cinquieme-republique-1965",
+    "name": "Union pour la Ve République (1965)",
+    "category": "Parti",
+    "description": "UNR lors de la candidature De Gaulle 1965 (~44,7 % au 1er tour), défendait la continuité gaulliste, le présidentialisme fort, l'indépendance nationale, la modernisation et la laïcité avant la réélection au second tour."
+  },
+  {
+    "id": "federation-de-la-gauche-democrate-et-socialiste-1965",
+    "name": "Fédération de la gauche démocrate et socialiste (1965)",
+    "category": "Parti",
+    "description": "FGDS lors de la candidature Mitterrand 1965 (~31,7 %), alliance SFIO-radicaux-CED, défendait le front anti-gaulliste, la laïcité, la réforme républicaine et la social-démocratie avant la défaite au second tour."
+  },
+  {
+    "id": "mouvement-republicain-populaire-1965",
+    "name": "Mouvement républicain populaire (1965)",
+    "category": "Parti",
+    "description": "MRP lors de la candidature Lecanuet 1965 (~15,9 %), défendait le christianisme démocrate, l'européisme, l'ordre républicain, la laïcité négociée et une troisième voie entre gaullisme et gauche."
+  },
+  {
+    "id": "comites-tixier-vignancour-1965",
+    "name": "Comités Tixier-Vignancour (1965)",
+    "category": "Mouvement",
+    "description": "Comités de soutien T.V. 1965 (~5,2 %), défendaient l'ordre national, l'anticommunisme, la souveraineté, l'opposition à la décolonisation et une ligne identitaire d'extrême droite sans parti structuré."
+  },
+  {
+    "id": "parti-republicain-radical-socialiste-1965",
+    "name": "Parti républicain radical et radical-socialiste (1965)",
+    "category": "Parti",
+    "description": "PR radical-socialiste lors de la candidature Marcilhacy 1965 (~1,7 %), défendait la laïcité, la petite propriété, le parlementarisme, l'autonomie locale et un front républicain anti-gaulliste."
+  },
+  {
+    "id": "union-pour-la-nouvelle-republique-1958",
+    "name": "Union pour la nouvelle République (1958)",
+    "category": "Parti",
+    "description": "UNR lors de la candidature De Gaulle 1958 (~78,5 % du collège électoral), défendait la Constitution d'octobre, le présidentialisme fort, l'indépendance nationale, l'ordre républicain et la continuité gaulliste après le référendum."
+  },
+  {
+    "id": "parti-comuniste-frances-1958",
+    "name": "Parti communiste français (1958)",
+    "category": "Parti",
+    "description": "PCF lors de la candidature Marrane 1958 (~13 % du collège électoral), défendait le communisme, le front populaire, la laïcité, l'antifascisme, la paix et l'opposition au gaullisme et à la Constitution présidentielle."
+  },
+  {
+    "id": "union-des-forces-democratiques-1958",
+    "name": "Union des forces démocratiques (1958)",
+    "category": "Mouvement",
+    "description": "UFD lors de la candidature Châtelet 1958 (~8,5 % du collège électoral), coalition de gauche non communiste, défendait une troisième voie anti-bipolarisation, l'amitié franco-soviétique, la laïcité et l'opposition à la guerre d'Algérie."
+  },
+  {
+    "id": "section-francaise-internationale-ouvriere-4e-republique",
+    "name": "Section française de l'Internationale ouvrière (SFIO) (IVe République)",
+    "category": "Parti",
+    "description": "SFIO sous la IVe République (~1946–1969), défendait le socialisme réformiste, les fronts avec radicaux et communistes, la laïcité, le plan Monnet, la sécurité sociale élargie et l'Europe occidentale, entre anticommunisme et coalitions gouvernementales."
+  },
+  {
+    "id": "centre-national-independants-paysans-4e-republique",
+    "name": "Centre national des indépendants et paysans (CNIP) (IVe République)",
+    "category": "Parti",
+    "description": "CNIP sous la IVe République (1949–1976), droite modérée d'indépendants et paysans, opposée aux coalitions avec la gauche, libéralisme économique relatif, ordre républicain, anticommunisme et base rurale provinciale."
+  },
+  {
+    "id": "mouvement-republicain-populaire-gprf-1946",
+    "name": "Mouvement républicain populaire (MRP) (GPRF 1946)",
+    "category": "Parti",
+    "description": "MRP sous le GPRF (1944–1946), démocratie chrétienne résistante ; défendit une Constitution démocratique, la laïcité négociée, la propriété sociale, la Charte de l'ONU et l'intégration européenne naissante, contre communistes et restauration autoritaire."
+  },
+  {
+    "id": "revolution-nationale-etat-francais-1940",
+    "name": "Révolution nationale (État français)",
+    "category": "Mouvement",
+    "description": "Idéologie officielle de Vichy (1940–1944) : régime autoritaire, collaboration avec l'Axe, antisémitisme d'État, ordre moral catholique, corporatisme de la Charte du travail et ruralisme contre la IIIe République."
   }
 ]

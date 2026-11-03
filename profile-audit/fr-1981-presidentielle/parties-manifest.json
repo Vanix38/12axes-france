@@ -1,0 +1,104 @@
+{
+  "_comment": "Partis 1981 — profils historiques (1981). Réutiliser lutte-ouviere.",
+  "batchSize": 10,
+  "reusePartyByCandidate": {
+    "arlette-laguiller": "lutte-ouviere"
+  },
+  "parties": [
+    {
+      "id": "partido-socialista-franca-1981",
+      "name": "Partido Socialista (PS) (1981)",
+      "nameFr": "Parti socialiste (1981)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1971–1994",
+      "religions": [],
+      "commonsFile": "Le Parti socialiste wordmark.svg",
+      "logoCopyFrom": "partido-socialista-franca-1988",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
+      "candidates": ["francois-mitterrand"]
+    },
+    {
+      "id": "rassemblement-pour-la-republique-1981",
+      "name": "Rally for the Republic (RPR) (1981)",
+      "nameFr": "Rassemblement pour la République (1981)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1976–2002",
+      "religions": [],
+      "commonsFile": "French party RPR.svg",
+      "logoCopyFrom": "rassemblement-pour-la-republique-1988",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_RPR.svg",
+      "candidates": ["jacques-chirac"]
+    },
+    {
+      "id": "union-democratique-francaise-1981",
+      "name": "União Democrática Francesa (UDF) (1981)",
+      "nameFr": "Union pour la démocratie française (1981)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1978–2007",
+      "religions": [],
+      "commonsFile": "French party UDF.svg",
+      "logoCopyFrom": "union-democratique-francaise-1988",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_UDF.svg",
+      "candidates": ["valery-giscard-destaing"]
+    },
+    {
+      "id": "parti-comuniste-frances-1981",
+      "name": "Partido Comunista Francês (PCF) (1981)",
+      "nameFr": "Parti communiste français (1981)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1920–1994",
+      "religions": [],
+      "commonsFile": "Logo du Parti communiste français (2018)-étoile.svg",
+      "logoCopyFrom": "parti-comuniste-frances-1988",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_du_Parti_communiste_fran%C3%A7ais_(2018)-%C3%A9toile.svg",
+      "candidates": ["georges-marchais"]
+    },
+    {
+      "id": "mouvement-radical-de-gauche-1981",
+      "name": "Movimento Radical de Esquerda (MRG) (1981)",
+      "nameFr": "Mouvement des radicaux de gauche (1981)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1972–2019",
+      "religions": [],
+      "commonsFile": "French party MRG.svg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_MRG.svg",
+      "candidates": ["michel-crepeau"]
+    },
+    {
+      "id": "parti-socialiste-unifie-1981",
+      "name": "Partido Socialista Unificado (PSU) (1981)",
+      "nameFr": "Parti socialiste unifié (1981)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1960–1990",
+      "religions": [],
+      "commonsFile": "Logo Parti Socialiste Unifié.svg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_Parti_Socialiste_Unifi%C3%A9.svg",
+      "candidates": ["huguette-bouchardeau"]
+    },
+    {
+      "id": "mouvement-ecologiste-independant-1981",
+      "name": "Movimento Ecologista Independente (MEI) (1981)",
+      "nameFr": "Mouvement écologiste indépendant (1981)",
+      "category": "Movimento",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1974–1984",
+      "religions": [],
+      "commonsFile": "LogoMEI2.0.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:LogoMEI2.0.jpg",
+      "candidates": ["brice-lalonde"]
+    }
+  ]
+}

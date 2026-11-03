@@ -1,0 +1,76 @@
+{
+  "_comment": "Partis 1965 — snapshots historiques. de Gaulle : UNR ; Mitterrand : FGDS.",
+  "batchSize": 10,
+  "parties": [
+    {
+      "id": "union-pour-la-cinquieme-republique-1965",
+      "name": "União pela Quinta República (UNR) (1965)",
+      "nameFr": "Union pour la Ve République (1965)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1958–1967",
+      "religions": [],
+      "commonsFile": "French party RPR.svg",
+      "logoCopyFrom": "union-pour-democratie-republique-1969",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_RPR.svg",
+      "candidates": ["charles-de-gaulle"]
+    },
+    {
+      "id": "federation-de-la-gauche-democrate-et-socialiste-1965",
+      "name": "Federação da Esquerda Democrática e Socialista (FGDS) (1965)",
+      "nameFr": "Fédération de la gauche démocrate et socialiste (1965)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1965–1969",
+      "religions": [],
+      "commonsFile": "SFIO.svg",
+      "logoCopyFrom": "section-francaise-internationale-ouvriere-1969",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:SFIO.svg",
+      "candidates": ["francois-mitterrand"]
+    },
+    {
+      "id": "mouvement-republicain-populaire-1965",
+      "name": "Movimento Republicano Popular (MRP) (1965)",
+      "nameFr": "Mouvement républicain populaire (1965)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1944–1967",
+      "religions": ["catholic"],
+      "commonsFile": "Mouvement Républicain Populaire logo.jpg",
+      "logoCopyFrom": "centre-democrate-1969",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Mouvement_R%C3%A9publicain_Populaire_logo.jpg",
+      "candidates": ["jean-lecanuet"]
+    },
+    {
+      "id": "comites-tixier-vignancour-1965",
+      "name": "Comités Tixier-Vignancour (1965)",
+      "nameFr": "Comités Tixier-Vignancour (1965)",
+      "category": "Movimento",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1965–1965",
+      "religions": [],
+      "commonsFile": "Logo Front National (2017).svg",
+      "logoCopyFrom": "front-national-1974",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
+      "candidates": ["jean-louis-tixier-vignancour"]
+    },
+    {
+      "id": "parti-republicain-radical-socialiste-1965",
+      "name": "Partido Republicano Radical e Radical-Socialista (PR) (1965)",
+      "nameFr": "Parti républicain radical et radical-socialiste (1965)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1901–1972",
+      "religions": [],
+      "commonsFile": "Parti-radical_2021.png",
+      "logoCopyFrom": "partido-radical-franca",
+      "commonsPage": "https://fr.wikipedia.org/wiki/Fichier:Parti-radical_2021.png",
+      "candidates": ["pierre-marcilhacy"]
+    }
+  ]
+}

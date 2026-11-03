@@ -1,0 +1,32 @@
+{
+  "union-pour-la-cinquieme-republique-1965": {
+    "pt": "UNR na candidatura De Gaulle 1965 (~44,7 % 1.º turno), defendeu continuidade gaullista, presidencialismo forte, independência nacional, modernização e laicidade antes da reeleição no segundo turno.",
+    "en": "UNR in de Gaulle's 1965 run (~44.7% first round), advocated Gaullist continuity, strong presidentialism, national independence, modernisation and secularism before re-election in the run-off.",
+    "fr": "UNR lors de la candidature De Gaulle 1965 (~44,7 % au 1er tour), défendait la continuité gaulliste, le présidentialisme fort, l'indépendance nationale, la modernisation et la laïcité avant la réélection au second tour.",
+    "calibration": "Pratique : premier scrutin universel direct ; ideias : gaullisme fondateur 1958–1965. Differencier de UDR Pompidou 1969 et RPR Chirac 1981."
+  },
+  "federation-de-la-gauche-democrate-et-socialiste-1965": {
+    "pt": "FGDS na candidatura Mitterrand 1965 (~31,7 %), aliança SFIO-radicais-CED, defendeu frente anti-gaullista, laicidade, reforma republicana e social-democracia antes do segundo turno perdido.",
+    "en": "FGDS in Mitterrand's 1965 run (~31.7%), SFIO-radical-CED alliance, advocated an anti-Gaullist front, secularism, republican reform and social democracy before the lost run-off.",
+    "fr": "FGDS lors de la candidature Mitterrand 1965 (~31,7 %), alliance SFIO-radicaux-CED, défendait le front anti-gaulliste, la laïcité, la réforme républicaine et la social-démocratie avant la défaite au second tour.",
+    "calibration": "Pratique : première grande candidature Mitterrand ; ideias : gauche réformiste non communiste. Differencier de PS Mitterrand 1974/1981."
+  },
+  "mouvement-republicain-populaire-1965": {
+    "pt": "MRP na candidatura Lecanuet 1965 (~15,9 %), defendeu christianismo democrático, europeísmo, ordem republicana, laicidade negociada e terceira via entre gaullismo e esquerda.",
+    "en": "MRP in Lecanuet's 1965 run (~15.9%), advocated Christian democracy, Europeanism, republican order, negotiated secularism and a third way between Gaullism and the left.",
+    "fr": "MRP lors de la candidature Lecanuet 1965 (~15,9 %), défendait le christianisme démocrate, l'européisme, l'ordre républicain, la laïcité négociée et une troisième voie entre gaullisme et gauche.",
+    "calibration": "Pratique : score centriste record ; ideias : MRP pré-Centre démocrate. Differencier de Centre démocrate Poher 1969 et UDF Giscard 1974."
+  },
+  "comites-tixier-vignancour-1965": {
+    "pt": "Comités de apoio T.V. 1965 (~5,2 %), defendeu ordem nacional, anticomunismo, soberania, oposição à descolonização e linha identitária de extrema-direita sem partido estruturado.",
+    "en": "T.V. support committees 1965 (~5.2%), advocated national order, anti-communism, sovereignty, opposition to decolonisation and an identitarian far-right line without a structured party.",
+    "fr": "Comités de soutien T.V. 1965 (~5,2 %), défendaient l'ordre national, l'anticommunisme, la souveraineté, l'opposition à la décolonisation et une ligne identitaire d'extrême droite sans parti structuré.",
+    "calibration": "Pratique : candidature ad hoc symbole T.V. ; ideias : droite nationaliste pré-FN. Differencier de FN Le Pen 1974 (logo calibré faute de symbole Commons)."
+  },
+  "parti-republicain-radical-socialiste-1965": {
+    "pt": "PR radical-socialista na candidatura Marcilhacy 1965 (~1,7 %), defendeu laicidade, pequena propriedade, parlamentarismo, autonomia local e frente republicana anti-gaullista.",
+    "en": "Radical-socialist PR in Marcilhacy's 1965 run (~1.7%), advocated secularism, small property, parliamentarism, local autonomy and an anti-Gaullist republican front.",
+    "fr": "PR radical-socialiste lors de la candidature Marcilhacy 1965 (~1,7 %), défendait la laïcité, la petite propriété, le parlementarisme, l'autonomie locale et un front républicain anti-gaulliste.",
+    "calibration": "Pratique : candidature radicaliste marginale ; ideias : radicalisme républicain classique. Differencier de MRG Crépeau 1981 et PR historique Terceira República."
+  }
+}

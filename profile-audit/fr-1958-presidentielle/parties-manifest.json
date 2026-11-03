@@ -1,0 +1,48 @@
+{
+  "_comment": "Partis 1958 — snapshots historiques (scrutin indirect). de Gaulle : UNR ; Marrane : PCF ; Châtelet : UFD.",
+  "batchSize": 10,
+  "parties": [
+    {
+      "id": "union-pour-la-nouvelle-republique-1958",
+      "name": "União pela Nova República (UNR) (1958)",
+      "nameFr": "Union pour la nouvelle République (1958)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1958–1967",
+      "religions": [],
+      "commonsFile": "French party RPR.svg",
+      "logoCopyFrom": "union-pour-la-cinquieme-republique-1965",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_RPR.svg",
+      "candidates": ["charles-de-gaulle"]
+    },
+    {
+      "id": "parti-comuniste-frances-1958",
+      "name": "Partido Comunista Francês (PCF) (1958)",
+      "nameFr": "Parti communiste français (1958)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1920–1990",
+      "religions": [],
+      "commonsFile": "French Communist Party logo.svg",
+      "logoCopyFrom": "parti-comuniste-frances-1969",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:French_Communist_Party_logo.svg",
+      "candidates": ["georges-marrane"]
+    },
+    {
+      "id": "union-des-forces-democratiques-1958",
+      "name": "União das Forças Democráticas (UFD) (1958)",
+      "nameFr": "Union des forces démocratiques (1958)",
+      "category": "Movimento",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1958–1958",
+      "religions": [],
+      "commonsFile": "SFIO.svg",
+      "logoCopyFrom": "section-francaise-internationale-ouvriere-1969",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:SFIO.svg",
+      "candidates": ["albert-chatelet"]
+    }
+  ]
+}

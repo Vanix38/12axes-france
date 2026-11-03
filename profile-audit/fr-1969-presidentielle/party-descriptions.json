@@ -1,0 +1,38 @@
+{
+  "union-pour-democratie-republique-1969": {
+    "pt": "UDR na candidatura Pompidou 1969 (~44,5 %), defendeu continuidé gaullista pós-Mai 68, modernização, coesão nacional, laicidade e independência estratégica antes da vitória presidencial.",
+    "en": "UDR in Pompidou's 1969 run (~44.5%) advocated post-May 68 Gaullist continuity, modernisation, national cohesion, secularism and strategic independence before presidential victory.",
+    "fr": "UDR lors de la candidature Pompidou 1969 (~44,5 %), défendait la continuité gaulliste post-Mai 68, la modernisation, la cohésion nationale, la laïcité et l'indépendance stratégique avant la victoire présidentielle.",
+    "calibration": "Pratique : succession à de Gaulle ; ideias : gaullisme pompidolien. Differencier de UDR Chaban 1974 et RPR Chirac 1981."
+  },
+  "centre-democrate-1969": {
+    "pt": "Centre démocrate na candidatura Poher 1969 (~23,3 %), defendeu europeísmo, ordem republicana, laicidade, oposição ao referendo de abril e terceira via entre gaullismo e esquerda.",
+    "en": "Centre démocrate in Poher's 1969 run (~23.3%) advocated Europeanism, republican order, secularism, opposition to the April referendum and a third way between Gaullism and the left.",
+    "fr": "Centre démocrate lors de la candidature Poher 1969 (~23,3 %), défendait l'européisme, l'ordre républicain, la laïcité, l'opposition au référendum d'avril et une troisième voie entre gaullisme et gauche.",
+    "calibration": "Pratique : président du Sénat par intérim ; ideias : centrisme pro-européen héritier du MRP. Differencier de UDF Giscard 1974/1981."
+  },
+  "section-francaise-internationale-ouvriere-1969": {
+    "pt": "SFIO na candidatura Defferre 1969 (~5,5 %), defendeu socialismo reformista, frente da esquerda, laicidade, autonomia local e modernização partidária antes da fusão no PS.",
+    "en": "SFIO in Defferre's 1969 run (~5.5%) advocated reformist socialism, a left alliance, secularism, local autonomy and party modernisation before merger into the PS.",
+    "fr": "SFIO lors de la candidature Defferre 1969 (~5,5 %), défendait le socialisme réformiste, le front de gauche, la laïcité, l'autonomie locale et la modernisation du parti avant la fusion dans le PS.",
+    "calibration": "Pratique : dernière grande candidature SFIO ; ideias : social-démocratie jacobine. Differencier de PS Mitterrand 1974/1981."
+  },
+  "parti-comuniste-frances-1969": {
+    "pt": "PCF na candidatura Duclos 1969 (~21,3 %), defendeu comunismo, frente popular, laicidade, antifascismo, paz e serviços públicos sem acordo com a SFIO.",
+    "en": "PCF in Duclos's 1969 run (~21.3%) advocated communism, a popular front, secularism, anti-fascism, peace and public services without agreement with the SFIO.",
+    "fr": "PCF lors de la candidature Duclos 1969 (~21,3 %), défendait le communisme, le front populaire, la laïcité, l'antifascisme, la paix et les services publics sans accord avec la SFIO.",
+    "calibration": "Pratique : score PCF encore élevé ; ideias : Duclos fidèle à Moscou. Differencier de PCF Marchais 1981 et Lajoinie 1988."
+  },
+  "ligue-communiste-1969": {
+    "pt": "Ligue communiste na candidatura Krivine 1969 (~1,05 %), primeira campanha trotskista presidencial, defendeu revolução operária, autogestão, internacionalismo e oposição ao PCF.",
+    "en": "Ligue communiste in Krivine's 1969 run (~1.05%), the first Trotskyist presidential campaign, advocated workers' revolution, self-management, internationalism and opposition to the PCF.",
+    "fr": "Ligue communiste lors de la candidature Krivine 1969 (~1,05 %), première campagne présidentielle trotskiste, défendait la révolution ouvrière, l'autogestion, l'internationalisme et l'opposition au PCF.",
+    "calibration": "Pratique : Krivine sous le drapeau LC naissant ; ideias : trotskisme révolutionnaire pré-LCR électorale. Differencier de LCR/FCR Krivine 1974."
+  },
+  "parti-socialiste-unifie-1969": {
+    "pt": "PSU na candidatura Rocard 1969 (~3,6 %), defendeu socialismo autogestionário, ecologia precoce, antimilitarismo, laicidade e esquerda extraparlamentar independente.",
+    "en": "PSU in Rocard's 1969 run (~3.6%) advocated self-management socialism, early ecology, anti-militarism, secularism and an independent extra-parliamentary left.",
+    "fr": "PSU lors de la candidature Rocard 1969 (~3,6 %), défendait le socialisme autogestionnaire, une écologie précoce, l'antimilitarisme, la laïcité et une gauche indépendante.",
+    "calibration": "Pratique : jeune Rocard secrétaire national ; ideias : PSU autogestionnaire. Differencier de PSU Bouchardeau 1981 et PS Rocard au pouvoir."
+  }
+}

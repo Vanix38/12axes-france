@@ -1,0 +1,20 @@
+{
+  "union-pour-la-nouvelle-republique-1958": {
+    "pt": "UNR na candidatura De Gaulle 1958 (~78,5 % du collège électoral), defendeu Constituição de outubro, presidencialismo forte, independência nacional, ordem republicana e continuidade gaullista após o referendo.",
+    "en": "UNR in de Gaulle's 1958 run (~78.5% of the electoral college), advocated the October Constitution, strong presidentialism, national independence, republican order and Gaullist continuity after the referendum.",
+    "fr": "UNR lors de la candidature De Gaulle 1958 (~78,5 % du collège électoral), défendait la Constitution d'octobre, le présidentialisme fort, l'indépendance nationale, l'ordre républicain et la continuité gaulliste après le référendum.",
+    "calibration": "Pratique : premier scrutin présidentiel Ve République, collège électoral indirect ; ideias : gaullisme fondateur UNR 1958. Differencier de UNR/Ve République 1965 (scrutin direct) et UDR 1969."
+  },
+  "parti-comuniste-frances-1958": {
+    "pt": "PCF na candidatura Marrane 1958 (~13 % du collège électoral), defendeu comunismo, frente popular, laicidade, antifascismo, paz e oposição ao gaullismo e à Constituição presidencial.",
+    "en": "PCF in Marrane's 1958 run (~13% of the electoral college), advocated communism, a popular front, secularism, anti-fascism, peace and opposition to Gaullism and the presidential Constitution.",
+    "fr": "PCF lors de la candidature Marrane 1958 (~13 % du collège électoral), défendait le communisme, le front populaire, la laïcité, l'antifascisme, la paix et l'opposition au gaullisme et à la Constitution présidentielle.",
+    "calibration": "Pratique : duel PCF–gaullisme au collège électoral ; ideias : PCF pré-1965. Differencier de PCF Duclos 1969 et Marchais 1981."
+  },
+  "union-des-forces-democratiques-1958": {
+    "pt": "UFD na candidatura Châtelet 1958 (~8,5 % du collège électoral), coalizão de esquerda não comunista, defendeu terceira via anti-bipolar, amizade franco-soviética, laicidade e oposição à guerra da Argélia.",
+    "en": "UFD in Châtelet's 1958 run (~8.5% of the electoral college), a non-communist left coalition, advocated an anti-two-bloc third way, Franco-Soviet friendship, secularism and opposition to the Algerian war.",
+    "fr": "UFD lors de la candidature Châtelet 1958 (~8,5 % du collège électoral), coalition de gauche non communiste, défendait une troisième voie anti-bipolarisation, l'amitié franco-soviétique, la laïcité et l'opposition à la guerre d'Algérie.",
+    "calibration": "Pratique : candidature de dernière minute (Daniel Mayer) ; ideias : gauche républicaine anti-gaulliste. Logo SFIO calibré faute de symbole UFD sur Commons."
+  }
+}

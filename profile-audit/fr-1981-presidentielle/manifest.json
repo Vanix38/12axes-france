@@ -1,0 +1,103 @@
+{
+  "_comment": "Présidentielle FR 1981 — 10 candidats (décision CC 81-40). Nouveaux profils : Giscard, Marchais, Crépeau, Bouchardeau, Lalonde, Garaud, Debré.",
+  "electionYear": 1981,
+  "batchSize": 6,
+  "existingCandidates": [
+    { "id": "francois-mitterrand", "partyId": "partido-socialista-franca-1981" },
+    { "id": "jacques-chirac", "partyId": "rassemblement-pour-la-republique-1981" },
+    { "id": "arlette-laguiller", "partyId": "lutte-ouviere" }
+  ],
+  "candidates": [
+    {
+      "id": "valery-giscard-destaing",
+      "name": "Valéry Giscard d'Estaing",
+      "role": {
+        "pt": "Candidato UDF em 1981",
+        "en": "1981 UDF presidential candidate",
+        "fr": "Candidat UDF à la présidentielle 1981"
+      },
+      "lifespan": "1926–2020",
+      "religions": ["catholic"],
+      "commonsTitle": "Valéry Giscard d'Estaing",
+      "partyId": "union-democratique-francaise-1981"
+    },
+    {
+      "id": "georges-marchais",
+      "name": "Georges Marchais",
+      "role": {
+        "pt": "Candidato PCF em 1981",
+        "en": "1981 PCF presidential candidate",
+        "fr": "Candidat PCF à la présidentielle 1981"
+      },
+      "lifespan": "1920–1997",
+      "religions": [],
+      "commonsTitle": "Georges Marchais",
+      "partyId": "parti-comuniste-frances-1981"
+    },
+    {
+      "id": "michel-crepeau",
+      "name": "Michel Crépeau",
+      "role": {
+        "pt": "Candidato MRG em 1981",
+        "en": "1981 MRG presidential candidate",
+        "fr": "Candidat MRG à la présidentielle 1981"
+      },
+      "lifespan": "1930–1999",
+      "religions": [],
+      "commonsTitle": "Michel Crépeau",
+      "partyId": "mouvement-radical-de-gauche-1981"
+    },
+    {
+      "id": "huguette-bouchardeau",
+      "name": "Huguette Bouchardeau",
+      "role": {
+        "pt": "Candidata PSU em 1981",
+        "en": "1981 PSU presidential candidate",
+        "fr": "Candidate PSU à la présidentielle 1981"
+      },
+      "lifespan": "1929–2015",
+      "religions": [],
+      "commonsTitle": "Huguette Bouchardeau",
+      "partyId": "parti-socialiste-unifie-1981"
+    },
+    {
+      "id": "brice-lalonde",
+      "name": "Brice Lalonde",
+      "role": {
+        "pt": "Candidato MEI em 1981",
+        "en": "1981 MEI presidential candidate",
+        "fr": "Candidat MEI à la présidentielle 1981"
+      },
+      "lifespan": "1946–presente",
+      "religions": [],
+      "commonsTitle": "Brice Lalonde",
+      "partyId": "mouvement-ecologiste-independant-1981"
+    },
+    {
+      "id": "marie-france-garaud",
+      "name": "Marie-France Garaud",
+      "role": {
+        "pt": "Candidata sem legenda 1981",
+        "en": "1981 unaffiliated candidate",
+        "fr": "Candidate 1981 sans étiquette"
+      },
+      "lifespan": "1934–2022",
+      "religions": [],
+      "commonsTitle": "Marie-France Garaud",
+      "partyId": null
+    },
+    {
+      "id": "michel-debre",
+      "name": "Michel Debré",
+      "role": {
+        "pt": "Candidato sem legenda 1981",
+        "en": "1981 unaffiliated candidate",
+        "fr": "Candidat 1981 sans étiquette"
+      },
+      "lifespan": "1912–1996",
+      "religions": ["catholic"],
+      "commonsTitle": "Michel Debré",
+      "partyId": null
+    }
+  ]
+}

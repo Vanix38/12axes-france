@@ -1,0 +1,56 @@
+{
+  "partido-socialista-franca-1974": {
+    "pt": "PS na candidatura Mitterrand 1974 (~43,3 %), defendeu programa comum de 1972, justiça social, laicidade, paz, nationalisations e alternância antes da derrota no segundo turno.",
+    "en": "PS in Mitterrand's 1974 run (~43.3%) advocated the 1972 common programme, social justice, secularism, peace, nationalisations and alternation before run-off defeat.",
+    "fr": "PS lors de la candidature Mitterrand 1974 (~43,3 %), défendait le programme commun de 1972, la justice sociale, la laïcité, la paix, les nationalisations et l'alternance avant la défaite au second tour.",
+    "calibration": "Pratique : union de la gauche au sommet ; ideias : programme commun pré-1981. Differencier de PS au pouvoir 1988 et PS Jospin 1995/2002."
+  },
+  "federation-nationale-republicains-independants-1974": {
+    "pt": "FNRI na candidatura Giscard 1974 (~32,6 %), defendeu liberalização moderada, modernização social, Europa, laicidade e « changement dans la continuité » antes da vitória no segundo turno.",
+    "en": "FNRI in Giscard's 1974 run (~32.6%) advocated moderate liberalisation, social modernisation, Europe, secularism and 'change in continuity' before run-off victory.",
+    "fr": "FNRI lors de la candidature Giscard 1974 (~32,6 %), défendait la libéralisation modérée, la modernisation sociale, l'Europe, la laïcité et le « changement dans la continuité » avant la victoire au second tour.",
+    "calibration": "Pratique : ministre sortant des Finances ; ideias : RI centriste pro-européen. Differencier de UDF Giscard 1981 président sortant."
+  },
+  "union-pour-democratie-republique-1974": {
+    "pt": "UDR na candidatura Chaban-Delmas 1974 (~15,1 %), defendeu gaullismo social, « nouvelle société », participação, laicidade e continuidé pompidolienne antes da eliminação.",
+    "en": "UDR in Chaban-Delmas's 1974 run (~15.1%) advocated social Gaullism, the 'new society', participation, secularism and Pompidou continuity before elimination.",
+    "fr": "UDR lors de la candidature Chaban-Delmas 1974 (~15,1 %), défendait le gaullisme social, la « nouvelle société », la participation, la laïcité et la continuité pompidolienne avant l'élimination.",
+    "calibration": "Pratique : guerre des droites interne ; ideias : gaullisme réformateur. Differencier de RPR Chirac 1981/1988 et 1995."
+  },
+  "front-national-1974": {
+    "pt": "FN de Jean-Marie Le Pen em 1974 (~0,75 %), defendeu ordem, anticomunismo, imigração restrita, moral tradicional e linha identitária nascente.",
+    "en": "Jean-Marie Le Pen's FN in 1974 (~0.75%) advocated order, anti-communism, restrictive immigration, traditional morals and an emerging identity line.",
+    "fr": "FN de Jean-Marie Le Pen en 1974 (~0,75 %), défendait l'ordre, l'anticommunisme, l'immigration restrictive, la morale traditionnelle et une ligne identitaire naissante.",
+    "calibration": "Pratique : score très faible ; ideias : FN fondateur pré-1988. Differencier nettement de FN 1988/1995/2002."
+  },
+  "ligue-communiste-revolutionnaire-1974": {
+    "pt": "LCR/FCR na candidatura Krivine 1974 (~0,36 %), defendeu revolução operária, autogestão, internacionalismo, laicidade, antifascismo e oposição ao PCF.",
+    "en": "LCR/FCR in Krivine's 1974 run (~0.36%) advocated workers' revolution, self-management, internationalism, secularism, anti-fascism and opposition to the PCF.",
+    "fr": "LCR/FCR lors de la candidature Krivine 1974 (~0,36 %), défendait la révolution ouvrière, l'autogestion, l'internationalisme, la laïcité, l'antifascisme et l'opposition au PCF.",
+    "calibration": "Pratique : FCR étiquette électorale ; ideias : trotskisme révolutionnaire 1974. Differencier de LCR Besancenot 2002/2007."
+  },
+  "ecologie-politique-1974": {
+    "pt": "Nebuleuse écologiste autour de Dumont 1974 (~1,3 %), defendeu ecologia política, sobriedade, autonomia alimentar, laicidade, paz e ruptura com o productivisme.",
+    "en": "Green nebula around Dumont in 1974 (~1.3%) advocated political ecology, sobriety, food autonomy, secularism, peace and a break with productivism.",
+    "fr": "Nébuleuse écologiste autour de Dumont 1974 (~1,3 %), défendait l'écologie politique, la sobriété, l'autonomie alimentaire, la laïcité, la paix et une rupture avec le productivisme.",
+    "calibration": "Pratique : première grande campagne verte ; ideias : pré-MEI/Les Verts. Differencier de MEI Lalonde 1981 et Les Verts 1988."
+  },
+  "mouvement-democrate-socialiste-france-1974": {
+    "pt": "MDSF na candidatura Muller 1974 (~0,69 %), defendeu social-democracia autónoma, descentralização, Europa política, laicidade e terceira via face ao programme commun.",
+    "en": "MDSF in Muller's 1974 run (~0.69%) advocated autonomous social democracy, decentralisation, political Europe, secularism and a third way against the common programme.",
+    "fr": "MDSF lors de la candidature Muller 1974 (~0,69 %), défendait la social-démocratie autonome, la décentralisation, l'Europe politique, la laïcité et une troisième voie face au programme commun.",
+    "calibration": "Pratique : centriste isolé ; ideias : réformisme anti-PCF. Differencier de MRG 1981 et PS 1974."
+  },
+  "parti-federaliste-europeen-1974": {
+    "pt": "PFE na candidatura Héraud 1974 (~0,08 %), defendeu fédéralisme europeu, autonomias regionais, laicidade, paz e superação do Estado-nação.",
+    "en": "PFE in Héraud's 1974 run (~0.08%) advocated European federalism, regional autonomies, secularism, peace and transcending the nation-state.",
+    "fr": "PFE lors de la candidature Héraud 1974 (~0,08 %), défendait le fédéralisme européen, les autonomies régionales, la laïcité, la paix et le dépassement de l'État-nation.",
+    "calibration": "Pratique : score minimal ; ideias : fédéralisme régionaliste. Differencier de MFE Sebag 1974 (même famille, plus libertaire)."
+  },
+  "mouvement-federaliste-europeen-1974": {
+    "pt": "MFE na candidatura Sebag 1974 (~0,16 %), defendeu fédéralisme libertário, Parlement européen élu, autonomias, participation économique et laïcité.",
+    "en": "MFE in Sebag's 1974 run (~0.16%) advocated libertarian federalism, an elected European Parliament, autonomies, economic participation and secularism.",
+    "fr": "MFE lors de la candidature Sebag 1974 (~0,16 %), défendait le fédéralisme libertaire, un Parlement européen élu, les autonomies, la participation économique et la laïcité.",
+    "calibration": "Pratique : concurrence Héraud/Sebag ; ideias : UEF/MFE classique. Proche du PFE 1974 mais plus institutionnaliste et participatif."
+  }
+}

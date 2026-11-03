@@ -12425,5 +12425,719 @@
       "moral": 70.5,
       "tecnologia": 12.1
     }
+  },
+  {
+    "personalityId": "raymond-barre",
+    "vector": {
+      "estrutura": 12.9,
+      "representacao": 84.7,
+      "poder": 44.9,
+      "imigracao": 77.9,
+      "diplomacia": 38.6,
+      "intervencao": 53.1,
+      "economia": 31.8,
+      "controle": 30.7,
+      "comercio": 33.0,
+      "religiao": 71.0,
+      "moral": 40.8,
+      "tecnologia": 59.5
+    }
+  },
+  {
+    "personalityId": "pierre-juquin",
+    "vector": {
+      "estrutura": 24.8,
+      "representacao": 89.4,
+      "poder": 42.5,
+      "imigracao": 33.6,
+      "diplomacia": 12.3,
+      "intervencao": 84.0,
+      "economia": 81.0,
+      "controle": 88.9,
+      "comercio": 72.9,
+      "religiao": 84.5,
+      "moral": 48.7,
+      "tecnologia": 19.0
+    }
+  },
+  {
+    "personalityId": "andre-lajoinie",
+    "vector": {
+      "estrutura": 20.0,
+      "representacao": 64.4,
+      "poder": 54.4,
+      "imigracao": 40.7,
+      "diplomacia": 40.9,
+      "intervencao": 54.3,
+      "economia": 61.5,
+      "controle": 58.0,
+      "comercio": 51.4,
+      "religiao": 70.2,
+      "moral": 49.9,
+      "tecnologia": 45.1
+    }
+  },
+  {
+    "personalityId": "antoine-waechter",
+    "vector": {
+      "estrutura": 76.0,
+      "representacao": 94.2,
+      "poder": 27.0,
+      "imigracao": 23.6,
+      "diplomacia": 6.3,
+      "intervencao": 81.7,
+      "economia": 64.3,
+      "controle": 81.7,
+      "comercio": 81.2,
+      "religiao": 94.0,
+      "moral": 57.4,
+      "tecnologia": 12.1
+    }
+  },
+  {
+    "personalityId": "pierre-boussel",
+    "vector": {
+      "estrutura": 22.4,
+      "representacao": 93.6,
+      "poder": 11.1,
+      "imigracao": 5.7,
+      "diplomacia": 6.3,
+      "intervencao": 96.0,
+      "economia": 92.5,
+      "controle": 97.2,
+      "comercio": 97.9,
+      "religiao": 89.3,
+      "moral": 78.8,
+      "tecnologia": 13.3
+    }
+  },
+  {
+    "personalityId": "valery-giscard-destaing",
+    "vector": {
+      "estrutura": 28.3,
+      "representacao": 84.7,
+      "poder": 65.1,
+      "imigracao": 81.9,
+      "diplomacia": 48.1,
+      "intervencao": 53.1,
+      "economia": 40.0,
+      "controle": 38.5,
+      "comercio": 48.2,
+      "religiao": 79.8,
+      "moral": 49.0,
+      "tecnologia": 61.8
+    }
+  },
+  {
+    "personalityId": "georges-marchais",
+    "vector": {
+      "estrutura": 22.0,
+      "representacao": 53.3,
+      "poder": 53.0,
+      "imigracao": 32.4,
+      "diplomacia": 45.6,
+      "intervencao": 54.3,
+      "economia": 73.4,
+      "controle": 68.7,
+      "comercio": 51.4,
+      "religiao": 70.2,
+      "moral": 35.6,
+      "tecnologia": 45.1
+    }
+  },
+  {
+    "personalityId": "michel-crepeau",
+    "vector": {
+      "estrutura": 28.3,
+      "representacao": 94.2,
+      "poder": 29.4,
+      "imigracao": 45.0,
+      "diplomacia": 7.5,
+      "intervencao": 93.6,
+      "economia": 56.0,
+      "controle": 72.2,
+      "comercio": 72.9,
+      "religiao": 86.9,
+      "moral": 58.6,
+      "tecnologia": 19.0
+    }
+  },
+  {
+    "personalityId": "huguette-bouchardeau",
+    "vector": {
+      "estrutura": 29.5,
+      "representacao": 94.8,
+      "poder": 26.6,
+      "imigracao": 37.9,
+      "diplomacia": 11.1,
+      "intervencao": 81.7,
+      "economia": 77.0,
+      "controle": 93.7,
+      "comercio": 78.8,
+      "religiao": 89.3,
+      "moral": 63.3,
+      "tecnologia": 56.2
+    }
+  },
+  {
+    "personalityId": "brice-lalonde",
+    "vector": {
+      "estrutura": 42.6,
+      "representacao": 94.2,
+      "poder": 16.3,
+      "imigracao": 41.4,
+      "diplomacia": 5.1,
+      "intervencao": 81.7,
+      "economia": 59.6,
+      "controle": 74.6,
+      "comercio": 81.2,
+      "religiao": 94.0,
+      "moral": 57.4,
+      "tecnologia": 11.1
+    }
+  },
+  {
+    "personalityId": "marie-france-garaud",
+    "vector": {
+      "estrutura": 26.8,
+      "representacao": 81.9,
+      "poder": 39.9,
+      "imigracao": 83.8,
+      "diplomacia": 42.1,
+      "intervencao": 59.0,
+      "economia": 42.5,
+      "controle": 62.8,
+      "comercio": 85.3,
+      "religiao": 47.2,
+      "moral": 19.4,
+      "tecnologia": 53.6
+    }
+  },
+  {
+    "personalityId": "michel-debre",
+    "vector": {
+      "estrutura": 9.0,
+      "representacao": 85.5,
+      "poder": 48.2,
+      "imigracao": 83.8,
+      "diplomacia": 51.7,
+      "intervencao": 38.8,
+      "economia": 50.8,
+      "controle": 45.0,
+      "comercio": 46.0,
+      "religiao": 78.2,
+      "moral": 27.7,
+      "tecnologia": 53.6
+    }
+  },
+  {
+    "personalityId": "jacques-chaban-delmas",
+    "vector": {
+      "estrutura": 27.1,
+      "representacao": 68.0,
+      "poder": 63.9,
+      "imigracao": 80.5,
+      "diplomacia": 37.1,
+      "intervencao": 57.7,
+      "economia": 56.8,
+      "controle": 45.0,
+      "comercio": 42.5,
+      "religiao": 71.8,
+      "moral": 31.0,
+      "tecnologia": 51.2
+    }
+  },
+  {
+    "personalityId": "rene-dumont",
+    "vector": {
+      "estrutura": 61.7,
+      "representacao": 93.0,
+      "poder": 31.8,
+      "imigracao": 34.3,
+      "diplomacia": 19.4,
+      "intervencao": 76.9,
+      "economia": 63.1,
+      "controle": 71.0,
+      "comercio": 75.2,
+      "religiao": 83.3,
+      "moral": 47.9,
+      "tecnologia": 27.6
+    }
+  },
+  {
+    "personalityId": "guy-heraud",
+    "vector": {
+      "estrutura": 28.3,
+      "representacao": 71.6,
+      "poder": 63.9,
+      "imigracao": 45.0,
+      "diplomacia": 49.3,
+      "intervencao": 37.6,
+      "economia": 57.2,
+      "controle": 54.3,
+      "comercio": 40.7,
+      "religiao": 45.2,
+      "moral": 62.1,
+      "tecnologia": 53.4
+    }
+  },
+  {
+    "personalityId": "alain-krivine",
+    "vector": {
+      "estrutura": 54.5,
+      "representacao": 72.1,
+      "poder": 32.5,
+      "imigracao": 30.7,
+      "diplomacia": 48.0,
+      "intervencao": 62.6,
+      "economia": 77.0,
+      "controle": 71.0,
+      "comercio": 53.8,
+      "religiao": 73.8,
+      "moral": 69.3,
+      "tecnologia": 53.8
+    }
+  },
+  {
+    "personalityId": "emile-muller",
+    "vector": {
+      "estrutura": 28.3,
+      "representacao": 78.7,
+      "poder": 30.6,
+      "imigracao": 42.6,
+      "diplomacia": 17.0,
+      "intervencao": 84.0,
+      "economia": 54.8,
+      "controle": 66.2,
+      "comercio": 65.7,
+      "religiao": 66.7,
+      "moral": 61.0,
+      "tecnologia": 31.0
+    }
+  },
+  {
+    "personalityId": "bertrand-renouvin",
+    "vector": {
+      "estrutura": 47.4,
+      "representacao": 78.7,
+      "poder": 59.1,
+      "imigracao": 81.3,
+      "diplomacia": 41.0,
+      "intervencao": 48.3,
+      "economia": 48.2,
+      "controle": 56.4,
+      "comercio": 61.0,
+      "religiao": 49.8,
+      "moral": 42.2,
+      "tecnologia": 55.0
+    }
+  },
+  {
+    "personalityId": "jean-royer",
+    "vector": {
+      "estrutura": 21.2,
+      "representacao": 69.2,
+      "poder": 72.2,
+      "imigracao": 62.2,
+      "diplomacia": 58.6,
+      "intervencao": 50.6,
+      "economia": 52.0,
+      "controle": 46.1,
+      "comercio": 55.6,
+      "religiao": 29.5,
+      "moral": 35.1,
+      "tecnologia": 33.6
+    }
+  },
+  {
+    "personalityId": "jean-claude-sebag",
+    "vector": {
+      "estrutura": 36.7,
+      "representacao": 60.9,
+      "poder": 62.7,
+      "imigracao": 55.7,
+      "diplomacia": 44.5,
+      "intervencao": 36.4,
+      "economia": 50.0,
+      "controle": 55.5,
+      "comercio": 39.5,
+      "religiao": 50.0,
+      "moral": 62.1,
+      "tecnologia": 60.6
+    }
+  },
+  {
+    "personalityId": "gaston-defferre",
+    "vector": {
+      "estrutura": 50.0,
+      "representacao": 50.0,
+      "poder": 50.0,
+      "imigracao": 50.0,
+      "diplomacia": 50.0,
+      "intervencao": 50.0,
+      "economia": 50.0,
+      "controle": 50.0,
+      "comercio": 50.0,
+      "religiao": 50.0,
+      "moral": 50.0,
+      "tecnologia": 50.0
+    }
+  },
+  {
+    "personalityId": "louis-ducatel",
+    "vector": {
+      "estrutura": 33.1,
+      "representacao": 81.1,
+      "poder": 59.1,
+      "imigracao": 63.8,
+      "diplomacia": 49.8,
+      "intervencao": 56.2,
+      "economia": 67.3,
+      "controle": 63.6,
+      "comercio": 63.3,
+      "religiao": 64.6,
+      "moral": 40.5,
+      "tecnologia": 43.9
+    }
+  },
+  {
+    "personalityId": "jacques-duclos",
+    "vector": {
+      "estrutura": 27.1,
+      "representacao": 71.6,
+      "poder": 55.6,
+      "imigracao": 44.3,
+      "diplomacia": 37.3,
+      "intervencao": 44.8,
+      "economia": 56.8,
+      "controle": 43.7,
+      "comercio": 38.3,
+      "religiao": 64.3,
+      "moral": 49.9,
+      "tecnologia": 43.9
+    }
+  },
+  {
+    "personalityId": "alain-poher",
+    "vector": {
+      "estrutura": 30.7,
+      "representacao": 71.6,
+      "poder": 40.1,
+      "imigracao": 76.7,
+      "diplomacia": 38.6,
+      "intervencao": 54.3,
+      "economia": 53.2,
+      "controle": 46.1,
+      "comercio": 48.4,
+      "religiao": 50.8,
+      "moral": 49.1,
+      "tecnologia": 59.5
+    }
+  },
+  {
+    "personalityId": "georges-pompidou",
+    "vector": {
+      "estrutura": 35.5,
+      "representacao": 62.0,
+      "poder": 62.7,
+      "imigracao": 73.3,
+      "diplomacia": 43.1,
+      "intervencao": 54.1,
+      "economia": 56.8,
+      "controle": 52.1,
+      "comercio": 54.4,
+      "religiao": 57.5,
+      "moral": 28.6,
+      "tecnologia": 53.6
+    }
+  },
+  {
+    "personalityId": "michel-rocard",
+    "vector": {
+      "estrutura": 40.2,
+      "representacao": 90.6,
+      "poder": 16.3,
+      "imigracao": 45.0,
+      "diplomacia": 29.0,
+      "intervencao": 75.7,
+      "economia": 60.8,
+      "controle": 66.2,
+      "comercio": 77.6,
+      "religiao": 70.2,
+      "moral": 46.7,
+      "tecnologia": 31.3
+    }
+  },
+  {
+    "personalityId": "marcel-barbu",
+    "vector": {
+      "estrutura": 50.0,
+      "representacao": 50.0,
+      "poder": 50.0,
+      "imigracao": 50.0,
+      "diplomacia": 50.0,
+      "intervencao": 50.0,
+      "economia": 50.0,
+      "controle": 50.0,
+      "comercio": 50.0,
+      "religiao": 50.0,
+      "moral": 50.0,
+      "tecnologia": 50.0
+    }
+  },
+  {
+    "personalityId": "jean-lecanuet",
+    "vector": {
+      "estrutura": 27.1,
+      "representacao": 76.3,
+      "poder": 37.7,
+      "imigracao": 69.5,
+      "diplomacia": 44.5,
+      "intervencao": 50.7,
+      "economia": 46.0,
+      "controle": 35.4,
+      "comercio": 36.5,
+      "religiao": 49.6,
+      "moral": 38.4,
+      "tecnologia": 63.1
+    }
+  },
+  {
+    "personalityId": "pierre-marcilhacy",
+    "vector": {
+      "estrutura": 33.1,
+      "representacao": 68.0,
+      "poder": 63.9,
+      "imigracao": 74.8,
+      "diplomacia": 52.9,
+      "intervencao": 54.3,
+      "economia": 37.6,
+      "controle": 43.3,
+      "comercio": 49.4,
+      "religiao": 63.1,
+      "moral": 49.0,
+      "tecnologia": 63.0
+    }
+  },
+  {
+    "personalityId": "jean-louis-tixier-vignancour",
+    "vector": {
+      "estrutura": 35.5,
+      "representacao": 68.0,
+      "poder": 60.3,
+      "imigracao": 68.2,
+      "diplomacia": 37.4,
+      "intervencao": 54.3,
+      "economia": 49.4,
+      "controle": 66.0,
+      "comercio": 61.0,
+      "religiao": 46.2,
+      "moral": 35.1,
+      "tecnologia": 57.4
+    }
+  },
+  {
+    "personalityId": "georges-marrane",
+    "vector": {
+      "estrutura": 40.2,
+      "representacao": 69.2,
+      "poder": 61.5,
+      "imigracao": 53.8,
+      "diplomacia": 39.7,
+      "intervencao": 56.7,
+      "economia": 63.9,
+      "controle": 50.8,
+      "comercio": 49.0,
+      "religiao": 53.6,
+      "moral": 46.3,
+      "tecnologia": 49.9
+    }
+  },
+  {
+    "personalityId": "albert-chatelet",
+    "vector": {
+      "estrutura": 40.2,
+      "representacao": 63.2,
+      "poder": 56.8,
+      "imigracao": 55.7,
+      "diplomacia": 45.7,
+      "intervencao": 42.4,
+      "economia": 44.8,
+      "controle": 48.0,
+      "comercio": 45.9,
+      "religiao": 56.0,
+      "moral": 44.3,
+      "tecnologia": 49.9
+    }
+  },
+  {
+    "personalityId": "vincent-auriol",
+    "vector": {
+      "estrutura": 41.4,
+      "representacao": 71.6,
+      "poder": 58.0,
+      "imigracao": 45.0,
+      "diplomacia": 53.8,
+      "intervencao": 43.4,
+      "economia": 52.4,
+      "controle": 62.7,
+      "comercio": 47.9,
+      "religiao": 63.1,
+      "moral": 52.6,
+      "tecnologia": 50.0
+    }
+  },
+  {
+    "personalityId": "rene-coty",
+    "vector": {
+      "estrutura": 37.9,
+      "representacao": 70.4,
+      "poder": 50.8,
+      "imigracao": 56.4,
+      "diplomacia": 48.1,
+      "intervencao": 54.3,
+      "economia": 56.8,
+      "controle": 34.2,
+      "comercio": 48.4,
+      "religiao": 53.2,
+      "moral": 43.2,
+      "tecnologia": 57.1
+    }
+  },
+  {
+    "personalityId": "leon-blum",
+    "vector": {
+      "estrutura": 28.3,
+      "representacao": 66.8,
+      "poder": 53.2,
+      "imigracao": 48.6,
+      "diplomacia": 49.0,
+      "intervencao": 32.7,
+      "economia": 41.7,
+      "controle": 47.2,
+      "comercio": 47.9,
+      "religiao": 28.6,
+      "moral": 58.6,
+      "tecnologia": 44.0
+    }
+  },
+  {
+    "personalityId": "georges-bidault",
+    "vector": {
+      "estrutura": 45.0,
+      "representacao": 72.8,
+      "poder": 38.9,
+      "imigracao": 62.4,
+      "diplomacia": 42.1,
+      "intervencao": 56.7,
+      "economia": 43.7,
+      "controle": 49.7,
+      "comercio": 49.6,
+      "religiao": 44.9,
+      "moral": 49.1,
+      "tecnologia": 64.3
+    }
+  },
+  {
+    "personalityId": "felix-gouin",
+    "vector": {
+      "estrutura": 46.2,
+      "representacao": 76.3,
+      "poder": 44.9,
+      "imigracao": 56.9,
+      "diplomacia": 39.8,
+      "intervencao": 41.2,
+      "economia": 56.0,
+      "controle": 50.8,
+      "comercio": 50.2,
+      "religiao": 51.2,
+      "moral": 63.3,
+      "tecnologia": 61.9
+    }
+  },
+  {
+    "personalityId": "albert-lebrun",
+    "vector": {
+      "estrutura": 41.4,
+      "representacao": 62.0,
+      "poder": 50.8,
+      "imigracao": 50.5,
+      "diplomacia": 74.3,
+      "intervencao": 49.5,
+      "economia": 48.4,
+      "controle": 45.0,
+      "comercio": 52.0,
+      "religiao": 44.9,
+      "moral": 49.1,
+      "tecnologia": 59.5
+    }
+  },
+  {
+    "personalityId": "paul-doumer",
+    "vector": {
+      "estrutura": 35.5,
+      "representacao": 70.4,
+      "poder": 62.7,
+      "imigracao": 51.7,
+      "diplomacia": 55.2,
+      "intervencao": 47.1,
+      "economia": 28.2,
+      "controle": 29.5,
+      "comercio": 50.8,
+      "religiao": 35.3,
+      "moral": 28.9,
+      "tecnologia": 74.9
+    }
+  },
+  {
+    "personalityId": "gaston-doumergue",
+    "vector": {
+      "estrutura": 49.8,
+      "representacao": 69.2,
+      "poder": 58.0,
+      "imigracao": 64.0,
+      "diplomacia": 44.5,
+      "intervencao": 50.7,
+      "economia": 46.0,
+      "controle": 48.0,
+      "comercio": 43.5,
+      "religiao": 59.5,
+      "moral": 51.4,
+      "tecnologia": 65.3
+    }
+  },
+  {
+    "personalityId": "alexandre-millerand",
+    "vector": {
+      "estrutura": 37.9,
+      "representacao": 68.0,
+      "poder": 66.3,
+      "imigracao": 55.1,
+      "diplomacia": 51.7,
+      "intervencao": 44.8,
+      "economia": 50.6,
+      "controle": 45.6,
+      "comercio": 41.0,
+      "religiao": 40.2,
+      "moral": 33.9,
+      "tecnologia": 49.9
+    }
+  },
+  {
+    "personalityId": "paul-deschanel",
+    "vector": {
+      "estrutura": 39.0,
+      "representacao": 70.4,
+      "poder": 49.6,
+      "imigracao": 62.4,
+      "diplomacia": 48.1,
+      "intervencao": 48.3,
+      "economia": 50.8,
+      "controle": 37.8,
+      "comercio": 52.0,
+      "religiao": 29.4,
+      "moral": 32.5,
+      "tecnologia": 71.4
+    }
   }
 ]

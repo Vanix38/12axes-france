@@ -1,0 +1,35 @@
+{
+  "_comment": "IVe République — les deux présidents élus par le Congrès (1947–1958). Pas d'autres présidents constitutionnels dans cette période.",
+  "institution": "Quatrième République",
+  "batchSize": 4,
+  "candidates": [
+    {
+      "id": "vincent-auriol",
+      "name": "Vincent Auriol",
+      "role": {
+        "pt": "1º Presidente IV República",
+        "en": "1st Fourth Republic president",
+        "fr": "1er président IVe République"
+      },
+      "lifespan": "1884–1966",
+      "religions": [],
+      "commonsTitle": "Vincent Auriol",
+      "contextYear": 1947,
+      "partyId": "section-francaise-internationale-ouvriere-4e-republique"
+    },
+    {
+      "id": "rene-coty",
+      "name": "René Coty",
+      "role": {
+        "pt": "2º Presidente IV República",
+        "en": "2nd Fourth Republic president",
+        "fr": "2e président IVe République"
+      },
+      "lifespan": "1882–1962",
+      "religions": ["catholic"],
+      "commonsTitle": "René Coty",
+      "contextYear": 1954,
+      "partyId": "centre-national-independants-paysans-4e-republique"
+    }
+  ]
+}

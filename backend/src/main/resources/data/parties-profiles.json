@@ -4537,5 +4537,719 @@
       "moral": 65.7,
       "tecnologia": 27.6
     }
+  },
+  {
+    "partyId": "partido-socialista-franca-1988",
+    "vector": {
+      "estrutura": 40.2,
+      "representacao": 87.0,
+      "poder": 56.8,
+      "imigracao": 83.1,
+      "diplomacia": 30.1,
+      "intervencao": 54.3,
+      "economia": 64.3,
+      "controle": 61.5,
+      "comercio": 58.6,
+      "religiao": 92.9,
+      "moral": 57.4,
+      "tecnologia": 48.7
+    }
+  },
+  {
+    "partyId": "rassemblement-pour-la-republique-1988",
+    "vector": {
+      "estrutura": 12.9,
+      "representacao": 70.4,
+      "poder": 67.5,
+      "imigracao": 75.7,
+      "diplomacia": 57.6,
+      "intervencao": 57.9,
+      "economia": 50.7,
+      "controle": 32.6,
+      "comercio": 51.8,
+      "religiao": 55.1,
+      "moral": 39.3,
+      "tecnologia": 42.9
+    }
+  },
+  {
+    "partyId": "union-democratique-francaise-1988",
+    "vector": {
+      "estrutura": 20.0,
+      "representacao": 75.1,
+      "poder": 41.3,
+      "imigracao": 58.8,
+      "diplomacia": 52.6,
+      "intervencao": 58.9,
+      "economia": 47.0,
+      "controle": 48.0,
+      "comercio": 36.3,
+      "religiao": 61.5,
+      "moral": 44.4,
+      "tecnologia": 48.8
+    }
+  },
+  {
+    "partyId": "front-national-1988",
+    "vector": {
+      "estrutura": 4.5,
+      "representacao": 81.1,
+      "poder": 81.8,
+      "imigracao": 75.3,
+      "diplomacia": 76.7,
+      "intervencao": 50.7,
+      "economia": 38.7,
+      "controle": 46.9,
+      "comercio": 88.3,
+      "religiao": 14.0,
+      "moral": 36.3,
+      "tecnologia": 25.2
+    }
+  },
+  {
+    "partyId": "parti-comuniste-frances-1988",
+    "vector": {
+      "estrutura": 21.2,
+      "representacao": 90.6,
+      "poder": 71.0,
+      "imigracao": 58.1,
+      "diplomacia": 12.3,
+      "intervencao": 72.1,
+      "economia": 88.9,
+      "controle": 87.7,
+      "comercio": 89.5,
+      "religiao": 88.1,
+      "moral": 53.8,
+      "tecnologia": 65.3
+    }
+  },
+  {
+    "partyId": "les-verts-1988",
+    "vector": {
+      "estrutura": 89.0,
+      "representacao": 77.5,
+      "poder": 38.9,
+      "imigracao": 32.5,
+      "diplomacia": 27.8,
+      "intervencao": 72.1,
+      "economia": 51.2,
+      "controle": 74.6,
+      "comercio": 53.8,
+      "religiao": 87.9,
+      "moral": 66.0,
+      "tecnologia": 24.2
+    }
+  },
+  {
+    "partyId": "nouvelle-gauche-socialiste-ecologiste-1988",
+    "vector": {
+      "estrutura": 52.1,
+      "representacao": 95.4,
+      "poder": 49.6,
+      "imigracao": 43.2,
+      "diplomacia": 12.3,
+      "intervencao": 72.1,
+      "economia": 88.9,
+      "controle": 87.7,
+      "comercio": 89.5,
+      "religiao": 85.5,
+      "moral": 50.6,
+      "tecnologia": 50.2
+    }
+  },
+  {
+    "partyId": "parti-des-travailleurs-1988",
+    "vector": {
+      "estrutura": 72.4,
+      "representacao": 62.6,
+      "poder": 31.3,
+      "imigracao": 26.0,
+      "diplomacia": 50.4,
+      "intervencao": 85.2,
+      "economia": 91.3,
+      "controle": 79.4,
+      "comercio": 53.8,
+      "religiao": 91.7,
+      "moral": 75.2,
+      "tecnologia": 26.4
+    }
+  },
+  {
+    "partyId": "partido-socialista-franca-1981",
+    "vector": {
+      "estrutura": 34.3,
+      "representacao": 90.6,
+      "poder": 42.5,
+      "imigracao": 91.4,
+      "diplomacia": 18.1,
+      "intervencao": 66.0,
+      "economia": 71.5,
+      "controle": 67.4,
+      "comercio": 52.6,
+      "religiao": 92.9,
+      "moral": 65.7,
+      "tecnologia": 47.6
+    }
+  },
+  {
+    "partyId": "rassemblement-pour-la-republique-1981",
+    "vector": {
+      "estrutura": 9.0,
+      "representacao": 83.1,
+      "poder": 50.6,
+      "imigracao": 75.5,
+      "diplomacia": 43.3,
+      "intervencao": 42.4,
+      "economia": 47.2,
+      "controle": 42.6,
+      "comercio": 49.6,
+      "religiao": 53.2,
+      "moral": 37.2,
+      "tecnologia": 42.9
+    }
+  },
+  {
+    "partyId": "union-democratique-francaise-1981",
+    "vector": {
+      "estrutura": 9.3,
+      "representacao": 85.9,
+      "poder": 28.2,
+      "imigracao": 56.9,
+      "diplomacia": 54.0,
+      "intervencao": 57.9,
+      "economia": 41.2,
+      "controle": 40.9,
+      "comercio": 39.9,
+      "religiao": 63.1,
+      "moral": 44.3,
+      "tecnologia": 58.2
+    }
+  },
+  {
+    "partyId": "parti-comuniste-frances-1981",
+    "vector": {
+      "estrutura": 23.2,
+      "representacao": 59.3,
+      "poder": 69.6,
+      "imigracao": 34.8,
+      "diplomacia": 33.7,
+      "intervencao": 72.1,
+      "economia": 79.4,
+      "controle": 87.7,
+      "comercio": 89.5,
+      "religiao": 85.7,
+      "moral": 43.9,
+      "tecnologia": 65.3
+    }
+  },
+  {
+    "partyId": "mouvement-radical-de-gauche-1981",
+    "vector": {
+      "estrutura": 47.4,
+      "representacao": 94.2,
+      "poder": 36.5,
+      "imigracao": 52.1,
+      "diplomacia": 9.9,
+      "intervencao": 86.4,
+      "economia": 60.8,
+      "controle": 77.0,
+      "comercio": 88.3,
+      "religiao": 88.1,
+      "moral": 58.6,
+      "tecnologia": 51.2
+    }
+  },
+  {
+    "partyId": "parti-socialiste-unifie-1981",
+    "vector": {
+      "estrutura": 48.6,
+      "representacao": 62.6,
+      "poder": 26.6,
+      "imigracao": 26.0,
+      "diplomacia": 29.0,
+      "intervencao": 85.2,
+      "economia": 86.5,
+      "controle": 79.4,
+      "comercio": 53.8,
+      "religiao": 91.7,
+      "moral": 68.1,
+      "tecnologia": 26.4
+    }
+  },
+  {
+    "partyId": "mouvement-ecologiste-independant-1981",
+    "vector": {
+      "estrutura": 56.9,
+      "representacao": 89.4,
+      "poder": 25.8,
+      "imigracao": 32.5,
+      "diplomacia": 27.8,
+      "intervencao": 72.1,
+      "economia": 58.4,
+      "controle": 67.4,
+      "comercio": 53.8,
+      "religiao": 87.9,
+      "moral": 60.1,
+      "tecnologia": 18.2
+    }
+  },
+  {
+    "partyId": "partido-socialista-franca-1974",
+    "vector": {
+      "estrutura": 51.0,
+      "representacao": 69.2,
+      "poder": 42.5,
+      "imigracao": 70.0,
+      "diplomacia": 31.2,
+      "intervencao": 53.0,
+      "economia": 66.7,
+      "controle": 65.0,
+      "comercio": 43.1,
+      "religiao": 81.0,
+      "moral": 66.9,
+      "tecnologia": 45.2
+    }
+  },
+  {
+    "partyId": "federation-nationale-republicains-independants-1974",
+    "vector": {
+      "estrutura": 36.7,
+      "representacao": 72.8,
+      "poder": 40.1,
+      "imigracao": 68.8,
+      "diplomacia": 36.0,
+      "intervencao": 56.5,
+      "economia": 72.7,
+      "controle": 75.8,
+      "comercio": 45.5,
+      "religiao": 65.5,
+      "moral": 56.2,
+      "tecnologia": 46.4
+    }
+  },
+  {
+    "partyId": "union-pour-democratie-republique-1974",
+    "vector": {
+      "estrutura": 30.7,
+      "representacao": 70.4,
+      "poder": 49.6,
+      "imigracao": 79.3,
+      "diplomacia": 61.7,
+      "intervencao": 36.0,
+      "economia": 59.0,
+      "controle": 66.0,
+      "comercio": 70.5,
+      "religiao": 75.3,
+      "moral": 44.0,
+      "tecnologia": 53.6
+    }
+  },
+  {
+    "partyId": "front-national-1974",
+    "vector": {
+      "estrutura": 27.1,
+      "representacao": 78.7,
+      "poder": 73.4,
+      "imigracao": 77.7,
+      "diplomacia": 58.8,
+      "intervencao": 48.3,
+      "economia": 28.2,
+      "controle": 49.7,
+      "comercio": 77.0,
+      "religiao": 68.8,
+      "moral": 14.9,
+      "tecnologia": 23.8
+    }
+  },
+  {
+    "partyId": "ligue-communiste-revolutionnaire-1974",
+    "vector": {
+      "estrutura": 56.9,
+      "representacao": 71.0,
+      "poder": 29.0,
+      "imigracao": 29.5,
+      "diplomacia": 25.4,
+      "intervencao": 73.3,
+      "economia": 75.8,
+      "controle": 77.0,
+      "comercio": 53.8,
+      "religiao": 69.0,
+      "moral": 61.0,
+      "tecnologia": 57.4
+    }
+  },
+  {
+    "partyId": "ecologie-politique-1974",
+    "vector": {
+      "estrutura": 53.3,
+      "representacao": 76.3,
+      "poder": 31.8,
+      "imigracao": 36.0,
+      "diplomacia": 36.1,
+      "intervencao": 66.2,
+      "economia": 52.4,
+      "controle": 65.0,
+      "comercio": 55.0,
+      "religiao": 66.4,
+      "moral": 55.3,
+      "tecnologia": 31.3
+    }
+  },
+  {
+    "partyId": "mouvement-democrate-socialiste-france-1974",
+    "vector": {
+      "estrutura": 51.0,
+      "representacao": 87.0,
+      "poder": 35.3,
+      "imigracao": 49.8,
+      "diplomacia": 29.0,
+      "intervencao": 74.5,
+      "economia": 52.4,
+      "controle": 62.7,
+      "comercio": 68.1,
+      "religiao": 77.4,
+      "moral": 59.8,
+      "tecnologia": 50.0
+    }
+  },
+  {
+    "partyId": "parti-federaliste-europeen-1974",
+    "vector": {
+      "estrutura": 48.6,
+      "representacao": 69.2,
+      "poder": 53.2,
+      "imigracao": 35.5,
+      "diplomacia": 33.6,
+      "intervencao": 49.4,
+      "economia": 69.1,
+      "controle": 56.7,
+      "comercio": 58.6,
+      "religiao": 82.1,
+      "moral": 55.0,
+      "tecnologia": 28.8
+    }
+  },
+  {
+    "partyId": "mouvement-federaliste-europeen-1974",
+    "vector": {
+      "estrutura": 72.4,
+      "representacao": 64.4,
+      "poder": 42.5,
+      "imigracao": 40.8,
+      "diplomacia": 37.3,
+      "intervencao": 62.6,
+      "economia": 46.5,
+      "controle": 72.2,
+      "comercio": 56.2,
+      "religiao": 72.4,
+      "moral": 67.2,
+      "tecnologia": 34.9
+    }
+  },
+  {
+    "partyId": "union-pour-democratie-republique-1969",
+    "vector": {
+      "estrutura": 50.0,
+      "representacao": 50.0,
+      "poder": 50.0,
+      "imigracao": 50.0,
+      "diplomacia": 50.0,
+      "intervencao": 50.0,
+      "economia": 50.0,
+      "controle": 50.0,
+      "comercio": 50.0,
+      "religiao": 50.0,
+      "moral": 50.0,
+      "tecnologia": 50.0
+    }
+  },
+  {
+    "partyId": "centre-democrate-1969",
+    "vector": {
+      "estrutura": 43.8,
+      "representacao": 68.0,
+      "poder": 63.9,
+      "imigracao": 63.8,
+      "diplomacia": 53.3,
+      "intervencao": 37.1,
+      "economia": 50.6,
+      "controle": 63.6,
+      "comercio": 71.7,
+      "religiao": 62.2,
+      "moral": 45.2,
+      "tecnologia": 65.5
+    }
+  },
+  {
+    "partyId": "section-francaise-internationale-ouvriere-1969",
+    "vector": {
+      "estrutura": 51.0,
+      "representacao": 79.9,
+      "poder": 54.4,
+      "imigracao": 66.4,
+      "diplomacia": 44.4,
+      "intervencao": 56.7,
+      "economia": 58.4,
+      "controle": 59.1,
+      "comercio": 47.9,
+      "religiao": 78.6,
+      "moral": 49.0,
+      "tecnologia": 40.3
+    }
+  },
+  {
+    "partyId": "parti-comuniste-frances-1969",
+    "vector": {
+      "estrutura": 31.6,
+      "representacao": 61.7,
+      "poder": 54.1,
+      "imigracao": 32.4,
+      "diplomacia": 54.0,
+      "intervencao": 69.8,
+      "economia": 56.8,
+      "controle": 73.4,
+      "comercio": 72.9,
+      "religiao": 67.9,
+      "moral": 40.3,
+      "tecnologia": 61.8
+    }
+  },
+  {
+    "partyId": "ligue-communiste-1969",
+    "vector": {
+      "estrutura": 35.1,
+      "representacao": 58.1,
+      "poder": 53.0,
+      "imigracao": 38.3,
+      "diplomacia": 38.5,
+      "intervencao": 61.4,
+      "economia": 67.5,
+      "controle": 69.9,
+      "comercio": 64.5,
+      "religiao": 71.4,
+      "moral": 45.1,
+      "tecnologia": 55.8
+    }
+  },
+  {
+    "partyId": "parti-socialiste-unifie-1969",
+    "vector": {
+      "estrutura": 45.0,
+      "representacao": 67.4,
+      "poder": 29.0,
+      "imigracao": 37.9,
+      "diplomacia": 27.8,
+      "intervencao": 76.9,
+      "economia": 75.8,
+      "controle": 66.3,
+      "comercio": 49.0,
+      "religiao": 77.4,
+      "moral": 58.6,
+      "tecnologia": 37.1
+    }
+  },
+  {
+    "partyId": "union-pour-la-cinquieme-republique-1965",
+    "vector": {
+      "estrutura": 50.0,
+      "representacao": 50.0,
+      "poder": 50.0,
+      "imigracao": 50.0,
+      "diplomacia": 50.0,
+      "intervencao": 50.0,
+      "economia": 50.0,
+      "controle": 50.0,
+      "comercio": 50.0,
+      "religiao": 50.0,
+      "moral": 50.0,
+      "tecnologia": 50.0
+    }
+  },
+  {
+    "partyId": "federation-de-la-gauche-democrate-et-socialiste-1965",
+    "vector": {
+      "estrutura": 50.0,
+      "representacao": 50.0,
+      "poder": 50.0,
+      "imigracao": 50.0,
+      "diplomacia": 50.0,
+      "intervencao": 50.0,
+      "economia": 50.0,
+      "controle": 50.0,
+      "comercio": 50.0,
+      "religiao": 50.0,
+      "moral": 50.0,
+      "tecnologia": 50.0
+    }
+  },
+  {
+    "partyId": "mouvement-republicain-populaire-1965",
+    "vector": {
+      "estrutura": 50.0,
+      "representacao": 50.0,
+      "poder": 50.0,
+      "imigracao": 50.0,
+      "diplomacia": 50.0,
+      "intervencao": 50.0,
+      "economia": 50.0,
+      "controle": 50.0,
+      "comercio": 50.0,
+      "religiao": 50.0,
+      "moral": 50.0,
+      "tecnologia": 50.0
+    }
+  },
+  {
+    "partyId": "comites-tixier-vignancour-1965",
+    "vector": {
+      "estrutura": 50.0,
+      "representacao": 50.0,
+      "poder": 50.0,
+      "imigracao": 50.0,
+      "diplomacia": 50.0,
+      "intervencao": 50.0,
+      "economia": 50.0,
+      "controle": 50.0,
+      "comercio": 50.0,
+      "religiao": 50.0,
+      "moral": 50.0,
+      "tecnologia": 50.0
+    }
+  },
+  {
+    "partyId": "parti-republicain-radical-socialiste-1965",
+    "vector": {
+      "estrutura": 58.1,
+      "representacao": 82.3,
+      "poder": 46.0,
+      "imigracao": 71.0,
+      "diplomacia": 54.5,
+      "intervencao": 43.1,
+      "economia": 49.4,
+      "controle": 71.9,
+      "comercio": 59.8,
+      "religiao": 70.6,
+      "moral": 45.2,
+      "tecnologia": 51.2
+    }
+  },
+  {
+    "partyId": "union-pour-la-nouvelle-republique-1958",
+    "vector": {
+      "estrutura": 50.0,
+      "representacao": 50.0,
+      "poder": 50.0,
+      "imigracao": 50.0,
+      "diplomacia": 50.0,
+      "intervencao": 50.0,
+      "economia": 50.0,
+      "controle": 50.0,
+      "comercio": 50.0,
+      "religiao": 50.0,
+      "moral": 50.0,
+      "tecnologia": 50.0
+    }
+  },
+  {
+    "partyId": "parti-comuniste-frances-1958",
+    "vector": {
+      "estrutura": 39.9,
+      "representacao": 59.3,
+      "poder": 44.6,
+      "imigracao": 37.1,
+      "diplomacia": 51.6,
+      "intervencao": 59.0,
+      "economia": 50.8,
+      "controle": 53.2,
+      "comercio": 59.8,
+      "religiao": 64.3,
+      "moral": 41.5,
+      "tecnologia": 61.8
+    }
+  },
+  {
+    "partyId": "union-des-forces-democratiques-1958",
+    "vector": {
+      "estrutura": 52.1,
+      "representacao": 77.5,
+      "poder": 46.0,
+      "imigracao": 64.0,
+      "diplomacia": 39.7,
+      "intervencao": 48.3,
+      "economia": 39.3,
+      "controle": 53.1,
+      "comercio": 40.7,
+      "religiao": 59.5,
+      "moral": 62.1,
+      "tecnologia": 55.8
+    }
+  },
+  {
+    "partyId": "section-francaise-internationale-ouvriere-4e-republique",
+    "vector": {
+      "estrutura": 34.3,
+      "representacao": 74.0,
+      "poder": 58.0,
+      "imigracao": 46.2,
+      "diplomacia": 24.2,
+      "intervencao": 67.4,
+      "economia": 67.5,
+      "controle": 69.9,
+      "comercio": 63.3,
+      "religiao": 64.3,
+      "moral": 46.7,
+      "tecnologia": 61.8
+    }
+  },
+  {
+    "partyId": "centre-national-independants-paysans-4e-republique",
+    "vector": {
+      "estrutura": 37.9,
+      "representacao": 64.4,
+      "poder": 65.1,
+      "imigracao": 57.6,
+      "diplomacia": 53.8,
+      "intervencao": 54.1,
+      "economia": 47.0,
+      "controle": 46.8,
+      "comercio": 32.7,
+      "religiao": 54.4,
+      "moral": 40.8,
+      "tecnologia": 58.3
+    }
+  },
+  {
+    "partyId": "mouvement-republicain-populaire-gprf-1946",
+    "vector": {
+      "estrutura": 49.8,
+      "representacao": 59.7,
+      "poder": 59.1,
+      "imigracao": 59.3,
+      "diplomacia": 47.9,
+      "intervencao": 56.5,
+      "economia": 57.2,
+      "controle": 52.0,
+      "comercio": 59.8,
+      "religiao": 59.5,
+      "moral": 63.3,
+      "tecnologia": 57.1
+    }
+  },
+  {
+    "partyId": "revolution-nationale-etat-francais-1940",
+    "vector": {
+      "estrutura": 17.5,
+      "representacao": 25.7,
+      "poder": 81.4,
+      "imigracao": 77.7,
+      "diplomacia": 80.2,
+      "intervencao": 13.8,
+      "economia": 56.6,
+      "controle": 82.6,
+      "comercio": 83.6,
+      "religiao": 48.6,
+      "moral": 26.8,
+      "tecnologia": 68.9
+    }
   }
 ]

@@ -1,0 +1,50 @@
+{
+  "partido-socialista-franca-1988": {
+    "pt": "PS na reeleição Mitterrand 1988 (~34,1%), defendeu cohabitation, justiça social, laicidade, paz e continuidade reformista antes da vitória no segundo turno contra Chirac.",
+    "en": "PS in Mitterrand's 1988 re-election (~34.1%) advocated cohabitation, social justice, secularism, peace and reformist continuity before run-off victory against Chirac.",
+    "fr": "PS lors de la réélection Mitterrand 1988 (~34,1 %), défendait la cohabitation, la justice sociale, la laïcité, la paix et la continuité réformiste avant la victoire au second tour contre Chirac.",
+    "calibration": "Pratique : président sortant, premier tour gagné ; ideias : PS mitterrandien pré-1993. Differencier de PS Jospin 1995/2002."
+  },
+  "rassemblement-pour-la-republique-1988": {
+    "pt": "RPR na candidatura Chirac 1988 (~19,9%), PM sortant, defendeu gaullismo, ordem republicana, coesão social, laicidade e ruptura com Mitterrand no segundo turno.",
+    "en": "RPR in Chirac's 1988 run (~19.9%), outgoing PM, advocated Gaullism, republican order, social cohesion, secularism and a break with Mitterrand in the run-off.",
+    "fr": "RPR lors de la candidature Chirac 1988 (~19,9 %), premier ministre sortant, défendait le gaullisme, l'ordre républicain, la cohésion sociale, la laïcité et la rupture avec Mitterrand au second tour.",
+    "calibration": "Pratique : cohabitation Chirac/Mitterrand ; ideias : RPR pré-1995. Differencier de RPR 1995 triangulaire et 2002 réélection."
+  },
+  "union-democratique-francaise-1988": {
+    "pt": "UDF na candidatura Barre 1988 (~16,6%), ex-PM, defendeu estabilidade, ordem moral republicano, liberalização moderada, laicidade e centro-direita de gestão.",
+    "en": "UDF in Barre's 1988 run (~16.6%), former PM, advocated stability, republican moral order, moderate liberalisation, secularism and a managerial centre-right.",
+    "fr": "UDF lors de la candidature Barre 1988 (~16,6 %), ancien premier ministre, défendait la stabilité, l'ordre moral républicain, la libéralisation modérée, la laïcité et un centre-droit de gestion.",
+    "calibration": "Pratique : concurrence Barre/Chirac à droite ; ideias : UDF barriste. Differencier de UDF Balladur 1995 et Bayrou 2002."
+  },
+  "front-national-1988": {
+    "pt": "FN de Jean-Marie Le Pen em 1988 (~14,4%), defendeu preferência nacional, imigração restrita, ordem, euroceticismo e linha identitária antes do score de 1995.",
+    "en": "Jean-Marie Le Pen's FN in 1988 (~14.4%) advocated national preference, restrictive immigration, order, Euroscepticism and an identity line before the 1995 score.",
+    "fr": "FN de Jean-Marie Le Pen en 1988 (~14,4 %), défendait la préférence nationale, l'immigration restrictive, l'ordre, l'euro-scepticisme et une ligne identitaire avant le score de 1995.",
+    "calibration": "Pratique : ~14% premier tour ; ideias : FN pré-1995. Differencier de FN 1995 et 2002 second tour."
+  },
+  "parti-comuniste-frances-1988": {
+    "pt": "PCF na candidatura Lajoinie 1988 (~6,8%), defendeu comunismo renovado, antifascismo, laicidade, paz e serviços públicos contra Le Pen e a cohabitation.",
+    "en": "PCF in Lajoinie's 1988 run (~6.8%) advocated renewed communism, anti-fascism, secularism, peace and public services against Le Pen and cohabitation.",
+    "fr": "PCF lors de la candidature Lajoinie 1988 (~6,8 %), défendait le communisme renouvelé, l'antifascisme, la laïcité, la paix et les services publics contre Le Pen et la cohabitation.",
+    "calibration": "Pratique : score PCF encore élevé ; ideias : Lajoinie secrétaire général. Differencier de PCF Hue 1995/2002."
+  },
+  "les-verts-1988": {
+    "pt": "Les Verts na candidatura Waechter 1988 (~3,8%), primeira grande campagne verde presidencial, defendeu ecologia política, laicidade, paz e regionalismo antes de Voynet 1995.",
+    "en": "Les Verts in Waechter's 1988 run (~3.8%), first major green presidential campaign, advocated political ecology, secularism, peace and regionalism before Voynet in 1995.",
+    "fr": "Les Verts lors de la candidature Waechter 1988 (~3,8 %), première grande campagne verte présidentielle, défendait l'écologie politique, la laïcité, la paix et le régionalisme avant Voynet 1995.",
+    "calibration": "Pratique : Waechter fondateur ; ideias : Verts indépendants du PS. Differencier de Les Verts 1995 Voynet et 2002 Mamère."
+  },
+  "nouvelle-gauche-socialiste-ecologiste-1988": {
+    "pt": "NGSEA de Juquin 1988 (~2,1%), dissidência renovadora do PCF, defendeu ecologia, democracia interna, laicidade, antifascismo e esquerda comunista alternativa.",
+    "en": "Juquin's 1988 NGSEA (~2.1%), a reformist PCF split, advocated ecology, internal democracy, secularism, anti-fascism and an alternative communist left.",
+    "fr": "NGSEA de Juquin 1988 (~2,1 %), dissidence rénovatrice du PCF, défendait l'écologie, la démocratie interne, la laïcité, l'antifascisme et une gauche communiste alternative.",
+    "calibration": "Pratique : courte existence 1987-1989 ; ideias : Juquin rénovateur. Differencier nettement du PCF Lajoinie 1988."
+  },
+  "parti-des-travailleurs-1988": {
+    "pt": "Parti des travailleurs de Boussel 1988 (~0,4%), trotskismo lambertista, defendeu autogestão, oposição à OTAN/UE, laicidade e revolução operária independente do PCF.",
+    "en": "Boussel's 1988 Workers' Party (~0.4%), Lambertist Trotskyism, advocated self-management, opposition to NATO/EU, secularism and workers' revolution independent of the PCF.",
+    "fr": "Parti des travailleurs de Boussel 1988 (~0,4 %), trotskisme lambertiste, défendait l'autogestion, l'opposition à l'OTAN/UE, la laïcité et la révolution ouvrière indépendante du PCF.",
+    "calibration": "Pratique : marginal ; ideias : Lambert pré-Gluckstein. Proche du PT 2002 mais plus révolutionnaire en 1988."
+  }
+}

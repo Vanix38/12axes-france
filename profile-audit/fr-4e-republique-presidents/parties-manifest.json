@@ -1,0 +1,34 @@
+{
+  "_comment": "Snapshots partis pour les présidences Auriol (SFIO) et Coty (CNIP).",
+  "batchSize": 4,
+  "parties": [
+    {
+      "id": "section-francaise-internationale-ouvriere-4e-republique",
+      "name": "Secção Francesa da Internacional Operária (SFIO) (IV República)",
+      "nameFr": "Section française de l'Internationale ouvrière (SFIO) (IVe République)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1946–1969",
+      "religions": [],
+      "commonsFile": "SFIO.svg",
+      "logoCopyFrom": "section-francaise-internationale-ouvriere-1969",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:SFIO.svg",
+      "candidates": ["vincent-auriol"]
+    },
+    {
+      "id": "centre-national-independants-paysans-4e-republique",
+      "name": "Centro Nacional de Independentes e Camponeses (CNIP) (IV República)",
+      "nameFr": "Centre national des indépendants et paysans (CNIP) (IVe République)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "1949–1976",
+      "religions": [],
+      "commonsFile": "Logo CNIP.svg",
+      "logoCopyFrom": "federation-nationale-republicains-independants-1974",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_CNIP.svg",
+      "candidates": ["rene-coty"]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "_comment": "Présidentielle FR 1969 — 7 candidats (décision CC 69-13 PDR). Nouveaux profils : Defferre, Ducatel, Duclos, Poher, Pompidou, Rocard.",
+  "electionYear": 1969,
+  "batchSize": 6,
+  "existingCandidates": [
+    { "id": "alain-krivine", "partyId": "ligue-communiste-1969" }
+  ],
+  "candidates": [
+    {
+      "id": "gaston-defferre",
+      "name": "Gaston Defferre",
+      "role": {
+        "pt": "Candidato SFIO em 1969",
+        "en": "1969 SFIO presidential candidate",
+        "fr": "Candidat SFIO à la présidentielle 1969"
+      },
+      "lifespan": "1910–1986",
+      "religions": [],
+      "commonsTitle": "Gaston Defferre",
+      "partyId": "section-francaise-internationale-ouvriere-1969"
+    },
+    {
+      "id": "louis-ducatel",
+      "name": "Louis Ducatel",
+      "role": {
+        "pt": "Candidato independente DVG em 1969",
+        "en": "1969 unaffiliated DVG presidential candidate",
+        "fr": "Candidat divers gauche sans étiquette à la présidentielle 1969"
+      },
+      "lifespan": "1902–1989",
+      "religions": [],
+      "commonsTitle": "Louis Ducatel",
+      "partyId": null
+    },
+    {
+      "id": "jacques-duclos",
+      "name": "Jacques Duclos",
+      "role": {
+        "pt": "Candidato PCF em 1969",
+        "en": "1969 PCF presidential candidate",
+        "fr": "Candidat PCF à la présidentielle 1969"
+      },
+      "lifespan": "1896–1975",
+      "religions": [],
+      "commonsTitle": "Jacques Duclos",
+      "partyId": "parti-comuniste-frances-1969"
+    },
+    {
+      "id": "alain-poher",
+      "name": "Alain Poher",
+      "role": {
+        "pt": "Candidato Centre démocrate em 1969",
+        "en": "1969 Centre démocrate presidential candidate",
+        "fr": "Candidat Centre démocrate à la présidentielle 1969"
+      },
+      "lifespan": "1909–1996",
+      "religions": ["catholic"],
+      "commonsTitle": "Alain Poher",
+      "partyId": "centre-democrate-1969"
+    },
+    {
+      "id": "georges-pompidou",
+      "name": "Georges Pompidou",
+      "role": {
+        "pt": "Candidato UDR em 1969",
+        "en": "1969 UDR presidential candidate",
+        "fr": "Candidat UDR à la présidentielle 1969"
+      },
+      "lifespan": "1911–1974",
+      "religions": ["catholic"],
+      "commonsTitle": "Georges Pompidou",
+      "partyId": "union-pour-democratie-republique-1969"
+    },
+    {
+      "id": "michel-rocard",
+      "name": "Michel Rocard",
+      "role": {
+        "pt": "Candidato PSU em 1969",
+        "en": "1969 PSU presidential candidate",
+        "fr": "Candidat PSU à la présidentielle 1969"
+      },
+      "lifespan": "1930–2016",
+      "religions": [],
+      "commonsTitle": "Michel Rocard",
+      "partyId": "parti-socialiste-unifie-1969"
+    }
+  ]
+}

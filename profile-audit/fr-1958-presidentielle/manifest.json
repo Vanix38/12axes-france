@@ -1,0 +1,36 @@
+{
+  "_comment": "Présidentielle FR 1958 — 3 candidats (décision CC 58-1 PDR, scrutin indirect). Nouveaux profils : Marrane, Châtelet.",
+  "electionYear": 1958,
+  "batchSize": 4,
+  "existingCandidates": [
+    { "id": "charles-de-gaulle", "partyId": "union-pour-la-nouvelle-republique-1958" }
+  ],
+  "candidates": [
+    {
+      "id": "georges-marrane",
+      "name": "Georges Marrane",
+      "role": {
+        "pt": "Candidato PCF em 1958",
+        "en": "1958 PCF presidential candidate",
+        "fr": "Candidat PCF à la présidentielle 1958"
+      },
+      "lifespan": "1884–1974",
+      "religions": [],
+      "commonsTitle": "Georges Marrane",
+      "partyId": "parti-comuniste-frances-1958"
+    },
+    {
+      "id": "albert-chatelet",
+      "name": "Albert Châtelet",
+      "role": {
+        "pt": "Candidato UFD em 1958",
+        "en": "1958 UFD presidential candidate",
+        "fr": "Candidat UFD à la présidentielle 1958"
+      },
+      "lifespan": "1883–1960",
+      "religions": [],
+      "commonsTitle": "Albert Châtelet",
+      "partyId": "union-des-forces-democratiques-1958"
+    }
+  ]
+}

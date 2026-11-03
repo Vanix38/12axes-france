@@ -1,0 +1,63 @@
+{
+  "_comment": "Présidentielle FR 1965 — 6 candidats (décision CC 65-3 PDR). Nouveaux profils : Barbu, Lecanuet, Marcilhacy, Tixier-Vignancour.",
+  "electionYear": 1965,
+  "batchSize": 4,
+  "existingCandidates": [
+    { "id": "charles-de-gaulle", "partyId": "union-pour-la-cinquieme-republique-1965" },
+    { "id": "francois-mitterrand", "partyId": "federation-de-la-gauche-democrate-et-socialiste-1965" }
+  ],
+  "candidates": [
+    {
+      "id": "marcel-barbu",
+      "name": "Marcel Barbu",
+      "role": {
+        "pt": "Candidato autónomo em 1965",
+        "en": "1965 unaffiliated presidential candidate",
+        "fr": "Candidat autonome à la présidentielle 1965"
+      },
+      "lifespan": "1904–1991",
+      "religions": [],
+      "commonsTitle": "Marcel Barbu",
+      "partyId": null
+    },
+    {
+      "id": "jean-lecanuet",
+      "name": "Jean Lecanuet",
+      "role": {
+        "pt": "Candidato MRP em 1965",
+        "en": "1965 MRP presidential candidate",
+        "fr": "Candidat MRP à la présidentielle 1965"
+      },
+      "lifespan": "1920–1993",
+      "religions": ["catholic"],
+      "commonsTitle": "Jean Lecanuet",
+      "partyId": "mouvement-republicain-populaire-1965"
+    },
+    {
+      "id": "pierre-marcilhacy",
+      "name": "Pierre Marcilhacy",
+      "role": {
+        "pt": "Candidato radical em 1965",
+        "en": "1965 Radical Party presidential candidate",
+        "fr": "Candidat radical à la présidentielle 1965"
+      },
+      "lifespan": "1920–2012",
+      "religions": [],
+      "commonsTitle": "Pierre Marcilhacy",
+      "partyId": "parti-republicain-radical-socialiste-1965"
+    },
+    {
+      "id": "jean-louis-tixier-vignancour",
+      "name": "Jean-Louis Tixier-Vignancour",
+      "role": {
+        "pt": "Candidato comités T.V. em 1965",
+        "en": "1965 Tixier-Vignancour committees presidential candidate",
+        "fr": "Candidat des comités T.V. à la présidentielle 1965"
+      },
+      "lifespan": "1898–1980",
+      "religions": ["catholic"],
+      "commonsTitle": "Jean-Louis Tixier-Vignancour",
+      "partyId": "comites-tixier-vignancour-1965"
+    }
+  ]
+}

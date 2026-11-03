@@ -1,0 +1,107 @@
+{
+  "_comment": "10 dirigeants avant Auriol (1947). existingCandidates = déjà audités au catalogue.",
+  "batchSize": 10,
+  "existingCandidates": [
+    {
+      "id": "charles-de-gaulle",
+      "partyId": null,
+      "office": "Président du GPRF (1944–1946)",
+      "note": "Sans étiquette partidaire — présidence d'union nationale"
+    },
+    {
+      "id": "philippe-petain",
+      "partyId": "revolution-nationale-etat-francais-1940",
+      "office": "Chef de l'État français (1940–1944)"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "leon-blum",
+      "name": "Léon Blum",
+      "role": { "pt": "Chefe GPRF 1946–47", "en": "GPRF head 1946–47", "fr": "Chef du GPRF 1946–47" },
+      "lifespan": "1872–1950",
+      "religions": ["judaism"],
+      "commonsTitle": "Léon Blum",
+      "contextYear": 1946,
+      "contextInstitution": "GPRF (décembre 1946 – janvier 1947)",
+      "partyId": "section-francaise-internationale-ouvriere-4e-republique"
+    },
+    {
+      "id": "georges-bidault",
+      "name": "Georges Bidault",
+      "role": { "pt": "Chefe GPRF 1946", "en": "GPRF head 1946", "fr": "Chef du GPRF 1946" },
+      "lifespan": "1899–1983",
+      "religions": ["catholic"],
+      "commonsTitle": "Georges Bidault",
+      "contextYear": 1946,
+      "contextInstitution": "GPRF (juin – décembre 1946)",
+      "partyId": "mouvement-republicain-populaire-gprf-1946"
+    },
+    {
+      "id": "felix-gouin",
+      "name": "Félix Gouin",
+      "role": { "pt": "Chefe GPRF 1946", "en": "GPRF head 1946", "fr": "Chef du GPRF 1946" },
+      "lifespan": "1884–1977",
+      "religions": [],
+      "commonsTitle": "Félix Gouin",
+      "contextYear": 1946,
+      "contextInstitution": "GPRF (janvier – juin 1946)",
+      "partyId": "section-francaise-internationale-ouvriere-4e-republique"
+    },
+    {
+      "id": "albert-lebrun",
+      "name": "Albert Lebrun",
+      "role": { "pt": "Presidente III República", "en": "Third Republic president", "fr": "Président IIIe République" },
+      "lifespan": "1871–1950",
+      "religions": [],
+      "commonsTitle": "Albert Lebrun",
+      "contextYear": 1936,
+      "contextInstitution": "IIIe République (présidence 1932–1940)",
+      "partyId": "partido-radical-franca"
+    },
+    {
+      "id": "paul-doumer",
+      "name": "Paul Doumer",
+      "role": { "pt": "Presidente da França", "en": "President of France", "fr": "Président de la République" },
+      "lifespan": "1857–1932",
+      "religions": ["catholic"],
+      "commonsTitle": "Paul Doumer",
+      "contextYear": 1931,
+      "contextInstitution": "IIIe République (présidence 1931–1932)",
+      "partyId": "partido-radical-franca"
+    },
+    {
+      "id": "gaston-doumergue",
+      "name": "Gaston Doumergue",
+      "role": { "pt": "Presidente da França", "en": "President of France", "fr": "Président de la République" },
+      "lifespan": "1863–1937",
+      "religions": [],
+      "commonsTitle": "Gaston Doumergue",
+      "contextYear": 1926,
+      "contextInstitution": "IIIe République (présidence 1924–1931)",
+      "partyId": "partido-radical-franca"
+    },
+    {
+      "id": "alexandre-millerand",
+      "name": "Alexandre Millerand",
+      "role": { "pt": "Presidente da França", "en": "President of France", "fr": "Président de la République" },
+      "lifespan": "1859–1943",
+      "religions": [],
+      "commonsTitle": "Alexandre Millerand",
+      "contextYear": 1922,
+      "contextInstitution": "IIIe République (présidence 1920–1924)",
+      "partyId": "partido-radical-franca"
+    },
+    {
+      "id": "paul-deschanel",
+      "name": "Paul Deschanel",
+      "role": { "pt": "Presidente da França", "en": "President of France", "fr": "Président de la République" },
+      "lifespan": "1855–1922",
+      "religions": ["catholic"],
+      "commonsTitle": "Paul Deschanel",
+      "contextYear": 1920,
+      "contextInstitution": "IIIe République (présidence 1920)",
+      "partyId": "partido-radical-franca"
+    }
+  ]
+}

@@ -4688,5 +4688,201 @@
       "en": "",
       "fr": ""
     }
+  },
+  {
+    "personalityId": "raymond-barre",
+    "title": {
+      "pt": "Da inflação à competitividade",
+      "en": "From Inflation to Competitiveness",
+      "fr": "De l'inflation à la compétitivité"
+    },
+    "year": 1982,
+    "url": {
+      "pt": "",
+      "en": "",
+      "fr": ""
+    }
+  },
+  {
+    "personalityId": "valery-giscard-destaing",
+    "title": {
+      "pt": "Passions e palavras",
+      "en": "Passions and Words",
+      "fr": "Passions et paroles"
+    },
+    "year": 1994,
+    "url": {
+      "pt": "",
+      "en": "",
+      "fr": ""
+    }
+  },
+  {
+    "personalityId": "georges-marchais",
+    "title": {
+      "pt": "Mudar de rumo",
+      "en": "Change Course",
+      "fr": "Changer de cap"
+    },
+    "year": 1980,
+    "url": {
+      "pt": "",
+      "en": "",
+      "fr": ""
+    }
+  },
+  {
+    "personalityId": "michel-debre",
+    "title": {
+      "pt": "O regime parlamentar francês",
+      "en": "The French Parliamentary Regime",
+      "fr": "Le Régime parlementaire français"
+    },
+    "year": 1957,
+    "url": {
+      "pt": "",
+      "en": "",
+      "fr": ""
+    }
+  },
+  {
+    "personalityId": "rene-dumont",
+    "title": {
+      "pt": "O futuro está na ponta dos nossos garfos",
+      "en": "The Future Lies at the End of Our Forks",
+      "fr": "L'Avenir est au bout de nos fourches"
+    },
+    "year": 1974,
+    "url": {
+      "pt": "",
+      "en": "",
+      "fr": ""
+    }
+  },
+  {
+    "personalityId": "alain-krivine",
+    "title": {
+      "pt": "A farsa eleitoral",
+      "en": "The Electoral Farce",
+      "fr": "La Farce électorale"
+    },
+    "year": 1969,
+    "url": {
+      "pt": "",
+      "en": "",
+      "fr": ""
+    }
+  },
+  {
+    "personalityId": "georges-pompidou",
+    "title": {
+      "pt": "Antologia poética",
+      "en": "Poetry Anthology",
+      "fr": "Anthologie poétique"
+    },
+    "year": 1961,
+    "url": {
+      "pt": "",
+      "en": "",
+      "fr": ""
+    }
+  },
+  {
+    "personalityId": "michel-rocard",
+    "title": {
+      "pt": "O PSU e a estratégia da esquerda",
+      "en": "The PSU and Left Strategy",
+      "fr": "Le PSU et la stratégie de la gauche"
+    },
+    "year": 1969,
+    "url": {
+      "pt": "",
+      "en": "",
+      "fr": ""
+    }
+  },
+  {
+    "personalityId": "gaston-defferre",
+    "title": {
+      "pt": "Face ao fluxo",
+      "en": "Facing the Flow",
+      "fr": "Face au flux"
+    },
+    "year": 1965,
+    "url": {
+      "pt": "",
+      "en": "",
+      "fr": ""
+    }
+  },
+  {
+    "personalityId": "jacques-duclos",
+    "title": {
+      "pt": "O futuro do comunismo",
+      "en": "The Future of Communism",
+      "fr": "L'Avenir du communisme"
+    },
+    "year": 1964,
+    "url": {
+      "pt": "",
+      "en": "",
+      "fr": ""
+    }
+  },
+  {
+    "personalityId": "marcel-barbu",
+    "title": {
+      "pt": "Revolução 89 e o amanhã",
+      "en": "Revolution 89 and Tomorrow",
+      "fr": "Révolution 89 et demain"
+    },
+    "year": 1968,
+    "url": {
+      "pt": "",
+      "en": "",
+      "fr": ""
+    }
+  },
+  {
+    "personalityId": "jean-lecanuet",
+    "title": {
+      "pt": "A Europa das esperanças",
+      "en": "The Europe of Hopes",
+      "fr": "L'Europe des espérances"
+    },
+    "year": 1965,
+    "url": {
+      "pt": "",
+      "en": "",
+      "fr": ""
+    }
+  },
+  {
+    "personalityId": "pierre-marcilhacy",
+    "title": {
+      "pt": "O radicalismo republicano",
+      "en": "Republican Radicalism",
+      "fr": "Le radicalisme républicain"
+    },
+    "year": 1965,
+    "url": {
+      "pt": "",
+      "en": "",
+      "fr": ""
+    }
+  },
+  {
+    "personalityId": "jean-louis-tixier-vignancour",
+    "title": {
+      "pt": "Cinquenta e dois anos de uma vida francesa",
+      "en": "Fifty-Two Years of a French Life",
+      "fr": "Cinquante-deux ans d'une vie française"
+    },
+    "year": 1971,
+    "url": {
+      "pt": "",
+      "en": "",
+      "fr": ""
+    }
   }
 ]
