@@ -1,5 +1,6 @@
 // Dicionnaire de l'interface : le produit n'existe qu'en français (à la racine /).
 import type { PersonalityCategory, ProfileDimension } from '../types/quiz';
+import { publicPathPrefix } from '../utils/publicPath';
 
 export type Lang = 'fr';
 
@@ -13,12 +14,13 @@ export const LANG: Lang = 'fr';
 
 /** Chemin de l'accueil. */
 export function homePath(_lang: Lang = LANG): string {
-  return '/';
+  const prefix = publicPathPrefix();
+  return prefix ? `${prefix}/` : '/';
 }
 
-/** Préfixe des catalogues statiques : aucun (le français vit à la racine). */
+/** Préfixe URL des catalogues (vide à la racine du domaine, ex. `/repo` sur GitHub Pages). */
 export function catalogPathPrefix(_lang: Lang = LANG): string {
-  return '';
+  return publicPathPrefix();
 }
 
 /** Langue des catalogues/quiz dans l'API. */
