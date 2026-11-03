@@ -1426,5 +1426,59 @@
     "name": "Europe Écologie Les Verts (2012)",
     "category": "Parti",
     "description": "EELV lors de la candidature Eva Joly 2012 (~2,3 %), défendait l'écologie, la justice fiscale globale, l'antinucléaire, la laïcité et l'opposition à Sarkozy/Le Pen."
+  },
+  {
+    "id": "partido-socialista-franca-2007",
+    "name": "Parti socialiste (2007)",
+    "category": "Parti",
+    "description": "PS lors de la campagne Ségolène Royal 2007, défendait la participation citoyenne, l'écologie, la laïcité, la réforme institutionnelle et la social-démocratie moderne avant le quinquennat Hollande."
+  },
+  {
+    "id": "ump-2007",
+    "name": "Union pour un mouvement populaire (2007)",
+    "category": "Parti",
+    "description": "UMP lors de la candidature Sarkozy 2007, défendait la rupture, l'ordre, l'identité nationale, la réforme économique, l'atlantisme et une droite assertive avant le quinquennat."
+  },
+  {
+    "id": "front-national-2007",
+    "name": "Front national (2007)",
+    "category": "Parti",
+    "description": "FN de Jean-Marie Le Pen en 2007 (~10 %), défendait la préférence nationale, l'immigration zéro, l'euro-scepticisme dur, l'ordre et une ligne identitaire maximaliste avant Marine."
+  },
+  {
+    "id": "union-democratique-francaise-2007",
+    "name": "Union pour la démocratie française (2007)",
+    "category": "Parti",
+    "description": "UDF de Bayrou 2007 (~18 %), défendait le centre chrétien-libéral, la morale républicaine, l'éducation, la laïcité et la troisième voie avant la création du MoDem."
+  },
+  {
+    "id": "parti-comuniste-frances-2007",
+    "name": "Parti communiste français (2007)",
+    "category": "Parti",
+    "description": "PCF lors de la candidature Buffet 2007, défendait le communisme de base, l'antifascisme, la laïcité, la paix, les services publics et un front anti-Sarkozy/Le Pen."
+  },
+  {
+    "id": "ligue-communiste-revolutionnaire-2007",
+    "name": "Ligue communiste révolutionnaire (2007)",
+    "category": "Parti",
+    "description": "LCR de Besancenot 2007, trotskiste révolutionnaire, défendait la 6e République, l'anticapitalisme, l'internationalisme et l'opposition à l'UE néolibérale avant le NPA."
+  },
+  {
+    "id": "mouvement-pour-la-france-2007",
+    "name": "Mouvement pour la France (2007)",
+    "category": "Parti",
+    "description": "MPF de Philippe de Villiers 2007, défendait la souveraineté, l'identité chrétienne, l'euro-scepticisme, la tradition et l'opposition à l'adhésion turque."
+  },
+  {
+    "id": "chasse-peche-nature-traditions-2007",
+    "name": "Chasse, pêche, nature et traditions (2007)",
+    "category": "Parti",
+    "description": "CPNT de Nihous 2007, défendait la ruralité, la chasse/la pêche, les traditions, l'autonomie locale et l'opposition à la bureaucratie européenne."
+  },
+  {
+    "id": "parti-des-travailleurs-2007",
+    "name": "Parti des travailleurs (2007)",
+    "category": "Parti",
+    "description": "Parti des travailleurs de Schivardi 2007, défendait l'autogestion, les services publics locaux, l'opposition à la précarisation et une gauche ouvrière indépendante."
   }
 ]

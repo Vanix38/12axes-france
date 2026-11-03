@@ -9961,5 +9961,98 @@
     "religions": [
       "catholic"
     ]
+  },
+  {
+    "id": "segolene-royal",
+    "name": "Ségolène Royal",
+    "role": "Candidata PS em 2007",
+    "category": "politico",
+    "lifespan": "1953–presente",
+    "description": "Candidata PS de 2007, defendeu participação democrática, ecologia, laicidade, reforma do Estado, europeísmo social e uma esquerda moderna antes da derrota no segundo turno.",
+    "imagePath": "/personalities/portraits/segolene-royal.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/S%C3%A9gol%C3%A8ne_Royal",
+    "imageNote": "Retrato de Ségolène Royal via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "olivier-besancenot",
+    "name": "Olivier Besancenot",
+    "role": "Candidato LCR em 2007",
+    "category": "politico",
+    "lifespan": "1974–presente",
+    "description": "Porta-voz da LCR e candidato de 2007 (~4%), defendeu revolução social, anticapitalismo, internacionalismo, oposição à UE neoliberal e laicidade combativa.",
+    "imagePath": "/personalities/portraits/olivier-besancenot.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Olivier_Besancenot",
+    "imageNote": "Retrato de Olivier Besancenot via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "marie-george-buffet",
+    "name": "Marie-George Buffet",
+    "role": "Candidata PCF em 2007",
+    "category": "politico",
+    "lifespan": "1949–presente",
+    "description": "Secretária-geral do PCF e candidata de 2007, defendeu comunismo democrático, justiça social, laicidade, antifascismo, paz e aliança de esquerda contra Sarkozy e Le Pen.",
+    "imagePath": "/personalities/portraits/marie-george-buffet.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Marie-George_Buffet",
+    "imageNote": "Retrato de Marie-George Buffet via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "philippe-de-villiers",
+    "name": "Philippe de Villiers",
+    "role": "Candidato MPF em 2007",
+    "category": "politico",
+    "lifespan": "1949–presente",
+    "description": "Fundador do MPF e candidato de 2007, defendeu soberania nacional, identidade cristã, euroceticismo, tradição rural e oposição à Turquia na UE.",
+    "imagePath": "/personalities/portraits/philippe-de-villiers.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Philippe_de_Villiers",
+    "imageNote": "Retrato de Philippe de Villiers via Wikimedia Commons.",
+    "religions": [
+      "catholic"
+    ]
+  },
+  {
+    "id": "frederic-nihous",
+    "name": "Frédéric Nihous",
+    "role": "Candidato CPNT em 2007",
+    "category": "politico",
+    "lifespan": "1967–presente",
+    "description": "Candidato CPNT de 2007, defendeu caça, pesca, ruralidade, tradições locais, laicidade rural e oposição à burocracia europeia.",
+    "imagePath": "/personalities/portraits/frederic-nihous.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Nihous",
+    "imageNote": "Retrato de Frédéric Nihous via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "gerard-schivardi",
+    "name": "Gérard Schivardi",
+    "role": "Candidato PT em 2007",
+    "category": "politico",
+    "lifespan": "1950–presente",
+    "description": "Prefeito e candidato do Parti des travailleurs em 2007, defendeu serviços públicos locais, autogestão, oposição à precarização e uma esquerda operária independente.",
+    "imagePath": "/personalities/portraits/gerard-schivardi.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/G%C3%A9rard_Schivardi",
+    "imageNote": "Retrato de Gérard Schivardi via Wikimedia Commons.",
+    "religions": []
+  },
+  {
+    "id": "arlette-laguiller",
+    "name": "Arlette Laguiller",
+    "role": "Porta-voz LO em 2007",
+    "category": "politico",
+    "lifespan": "1940–2025",
+    "description": "Porta-voz histórica da LO e candidata presidencial recorrente até 2007, defendeu revolução operária, anticapitalismo, laicidade e oposição à exploração salarial.",
+    "imagePath": "/personalities/portraits/arlette-laguiller.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Arlette_Laguiller",
+    "imageNote": "Retrato de Arlette Laguiller via Wikimedia Commons.",
+    "religions": []
   }
 ]

@@ -4788,5 +4788,82 @@
     "imageSourceName": "Wikimedia Commons",
     "imageSourceUrl": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Bayrou",
     "imageNote": "Portrait de François Bayrou via Wikimedia Commons."
+  },
+  {
+    "id": "segolene-royal",
+    "name": "Ségolène Royal",
+    "role": "Candidate PS à la présidentielle 2007",
+    "lifespan": "1953–présent",
+    "description": "Candidate PS de 2007, elle a défendu la participation démocratique, l'écologie, la laïcité, la réforme de l'État, l'européisme social et une gauche moderne avant la défaite au second tour.",
+    "imagePath": "/personalities/portraits/segolene-royal.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/S%C3%A9gol%C3%A8ne_Royal",
+    "imageNote": "Portrait de Ségolène Royal via Wikimedia Commons."
+  },
+  {
+    "id": "olivier-besancenot",
+    "name": "Olivier Besancenot",
+    "role": "Candidat LCR à la présidentielle 2007",
+    "lifespan": "1974–présent",
+    "description": "Porte-parole de la LCR et candidat de 2007 (~4 %), il a défendu la révolution sociale, l'anticapitalisme, l'internationalisme, l'opposition à l'UE néolibérale et la laïcité combatrice.",
+    "imagePath": "/personalities/portraits/olivier-besancenot.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Olivier_Besancenot",
+    "imageNote": "Portrait de Olivier Besancenot via Wikimedia Commons."
+  },
+  {
+    "id": "marie-george-buffet",
+    "name": "Marie-George Buffet",
+    "role": "Candidate PCF à la présidentielle 2007",
+    "lifespan": "1949–présent",
+    "description": "Secrétaire générale du PCF et candidate de 2007, elle a défendu le communisme démocratique, la justice sociale, la laïcité, l'antifascisme, la paix et une alliance de gauche contre Sarkozy et Le Pen.",
+    "imagePath": "/personalities/portraits/marie-george-buffet.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Marie-George_Buffet",
+    "imageNote": "Portrait de Marie-George Buffet via Wikimedia Commons."
+  },
+  {
+    "id": "philippe-de-villiers",
+    "name": "Philippe de Villiers",
+    "role": "Candidat MPF à la présidentielle 2007",
+    "lifespan": "1949–présent",
+    "description": "Fondateur du MPF et candidat de 2007, il a défendu la souveraineté nationale, l'identité chrétienne, l'euro-scepticisme, la tradition rurale et l'opposition à la Turquie dans l'UE.",
+    "imagePath": "/personalities/portraits/philippe-de-villiers.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Philippe_de_Villiers",
+    "imageNote": "Portrait de Philippe de Villiers via Wikimedia Commons."
+  },
+  {
+    "id": "frederic-nihous",
+    "name": "Frédéric Nihous",
+    "role": "Candidat CPNT à la présidentielle 2007",
+    "lifespan": "1967–présent",
+    "description": "Candidat CPNT de 2007, il a défendu la chasse, la pêche, la ruralité, les traditions locales, la laïcité rurale et l'opposition à la bureaucratie européenne.",
+    "imagePath": "/personalities/portraits/frederic-nihous.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Nihous",
+    "imageNote": "Portrait de Frédéric Nihous via Wikimedia Commons."
+  },
+  {
+    "id": "gerard-schivardi",
+    "name": "Gérard Schivardi",
+    "role": "Candidat PT à la présidentielle 2007",
+    "lifespan": "1950–présent",
+    "description": "Maire et candidat du Parti des travailleurs en 2007, il a défendu les services publics locaux, l'autogestion, l'opposition à la précarisation et une gauche ouvrière indépendante.",
+    "imagePath": "/personalities/portraits/gerard-schivardi.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/G%C3%A9rard_Schivardi",
+    "imageNote": "Portrait de Gérard Schivardi via Wikimedia Commons."
+  },
+  {
+    "id": "arlette-laguiller",
+    "name": "Arlette Laguiller",
+    "role": "Candidate LO à la présidentielle 2007",
+    "lifespan": "1940–2025",
+    "description": "Porte-parole historique de LO et candidate présidentielle récurrente jusqu'en 2007, elle a défendu la révolution ouvrière, l'anticapitalisme, la laïcité et l'opposition à l'exploitation salariale.",
+    "imagePath": "/personalities/portraits/arlette-laguiller.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Arlette_Laguiller",
+    "imageNote": "Portrait de Arlette Laguiller via Wikimedia Commons."
   }
 ]
