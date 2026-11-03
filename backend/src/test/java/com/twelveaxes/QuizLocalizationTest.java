@@ -99,6 +99,17 @@ class QuizLocalizationTest {
                 .filteredOn(question -> question.id().startsWith("representacao_"))
                 .noneMatch(question -> question.text().toLowerCase().contains("mon pays"));
         assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> question.id().startsWith("diplomacia_") || question.id().startsWith("comercio_"))
+                .noneMatch(question -> question.text().toLowerCase().contains("mon pays"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "diplomacia_07".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("dissuasion"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> "comercio_11".equals(question.id()))
+                .singleElement()
+                .satisfies(question -> assertThat(question.text()).contains("agricole française"));
+        assertThat(dataService.getQuestionsForLang("fr"))
                 .noneMatch(question -> question.text().contains("Brasil") || question.text().contains(" deveria "));
         assertThat(dataService.getCountries("fr"))
                 .anySatisfy(country -> assertThat(country.name()).isEqualTo("Brésil"));

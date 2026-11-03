@@ -321,7 +321,7 @@
   },
   {
     "id": "diplomacia_01",
-    "text": "Un pays devrait maintenir des forces armées fortes pour obtenir le respect à l'étranger."
+    "text": "La France devrait maintenir des forces armées fortes (armée de terre, marine, armée de l'air, dissuasion) pour être respectée sur la scène internationale."
   },
   {
     "id": "diplomacia_02",
@@ -329,31 +329,31 @@
   },
   {
     "id": "diplomacia_03",
-    "text": "Mon pays devrait pouvoir lancer des frappes préventives contre des ennemis qui se préparent à attaquer."
+    "text": "La France devrait pouvoir lancer des frappes préventives contre des adversaires qui se préparent à l'attaquer, y compris hors du cadre strict de l'OTAN."
   },
   {
     "id": "diplomacia_04",
-    "text": "Je préfère éviter la guerre même lorsqu'elle pourrait profiter à mon pays."
+    "text": "Je préfère éviter la guerre même lorsqu'elle pourrait profiter à la France."
   },
   {
     "id": "diplomacia_05",
-    "text": "Mon pays devrait donner la priorité aux dépenses militaires même lorsque d'autres domaines ont besoin de ressources."
+    "text": "La France devrait donner la priorité aux dépenses militaires (LPM, crédits OPEX) même lorsque la santé, l'éducation ou d'autres budgets en ont besoin."
   },
   {
     "id": "diplomacia_06",
-    "text": "Le pays devrait rechercher des accords diplomatiques même s'il doit faire des concessions à ses adversaires."
+    "text": "La France devrait rechercher des accords diplomatiques même si cela implique des concessions envers des régimes hostiles."
   },
   {
     "id": "diplomacia_07",
-    "text": "Mon pays devrait développer des armes nucléaires."
+    "text": "La France devrait moderniser et renforcer sa dissuasion nucléaire (ogives, SNLE, Rafale porteurs) plutôt que réduire son arsenal."
   },
   {
     "id": "diplomacia_08",
-    "text": "Le pays devrait réduire ses dépenses militaires."
+    "text": "La France devrait réduire ses dépenses militaires et réallouer une partie du budget de la défense."
   },
   {
     "id": "diplomacia_09",
-    "text": "Le service militaire devrait être obligatoire pour préparer le pays à la guerre."
+    "text": "Le service national (SNU élargi ou service militaire) devrait redevenir obligatoire en France pour préparer la défense du pays."
   },
   {
     "id": "diplomacia_10",
@@ -361,7 +361,7 @@
   },
   {
     "id": "diplomacia_11",
-    "text": "Le pays devrait donner la priorité à la fabrication nationale d'armes pour sa défense."
+    "text": "La France devrait donner la priorité à la fabrication nationale d'armements (Dassault, Naval Group, Nexter) pour sa défense et l'export."
   },
   {
     "id": "diplomacia_12",
@@ -373,27 +373,27 @@
   },
   {
     "id": "diplomacia_14",
-    "text": "Mon pays devrait soutenir les tribunaux internationaux pour crimes de guerre, même lorsque des alliés sont jugés."
+    "text": "La France devrait soutenir la Cour pénale internationale pour les crimes de guerre, même lorsque des alliés ou des ressortissants français sont visés."
   },
   {
     "id": "diplomacia_15",
-    "text": "Mon pays devrait développer des armes autonomes létales."
+    "text": "La France devrait développer des armes autonomes létales (drones, systèmes d'IA) pour rester crédible au sein de l'OTAN."
   },
   {
     "id": "diplomacia_16",
-    "text": "Mon pays devrait dialoguer même avec des régimes hostiles avant de menacer une action militaire."
+    "text": "La France devrait dialoguer avec des régimes hostiles (Russie, Iran, etc.) avant de menacer une action militaire."
   },
   {
     "id": "diplomacia_17",
-    "text": "Mon pays devrait être prêt à déclencher une guerre si cela garantit ses intérêts vitaux."
+    "text": "La France devrait être prête à engager la guerre, seule ou en coalition, pour défendre ses intérêts vitaux (approvisionnements, sécurité européenne)."
   },
   {
     "id": "diplomacia_18",
-    "text": "Mon pays devrait abolir ses forces armées."
+    "text": "La France devrait abolir ses forces armées et reposer sa sécurité sur la diplomatie et la défense européenne."
   },
   {
     "id": "diplomacia_19",
-    "text": "Le pays devrait menacer d'une réponse militaire dévastatrice pour dissuader les attaques."
+    "text": "La France devrait menacer explicitement d'une réponse militaire dévastatrice, y compris nucléaire, pour dissuader toute agression."
   },
   {
     "id": "diplomacia_20",
@@ -653,15 +653,15 @@
   },
   {
     "id": "comercio_04",
-    "text": "Mon pays devrait conclure des accords de libre-échange avec d'autres pays."
+    "text": "La France, au sein de l'UE, devrait conclure davantage d'accords de libre-échange (Mercosur, Indo-Pacifique, etc.)."
   },
   {
     "id": "comercio_05",
-    "text": "Mon pays devrait produire sur son territoire tout ce qu'il consomme, même si cela lui coûte beaucoup plus cher."
+    "text": "La France devrait viser l'autonomie en produisant sur son territoire tout ce qu'elle consomme, même si les prix en augmentent fortement."
   },
   {
     "id": "comercio_06",
-    "text": "Les produits étrangers devraient être soumis à peu de restrictions économiques à leur entrée dans le pays."
+    "text": "Les produits étrangers devraient être soumis à peu de restrictions économiques à leur entrée en France et dans l'Union européenne."
   },
   {
     "id": "comercio_07",
@@ -673,19 +673,19 @@
   },
   {
     "id": "comercio_09",
-    "text": "Il devrait être interdit aux entreprises étrangères de racheter les entreprises stratégiquement importantes de mon pays."
+    "text": "Il devrait être interdit aux entreprises étrangères de racheter des entreprises stratégiques françaises (énergie, défense, santé, télécoms)."
   },
   {
     "id": "comercio_10",
-    "text": "Mon pays devrait approfondir ses liens commerciaux avec d'autres pays."
+    "text": "La France devrait approfondir ses liens commerciaux avec l'UE et ses partenaires, même au-delà du marché unique."
   },
   {
     "id": "comercio_11",
-    "text": "La production alimentaire nationale devrait primer sur les importations bon marché."
+    "text": "La production agricole française (« France agricole », souveraineté alimentaire) devrait primer sur les importations bon marché."
   },
   {
     "id": "comercio_12",
-    "text": "Je suis favorable à ce que les investisseurs étrangers puissent investir plus facilement dans mon pays."
+    "text": "Je suis favorable à ce que les investisseurs étrangers puissent investir plus facilement en France, avec des règles allégées."
   },
   {
     "id": "comercio_13",
@@ -709,7 +709,7 @@
   },
   {
     "id": "comercio_18",
-    "text": "Les multinationales devraient être libres d'opérer dans mon pays, même si elles supplantent les entreprises locales."
+    "text": "Les multinationales devraient être libres d'opérer en France, même si elles supplantent les PME et les entreprises locales."
   },
   {
     "id": "comercio_19",
