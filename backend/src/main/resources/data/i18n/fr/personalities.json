@@ -4964,5 +4964,27 @@
     "imageSourceName": "Wikimedia Commons",
     "imageSourceUrl": "https://fr.wikipedia.org/wiki/Daniel_Gluckstein",
     "imageNote": "Portrait de Daniel Gluckstein via Wikimedia Commons."
+  },
+  {
+    "id": "edouard-balladur",
+    "name": "Édouard Balladur",
+    "role": "Candidat UDF à la présidentielle 1995",
+    "lifespan": "1929–2018",
+    "description": "Premier ministre et candidat UDF de 1995 (~18,5 %), il a défendu la libéralisation modérée, l'ordre républicain, la laïcité, l'européisme et une droite de gouvernement avant la défaite face à Chirac et Jospin.",
+    "imagePath": "/personalities/portraits/edouard-balladur.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/%C3%89douard_Balladur",
+    "imageNote": "Portrait de Édouard Balladur via Wikimedia Commons."
+  },
+  {
+    "id": "dominique-voynet",
+    "name": "Dominique Voynet",
+    "role": "Candidate Les Verts à la présidentielle 1995",
+    "lifespan": "1958–présent",
+    "description": "Sénatrice et candidate Les Verts de 1995 (~3,3 %), elle a défendu l'écologie politique, la laïcité, la paix, les droits civiques et une gauche verte avant son parcours ministériel et la fusion EELV.",
+    "imagePath": "/personalities/portraits/dominique-voynet.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Dominique_Voynet",
+    "imageNote": "Portrait de Dominique Voynet via Wikimedia Commons."
   }
 ]

@@ -1,0 +1,42 @@
+{
+  "_comment": "Présidentielle FR 1995 — 9 candidats parrainés. Nouveaux profils : Balladur, Voynet.",
+  "electionYear": 1995,
+  "batchSize": 6,
+  "existingCandidates": [
+    { "id": "jacques-chirac", "partyId": "rassemblement-pour-la-republique-1995" },
+    { "id": "lionel-jospin", "partyId": "partido-socialista-franca-1995" },
+    { "id": "jean-marie-le-pen", "partyId": "front-national-1995" },
+    { "id": "arlette-laguiller", "partyId": "lutte-ouviere" },
+    { "id": "robert-hue", "partyId": "parti-comuniste-frances-1995" },
+    { "id": "philippe-de-villiers", "partyId": "mouvement-pour-la-france-1995" },
+    { "id": "jacques-cheminade", "partyId": "solidarite-et-progres" }
+  ],
+  "candidates": [
+    {
+      "id": "edouard-balladur",
+      "name": "Édouard Balladur",
+      "role": {
+        "pt": "Candidato UDF em 1995",
+        "en": "1995 UDF presidential candidate",
+        "fr": "Candidat UDF à la présidentielle 1995"
+      },
+      "lifespan": "1929–2018",
+      "religions": [],
+      "commonsTitle": "Édouard Balladur",
+      "partyId": "union-democratique-francaise-1995"
+    },
+    {
+      "id": "dominique-voynet",
+      "name": "Dominique Voynet",
+      "role": {
+        "pt": "Candidata Les Verts 1995",
+        "en": "1995 Les Verts candidate",
+        "fr": "Candidate Les Verts à la présidentielle 1995"
+      },
+      "lifespan": "1958–presente",
+      "religions": [],
+      "commonsTitle": "Dominique Voynet",
+      "partyId": "les-verts-1995"
+    }
+  ]
+}
