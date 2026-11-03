@@ -1,4 +1,5 @@
 import ideologies from '../../../backend/src/main/resources/data/ideologies.json';
+import parties from '../../../backend/src/main/resources/data/parties.json';
 
 /** Pays et régimes du catalogue rattachés à la France (actuels et historiques). */
 export const FRENCH_COUNTRY_IDS = new Set([
@@ -18,6 +19,7 @@ const manifestModules = import.meta.glob('../../../profile-audit/fr-*-presidenti
 
 const frenchPersonalityIds = new Set<string>();
 const frenchIdeologyIds = new Set<string>();
+const frenchPartyIds = new Set<string>();
 
 for (const row of ideologies as { id: string; countryId?: string; personalityId?: string }[]) {
   if (row.countryId && FRENCH_COUNTRY_IDS.has(row.countryId)) {
@@ -25,6 +27,12 @@ for (const row of ideologies as { id: string; countryId?: string; personalityId?
     if (row.personalityId) {
       frenchPersonalityIds.add(row.personalityId);
     }
+  }
+}
+
+for (const row of parties as { id: string; countryId?: string }[]) {
+  if (row.countryId && FRENCH_COUNTRY_IDS.has(row.countryId)) {
+    frenchPartyIds.add(row.id);
   }
 }
 
@@ -44,4 +52,8 @@ export function isFrenchPersonality(personalityId: string): boolean {
 
 export function isFrenchIdeology(ideologyId: string): boolean {
   return frenchIdeologyIds.has(ideologyId);
+}
+
+export function isFrenchParty(partyId: string): boolean {
+  return frenchPartyIds.has(partyId);
 }

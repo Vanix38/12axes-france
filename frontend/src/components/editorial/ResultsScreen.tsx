@@ -25,6 +25,7 @@ import { ResultsPageHistoricalPanel } from '../results/ResultsPageHistoricalPane
 import type { ResultsPagePanelProps } from '../results/resultsPagePanelProps';
 import { filterResultsActiveTab } from '../../utils/filterResultsActiveTab';
 import { filterResultsHistoricalTab } from '../../utils/filterResultsHistoricalTab';
+import { filterPremiumReport } from '../../utils/filterPremiumReport';
 
 // Fork France: le rapport complet est gratuit pour tout le monde (VITE_PREMIUM_FREE=false pour le désactiver).
 const PREMIUM_FREE = import.meta.env.VITE_PREMIUM_FREE !== 'false';
@@ -88,7 +89,8 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
   const compass = computeCompass(axisResults);
   const [printingPdf, setPrintingPdf] = useState(false);
   const premiumVector = useMemo(() => result.axes.map((axis) => axis.leftPercent), [result]);
-  const [premiumReport, setPremiumReport] = useState<PremiumReport | null>(null);
+  const [premiumReportRaw, setPremiumReportRaw] = useState<PremiumReport | null>(null);
+  const premiumScope = pageTab === 'current' ? 'foreign' : 'french';
   const [preview, setPreview] = useState<'paid' | 'free'>(() =>
     new URLSearchParams(window.location.search).get('preview') === 'free' ? 'free' : 'paid'
   );
@@ -107,7 +109,13 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
   };
   const premiumToken = access.state.status === 'unlocked' ? access.state.token : null;
   const hasPremium = PREMIUM_FREE || (PREMIUM_DEV_OPEN && !previewAsFree) || premiumToken !== null;
-  const shownReport = hasPremium ? premiumReport : null;
+  const shownReport = useMemo(() => {
+    if (!hasPremium || !premiumReportRaw) {
+      return null;
+    }
+    return filterPremiumReport(premiumReportRaw, premiumScope);
+  }, [hasPremium, premiumReportRaw, premiumScope]);
+  const pdfResult = pageTab === 'current' ? filteredCurrent : filteredHistorical;
 
   const handlePdf = () => {
     const action = pdfButtonAction(SALES_OPEN, hasPremium);
@@ -179,6 +187,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     politicalValues,
     compass,
     shownReport,
+    premiumScope,
     hasPremium,
     salesOpen: SALES_OPEN,
     openPaywall,
@@ -189,7 +198,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
     premiumDevOpen: PREMIUM_DEV_OPEN,
     previewAsFree,
     access,
-    onPremiumReport: setPremiumReport
+    onPremiumReport: setPremiumReportRaw
   };
 
   return (
@@ -250,7 +259,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
         createPortal(
           <div className="rp-root" aria-hidden="true">
             <PdfReport
-              result={result}
+              result={pdfResult}
               axes={axes}
               axisResults={axisResults}
               answeredCount={quiz ? quiz.questions.length : null}

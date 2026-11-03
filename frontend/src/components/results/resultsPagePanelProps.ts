@@ -3,6 +3,7 @@ import type { Axis, AxisResult, PremiumReport, QuizPayload, QuizResult } from '.
 import type { CompassPosition } from '../../utils/politicalCompass';
 import type { SavedAnswers } from '../../utils/quizProgress';
 import type { Religion } from '../../utils/religion';
+import type { ResultsTabScope } from '../../utils/filterPremiumReport';
 import type { usePremiumAccess } from './usePremiumAccess';
 
 export interface ResultsPagePanelProps {
@@ -19,6 +20,7 @@ export interface ResultsPagePanelProps {
   politicalValues: NonNullable<QuizResult['politicalValues']>;
   compass: CompassPosition | null;
   shownReport: PremiumReport | null;
+  premiumScope: ResultsTabScope;
   hasPremium: boolean;
   salesOpen: boolean;
   openPaywall: (source: 'section' | 'areas' | 'pdf') => void;

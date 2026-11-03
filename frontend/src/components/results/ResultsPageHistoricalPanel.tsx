@@ -19,7 +19,6 @@ import { PoliticalValuesSection } from './PoliticalValuesSection';
 import { SharePreviewSection } from './SharePreviewSection';
 import { SignatureSection } from './SignatureSection';
 import type { ResultsPagePanelProps } from './resultsPagePanelProps';
-import { useFilteredAreaMatches } from './useFilteredAreaMatches';
 
 const PremiumReportSection = lazy(() => import('./premium/PremiumReportSection'));
 
@@ -48,11 +47,12 @@ export function ResultsPageHistoricalPanel({
   premiumDevOpen,
   previewAsFree,
   access,
-  onPremiumReport
+  onPremiumReport,
+  premiumScope
 }: ResultsPagePanelProps) {
   const top = result.topMatch;
   const view = useMemo(() => filterResultsHistoricalTab(result), [result]);
-  const areaMatches = useFilteredAreaMatches(shownReport, 'french');
+  const areaMatches = shownReport?.personalitiesByArea ?? [];
   const showPersonalities = view.personalityMatches.length > 0;
   const showPartiesSection = showParties && (view.topPartyMatches?.length ?? 0) > 0;
   const showCountries = Boolean(view.topCountryMatch && view.topHistoricalCountryMatch);
@@ -160,6 +160,7 @@ export function ResultsPageHistoricalPanel({
             religion={religion ?? null}
             axes={axes}
             results={axisResults}
+            scope={premiumScope}
             devOpen={premiumDevOpen && !previewAsFree}
             onReport={(report) => {
               onPremiumReport(report);

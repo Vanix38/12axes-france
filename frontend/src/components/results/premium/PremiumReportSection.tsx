@@ -3,6 +3,7 @@ import { fetchPremiumReport } from '../../../services/premiumApi';
 import { ApiError } from '../../../services/quizApi';
 import type { Axis, AxisResult, PremiumReport } from '../../../types/quiz';
 import type { SavedAnswers } from '../../../utils/quizProgress';
+import { filterPremiumReport, type ResultsTabScope } from '../../../utils/filterPremiumReport';
 import { premiumPanels } from './PremiumPanels';
 import { SaveAccessLink } from './SaveAccessLink';
 import { P } from './premiumText';
@@ -18,6 +19,8 @@ interface Props {
   axes: Axis[];
   results: Map<string, AxisResult>;
   devOpen?: boolean;
+  /** Actuel = profils étrangers ; Historique = profils français (aligné sur les onglets résultats). */
+  scope: ResultsTabScope;
   /** Entrega o relatório quando carrega (e null enquanto carrega de novo): a aba "Área de atuação" e o botão de exportar a planilha ficam fora desta seção. */
   onReport?: (report: PremiumReport | null) => void;
   /** O servidor recusou o token (pagamento reembolsado, por exemplo): quem chamou volta ao convite. */
@@ -27,7 +30,7 @@ interface Props {
 type State = { status: 'loading' } | { status: 'error' } | { status: 'ready'; report: PremiumReport };
 
 /** Conteúdo do Relatório Completo: carrega do endpoint protegido e mostra as seções pagas. */
-export default function PremiumReportSection({ vector, answers, token, religion, axes, results, devOpen = false, onReport, onDenied }: Props) {
+export default function PremiumReportSection({ vector, answers, token, religion, axes, results, devOpen = false, scope, onReport, onDenied }: Props) {
   const [state, setState] = useState<State>({ status: 'loading' });
   const [attempt, setAttempt] = useState(0);
 
@@ -77,10 +80,11 @@ export default function PremiumReportSection({ vector, answers, token, religion,
   }
 
   const { report } = state;
+  const view = filterPremiumReport(report, scope);
   return (
     <>
       {devOpen && <p className="e-prem-dev">{P.devBadge}</p>}
-      {premiumPanels(report, axes, results).map(({ id, node }) => (
+      {premiumPanels(view, axes, results).map(({ id, node }) => (
         <Fragment key={id}>{node}</Fragment>
       ))}
       {/* Só na página: o PDF usa premiumPanels sem esta seção. Sem token (modo de desenvolvimento) não há o que guardar. */}
