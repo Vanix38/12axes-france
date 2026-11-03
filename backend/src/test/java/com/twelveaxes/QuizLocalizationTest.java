@@ -8,12 +8,15 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.twelveaxes.model.AnswerValue;
+import com.twelveaxes.model.QuestionHelp;
 import com.twelveaxes.model.QuizPayload;
 import com.twelveaxes.model.QuizResult;
 import com.twelveaxes.model.ResultRequest;
 import com.twelveaxes.model.SubmittedAnswer;
 import com.twelveaxes.service.QuizDataService;
 import java.util.List;
+import java.util.Objects;
+import java.util.stream.Stream;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
@@ -110,6 +113,17 @@ class QuizLocalizationTest {
                 .singleElement()
                 .satisfies(question -> assertThat(question.text()).contains("agricole française"));
         assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> question.help() != null)
+                .allSatisfy(question -> assertThat(helpText(question.help())).doesNotContain("États-Unis"));
+        assertThat(dataService.getQuestionsForLang("fr"))
+                .filteredOn(question -> question.id().startsWith("diplomacia_")
+                        || question.id().startsWith("controle_")
+                        || question.id().startsWith("comercio_")
+                        || question.id().startsWith("tecnologia_")
+                        || question.id().startsWith("representacao_"))
+                .filteredOn(question -> question.help() != null)
+                .allSatisfy(question -> assertThat(helpText(question.help())).doesNotContain("États-Unis"));
+        assertThat(dataService.getQuestionsForLang("fr"))
                 .noneMatch(question -> question.text().contains("Brasil") || question.text().contains(" deveria "));
         assertThat(dataService.getCountries("fr"))
                 .anySatisfy(country -> assertThat(country.name()).isEqualTo("Brésil"));
@@ -163,5 +177,11 @@ class QuizLocalizationTest {
         assertThat(quiz.description()).contains("axes politiques");
         assertThat(quiz.axes()).anySatisfy(axis -> assertThat(axis.label()).isEqualTo("Structure"));
         assertThat(quiz.answerOptions()).anySatisfy(option -> assertThat(option.label()).isEqualTo("Tout à fait d'accord"));
+    }
+
+    private static String helpText(QuestionHelp help) {
+        return Stream.of(help.agree(), help.disagree(), help.note(), help.agreeExample(), help.disagreeExample())
+                .filter(Objects::nonNull)
+                .reduce("", String::concat);
     }
 }

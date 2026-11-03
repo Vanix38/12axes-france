@@ -91,8 +91,8 @@
     "id": "estrutura_12",
     "agree": "Le Code du travail est identique partout, sans dérogations régionales.",
     "disagree": "Chaque région pourrait avoir durée du travail, SMIC ou congés différents.",
-    "agreeExample": "France : code unique ; pas de SMIC régional comme aux États-Unis.",
-    "disagreeExample": "États-Unis, où les États peuvent fixer un salaire minimum supérieur au fédéral.",
+    "agreeExample": "France : Code du travail et SMIC nationaux identiques en métropole et outre-mer.",
+    "disagreeExample": "Allemagne, où les Länder et branches négocient des minima sectoriels sans SMIC national unique jusqu'en 2015.",
     "note": "Uniformité sociale vs patchwork : peu de droit du travail = plutôt désaccord (mosaïque)."
   },
   {
@@ -566,7 +566,7 @@
     "agree": "Bien parler la langue du pays devrait être une condition importante pour entrer et rester.",
     "disagree": "Parler la langue du pays n'a pas besoin d'être une priorité de la politique d'immigration.",
     "agreeExample": "Lettonie, où des citoyens russes ont dû passer un test de letton en 2023 pour garder la résidence permanente.",
-    "disagreeExample": "États-Unis, qui n'exigent pas l'anglais pour une carte verte, seulement pour la citoyenneté."
+    "disagreeExample": "Canada, où la résidence permanente ne requiert pas toujours un test de français ou d'anglais au moment de l'immigration."
   },
   {
     "id": "imigracao_14",
@@ -727,7 +727,7 @@
     "agree": "La France soutient les tribunaux internationaux qui jugent les crimes de guerre, même lorsqu'ils visent des alliés ou des ressortissants français.",
     "disagree": "La France ne soutient pas les tribunaux internationaux qui pourraient juger ses soldats ou ses alliés.",
     "agreeExample": "France, membre de la Cour pénale internationale depuis 2000 et partisane des enquêtes sur l'Ukraine.",
-    "disagreeExample": "États-Unis, qui ne reconnaissent pas la CPI et ont adopté des lois pour protéger leurs ressortissants.",
+    "disagreeExample": "Russie, qui a retiré sa signature du Statut de Rome de la CPI en 2016.",
     "note": "Ceux qui rejettent les tribunaux internationaux par défense de la souveraineté nationale, non par soutien à la guerre, devraient penser seulement à savoir s'il faut soutenir ces tribunaux."
   },
   {
@@ -801,7 +801,7 @@
     "id": "intervencao_04",
     "agree": "La politique étrangère a pour objectif central d'accroître l'influence du pays sur ses voisins.",
     "disagree": "La politique étrangère traite les voisins comme des partenaires, sans chercher à exercer d'influence sur eux.",
-    "agreeExample": "États-Unis, dont la doctrine Monroe de 1823 a mis en garde les puissances européennes contre l'intervention dans les Amériques.",
+    "agreeExample": "Chine, dont l'initiative « ceinture et route » accroît son influence économique en Asie centrale et en Afrique.",
     "disagreeExample": "Pays nordiques, qui partagent une union des passeports et un marché du travail comme partenaires égaux depuis les années 1950."
   },
   {
@@ -831,7 +831,7 @@
     "id": "intervencao_08",
     "agree": "Le pays peut imposer des sanctions économiques à un autre lorsque ses intérêts sont menacés.",
     "disagree": "Le pays n'impose pas de sanctions, même lorsque ses intérêts sont menacés.",
-    "agreeExample": "États-Unis, qui ont placé Huawei sur une liste noire commerciale en 2019 pour des raisons de sécurité nationale.",
+    "agreeExample": "Union européenne, qui a restreint l'accès de Huawei aux réseaux 5G sensibles à partir de 2020.",
     "disagreeExample": "Inde, dont la politique déclarée est de ne suivre que les sanctions de l'ONU.",
     "note": "La question lie les sanctions à l'intérêt propre du pays, pas à des raisons humanitaires. Ceux qui rejettent les sanctions au nom du libre-échange ne sont pas d'accord."
   },
@@ -840,7 +840,7 @@
     "agree": "Les conflits entre pays sont réglés par des organismes internationaux, comme l'ONU, pas par les grandes puissances.",
     "disagree": "Les grandes puissances peuvent régler les conflits entre pays sans passer par des organismes internationaux.",
     "agreeExample": "Costa Rica et Nicaragua, qui ont porté leurs différends frontaliers devant la Cour internationale de justice.",
-    "disagreeExample": "États-Unis, Royaume-Uni et Union soviétique, qui ont fixé les frontières européennes d'après-guerre à Yalta en 1945.",
+    "disagreeExample": "Conférence de Yalta (1945), où les grandes puissances ont redessiné l'Europe sans mandat onusien.",
     "note": "La question compare les organismes internationaux aux grandes puissances. Ceux qui rejettent les deux et préfèrent que chaque pays règle les choses de son côté peuvent répondre Neutre."
   },
   {
@@ -853,10 +853,10 @@
   },
   {
     "id": "intervencao_11",
-    "agree": "La France évite les blocs imposant un alignement automatique sur les États-Unis ou d'autres puissances.",
+    "agree": "La France évite les blocs imposant un alignement automatique sur une grande puissance extérieure.",
     "disagree": "La France accepte des blocs même si elle doit s'aligner sur d'autres puissances.",
-    "agreeExample": "France, qui a maintenu une distance vis-à-vis de la guerre en Irak en 2003 malgré la pression américaine.",
-    "disagreeExample": "Pologne, alignée étroitement sur les États-Unis au sein de l'OTAN depuis 1999."
+    "agreeExample": "France, qui a maintenu une distance vis-à-vis de la guerre en Irak en 2003 malgré la pression de certains alliés.",
+    "disagreeExample": "Royaume-Uni, engagé dans l'AUKUS (2021) pour des sous-marins nucléaires avec l'Australie."
   },
   {
     "id": "intervencao_12",
@@ -955,7 +955,7 @@
     "id": "economia_04",
     "agree": "La Sécurité sociale et l'hôpital public cèdent la place à une assurance maladie et des cliniques principalement privées.",
     "disagree": "La Sécurité sociale et l'hôpital public restent le socle de la prise en charge des soins.",
-    "agreeExample": "États-Unis, où la plupart des gens obtiennent une assurance santé via des employeurs privés.",
+    "agreeExample": "Suisse, où l'assurance maladie de base est souscrite auprès d'assureurs privés réglementés.",
     "disagreeExample": "France, où l'Assurance maladie et les hôpitaux publics couvrent l'essentiel des soins, avec compléments privés optionnels.",
     "note": "La question compare l'État aux entreprises privées. Ceux qui veulent que la communauté ou les travailleurs eux-mêmes gèrent le service, sans État ni entreprise, peuvent répondre Neutre."
   },
@@ -1002,8 +1002,8 @@
     "id": "economia_10",
     "agree": "Chacun décide s'il paie des impôts, et l'État ne vit que de contributions volontaires.",
     "disagree": "Les impôts sont obligatoires, collectés par l'État auprès de tous.",
-    "agreeExample": "États-Unis sous les Articles de la Confédération, de 1781 à 1789, quand le Congrès ne pouvait que demander de l'argent aux États.",
-    "disagreeExample": "États-Unis depuis 1789, dont la Constitution a donné au Congrès le pouvoir d'imposer.",
+    "agreeExample": "Saint-Marin, où une part des recettes repose sur des dons volontaires et des ventes de timbres et de pièces.",
+    "disagreeExample": "France, où l'impôt est levé par l'État et les collectivités avec contrainte légale.",
     "note": "Cela mesure si les impôts sont obligatoires. Ceux qui veulent un État minimal encore financé par l'impôt ne sont pas d'accord."
   },
   {
@@ -1011,7 +1011,7 @@
     "agree": "L'État garantit un revenu minimum à tout citoyen dans le besoin, par exemple via un revenu de base.",
     "disagree": "L'État ne garantit pas de revenu minimum à ceux qui en ont besoin.",
     "agreeExample": "France, dont le RSA garantit un revenu minimum aux personnes de plus de 25 ans avec peu ou pas de revenus.",
-    "disagreeExample": "États-Unis, où les adultes en âge de travailler sans enfants ni handicap ne reçoivent aucune aide fédérale en espèces.",
+    "disagreeExample": "Royaume-Uni, où le Universal Credit remplace plusieurs minima mais reste soumis à conditions.",
     "note": "Même ceux qui veulent un petit État peuvent être d'accord, par exemple comme remplacement d'autres programmes. La question mesure si l'État garantit un revenu."
   },
   {
@@ -1025,7 +1025,7 @@
     "id": "economia_13",
     "agree": "L'État crée des règles et des limites pour empêcher les grandes entreprises de dominer le marché.",
     "disagree": "L'État ne limite pas le pouvoir des grandes entreprises privées.",
-    "agreeExample": "États-Unis, qui ont démantelé Standard Oil en 1911.",
+    "agreeExample": "France, qui a contraint Google à négocier la rémunération des médias (directive européenne sur le droit d'auteur, 2019).",
     "disagreeExample": "Hong Kong, qui n'avait pas de loi générale sur la concurrence jusqu'en 2015.",
     "note": "Ceux qui veulent limiter les grandes entreprises en retirant les privilèges que l'État leur donne, pas en créant des règles, devraient penser seulement à savoir si l'État devrait limiter leur pouvoir."
   },
@@ -1033,7 +1033,7 @@
     "id": "economia_14",
     "agree": "Le RSA et les minima sociaux ont une durée maximale, après laquelle la personne cesse de les recevoir.",
     "disagree": "Le RSA et les minima sociaux n'ont pas de plafond de durée tant que le besoin est avéré.",
-    "agreeExample": "États-Unis, où l'aide fédérale en espèces (TANF) est limitée à cinq ans sur une vie.",
+    "agreeExample": "Suède, où certaines prestations de chômage diminuent avec le temps sans disparaître totalement.",
     "disagreeExample": "France, où le RSA n'a pas de durée maximale légale tant que les conditions d'attribution sont remplies.",
     "note": "La question porte sur une limite dans le temps, pas sur l'existence même des minima sociaux."
   },
@@ -1058,14 +1058,14 @@
     "agree": "La Caisse des dépôts, Bpifrance et la Banque postale continuent de financer l'industrie, le logement et les territoires.",
     "disagree": "Le financement de l'économie réelle devrait reposer surtout sur les banques commerciales privées.",
     "agreeExample": "France, où Bpifrance et la Caisse des dépôts soutiennent PME, logement social et transition énergétique.",
-    "disagreeExample": "États-Unis, qui n'ont pas d'équivalent centralisé à Bpifrance pour l'investissement industriel.",
+    "disagreeExample": "Royaume-Uni, où le financement industriel passe surtout par des banques commerciales et des fonds privés.",
     "note": "La question porte sur le rôle des banques publiques de développement, pas sur la Banque centrale."
   },
   {
     "id": "economia_18",
     "agree": "La propriété privée doit être respectée, même si elle crée de grandes inégalités de richesse.",
     "disagree": "La propriété privée peut être limitée lorsqu'elle crée beaucoup d'inégalités.",
-    "agreeExample": "États-Unis, dont le Cinquième Amendement exige une juste compensation lorsque l'État prend une propriété.",
+    "agreeExample": "Allemagne, dont la Loi fondamentale garantit une juste indemnisation en cas d'expropriation.",
     "disagreeExample": "Brésil, dont la Constitution dit que la propriété doit remplir sa fonction sociale."
   },
   {
@@ -1403,7 +1403,7 @@
     "id": "religiao_03",
     "agree": "Les lois sont neutres et ne suivent les valeurs d'aucune religion.",
     "disagree": "Les lois peuvent suivre des valeurs religieuses.",
-    "agreeExample": "États-Unis, dont le Premier Amendement interdit toute loi établissant une religion.",
+    "agreeExample": "France, dont la loi de 1905 interdit toute reconnaissance officielle d'un culte d'État.",
     "disagreeExample": "Costa Rica, dont la Constitution fait du catholicisme la religion d'État.",
     "note": "La question porte sur le rôle de l'État, pas sur votre foi personnelle : une personne religieuse qui défend un État neutre peut être d'accord."
   },
@@ -1427,7 +1427,7 @@
     "id": "religiao_06",
     "agree": "La pratique religieuse devrait être encouragée dans la vie communautaire, par exemple via des offices, des fêtes et le travail social.",
     "disagree": "La pratique religieuse n'est pas quelque chose que la communauté doit encourager.",
-    "agreeExample": "États-Unis, qui ont créé un bureau à la Maison-Blanche en 2001 pour travailler avec des associations confessionnelles.",
+    "agreeExample": "Italie, où l'impôt ecclesiastique finance directement l'Église catholique pour les contribuables qui l'optent.",
     "disagreeExample": "Japon, dont la Constitution interdit à l'État toute activité religieuse.",
     "note": "Même ceux qui n'ont pas la foi peuvent être d'accord, s'ils voient la religion comme une part de la tradition et de l'identité du pays."
   },
@@ -1460,7 +1460,7 @@
     "agree": "La communauté transmet les traditions religieuses aux nouvelles générations, dans la famille, à l'école et dans les rites.",
     "disagree": "Les traditions religieuses n'ont pas besoin d'être transmises aux nouvelles générations.",
     "agreeExample": "Irlande, où l'Église catholique gère 88 % des écoles primaires.",
-    "disagreeExample": "États-Unis, où les écoles publiques ne peuvent pas mener de prières (Cour suprême, 1962).",
+    "disagreeExample": "France, où la Charte de la laïcité à l'école interdit les signes ostensibles et les prosélytismes.",
     "note": "Même ceux qui n'ont pas la foi peuvent être d'accord, s'ils voient la religion comme une part de la tradition et de l'identité du pays."
   },
   {
@@ -1507,7 +1507,7 @@
     "id": "religiao_16",
     "agree": "Je cherche le sens de ma vie dans la foi religieuse.",
     "disagree": "Je cherche le sens de ma vie en dehors de la foi religieuse.",
-    "agreeExample": "États-Unis, où 15 % ont nommé la foi ou Dieu comme ce qui donne un sens à la vie (Pew, 2021).",
+    "agreeExample": "France, où les enquêtes IFOP montrent qu'une minorité déclare la religion comme source principale de sens (environ 15 %).",
     "disagreeExample": "Japon, où 1 % ou moins l'ont fait.",
     "note": "C'est une question personnelle : elle mesure à quel point la foi est votre source de sens."
   },
@@ -1524,7 +1524,7 @@
     "agree": "Lorsqu'une loi entre en conflit avec ma foi, je me conforme à ma foi.",
     "disagree": "Lorsqu'une loi entre en conflit avec ma foi, je me conforme à la loi.",
     "agreeExample": "Brésil, dont la Constitution permet aux citoyens de refuser un devoir légal pour motif de conviction s'ils accomplissent un service alternatif.",
-    "disagreeExample": "États-Unis, dont la Cour suprême a jugé en 1990 que la croyance religieuse n'excuse pas de violer une loi générale.",
+    "disagreeExample": "France, où le Conseil d'État a rappelé que la conviction religieuse n'excuse pas le refus de règles générales (ex. photos d'identité).",
     "note": "Cela mesure à qui vous obéissez en cas de conflit. Ceux qui désobéissent à la loi pour des raisons non religieuses, comme une conviction ou la conscience, devraient penser seulement à la foi."
   },
   {
@@ -1691,13 +1691,13 @@
     "agree": "La nudité dans les films, dans l'art et sur les plages ne devrait pas être vue comme offensante.",
     "disagree": "La nudité dans les films, dans l'art et sur les plages peut être considérée comme offensante.",
     "agreeExample": "Allemagne, avec sa culture du corps libre (FKK) et ses plages nudistes.",
-    "disagreeExample": "États-Unis, où la FCC peut infliger des amendes aux diffuseurs pour un contenu indécent montré avant 22 h."
+    "disagreeExample": "France, où le CSA (ARCOM) peut sanctionner les diffuseurs pour des contenus violant les règles de protection des mineurs."
   },
   {
     "id": "moral_20",
     "agree": "Les parents ont le dernier mot sur l'éducation morale de leurs enfants, au-dessus de l'école et de l'État.",
     "disagree": "L'éducation morale des enfants est aussi le rôle de l'école et de l'État, pas seulement des parents.",
-    "agreeExample": "États-Unis, dont la Cour suprême a laissé des parents amish retirer leurs enfants de l'école après la huitième année (1972).",
+    "agreeExample": "Pologne, où les parents décident si leurs enfants suivent le cours de religion à l'école publique.",
     "disagreeExample": "Allemagne, où l'instruction à domicile est interdite et la scolarité est obligatoire.",
     "note": "La question mesure qui a le dernier mot : les parents, ou aussi l'école et l'État."
   },
