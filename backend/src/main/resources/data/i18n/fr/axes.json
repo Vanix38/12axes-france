@@ -1,5 +1,5 @@
 [
-  { "id": "estrutura", "label": "Structure", "leftPole": "Fédéral", "rightPole": "Unitaire" },
+  { "id": "estrutura", "label": "Structure", "leftPole": "Décentralisé", "rightPole": "Unitaire" },
   { "id": "representacao", "label": "Représentation", "leftPole": "Démocratie", "rightPole": "Autocratie" },
   { "id": "poder", "label": "Pouvoir", "leftPole": "Sécurité", "rightPole": "Liberté" },
   { "id": "imigracao", "label": "Immigration", "leftPole": "Assimilation", "rightPole": "Multiculturalisme" },

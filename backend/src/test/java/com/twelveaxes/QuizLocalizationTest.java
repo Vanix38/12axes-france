@@ -43,7 +43,10 @@ class QuizLocalizationTest {
 
         assertThat(quiz.description()).contains("axes politiques");
         assertThat(quiz.axes()).anySatisfy(axis -> assertThat(axis.label()).isEqualTo("Structure"));
-        assertThat(quiz.axes()).anySatisfy(axis -> assertThat(axis.leftPole()).isEqualTo("Fédéral"));
+        assertThat(quiz.axes()).anySatisfy(axis -> {
+            assertThat(axis.id()).isEqualTo("estrutura");
+            assertThat(axis.leftPole()).isEqualTo("Décentralisé");
+        });
         assertThat(quiz.answerOptions()).anySatisfy(option -> assertThat(option.label()).isEqualTo("Tout à fait d'accord"));
         assertThat(quiz.questions()).noneMatch(question -> question.text().contains("Brasil"));
         assertThat(quiz.questions()).noneMatch(question -> question.text().contains("STF"));
@@ -57,7 +60,7 @@ class QuizLocalizationTest {
         assertThat(dataService.getQuestionsForLang("fr"))
                 .filteredOn(question -> "estrutura_01".equals(question.id()))
                 .singleElement()
-                .satisfies(question -> assertThat(question.text()).contains("gouvernement"));
+                .satisfies(question -> assertThat(question.text()).containsAnyOf("État", "gouvernement", "collectivités"));
         assertThat(dataService.getQuestionsForLang("fr"))
                 .noneMatch(question -> question.text().contains("Brasil") || question.text().contains(" deveria "));
         assertThat(dataService.getCountries("fr"))

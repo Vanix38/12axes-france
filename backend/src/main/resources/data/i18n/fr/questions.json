@@ -1,83 +1,83 @@
 [
   {
     "id": "estrutura_01",
-    "text": "Les gouvernements régionaux et locaux devraient décider de leurs propres affaires sans interférence nationale."
+    "text": "Les régions, départements et communes devraient décider seules de leurs compétences (transport, urbanisme, équipements) sans tutelle étroite de l'État."
   },
   {
     "id": "estrutura_02",
-    "text": "Tout le pays devrait suivre les mêmes lois, même si ses régions préféreraient qu'il en soit autrement."
+    "text": "Une loi de la République doit s'appliquer pareil sur tout le territoire, même si une région ou une commune préférerait une règle différente."
   },
   {
     "id": "estrutura_03",
-    "text": "Les lois sur les questions locales devraient être adoptées par les gouvernements locaux."
+    "text": "Les déchets, la voirie et l'aménagement du territoire devraient relever des collectivités locales, pas du seul gouvernement national."
   },
   {
     "id": "estrutura_04",
-    "text": "Je préfère un programme scolaire national unique à des programmes fixés par chaque région."
+    "text": "Je préfère un socle et des programmes nationaux de l'Éducation nationale à des programmes scolaires différents selon les académies ou les régions."
   },
   {
     "id": "estrutura_05",
-    "text": "Chaque État ou province devrait être libre de rédiger sa propre constitution, sans interférence nationale."
+    "text": "Les collectivités à statut particulier (Corse, outre-mer) devraient pouvoir adapter leurs règles fondamentales au-delà du cadre actuel."
   },
   {
     "id": "estrutura_06",
-    "text": "Je préfère une police nationale unique à plusieurs forces régionales autonomes."
+    "text": "Je préfère la primauté d'une police nationale unique (Police nationale et gendarmerie) à des polices régionales autonomes."
   },
   {
     "id": "estrutura_07",
-    "text": "La majeure partie des recettes fiscales devrait rester dans la région ou la municipalité où elles ont été perçues."
+    "text": "La majeure partie des impôts locaux perçus sur un territoire devrait y rester, avec moins de reversement et de péréquation vers le centre."
   },
   {
     "id": "estrutura_08",
-    "text": "Les soins de santé publics devraient suivre des directives nationales uniformes sous une autorité centrale."
+    "text": "L'organisation des soins et la santé publique devraient suivre des règles nationales uniformes, sous l'autorité du ministère et des ARS."
   },
   {
     "id": "estrutura_09",
-    "text": "Les régions devraient avoir le droit de faire sécession si une majorité locale vote en ce sens."
+    "text": "Une région (Corse, outre-mer ou autre) devrait pouvoir organiser un référendum d'autodétermination reconnu par l'État."
   },
   {
     "id": "estrutura_10",
-    "text": "Les impôts régionaux devraient suivre des règles nationales afin d'éviter les conflits fiscaux entre régions."
+    "text": "Les impôts locaux et régionaux devraient respecter un cadre fiscal national strict pour éviter la concurrence entre territoires."
   },
   {
     "id": "estrutura_11",
-    "text": "Les peuples autochtones et traditionnels devraient être libres de vivre selon leurs propres règles sur leurs terres."
+    "text": "Dans les outre-mer et les territoires à statut particulier, les populations concernées devraient pouvoir appliquer leurs propres règles sur leurs terres."
   },
   {
     "id": "estrutura_12",
-    "text": "Les lois du travail devraient être les mêmes dans chaque région, sans variations régionales."
+    "text": "Le Code du travail doit être identique partout en France, sans dérogations régionales."
   },
   {
     "id": "estrutura_13",
-    "text": "Les municipalités devraient pouvoir adopter leurs propres lois, même si elles diffèrent des lois nationales."
+    "text": "Les communes devraient pouvoir expérimenter des règles locales, même lorsqu'elles s'écartent de certaines lois nationales."
   },
   {
     "id": "estrutura_14",
-    "text": "Lorsqu'un dirigeant régional et un dirigeant national sont en désaccord, le dirigeant national devrait avoir le dernier mot."
+    "text": "En cas de conflit entre un préfet et un exécutif local (maire, président de région), l'autorité de l'État doit prévaloir."
   },
   {
     "id": "estrutura_15",
-    "text": "Mon pays devrait être une union de régions dotées d'une large autonomie politique."
+    "text": "La France devrait évoluer vers un État d'entités régionales très autonomes, proche d'un fédéralisme."
   },
   {
     "id": "estrutura_16",
-    "text": "Le gouvernement national devrait pouvoir annuler les lois régionales et locales qui nuisent à l'intérêt national."
+    "text": "Le gouvernement devrait pouvoir annuler ou suspendre des décisions régionales ou municipales contraires à l'intérêt national."
   },
   {
     "id": "estrutura_17",
-    "text": "Les régions ayant une identité culturelle forte devraient disposer d'une plus grande autonomie politique."
+    "text": "La Corse, l'Alsace, la Bretagne ou l'outre-mer devraient disposer de plus d'autonomie que les autres régions métropolitaines."
   },
   {
     "id": "estrutura_18",
-    "text": "Une région ne devrait pas être autorisée à faire sécession, même avec le soutien de sa population locale."
+    "text": "L'indépendance d'une région ne doit pas être possible, même si une majorité locale s'y prononce par vote."
   },
   {
     "id": "estrutura_19",
-    "text": "L'éducation publique devrait être gérée par les gouvernements locaux plutôt que par le gouvernement national."
+    "text": "Les communes ou intercommunalités devraient recruter et payer les enseignants plutôt que l'Éducation nationale centralisée."
   },
   {
     "id": "estrutura_20",
-    "text": "Les dirigeants régionaux et locaux devraient appliquer les décisions du gouvernement central sur les questions locales."
+    "text": "Les maires et présidents de région doivent appliquer les orientations du gouvernement central dans leurs compétences."
   },
   {
     "id": "representacao_01",
