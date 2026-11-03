@@ -22,7 +22,9 @@
     "term": "Sécession",
     "definition": "Lorsqu'une région se détache d'un pays pour devenir indépendante.",
     "match": [
-      "sécession"
+      "sécession",
+      "autodétermination",
+      "indépendance d'une région"
     ]
   },
   {
@@ -70,7 +72,9 @@
     "definition": "Une règle qui empêche une personne d'occuper la même fonction pendant plus d'un certain nombre de mandats.",
     "match": [
       "limitation du nombre de mandats",
-      "limitation des mandats"
+      "limitation des mandats",
+      "deux mandats",
+      "nombre fixe de mandats"
     ]
   },
   {
@@ -170,7 +174,8 @@
     "definition": "Réserver une part des places à l'université ou des emplois à des personnes issues de certains groupes raciaux.",
     "match": [
       "quotas fondés sur la race",
-      "quotas raciaux"
+      "quotas raciaux",
+      "aux quotas"
     ]
   },
   {
@@ -179,7 +184,8 @@
     "definition": "Un lieu où vivent ensemble des personnes de nombreuses cultures, langues et religions, chacune conservant ses traditions.",
     "match": [
       "multiculturelle",
-      "multiculturel"
+      "multiculturel",
+      "différentes langues et cultures"
     ]
   },
   {
@@ -244,7 +250,8 @@
     "term": "Maintien de la paix",
     "definition": "Troupes envoyées à l'étranger, sous coordination internationale, pour maintenir l'ordre dans les zones de conflit.",
     "match": [
-      "maintien de la paix"
+      "maintien de la paix",
+      "opérations de l'ONU"
     ]
   },
   {
@@ -276,7 +283,8 @@
     "term": "Traité international",
     "definition": "Un accord formel entre pays, avec des règles que les parties promettent de respecter.",
     "match": [
-      "traité international"
+      "traité international",
+      "accords internationaux"
     ]
   },
   {
@@ -294,7 +302,8 @@
     "match": [
       "redistribuer",
       "redistribuent",
-      "redistribution"
+      "redistribution",
+      "redistributions"
     ]
   },
   {
@@ -320,7 +329,8 @@
     "term": "Réforme agraire",
     "definition": "Diviser de grands domaines ruraux pour donner des terres à ceux qui veulent les cultiver.",
     "match": [
-      "réforme agraire"
+      "réforme agraire",
+      "exploitations agricoles"
     ]
   },
   {
@@ -351,7 +361,8 @@
     "definition": "Une règle qui rend très difficile le licenciement des fonctionnaires titulaires.",
     "match": [
       "sécurité de l'emploi à vie",
-      "sécurité d'emploi à vie"
+      "sécurité d'emploi à vie",
+      "emploi à vie"
     ]
   },
   {
@@ -601,7 +612,8 @@
     "term": "Organisations internationales",
     "definition": "Institutions formées par plusieurs pays pour traiter des questions communes, comme l'ONU ou l'OMC.",
     "match": [
-      "organisations internationales"
+      "organisations internationales",
+      "conflits internationaux"
     ]
   },
   {
@@ -609,7 +621,8 @@
     "term": "Citoyen du monde",
     "definition": "Une personne qui se sent d'abord membre de l'humanité entière avant de se sentir membre d'une nation.",
     "match": [
-      "citoyen du monde"
+      "citoyen du monde",
+      "citoyen européen ou du monde"
     ]
   },
   {
@@ -617,7 +630,8 @@
     "term": "Pouvoir législatif",
     "definition": "L'organe élu qui fait les lois d'un pays.",
     "match": [
-      "législatif"
+      "législatif",
+      "Parlement"
     ]
   },
   {
@@ -625,7 +639,8 @@
     "term": "Alternance du pouvoir",
     "definition": "Lorsque différents partis se relaient au gouvernement au fil des élections.",
     "match": [
-      "alternance du pouvoir"
+      "alternance du pouvoir",
+      "alternance entre"
     ]
   },
   {
@@ -633,7 +648,8 @@
     "term": "Assemblée populaire",
     "definition": "Une réunion ouverte où les gens décident ensemble au lieu d'élire des représentants.",
     "match": [
-      "assemblées populaires"
+      "assemblées populaires",
+      "assemblées citoyennes"
     ]
   },
   {
