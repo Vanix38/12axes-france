@@ -1,0 +1,94 @@
+{
+  "_comment": "Partis 2012 — profils historiques (2012). Réutiliser LO, DLF, NPA, Solidarité et Progrès.",
+  "batchSize": 8,
+  "reusePartyByCandidate": {
+    "nathalie-arthaud": "lutte-ouviere",
+    "nicolas-dupont-aignan": "debout-la-france",
+    "philippe-poutou": "npa-franca",
+    "jacques-cheminade": "solidarite-et-progres"
+  },
+  "parties": [
+    {
+      "id": "partido-socialista-franca-2012",
+      "name": "Partido Socialista (PS) (2012)",
+      "nameFr": "Parti socialiste (2012)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "2008–2017",
+      "religions": [],
+      "commonsFile": "Le Parti socialiste wordmark.svg",
+      "logoCopyFrom": "partido-socialista-franca",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
+      "candidates": ["francois-hollande"]
+    },
+    {
+      "id": "ump-2012",
+      "name": "União por um Movimento Popular (UMP) (2012)",
+      "nameFr": "Union pour un mouvement populaire (2012)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "2002–2015",
+      "religions": [],
+      "commonsFile": "French party UMP.svg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_UMP.svg",
+      "candidates": ["nicolas-sarkozy"]
+    },
+    {
+      "id": "front-national-2012",
+      "name": "Front National (FN) (2012)",
+      "nameFr": "Front national (2012)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "2011–2017",
+      "religions": [],
+      "commonsFile": "Logo Front National (2017).svg",
+      "logoCopyFrom": "front-national-2017",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
+      "candidates": ["marine-le-pen"]
+    },
+    {
+      "id": "front-de-gauche-2012",
+      "name": "Frente de Esquerda (2012)",
+      "nameFr": "Front de gauche (2012)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "2009–2017",
+      "religions": [],
+      "commonsFile": "Logo France Insoumise.svg",
+      "logoCopyFrom": "la-france-insoumise",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_France_Insoumise.svg",
+      "candidates": ["jean-luc-melenchon"]
+    },
+    {
+      "id": "mouvement-democrate-2012",
+      "name": "Movimento Democrático (MoDem) (2012)",
+      "nameFr": "Mouvement démocrate (2012)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "2007–2017",
+      "religions": [],
+      "commonsFile": "MoDem logo.svg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:MoDem_logo.svg",
+      "candidates": ["francois-bayrou"]
+    },
+    {
+      "id": "europe-ecologie-les-verts-2012",
+      "name": "Europa Ecologia – Os Verdes (EELV) (2012)",
+      "nameFr": "Europe Écologie Les Verts (2012)",
+      "category": "Partido",
+      "countryId": "franca",
+      "historical": true,
+      "period": "2010–2017",
+      "religions": [],
+      "commonsFile": "Europe Ecologie-Les Verts Logo.svg",
+      "logoCopyFrom": "europe-ecologie-les-verts-2022",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Europe_Ecologie-Les_Verts_Logo.svg",
+      "candidates": ["eva-joly"]
+    }
+  ]
+}

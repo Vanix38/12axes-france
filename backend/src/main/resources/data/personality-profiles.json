@@ -12051,5 +12051,73 @@
       "moral": 17.7,
       "tecnologia": 67.5
     }
+  },
+  {
+    "personalityId": "francois-hollande",
+    "vector": {
+      "estrutura": 22.4,
+      "representacao": 76.3,
+      "poder": 48.4,
+      "imigracao": 58.1,
+      "diplomacia": 48.1,
+      "intervencao": 34.0,
+      "economia": 65.5,
+      "controle": 71.0,
+      "comercio": 52.6,
+      "religiao": 85.7,
+      "moral": 71.7,
+      "tecnologia": 59.5
+    }
+  },
+  {
+    "personalityId": "nicolas-sarkozy",
+    "vector": {
+      "estrutura": 15.2,
+      "representacao": 88.2,
+      "poder": 72.2,
+      "imigracao": 75.3,
+      "diplomacia": 51.7,
+      "intervencao": 38.8,
+      "economia": 37.5,
+      "controle": 43.2,
+      "comercio": 39.9,
+      "religiao": 39.0,
+      "moral": 16.0,
+      "tecnologia": 54.6
+    }
+  },
+  {
+    "personalityId": "eva-joly",
+    "vector": {
+      "estrutura": 28.3,
+      "representacao": 82.3,
+      "poder": 38.9,
+      "imigracao": 39.0,
+      "diplomacia": 8.7,
+      "intervencao": 44.8,
+      "economia": 76.2,
+      "controle": 82.9,
+      "comercio": 80.0,
+      "religiao": 78.6,
+      "moral": 71.7,
+      "tecnologia": 14.5
+    }
+  },
+  {
+    "personalityId": "francois-bayrou",
+    "vector": {
+      "estrutura": 31.9,
+      "representacao": 79.9,
+      "poder": 54.4,
+      "imigracao": 66.0,
+      "diplomacia": 51.4,
+      "intervencao": 35.1,
+      "economia": 41.3,
+      "controle": 40.2,
+      "comercio": 40.1,
+      "religiao": 58.0,
+      "moral": 45.6,
+      "tecnologia": 58.3
+    }
   }
 ]

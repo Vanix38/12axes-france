@@ -1390,5 +1390,41 @@
     "name": "Solidarité et Progrès",
     "category": "Parti",
     "description": "Parti larouchien français de Cheminade, défend le grand projet d'infrastructure, la colonisation spatiale, le crédit public dirigé, l'opposition au FMI/UE et la souveraineté industrielle."
+  },
+  {
+    "id": "partido-socialista-franca-2012",
+    "name": "Parti socialiste (2012)",
+    "category": "Parti",
+    "description": "PS lors de la campagne Hollande 2012, défendait l'emploi, l'impôt sur les grandes fortunes, la croissance verte, la laïcité et la social-démocratie avant l'austérité post-2012."
+  },
+  {
+    "id": "ump-2012",
+    "name": "Union pour un mouvement populaire (2012)",
+    "category": "Parti",
+    "description": "UMP de Sarkozy au pouvoir en 2012, défendait la réforme des retraites/du travail, l'ordre, l'identité nationale, le Merkozy, l'atlantisme et le libéral-conservatisme avant la fusion LR."
+  },
+  {
+    "id": "front-national-2012",
+    "name": "Front national (2012)",
+    "category": "Parti",
+    "description": "FN de Marine Le Pen en 2012 (~18 %), défendait la préférence nationale, l'euro-scepticisme, l'ordre, la laïcité de combat et un programme identitaire avant le rebranding RN."
+  },
+  {
+    "id": "front-de-gauche-2012",
+    "name": "Front de gauche (2012)",
+    "category": "Parti",
+    "description": "Front de gauche de Mélenchon 2012 (PG+PCF+…), défendait le plan B contre l'austérité, la VIe République, l'écologie, la laïcité et 11 % au premier tour — avant la LFI."
+  },
+  {
+    "id": "mouvement-democrate-2012",
+    "name": "Mouvement démocrate (2012)",
+    "category": "Parti",
+    "description": "MoDem de Bayrou 2012, défendait le centrisme fiscal responsable, la morale républicaine, l'éducation, la laïcité, l'européisme et l'équidistance PS-UMP."
+  },
+  {
+    "id": "europe-ecologie-les-verts-2012",
+    "name": "Europe Écologie Les Verts (2012)",
+    "category": "Parti",
+    "description": "EELV lors de la candidature Eva Joly 2012 (~2,3 %), défendait l'écologie, la justice fiscale globale, l'antinucléaire, la laïcité et l'opposition à Sarkozy/Le Pen."
   }
 ]

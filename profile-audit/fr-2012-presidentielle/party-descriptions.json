@@ -1,0 +1,38 @@
+{
+  "partido-socialista-franca-2012": {
+    "pt": "PS na campanha Hollande 2012, defendeu emprego, imposto sobre grandes fortunas, crescimento verde, laicidade e social-democracia antes da austeridade pós-2012.",
+    "en": "PS in Hollande's 2012 campaign advocated jobs, a wealth tax, green growth, secularism and social democracy before post-2012 austerity.",
+    "fr": "PS lors de la campagne Hollande 2012, défendait l'emploi, l'impôt sur les grandes fortunes, la croissance verte, la laïcité et la social-démocratie avant l'austérité post-2012.",
+    "calibration": "Pratique : victoire 51,6% au second tour, programme de 60 propositions ; ideias : taxe 75%, recrutement jeunes. Differencier de PS 2017 (Hamon) et PS actuel."
+  },
+  "ump-2012": {
+    "pt": "UMP de Sarkozy au pouvoir em 2012, defendeu reforma pension/trabalho, ordem, identidade nacional, Merkozy, atlantismo e liberal-conservadorismo antes da fusão em LR.",
+    "en": "Sarkozy's UMP in power in 2012 advocated pension/labour reform, order, national identity, Merkozy, Atlanticism and liberal-conservatism before merging into Les Républicains.",
+    "fr": "UMP de Sarkozy au pouvoir en 2012, défendait la réforme des retraites/du travail, l'ordre, l'identité nationale, le Merkozy, l'atlantisme et le libéral-conservatisme avant la fusion LR.",
+    "calibration": "Pratique : président sortant, loi travail, débat identité nationale ; ideias : droite réformiste sarkozyste. Differencier de LR 2017/2022 et Les Républicains actuels."
+  },
+  "front-national-2012": {
+    "pt": "FN de Marine Le Pen em 2012 (~18%), defendeu preferência nacional, euroceticismo, ordem, laicidade de combate e programa identitário pré-RN.",
+    "en": "Marine Le Pen's FN in 2012 (~18%) advocated national preference, Euroscepticism, order, militant secularism and an identity platform before the RN rebrand.",
+    "fr": "FN de Marine Le Pen en 2012 (~18 %), défendait la préférence nationale, l'euro-scepticisme, l'ordre, la laïcité de combat et un programme identitaire avant le rebranding RN.",
+    "calibration": "Pratique : score record FN, dédiabolisation ; ideias : sortie de l'euro discutée. Differencier de FN 2017 et RN ultérieurs."
+  },
+  "front-de-gauche-2012": {
+    "pt": "Front de gauche de Mélenchon 2012 (PG+PCF+…), defendeu plan B contra austeridade, VI República, ecologia, laicidade e 11% no primeiro turno — antes da LFI.",
+    "en": "Mélenchon's 2012 Left Front (PG+PCF+…) advocated Plan B against austerity, a Sixth Republic, ecology, secularism and 11% in the first round — before La France insoumise.",
+    "fr": "Front de gauche de Mélenchon 2012 (PG+PCF+…), défendait le plan B contre l'austérité, la VIe République, l'écologie, la laïcité et 11 % au premier tour — avant la LFI.",
+    "calibration": "Pratique : alliance PCF/PG, pas encore NUPES/LFI ; ideias : plan B, sortie traités. Differencier de LFI 2017/2022/2027."
+  },
+  "mouvement-democrate-2012": {
+    "pt": "MoDem de Bayrou 2012, defendeu centrista fiscal responsável, moral republicana, educação, laicidade, europeísmo e equidistance PS-UMP.",
+    "en": "Bayrou's 2012 MoDem advocated fiscally responsible centrism, republican morality, education, secularism, pro-Europeanism and equidistance from PS and UMP.",
+    "fr": "MoDem de Bayrou 2012, défendait le centrisme fiscal responsable, la morale républicaine, l'éducation, la laïcité, l'européisme et l'équidistance PS-UMP.",
+    "calibration": "Pratique : ~9%, pas d'alliance durable 2012 ; ideias : troisième voie bayrouiste. Profil unique au centre français."
+  },
+  "europe-ecologie-les-verts-2012": {
+    "pt": "EELV na candidatura Eva Joly 2012 (~2,3%), defendeu ecologia, justiça fiscal global, antinuclearismo, laicidade e oposição a Sarkozy/Le Pen.",
+    "en": "EELV in Eva Joly's 2012 run (~2.3%) advocated ecology, global tax justice, anti-nuclear policy, secularism and opposition to Sarkozy/Le Pen.",
+    "fr": "EELV lors de la candidature Eva Joly 2012 (~2,3 %), défendait l'écologie, la justice fiscale globale, l'antinucléaire, la laïcité et l'opposition à Sarkozy/Le Pen.",
+    "calibration": "Pratique : première femme tête EELV présidentielle ; ideias : écologie politique forte. Differencier de EELV 2022 (Jadot/NUPES) et Les Écologistes."
+  }
+}

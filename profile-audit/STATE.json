@@ -1,8 +1,8 @@
 {
   "_comment": "Estado unico da auditoria pergunta-a-pergunta (240 perguntas / 12 eixos). Um objeto por catalogo. Veja README.md para o processo completo.",
-  "lastUpdated": "2026-11-03T09:17:37Z",
+  "lastUpdated": "2026-11-03T10:12:10Z",
   "personality": {
-    "totalProfiles": 701,
+    "totalProfiles": 705,
     "pending": [],
     "done": [
       "lenin",
@@ -705,7 +705,11 @@
       "philippe-poutou",
       "francois-fillon",
       "benoit-hamon",
-      "jacques-cheminade"
+      "jacques-cheminade",
+      "francois-hollande",
+      "nicolas-sarkozy",
+      "eva-joly",
+      "francois-bayrou"
     ],
     "lastUpdated": "2026-10-05T19:27:12Z",
     "audited": 509,
@@ -1320,9 +1324,9 @@
       "polonia-socialista"
     ]
   },
-  "totalProfiles": 1215,
+  "totalProfiles": 1221,
   "party": {
-    "totalProfiles": 232,
+    "totalProfiles": 238,
     "pending": [],
     "done": [
       "nsdap",
@@ -1556,7 +1560,13 @@
       "les-republicains-2017",
       "la-france-insoumise-2017",
       "partido-socialista-franca-2017",
-      "solidarite-et-progres"
+      "solidarite-et-progres",
+      "partido-socialista-franca-2012",
+      "ump-2012",
+      "front-national-2012",
+      "front-de-gauche-2012",
+      "mouvement-democrate-2012",
+      "europe-ecologie-les-verts-2012"
     ]
   }
 }
