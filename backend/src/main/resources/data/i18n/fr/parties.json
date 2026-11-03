@@ -1354,5 +1354,41 @@
     "name": "Résistons !",
     "category": "Parti",
     "description": "Parti de Jean Lassalle, candidat 2022, défend les Pyrénées, l'autonomisme rural, l'anti-élite parisienne, la laïcité chrétienne périphérique et la souveraineté alimentaire."
+  },
+  {
+    "id": "front-national-2017",
+    "name": "Front national (2017)",
+    "category": "Parti",
+    "description": "Front national de Marine Le Pen en 2017, avant le rebranding RN, défendait un Frexit référendaire, la préférence nationale, l'euro-scepticisme, l'ordre républicain, la laïcité de combat et le programme identitaire classique du FN."
+  },
+  {
+    "id": "en-marche-2017",
+    "name": "En marche ! (2017)",
+    "category": "Parti",
+    "description": "Mouvement En marche ! de Macron en 2017, candidature outsider, défendait la réforme libérale, l'européisme, l'ouverture à la mondialisation, la modernisation de l'État et ni droite ni gauche."
+  },
+  {
+    "id": "les-republicains-2017",
+    "name": "Les Républicains (2017)",
+    "category": "Parti",
+    "description": "LR lors de la candidature Fillon 2017, défendait le choc de compétitivité, la suppression de 500 000 postes publics, la baisse des impôts, l'ordre, la laïcité et la droite gaulliste avant la crise Penelope."
+  },
+  {
+    "id": "la-france-insoumise-2017",
+    "name": "La France insoumise (2017)",
+    "category": "Parti",
+    "description": "LFI lors de la première présidentielle de Mélenchon 2017, défendait la VIe République, le plan A/B contre l'austérité, la sortie des traités européens, l'écologie et 19,6 % au premier tour."
+  },
+  {
+    "id": "partido-socialista-franca-2017",
+    "name": "Parti socialiste (2017)",
+    "category": "Parti",
+    "description": "PS lors de la candidature Hamon 2017 après primaires, défendait le revenu universel, l'écologie, la rupture avec Hollande, l'européisme social et 6,4 % au premier tour."
+  },
+  {
+    "id": "solidarite-et-progres",
+    "name": "Solidarité et Progrès",
+    "category": "Parti",
+    "description": "Parti larouchien français de Cheminade, défend le grand projet d'infrastructure, la colonisation spatiale, le crédit public dirigé, l'opposition au FMI/UE et la souveraineté industrielle."
   }
 ]

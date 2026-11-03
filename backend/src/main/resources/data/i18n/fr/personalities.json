@@ -4711,5 +4711,38 @@
     "imageSourceName": "Wikimedia Commons",
     "imageSourceUrl": "https://fr.wikipedia.org/wiki/Philippe_Poutou",
     "imageNote": "Portrait de Philippe Poutou via Wikimedia Commons."
+  },
+  {
+    "id": "francois-fillon",
+    "name": "François Fillon",
+    "role": "Candidat LR à la présidentielle 2017",
+    "lifespan": "1954–présent",
+    "description": "Premier ministre de Sarkozy et candidat LR 2017, il a défendu l'austérité budgétaire, la réforme du travail, l'ordre républicain, la laïcité, la fermeté antiterroriste, l'européisme atlantique et une droite conservatrice avant l'affaire Penelope.",
+    "imagePath": "/personalities/portraits/francois-fillon.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Fillon",
+    "imageNote": "Portrait de François Fillon via Wikimedia Commons."
+  },
+  {
+    "id": "benoit-hamon",
+    "name": "Benoît Hamon",
+    "role": "Candidat PS à la présidentielle 2017",
+    "lifespan": "1967–présent",
+    "description": "Ex-ministre et candidat PS 2017, il a défendu le revenu universel, la réduction du temps de travail, l'écologie politique, les primaires ouvertes, la laïcité et un socialisme renouvelé contre l'austérité de Hollande.",
+    "imagePath": "/personalities/portraits/benoit-hamon.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Beno%C3%AEt_Hamon",
+    "imageNote": "Portrait de Benoît Hamon via Wikimedia Commons."
+  },
+  {
+    "id": "jacques-cheminade",
+    "name": "Jacques Cheminade",
+    "role": "Candidat Solidarité et Progrès 2017",
+    "lifespan": "1941–présent",
+    "description": "Candidat Solidarité et Progrès 2017, il a défendu le grand projet d'infrastructure, la colonisation spatiale, l'opposition à la globalisation financière, la souveraineté industrielle et une ligne larouchienne anti-Merkel.",
+    "imagePath": "/personalities/portraits/jacques-cheminade.jpg",
+    "imageSourceName": "Wikimedia Commons",
+    "imageSourceUrl": "https://fr.wikipedia.org/wiki/Jacques_Cheminade",
+    "imageNote": "Portrait de Jacques Cheminade via Wikimedia Commons."
   }
 ]
