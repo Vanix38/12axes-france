@@ -3674,18 +3674,18 @@
   {
     "partyId": "debout",
     "vector": {
-      "estrutura": 50.0,
-      "representacao": 50.0,
-      "poder": 50.0,
-      "imigracao": 50.0,
-      "diplomacia": 50.0,
-      "intervencao": 50.0,
-      "economia": 50.0,
-      "controle": 50.0,
-      "comercio": 50.0,
-      "religiao": 50.0,
-      "moral": 50.0,
-      "tecnologia": 50.0
+      "estrutura": 61.7,
+      "representacao": 89.4,
+      "poder": 31.8,
+      "imigracao": 22.4,
+      "diplomacia": 20.6,
+      "intervencao": 81.7,
+      "economia": 69.1,
+      "controle": 73.4,
+      "comercio": 81.2,
+      "religiao": 85.7,
+      "moral": 76.4,
+      "tecnologia": 31.0
     }
   }
 ]
