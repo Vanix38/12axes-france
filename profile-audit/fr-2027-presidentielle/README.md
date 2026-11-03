@@ -29,3 +29,17 @@ Les audits se lancent en **6 subagents parallèles** (modèle de qualité), un p
 ## Progression
 
 Suivre `profile-audit/STATE.json` → `personality.pending` / `done`.
+
+## Partis des candidats 2027
+
+- `parties-manifest.json` — 14 partis/mouvements à créer (+ RN, Renaissance, LR déjà au catalogue)
+- `party-descriptions.json` — textes PT/EN/FR + paragraphe de calibration audit
+- `parties-batch.py` — même cycle : `init-state`, `prepare`, `prompts`, `merge`
+
+```bash
+python3 profile-audit/fr-2027-presidentielle/parties-batch.py init-state
+python3 profile-audit/fr-2027-presidentielle/parties-batch.py prepare --batch-size 14
+python3 profile-audit/fr-2027-presidentielle/parties-batch.py prompts --batch-size 14
+python3 profile-audit/validate.py party <id>
+python3 profile-audit/fr-2027-presidentielle/parties-batch.py merge --ids <id> ...
+```
