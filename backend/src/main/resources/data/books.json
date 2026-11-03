@@ -4674,5 +4674,19 @@
       "en": "",
       "fr": ""
     }
+  },
+  {
+    "personalityId": "valerie-pecresse",
+    "title": {
+      "pt": "Le temps est venu",
+      "en": "The Time Has Come",
+      "fr": "Le temps est venu"
+    },
+    "year": 2022,
+    "url": {
+      "pt": "",
+      "en": "",
+      "fr": ""
+    }
   }
 ]

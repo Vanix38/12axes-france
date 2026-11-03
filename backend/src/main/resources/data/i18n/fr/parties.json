@@ -1300,5 +1300,305 @@
     "name": "Debout !",
     "category": "Mouvement",
     "description": "Mouvement de François Ruffin, défend la justice sociale, l'antifascisme, la souveraineté alimentaire, l'opposition à l'ultra-libéralisme et des campagnes médiatiques de base contre les élites."
+  },
+  {
+    "id": "rassemblement-national-2022",
+    "name": "Rassemblement national (2022)",
+    "category": "Parti",
+    "description": "RN lors de la campagne présidentielle 2022 avec Marine Le Pen, défendait la préférence nationale, un référendum sur l'immigration, un euro-scepticisme dur, l'ordre républicain et une protection sociale sélective, avant la modération ultérieure de Bardella."
+  },
+  {
+    "id": "la-republique-en-marche-2022",
+    "name": "La République en Marche (2022)",
+    "category": "Parti",
+    "description": "LREM de Macron en 2022, au pouvoir, défendait la réforme du travail, la baisse des impôts, l'européisme, le soutien à l'Ukraine après février 2022, la réforme des retraites reportée et le centrisme libéral."
+  },
+  {
+    "id": "europe-ecologie-les-verts-2022",
+    "name": "Europe Écologie Les Verts (2022)",
+    "category": "Parti",
+    "description": "EELV de Yannick Jadot en 2022, dans l'alliance NUPES, défendait l'écologie, l'antinucléaire, la justice sociale, la laïcité et un front unique contre Macron et l'extrême droite."
+  },
+  {
+    "id": "les-republicains-2022",
+    "name": "Les Républicains (2022)",
+    "category": "Parti",
+    "description": "LR lors de la candidature Valérie Pécresse 2022, défendait l'austérité, le travail, l'ordre, la laïcité, l'européisme et la droite gaulliste contre Macron et Le Pen."
+  },
+  {
+    "id": "la-france-insoumise-2022",
+    "name": "La France insoumise (2022)",
+    "category": "Parti",
+    "description": "LFI de Mélenchon en 2022, tête de la NUPES, défendait la VIe République, le plan écologique, la sortie de l'OTAN, la rupture avec les traités UE et 22 % au premier tour."
+  },
+  {
+    "id": "reconquete-2022",
+    "name": "Reconquête (2022)",
+    "category": "Parti",
+    "description": "Reconquête de Zemmour lors de sa première présidentielle 2022, défendait la remigration, l'identité chrétienne, l'anti-islam, la souveraineté et 7 % au premier tour."
+  },
+  {
+    "id": "partido-socialista-franca-2022",
+    "name": "Parti socialiste (2022)",
+    "category": "Parti",
+    "description": "PS lors du désastre présidentiel 2022 avec Anne Hidalgo (~1,7 %), défendait l'européisme social, l'écologie urbaine, la laïcité et le réformisme avant la recomposition post-2024."
+  },
+  {
+    "id": "npa-franca",
+    "name": "Nouveau Parti anticapitaliste (NPA)",
+    "category": "Parti",
+    "description": "NPA de Philippe Poutou en 2022, trotskiste révolutionnaire, défend la révolution ouvrière, l'internationalisme, l'opposition à l'OTAN/UE néolibérale et une candidature de classe."
+  },
+  {
+    "id": "resistons",
+    "name": "Résistons !",
+    "category": "Parti",
+    "description": "Parti de Jean Lassalle, candidat 2022, défend les Pyrénées, l'autonomisme rural, l'anti-élite parisienne, la laïcité chrétienne périphérique et la souveraineté alimentaire."
+  },
+  {
+    "id": "front-national-2017",
+    "name": "Front national (2017)",
+    "category": "Parti",
+    "description": "Front national de Marine Le Pen en 2017, avant le rebranding RN, défendait un Frexit référendaire, la préférence nationale, l'euro-scepticisme, l'ordre républicain, la laïcité de combat et le programme identitaire classique du FN."
+  },
+  {
+    "id": "en-marche-2017",
+    "name": "En marche ! (2017)",
+    "category": "Parti",
+    "description": "Mouvement En marche ! de Macron en 2017, candidature outsider, défendait la réforme libérale, l'européisme, l'ouverture à la mondialisation, la modernisation de l'État et ni droite ni gauche."
+  },
+  {
+    "id": "les-republicains-2017",
+    "name": "Les Républicains (2017)",
+    "category": "Parti",
+    "description": "LR lors de la candidature Fillon 2017, défendait le choc de compétitivité, la suppression de 500 000 postes publics, la baisse des impôts, l'ordre, la laïcité et la droite gaulliste avant la crise Penelope."
+  },
+  {
+    "id": "la-france-insoumise-2017",
+    "name": "La France insoumise (2017)",
+    "category": "Parti",
+    "description": "LFI lors de la première présidentielle de Mélenchon 2017, défendait la VIe République, le plan A/B contre l'austérité, la sortie des traités européens, l'écologie et 19,6 % au premier tour."
+  },
+  {
+    "id": "partido-socialista-franca-2017",
+    "name": "Parti socialiste (2017)",
+    "category": "Parti",
+    "description": "PS lors de la candidature Hamon 2017 après primaires, défendait le revenu universel, l'écologie, la rupture avec Hollande, l'européisme social et 6,4 % au premier tour."
+  },
+  {
+    "id": "solidarite-et-progres",
+    "name": "Solidarité et Progrès",
+    "category": "Parti",
+    "description": "Parti larouchien français de Cheminade, défend le grand projet d'infrastructure, la colonisation spatiale, le crédit public dirigé, l'opposition au FMI/UE et la souveraineté industrielle."
+  },
+  {
+    "id": "partido-socialista-franca-2012",
+    "name": "Parti socialiste (2012)",
+    "category": "Parti",
+    "description": "PS lors de la campagne Hollande 2012, défendait l'emploi, l'impôt sur les grandes fortunes, la croissance verte, la laïcité et la social-démocratie avant l'austérité post-2012."
+  },
+  {
+    "id": "ump-2012",
+    "name": "Union pour un mouvement populaire (2012)",
+    "category": "Parti",
+    "description": "UMP de Sarkozy au pouvoir en 2012, défendait la réforme des retraites/du travail, l'ordre, l'identité nationale, le Merkozy, l'atlantisme et le libéral-conservatisme avant la fusion LR."
+  },
+  {
+    "id": "front-national-2012",
+    "name": "Front national (2012)",
+    "category": "Parti",
+    "description": "FN de Marine Le Pen en 2012 (~18 %), défendait la préférence nationale, l'euro-scepticisme, l'ordre, la laïcité de combat et un programme identitaire avant le rebranding RN."
+  },
+  {
+    "id": "front-de-gauche-2012",
+    "name": "Front de gauche (2012)",
+    "category": "Parti",
+    "description": "Front de gauche de Mélenchon 2012 (PG+PCF+…), défendait le plan B contre l'austérité, la VIe République, l'écologie, la laïcité et 11 % au premier tour — avant la LFI."
+  },
+  {
+    "id": "mouvement-democrate-2012",
+    "name": "Mouvement démocrate (2012)",
+    "category": "Parti",
+    "description": "MoDem de Bayrou 2012, défendait le centrisme fiscal responsable, la morale républicaine, l'éducation, la laïcité, l'européisme et l'équidistance PS-UMP."
+  },
+  {
+    "id": "europe-ecologie-les-verts-2012",
+    "name": "Europe Écologie Les Verts (2012)",
+    "category": "Parti",
+    "description": "EELV lors de la candidature Eva Joly 2012 (~2,3 %), défendait l'écologie, la justice fiscale globale, l'antinucléaire, la laïcité et l'opposition à Sarkozy/Le Pen."
+  },
+  {
+    "id": "partido-socialista-franca-2007",
+    "name": "Parti socialiste (2007)",
+    "category": "Parti",
+    "description": "PS lors de la campagne Ségolène Royal 2007, défendait la participation citoyenne, l'écologie, la laïcité, la réforme institutionnelle et la social-démocratie moderne avant le quinquennat Hollande."
+  },
+  {
+    "id": "ump-2007",
+    "name": "Union pour un mouvement populaire (2007)",
+    "category": "Parti",
+    "description": "UMP lors de la candidature Sarkozy 2007, défendait la rupture, l'ordre, l'identité nationale, la réforme économique, l'atlantisme et une droite assertive avant le quinquennat."
+  },
+  {
+    "id": "front-national-2007",
+    "name": "Front national (2007)",
+    "category": "Parti",
+    "description": "FN de Jean-Marie Le Pen en 2007 (~10 %), défendait la préférence nationale, l'immigration zéro, l'euro-scepticisme dur, l'ordre et une ligne identitaire maximaliste avant Marine."
+  },
+  {
+    "id": "union-democratique-francaise-2007",
+    "name": "Union pour la démocratie française (2007)",
+    "category": "Parti",
+    "description": "UDF de Bayrou 2007 (~18 %), défendait le centre chrétien-libéral, la morale républicaine, l'éducation, la laïcité et la troisième voie avant la création du MoDem."
+  },
+  {
+    "id": "parti-comuniste-frances-2007",
+    "name": "Parti communiste français (2007)",
+    "category": "Parti",
+    "description": "PCF lors de la candidature Buffet 2007, défendait le communisme de base, l'antifascisme, la laïcité, la paix, les services publics et un front anti-Sarkozy/Le Pen."
+  },
+  {
+    "id": "ligue-communiste-revolutionnaire-2007",
+    "name": "Ligue communiste révolutionnaire (2007)",
+    "category": "Parti",
+    "description": "LCR de Besancenot 2007, trotskiste révolutionnaire, défendait la 6e République, l'anticapitalisme, l'internationalisme et l'opposition à l'UE néolibérale avant le NPA."
+  },
+  {
+    "id": "mouvement-pour-la-france-2007",
+    "name": "Mouvement pour la France (2007)",
+    "category": "Parti",
+    "description": "MPF de Philippe de Villiers 2007, défendait la souveraineté, l'identité chrétienne, l'euro-scepticisme, la tradition et l'opposition à l'adhésion turque."
+  },
+  {
+    "id": "chasse-peche-nature-traditions-2007",
+    "name": "Chasse, pêche, nature et traditions (2007)",
+    "category": "Parti",
+    "description": "CPNT de Nihous 2007, défendait la ruralité, la chasse/la pêche, les traditions, l'autonomie locale et l'opposition à la bureaucratie européenne."
+  },
+  {
+    "id": "parti-des-travailleurs-2007",
+    "name": "Parti des travailleurs (2007)",
+    "category": "Parti",
+    "description": "Parti des travailleurs de Schivardi 2007, défendait l'autogestion, les services publics locaux, l'opposition à la précarisation et une gauche ouvrière indépendante."
+  },
+  {
+    "id": "rassemblement-pour-la-republique-2002",
+    "name": "Rassemblement pour la République (2002)",
+    "category": "Parti",
+    "description": "RPR lors de la réélection Chirac 2002, défendait le gaullisme, l'ordre républicain, l'européisme pragmatique, la laïcité et un front anti-Le Pen au second tour après le choc du 21 avril."
+  },
+  {
+    "id": "partido-socialista-franca-2002",
+    "name": "Parti socialiste (2002)",
+    "category": "Parti",
+    "description": "PS lors de la campagne Jospin 2002, défendait les 35 heures, le plein emploi, la laïcité, la réforme de l'État et la social-démocratie avant l'élimination historique au premier tour."
+  },
+  {
+    "id": "front-national-2002",
+    "name": "Front national (2002)",
+    "category": "Parti",
+    "description": "FN de Jean-Marie Le Pen en 2002 (~16,9 %), défendait la préférence nationale, l'immigration zéro, l'euro-scepticisme, l'ordre et une ligne identitaire qualifiée au second tour."
+  },
+  {
+    "id": "union-democratique-francaise-2002",
+    "name": "Union pour la démocratie française (2002)",
+    "category": "Parti",
+    "description": "UDF de Bayrou 2002 (~6,8 %), défendait le centre chrétien-libéral, la morale républicaine, l'éducation, la laïcité et la troisième voie avant le score fort de 2007."
+  },
+  {
+    "id": "ligue-communiste-revolutionnaire-2002",
+    "name": "Ligue communiste révolutionnaire (2002)",
+    "category": "Parti",
+    "description": "LCR de Besancenot 2002 (~4,3 %), trotskiste révolutionnaire, défendait l'anticapitalisme, l'internationalisme, la 6e République et l'opposition à l'UE néolibérale."
+  },
+  {
+    "id": "mouvement-pour-la-france-2002",
+    "name": "Mouvement pour la France (2002)",
+    "category": "Parti",
+    "description": "MPF de Philippe de Villiers 2002 (~4,2 %), défendait la souveraineté, l'identité chrétienne, l'euro-scepticisme, la tradition et l'opposition à la Turquie dans l'UE."
+  },
+  {
+    "id": "parti-comuniste-frances-2002",
+    "name": "Parti communiste français (2002)",
+    "category": "Parti",
+    "description": "PCF lors de la candidature Hue 2002 (~3,4 %), défendait le communisme renouvelé, l'antifascisme, la laïcité, la paix, les services publics et un front anti-Chirac/Le Pen."
+  },
+  {
+    "id": "les-verts-2002",
+    "name": "Les Verts (2002)",
+    "category": "Parti",
+    "description": "Les Verts lors de la candidature Mamère 2002 (~5,3 %), défendait l'écologie politique, l'altermondialisme, la laïcité, la paix et les droits civiques avant la fusion EELV."
+  },
+  {
+    "id": "chasse-peche-nature-traditions-2002",
+    "name": "Chasse, pêche, nature et traditions (2002)",
+    "category": "Parti",
+    "description": "CPNT de Saint-Josse 2002 (~4,2 %), défendait la ruralité, la chasse/la pêche, les traditions, l'autonomie locale et l'opposition à la bureaucratie européenne."
+  },
+  {
+    "id": "democratie-liberale-2002",
+    "name": "Démocratie libérale (2002)",
+    "category": "Parti",
+    "description": "Démocratie libérale de Madelin 2002 (~3,9 %), défendait le libéralisme économique, la baisse des impôts, la flexibilité du travail, la laïcité et une droite pro-marché dissidente de l'UDF."
+  },
+  {
+    "id": "mouvement-national-republicain-2002",
+    "name": "Mouvement national républicain (2002)",
+    "category": "Parti",
+    "description": "MNR de Mégret 2002 (~2,3 %), dissidence du FN, défendait l'identité nationale, l'immigration restrictive, l'ordre républicain et une extrême droite stratégique."
+  },
+  {
+    "id": "parti-des-travailleurs-2002",
+    "name": "Parti des travailleurs (2002)",
+    "category": "Parti",
+    "description": "Parti des travailleurs de Gluckstein 2002 (~0,5 %), défendait l'autogestion, l'opposition à l'UE capitaliste, la laïcité et une gauche ouvrière trotskiste indépendante."
+  },
+  {
+    "id": "pole-republicain-2002",
+    "name": "Pôle républicain (2002)",
+    "category": "Mouvement",
+    "description": "Pôle républicain de Chevènement 2002 (~5,7 %), alliance MDC et alliés, défendait le républicanisme laïque, la souveraineté, l'opposition à l'OTAN et une gauche nationale."
+  },
+  {
+    "id": "rassemblement-pour-la-republique-1995",
+    "name": "Rassemblement pour la République (1995)",
+    "category": "Parti",
+    "description": "RPR lors de la candidature Chirac 1995 (~20,8 %), défendait le gaullisme, l'ordre républicain, la cohésion sociale, la laïcité et un front de droite contre Jospin au second tour."
+  },
+  {
+    "id": "partido-socialista-franca-1995",
+    "name": "Parti socialiste (1995)",
+    "category": "Parti",
+    "description": "PS lors de la candidature Jospin 1995 (~23,5 %, 1er tour), défendait la justice sociale, l'emploi, la laïcité, la réforme de l'État et la social-démocratie avant la défaite au second tour."
+  },
+  {
+    "id": "union-democratique-francaise-1995",
+    "name": "Union pour la démocratie française (1995)",
+    "category": "Parti",
+    "description": "UDF lors de la candidature Balladur 1995 (~18,5 %), premier ministre sortant, défendait la libéralisation modérée, la stabilité, la laïcité, l'européisme et une droite de gestion face à la rupture Chirac."
+  },
+  {
+    "id": "front-national-1995",
+    "name": "Front national (1995)",
+    "category": "Parti",
+    "description": "FN de Jean-Marie Le Pen en 1995 (~15,1 %), défendait la préférence nationale, l'immigration restrictive, l'ordre, l'euro-scepticisme et une ligne identitaire avant le score de 2002."
+  },
+  {
+    "id": "parti-comuniste-frances-1995",
+    "name": "Parti communiste français (1995)",
+    "category": "Parti",
+    "description": "PCF lors de la candidature Hue 1995 (~8,6 %), défendait le communisme renouvelé, la justice sociale, la laïcité, l'antifascisme et un front de gauche contre l'ultra-droite."
+  },
+  {
+    "id": "mouvement-pour-la-france-1995",
+    "name": "Mouvement pour la France (1995)",
+    "category": "Parti",
+    "description": "MPF de Philippe de Villiers 1995 (~4,7 %), première candidature présidentielle, défendait la souveraineté, la tradition, l'euro-scepticisme et l'identité chrétienne."
+  },
+  {
+    "id": "les-verts-1995",
+    "name": "Les Verts (1995)",
+    "category": "Parti",
+    "description": "Les Verts lors de la candidature Voynet 1995 (~3,3 %), défendait l'écologie politique, la laïcité, la paix, l'altermondialisme naissant et les droits civiques avant Mamère 2002."
   }
 ]

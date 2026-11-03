@@ -1,0 +1,104 @@
+{
+  "_comment": "Présidentielle FR 2007 — 11 candidats parrainés. Nouveaux profils sauf Bayrou, Sarkozy, Bové, Jean-Marie Le Pen.",
+  "electionYear": 2007,
+  "batchSize": 8,
+  "existingCandidates": [
+    { "id": "nicolas-sarkozy", "partyId": "ump-2007" },
+    { "id": "francois-bayrou", "partyId": "union-democratique-francaise-2007" },
+    { "id": "jean-marie-le-pen", "partyId": "front-national-2007" },
+    { "id": "jose-bove", "partyId": null }
+  ],
+  "candidates": [
+    {
+      "id": "segolene-royal",
+      "name": "Ségolène Royal",
+      "role": {
+        "pt": "Candidata PS em 2007",
+        "en": "2007 PS presidential candidate",
+        "fr": "Candidate PS à la présidentielle 2007"
+      },
+      "lifespan": "1953–presente",
+      "religions": [],
+      "commonsTitle": "Ségolène Royal",
+      "partyId": "partido-socialista-franca-2007"
+    },
+    {
+      "id": "olivier-besancenot",
+      "name": "Olivier Besancenot",
+      "role": {
+        "pt": "Candidato LCR em 2007",
+        "en": "2007 LCR presidential candidate",
+        "fr": "Candidat LCR à la présidentielle 2007"
+      },
+      "lifespan": "1974–presente",
+      "religions": [],
+      "commonsTitle": "Olivier Besancenot",
+      "partyId": "ligue-communiste-revolutionnaire-2007"
+    },
+    {
+      "id": "marie-george-buffet",
+      "name": "Marie-George Buffet",
+      "role": {
+        "pt": "Candidata PCF em 2007",
+        "en": "2007 PCF presidential candidate",
+        "fr": "Candidate PCF à la présidentielle 2007"
+      },
+      "lifespan": "1949–presente",
+      "religions": [],
+      "commonsTitle": "Marie-George Buffet",
+      "partyId": "parti-comuniste-frances-2007"
+    },
+    {
+      "id": "philippe-de-villiers",
+      "name": "Philippe de Villiers",
+      "role": {
+        "pt": "Candidato MPF em 2007",
+        "en": "2007 MPF presidential candidate",
+        "fr": "Candidat MPF à la présidentielle 2007"
+      },
+      "lifespan": "1949–presente",
+      "religions": ["catholic"],
+      "commonsTitle": "Philippe de Villiers",
+      "partyId": "mouvement-pour-la-france-2007"
+    },
+    {
+      "id": "frederic-nihous",
+      "name": "Frédéric Nihous",
+      "role": {
+        "pt": "Candidato CPNT em 2007",
+        "en": "2007 CPNT presidential candidate",
+        "fr": "Candidat CPNT à la présidentielle 2007"
+      },
+      "lifespan": "1967–presente",
+      "religions": [],
+      "commonsTitle": "Frédéric Nihous",
+      "partyId": "chasse-peche-nature-traditions-2007"
+    },
+    {
+      "id": "gerard-schivardi",
+      "name": "Gérard Schivardi",
+      "role": {
+        "pt": "Candidato PT em 2007",
+        "en": "2007 Workers' Party candidate",
+        "fr": "Candidat PT à la présidentielle 2007"
+      },
+      "lifespan": "1950–presente",
+      "religions": [],
+      "commonsTitle": "Gérard Schivardi",
+      "partyId": "parti-des-travailleurs-2007"
+    },
+    {
+      "id": "arlette-laguiller",
+      "name": "Arlette Laguiller",
+      "role": {
+        "pt": "Porta-voz LO em 2007",
+        "en": "2007 LO presidential candidate",
+        "fr": "Candidate LO à la présidentielle 2007"
+      },
+      "lifespan": "1940–2025",
+      "religions": [],
+      "commonsTitle": "Arlette Laguiller",
+      "partyId": "lutte-ouviere"
+    }
+  ]
+}

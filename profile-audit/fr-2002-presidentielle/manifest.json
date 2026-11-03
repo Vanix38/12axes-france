@@ -1,0 +1,133 @@
+{
+  "_comment": "Présidentielle FR 2002 — 16 candidats parrainés (record). Nouveaux profils : Jospin, Boutin, Chevènement, Hue, Mamère, Saint-Josse, Madelin, Mégret, Gluckstein.",
+  "electionYear": 2002,
+  "batchSize": 6,
+  "existingCandidates": [
+    { "id": "jacques-chirac", "partyId": "rassemblement-pour-la-republique-2002" },
+    { "id": "jean-marie-le-pen", "partyId": "front-national-2002" },
+    { "id": "francois-bayrou", "partyId": "union-democratique-francaise-2002" },
+    { "id": "arlette-laguiller", "partyId": "lutte-ouviere" },
+    { "id": "olivier-besancenot", "partyId": "ligue-communiste-revolutionnaire-2002" },
+    { "id": "philippe-de-villiers", "partyId": "mouvement-pour-la-france-2002" },
+    { "id": "jacques-cheminade", "partyId": "solidarite-et-progres" }
+  ],
+  "candidates": [
+    {
+      "id": "lionel-jospin",
+      "name": "Lionel Jospin",
+      "role": {
+        "pt": "Candidato PS em 2002",
+        "en": "2002 PS presidential candidate",
+        "fr": "Candidat PS à la présidentielle 2002"
+      },
+      "lifespan": "1937–presente",
+      "religions": [],
+      "commonsTitle": "Lionel Jospin",
+      "partyId": "partido-socialista-franca-2002"
+    },
+    {
+      "id": "christine-boutin",
+      "name": "Christine Boutin",
+      "role": {
+        "pt": "Candidata sem legenda 2002",
+        "en": "2002 unaffiliated candidate",
+        "fr": "Candidate 2002 sans étiquette"
+      },
+      "lifespan": "1945–presente",
+      "religions": ["catholic"],
+      "commonsTitle": "Christine Boutin",
+      "partyId": null
+    },
+    {
+      "id": "jean-pierre-chevenement",
+      "name": "Jean-Pierre Chevènement",
+      "role": {
+        "pt": "Candidato Pôle républicain 2002",
+        "en": "2002 Pôle républicain candidate",
+        "fr": "Candidat Pôle républicain 2002"
+      },
+      "lifespan": "1939–2020",
+      "religions": [],
+      "commonsTitle": "Jean-Pierre Chevènement",
+      "partyId": "pole-republicain-2002"
+    },
+    {
+      "id": "robert-hue",
+      "name": "Robert Hue",
+      "role": {
+        "pt": "Candidato PCF em 2002",
+        "en": "2002 PCF presidential candidate",
+        "fr": "Candidat PCF à la présidentielle 2002"
+      },
+      "lifespan": "1946–presente",
+      "religions": [],
+      "commonsTitle": "Robert Hue",
+      "partyId": "parti-comuniste-frances-2002"
+    },
+    {
+      "id": "noel-mamere",
+      "name": "Noël Mamère",
+      "role": {
+        "pt": "Candidato Les Verts 2002",
+        "en": "2002 Les Verts candidate",
+        "fr": "Candidat Les Verts à la présidentielle 2002"
+      },
+      "lifespan": "1948–presente",
+      "religions": [],
+      "commonsTitle": "Noël Mamère",
+      "partyId": "les-verts-2002"
+    },
+    {
+      "id": "jean-saint-josse",
+      "name": "Jean Saint-Josse",
+      "role": {
+        "pt": "Candidato CPNT em 2002",
+        "en": "2002 CPNT presidential candidate",
+        "fr": "Candidat CPNT à la présidentielle 2002"
+      },
+      "lifespan": "1948–presente",
+      "religions": [],
+      "commonsTitle": "Jean Saint-Josse",
+      "partyId": "chasse-peche-nature-traditions-2002"
+    },
+    {
+      "id": "alain-madelin",
+      "name": "Alain Madelin",
+      "role": {
+        "pt": "Candidato DL em 2002",
+        "en": "2002 Liberal Democracy candidate",
+        "fr": "Candidat Démocratie libérale 2002"
+      },
+      "lifespan": "1946–presente",
+      "religions": [],
+      "commonsTitle": "Alain Madelin",
+      "partyId": "democratie-liberale-2002"
+    },
+    {
+      "id": "bruno-megret",
+      "name": "Bruno Mégret",
+      "role": {
+        "pt": "Candidato MNR em 2002",
+        "en": "2002 MNR presidential candidate",
+        "fr": "Candidat MNR à la présidentielle 2002"
+      },
+      "lifespan": "1949–presente",
+      "religions": [],
+      "commonsTitle": "Bruno Mégret",
+      "partyId": "mouvement-national-republicain-2002"
+    },
+    {
+      "id": "daniel-gluckstein",
+      "name": "Daniel Gluckstein",
+      "role": {
+        "pt": "Candidato PT em 2002",
+        "en": "2002 Workers' Party candidate",
+        "fr": "Candidat Parti des travailleurs 2002"
+      },
+      "lifespan": "1953–presente",
+      "religions": [],
+      "commonsTitle": "Daniel Gluckstein",
+      "partyId": "parti-des-travailleurs-2002"
+    }
+  ]
+}
