@@ -1,8 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import {
+  encodeResultCode,
   midpoint,
   pairCompatibility,
   parsePeopleCompareUrl,
+  parseResultCode,
   parseResultLink,
   personInitials,
   peopleCompareUrl,
@@ -14,6 +16,10 @@ import { parseReligionList } from './religion';
 
 const QUERY = 'est=65&rep=32.5&pod=10&imi=90&dip=50&int=0&eco=100&con=44&com=12&rel=70&mor=33&tec=51';
 const VALUES = [65, 32.5, 10, 90, 50, 0, 100, 44, 12, 70, 33, 51];
+const EXAMPLE_QUERY =
+  'est=36.3&rep=75.8&pod=60.5&imi=78.8&dip=38.8&int=46.8&eco=54.3&con=42.3&com=66.8&rel=95.5&mor=25&tec=43.8';
+const EXAMPLE_VALUES = [36.3, 75.8, 60.5, 78.8, 38.8, 46.8, 54.3, 42.3, 66.8, 95.5, 25, 43.8];
+const EXAMPLE_CODE = '363758605788388468543423668955250438';
 
 describe('parseResultLink', () => {
   it.each([
@@ -45,6 +51,25 @@ describe('parseResultLink', () => {
     const short = 'v=65-32.5-10-90-50-0-100-44-12-70-33-51';
     expect(parseResultLink(`https://12axes.vercel.app/r?${short}`)).toEqual({ ok: true, values: VALUES, religion: null });
     expect(parseResultLink(`/r?${short}&r=c&l=en`)).toMatchObject({ ok: true, values: VALUES, religion: 'catholic' });
+  });
+
+  it('aceita o code compact 36 chiffres', () => {
+    expect(encodeResultCode(EXAMPLE_VALUES)).toBe(EXAMPLE_CODE);
+    expect(parseResultCode(EXAMPLE_CODE)).toEqual(EXAMPLE_VALUES);
+    expect(parseResultLink(EXAMPLE_CODE)).toEqual({ ok: true, values: EXAMPLE_VALUES, religion: null });
+    expect(parseResultLink(`  ${EXAMPLE_CODE.slice(0, 12)} ${EXAMPLE_CODE.slice(12)}  `)).toEqual({
+      ok: true,
+      values: EXAMPLE_VALUES,
+      religion: null
+    });
+    expect(parseResultLink(`?code=${EXAMPLE_CODE}`)).toEqual({ ok: true, values: EXAMPLE_VALUES, religion: null });
+    expect(parseResultLink(`https://x.com/results?${EXAMPLE_QUERY}`)).toMatchObject({ ok: true, values: EXAMPLE_VALUES });
+  });
+
+  it('100 % dans le code devient 99.9 (3 chiffres)', () => {
+    const coded = encodeResultCode(VALUES);
+    expect(coded).toHaveLength(36);
+    expect(parseResultCode(coded)?.[6]).toBe(99.9);
   });
 
   it('link curto incompleto é inválido', () => {
@@ -91,6 +116,29 @@ describe('link da comparação entre pessoas', () => {
     expect(parsePeopleCompareUrl(`?a=${vector}&b=${vector}`, ['Você', 'Outra pessoa'])?.names).toEqual(['Você', 'Outra pessoa']);
     expect(parsePeopleCompareUrl(`?a=${vector}&b=1,2,3`, ['A', 'B'])).toBeNull();
     expect(parsePeopleCompareUrl(`?a=${vector}`, ['A', 'B'])).toBeNull();
+  });
+
+  it('aceita jusqu’à 4 personnes (a–d)', () => {
+    const vector = VALUES.join(',');
+    const url = peopleCompareUrl({
+      names: ['Vous', 'Jean', 'Marie', 'Paul'],
+      people: [
+        { values: VALUES, religion: null },
+        { values: VALUES, religion: null },
+        { values: VALUES, religion: 'catholic' },
+        { values: VALUES, religion: null }
+      ]
+    });
+    const params = new URLSearchParams(url.split('?')[1]);
+    expect(params.get('cn')).toBe('Marie');
+    expect(params.get('c')).toBe(vector);
+    expect(params.get('rc')).toBe('catholic');
+    expect(params.get('dn')).toBe('Paul');
+    const back = parsePeopleCompareUrl(`?${params}`, ['Vous', 'Autre']);
+    expect(back?.names).toEqual(['Vous', 'Jean', 'Marie', 'Paul']);
+    expect(back?.people).toHaveLength(4);
+    expect(back?.people[2].religion).toBe('catholic');
+    expect(parsePeopleCompareUrl(`?a=${vector}&b=${vector}&c=${vector}`, ['Vous', 'Autre'])?.people).toHaveLength(3);
   });
 });
 

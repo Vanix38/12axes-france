@@ -47,6 +47,7 @@ export function filterResultsActiveTab(result: QuizResult): QuizResult {
       : undefined) ?? pickTop(personalityMatches);
 
   const topPartyMatches = filterParties(result.topPartyMatches ?? []);
+  const topHistoricalPartyMatches = filterParties(result.topHistoricalPartyMatches ?? []);
   const partyDimensionMatches = (result.partyDimensionMatches ?? []).filter(
     (d) => !isFrenchCountry(d.match.countryId)
   );
@@ -57,7 +58,7 @@ export function filterResultsActiveTab(result: QuizResult): QuizResult {
   const topHistoricalPartyMatch =
     (result.topHistoricalPartyMatch && !isFrenchCountry(result.topHistoricalPartyMatch.countryId)
       ? result.topHistoricalPartyMatch
-      : undefined) ?? pickTop(topPartyMatches.filter((p) => p.historical));
+      : undefined) ?? pickTop(topHistoricalPartyMatches.filter((p) => p.historical));
 
   const matches = filterIdeologies(result.matches);
   const bottomIdeologyMatch =
@@ -77,6 +78,7 @@ export function filterResultsActiveTab(result: QuizResult): QuizResult {
     topPartyMatch,
     topHistoricalPartyMatch,
     topPartyMatches,
+    topHistoricalPartyMatches,
     partyDimensionMatches,
     bottomPartyMatches,
     topCountryMatch: result.topCountryMatch,

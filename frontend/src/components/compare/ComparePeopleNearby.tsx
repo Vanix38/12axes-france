@@ -13,10 +13,10 @@ import { Tabs, type DimItem } from '../results/parts';
 import { profileColor } from './CompareAxes';
 import { colorOf } from './profileColors';
 
-/** As duas pessoas de uma comparação, na ordem da tela: o perfil (rosto e cor) e o resultado de cada uma. */
+/** Personnes d’une comparaison, dans l’ordre à l’écran : profil (visage + couleur) et résultat. */
 export interface NearbyPeople {
-  profiles: [CompareProfile, CompareProfile];
-  results: [QuizResult, QuizResult];
+  profiles: CompareProfile[];
+  results: QuizResult[];
 }
 
 type Tab = 'current' | 'historical';
@@ -57,18 +57,18 @@ interface PairProps {
 // O molde das três seções: o mais compatível de cada um lado a lado e, abaixo, um cartão por dimensão
 // com uma linha por pessoa; clicar numa linha abre o popup dela.
 function Pair({ id, title, people, tabs, hero, dims, popup, onClosePopup }: PairProps) {
-  const indexes = [0, 1] as const;
+  const indexes = people.profiles.map((_, index) => index);
   // Um cartão por dimensão (politicamente, socialmente, economicamente), com uma linha por pessoa.
   const lists = indexes.map((index) => dims(index));
   const dimensionCards = [...new Set(lists.flatMap((list) => list.map((item) => item.key)))].map((key) => {
     const items = lists.map((list) => list.find((item) => item.key === key));
-    return { key, label: (items[0] ?? items[1])?.label ?? '', items };
+    return { key, label: items.find(Boolean)?.label ?? '', items };
   });
   return (
     <section className="e-panel" id={id} data-reveal>
       <h2>{title}</h2>
       {tabs}
-      <div className="e-ppl-pair">
+      <div className="e-ppl-pair" data-count={indexes.length}>
         {indexes.map((index) => (
           <div key={index} className="e-ppl-col">
             <Who profile={people.profiles[index]} index={index} />

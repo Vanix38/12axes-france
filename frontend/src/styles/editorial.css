@@ -1175,7 +1175,10 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
 
 /* Comparação entre pessoas: o mais próximo de cada uma lado a lado, e o por dimensão em uma linha por pessoa. */
 .e-ppl-who{display:flex;align-items:center;gap:10px;margin:0 0 10px;font:600 13px var(--font-body);color:var(--texto-suave)}
-.e-ppl-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.e-ppl-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:6px}
+.e-ppl-pair[data-count="3"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+.e-ppl-pair[data-count="4"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:900px){.e-ppl-pair[data-count="3"]{grid-template-columns:1fr 1fr}}
 .e-ppl-pair>.e-ppl-col{min-width:0}
 .e-ppl-row{margin-top:14px}
 .e-ppl-pair .e-match{padding:20px 16px}
@@ -1249,6 +1252,12 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
 .e-ppl-paste{flex:none;display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 14px;border:1.5px solid var(--borda);border-radius:13px;background:var(--papel);font:600 14px var(--font-body);color:var(--floresta);cursor:pointer;transition:border-color .15s,background .15s}
 .e-ppl-paste svg{width:18px;height:18px}
 .e-ppl-paste:hover,.e-ppl-paste:focus-visible{border-color:var(--floresta);background:var(--superficie)}
+.e-ppl-code input{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;letter-spacing:.04em}
+.e-ppl-person{margin:0;padding:0;border:0;display:grid;gap:16px}
+.e-ppl-person legend{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:0 4px;float:none}
+.e-ppl-remove{border:0;background:none;padding:0;font:600 13px var(--font-body);color:var(--carmim);cursor:pointer;text-transform:none;letter-spacing:0}
+.e-ppl-remove:hover,.e-ppl-remove:focus-visible{text-decoration:underline}
+.e-ppl-add{width:100%;justify-content:center}
 .e-ppl-submit{width:100%;justify-content:center;margin-top:2px}
 .e-ppl-note{margin:2px 4px 0}
 @media (max-width:860px){.e-ppl{grid-template-columns:1fr}}

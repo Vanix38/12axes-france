@@ -60,19 +60,22 @@ function ValueRow({ value, owner, category, religion, onOpen }: Opened & { onOpe
  * Os valores políticos de cada pessoa, categoria por categoria ("Política: Enzo X, Davi Y"), cada um na cor da
  * ideologia da própria pessoa. Clicar num valor abre o texto dele, como nos resultados.
  */
-export function ComparePeopleValues({ people, id, title }: { people: [Person, Person]; id: string; title: string }) {
+export function ComparePeopleValues({ people, id, title }: { people: Person[]; id: string; title: string }) {
   const [opened, setOpened] = useState<Opened | null>(null);
-  const first = people[0].result.politicalValues ?? [];
-  const second = people[1].result.politicalValues ?? [];
-  // A ordem das categorias é a da primeira pessoa; uma categoria que só a segunda tem entra no fim.
-  const categories = [...first, ...second.filter((value) => !first.some((other) => other.categoryId === value.categoryId))];
-  if (categories.length === 0) return null;
+  // Ordre des catégories = 1re personne ; les catégories vues seulement plus loin s’ajoutent à la fin.
+  const ordered = people
+    .flatMap((person) => person.result.politicalValues ?? [])
+    .reduce(
+      (list, value) => (list.some((other) => other.categoryId === value.categoryId) ? list : [...list, value]),
+      [] as PoliticalValue[]
+    );
+  if (ordered.length === 0) return null;
 
   return (
     <section className="e-panel" id={id} data-reveal>
       <h2>{title}</h2>
       <ul className="e-pv-grid">
-        {categories.map(({ categoryId, categoryLabel }) => (
+        {ordered.map(({ categoryId, categoryLabel }) => (
           <li key={categoryId} className="e-pv-card">
             <span className="e-pv-cat">{categoryLabel}</span>
             {people.map((person) => {

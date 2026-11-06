@@ -164,6 +164,7 @@ public class QuizController {
                 world.topPartyMatch(),
                 world.topPartyMatches(),
                 world.topHistoricalPartyMatch(),
+                world.topHistoricalPartyMatches(),
                 world.partyDimensionMatches(),
                 world.partyHistoricalDimensionMatches(),
                 world.bottomPartyMatches(),
@@ -187,6 +188,8 @@ public class QuizController {
         var topParty = partyMatcherService.findTopMatch(axes, lang, religion, franceOnly);
         var topParties = partyMatcherService.findTopMatches(axes, lang, religion, franceOnly);
         var topHistoricalParty = partyMatcherService.findTopHistoricalMatch(axes, lang, religion, franceOnly);
+        var topHistoricalParties =
+                partyMatcherService.findTopHistoricalMatches(axes, lang, religion, franceOnly);
         java.util.List<String> excludedCurrentPartyIds = new java.util.ArrayList<>();
         if (topParty != null) {
             excludedCurrentPartyIds.add(topParty.partyId());
@@ -222,6 +225,7 @@ public class QuizController {
                 topParty,
                 topParties,
                 topHistoricalParty,
+                topHistoricalParties,
                 partyDimensionMatcherService.findAll(
                         axes, lang, excludedCurrentPartyIds, religion, false, franceOnly),
                 partyDimensionMatcherService.findAll(

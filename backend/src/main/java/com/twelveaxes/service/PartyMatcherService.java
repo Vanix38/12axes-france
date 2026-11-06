@@ -65,15 +65,35 @@ public class PartyMatcherService {
                 .orElse(null);
     }
 
-    // Os tres mais compativeis do catalogo inteiro (atuais e historicos juntos), do topo para baixo.
+    // Les 3 partis actuels les plus compatibles (hors clones historiques).
     public List<PartyMatch> findTopMatches(List<AxisResult> axisResults, String lang, String religion) {
         return findTopMatches(axisResults, lang, religion, false);
     }
 
     public List<PartyMatch> findTopMatches(
             List<AxisResult> axisResults, String lang, String religion, boolean franceOnly) {
-        // Liste mixte : une seule entrée par lignée (RN gagne sur FN Marine / Jean-Marie).
-        return collapseLineages(rankAll(axisResults, lang, religion, franceOnly), lang).stream()
+        return topMatchesForEra(axisResults, lang, religion, false, franceOnly);
+    }
+
+    // Les 3 partis historiques les plus compatibles.
+    public List<PartyMatch> findTopHistoricalMatches(
+            List<AxisResult> axisResults, String lang, String religion, boolean franceOnly) {
+        return topMatchesForEra(axisResults, lang, religion, true, franceOnly);
+    }
+
+    private List<PartyMatch> topMatchesForEra(
+            List<AxisResult> axisResults,
+            String lang,
+            String religion,
+            boolean historical,
+            boolean franceOnly) {
+        // Une entrée par lignée dans l'ère (ex. FN Marine vs Jean-Marie → un seul historique).
+        return collapseLineages(
+                        rankAll(axisResults, lang, religion, franceOnly).stream()
+                                .filter(match -> match.historical() == historical)
+                                .toList(),
+                        lang)
+                .stream()
                 .limit(TOP_MATCHES)
                 .toList();
     }

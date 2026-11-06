@@ -48,6 +48,7 @@ function worldScopeFromResult(result: QuizResult): CatalogScopeMatches {
     topPartyMatch: result.topPartyMatch,
     topPartyMatches: result.topPartyMatches,
     topHistoricalPartyMatch: result.topHistoricalPartyMatch,
+    topHistoricalPartyMatches: result.topHistoricalPartyMatches,
     partyDimensionMatches: result.partyDimensionMatches,
     partyHistoricalDimensionMatches: result.partyHistoricalDimensionMatches,
     bottomPartyMatches: result.bottomPartyMatches,
@@ -300,6 +301,7 @@ export function ResultsScreen({ result, quiz, axes, axisResults, isSharing, erro
               current={catalog.topPartyMatch}
               historical={catalog.topHistoricalPartyMatch}
               top={catalog.topPartyMatches ?? []}
+              topHistorical={catalog.topHistoricalPartyMatches ?? []}
               dimensions={catalog.partyDimensionMatches ?? []}
               historicalDimensions={catalog.partyHistoricalDimensionMatches ?? []}
               distant={catalog.bottomPartyMatches ?? []}

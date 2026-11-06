@@ -1,7 +1,17 @@
-import { useRef, useState, type FormEvent } from 'react';
+import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { t } from '../../i18n';
 import type { Axis, AxisResult } from '../../types/quiz';
-import { cleanName, MAX_NAME_LENGTH, parseResultLink, peopleCompareUrl, RESULT_URL_KEYS, type ResultLinkProblem } from '../../utils/peopleCompare';
+import {
+  cleanName,
+  encodeResultCode,
+  MAX_NAME_LENGTH,
+  MAX_PEOPLE,
+  parseResultLink,
+  peopleCompareUrl,
+  RESULT_URL_KEYS,
+  type PersonResult,
+  type ResultLinkProblem
+} from '../../utils/peopleCompare';
 import type { Religion } from '../../utils/religion';
 import { ArrowIcon } from '../editorial/primitives';
 
@@ -9,6 +19,11 @@ interface ComparePersonSectionProps {
   axes: Axis[];
   results: Map<string, AxisResult>;
   religion?: Religion | null;
+}
+
+interface OtherDraft {
+  name: string;
+  link: string;
 }
 
 function PasteIcon() {
@@ -38,16 +53,23 @@ function LinkIcon() {
   );
 }
 
-/** "Compare com outra pessoa": nome + link do resultado dela; abre /compare/people numa aba nova. */
+const emptyOther = (): OtherDraft => ({ name: '', link: '' });
+
+/** Comparer avec 1 à 3 autres personnes (lien ou code) ; ouvre /compare/people. */
 export function ComparePersonSection({ axes, results, religion }: ComparePersonSectionProps) {
-  const [name, setName] = useState('');
-  const [link, setLink] = useState('');
+  const [others, setOthers] = useState<OtherDraft[]>([emptyOther()]);
   const [error, setError] = useState<string | null>(null);
   const [blockedUrl, setBlockedUrl] = useState<string | null>(null);
-  const nameRef = useRef<HTMLInputElement>(null);
-  const linkRef = useRef<HTMLInputElement>(null);
+  const [copied, setCopied] = useState(false);
+  const [focusKey, setFocusKey] = useState<{ index: number; field: 'name' | 'link' } | null>(null);
+  const nameRefs = useRef<Array<HTMLInputElement | null>>([]);
+  const linkRefs = useRef<Array<HTMLInputElement | null>>([]);
 
-  // As chaves do link (est, rep…) viram o nome do eixo na mensagem de erro.
+  const yourValues = useMemo(() => axes.map((axis) => results.get(axis.id)?.leftPercent ?? 50), [axes, results]);
+  const yourCode = useMemo(() => encodeResultCode(yourValues), [yourValues]);
+  const maxOthers = MAX_PEOPLE - 1;
+  const canAdd = others.length < maxOthers;
+
   const axisNames = (keys: string[]): string =>
     keys.map((key) => t.homeAxes[axes[RESULT_URL_KEYS.indexOf(key as (typeof RESULT_URL_KEYS)[number])]?.id]?.label ?? key).join(', ');
   const messageFor = (problem: ResultLinkProblem): string | null => {
@@ -56,31 +78,54 @@ export function ComparePersonSection({ axes, results, religion }: ComparePersonS
     return null;
   };
 
-  // Valida e abre a comparação. Com `quiet`, campo vazio ou nome faltando não vira erro (colar sem nome ainda).
-  const open = (rawLink: string, rawName: string, quiet = false): boolean => {
-    const parsed = parseResultLink(rawLink);
-    if (!parsed.ok) {
-      setError(quiet && parsed.problem.kind === 'empty' ? null : messageFor(parsed.problem));
-      if (!quiet || parsed.problem.kind !== 'empty') linkRef.current?.focus();
-      return false;
-    }
-    if (!rawName.trim()) {
-      setError(quiet ? null : t.peopleNameRequired);
-      nameRef.current?.focus();
-      return false;
-    }
+  const updateOther = (index: number, patch: Partial<OtherDraft>) => {
+    setOthers((current) => current.map((entry, i) => (i === index ? { ...entry, ...patch } : entry)));
     setError(null);
-    const you = axes.map((axis) => results.get(axis.id)?.leftPercent ?? 50);
-    const url = peopleCompareUrl({
-      names: [t.peopleYou, cleanName(rawName, t.peopleOther)],
-      people: [
-        { values: you, religion: religion ?? null },
-        { values: parsed.values, religion: parsed.religion }
-      ]
-    });
-    // Aba nova: o resultado desta página só existe na memória deste navegador. Sem "noopener" no
-    // window.open (ele faria o retorno ser sempre null); o opener é cortado à mão. Se o navegador
-    // bloquear o pop-up (colar demora a liberar a leitura), o link fica na tela em vez de trocar de aba.
+  };
+
+  const addOther = () => {
+    if (!canAdd) return;
+    setOthers((current) => [...current, emptyOther()]);
+    setFocusKey({ index: others.length, field: 'name' });
+  };
+
+  const removeOther = (index: number) => {
+    if (others.length <= 1) return;
+    setOthers((current) => current.filter((_, i) => i !== index));
+    setError(null);
+  };
+
+  const openCompare = (drafts: OtherDraft[], quiet = false): boolean => {
+    const people: PersonResult[] = [{ values: yourValues, religion: religion ?? null }];
+    const names = [t.peopleYou];
+
+    for (let i = 0; i < drafts.length; i += 1) {
+      const draft = drafts[i];
+      const parsed = parseResultLink(draft.link);
+      if (!parsed.ok) {
+        if (!(quiet && parsed.problem.kind === 'empty')) {
+          setError(messageFor(parsed.problem));
+          setFocusKey({ index: i, field: 'link' });
+          linkRefs.current[i]?.focus();
+        } else {
+          setError(null);
+        }
+        return false;
+      }
+      if (!draft.name.trim()) {
+        if (!quiet) {
+          setError(t.peopleNameRequired);
+          setFocusKey({ index: i, field: 'name' });
+          nameRefs.current[i]?.focus();
+        }
+        return false;
+      }
+      names.push(cleanName(draft.name, t.peopleOther));
+      people.push({ values: parsed.values, religion: parsed.religion });
+    }
+
+    setError(null);
+    const url = peopleCompareUrl({ names, people });
     const tab = window.open(url, '_blank');
     if (tab) {
       tab.opener = null;
@@ -93,12 +138,21 @@ export function ComparePersonSection({ axes, results, religion }: ComparePersonS
 
   const submit = (event: FormEvent) => {
     event.preventDefault();
-    open(link, name);
+    openCompare(others);
   };
 
-  // Ler a área de transferência pode falhar no celular (permissão negada, navegador embutido de app, pedido ignorado):
-  // aí o foco vai para o campo e a mensagem ensina o jeito de colar de cada aparelho.
-  const paste = async () => {
+  const copyCode = async () => {
+    try {
+      await navigator.clipboard.writeText(yourCode);
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2000);
+    } catch {
+      const field = document.getElementById('e-ppl-your-code') as HTMLInputElement | null;
+      field?.select();
+    }
+  };
+
+  const pasteInto = async (index: number) => {
     const touch = typeof window.matchMedia === 'function' && window.matchMedia('(pointer: coarse)').matches;
     let text: string;
     try {
@@ -108,20 +162,26 @@ export function ComparePersonSection({ axes, results, religion }: ComparePersonS
       ]);
     } catch {
       setError(touch ? t.peoplePasteBlockedTouch : t.peoplePasteBlocked);
-      linkRef.current?.focus();
+      linkRefs.current[index]?.focus();
       return;
     }
     if (!text.trim()) {
       setError(t.peoplePasteEmpty);
-      linkRef.current?.focus();
+      linkRefs.current[index]?.focus();
       return;
     }
-    setError(null);
-    setLink(text.trim());
-    open(text, name, true);
+    const next = others.map((entry, i) => (i === index ? { ...entry, link: text.trim() } : entry));
+    setOthers(next);
+    openCompare(next, true);
   };
 
   const canPaste = typeof navigator !== 'undefined' && typeof navigator.clipboard?.readText === 'function';
+
+  useEffect(() => {
+    if (!focusKey) return;
+    const ref = focusKey.field === 'name' ? nameRefs.current[focusKey.index] : linkRefs.current[focusKey.index];
+    ref?.focus();
+  }, [focusKey]);
 
   return (
     <section className="e-panel e-ppl" id="comparar-pessoa" data-reveal>
@@ -135,51 +195,91 @@ export function ComparePersonSection({ axes, results, religion }: ComparePersonS
       </div>
 
       <div className="e-ppl-side">
-        <form className="e-ppl-form" onSubmit={submit} noValidate>
-          <label className="e-ppl-field">
-            <span className="e-ppl-cap">{t.peopleNameCaption}</span>
-            <span className="e-ppl-control">
-              <UserIcon />
-              <input
-                ref={nameRef}
-                type="text"
-                aria-label={t.peopleNameLabel}
-                placeholder={t.peopleNamePlaceholder}
-                maxLength={MAX_NAME_LENGTH}
-                autoComplete="off"
-                value={name}
-                onChange={(event) => setName(event.target.value)}
-              />
-            </span>
-          </label>
+        <div className="e-ppl-field">
+          <span className="e-ppl-cap" id="e-ppl-your-code-label">
+            {t.peopleYourCodeCaption}
+          </span>
+          <span className="e-ppl-control e-ppl-code">
+            <input
+              id="e-ppl-your-code"
+              type="text"
+              readOnly
+              aria-labelledby="e-ppl-your-code-label"
+              aria-label={t.peopleYourCodeAria}
+              value={yourCode}
+              onFocus={(event) => event.currentTarget.select()}
+            />
+            <button className="e-ppl-paste" type="button" onClick={copyCode}>
+              {copied ? t.peopleCodeCopied : t.peopleCopyCode}
+            </button>
+          </span>
+        </div>
 
-          <label className="e-ppl-field">
-            <span className="e-ppl-cap">{t.peopleUrlCaption}</span>
-            <span className="e-ppl-control" data-invalid={error ? '' : undefined}>
-              <LinkIcon />
-              <input
-                ref={linkRef}
-                type="text"
-                inputMode="url"
-                aria-label={t.peopleUrlLabel}
-                aria-invalid={error ? true : undefined}
-                placeholder={t.peopleUrlPlaceholder}
-                autoComplete="off"
-                autoCapitalize="off"
-                spellCheck={false}
-                value={link}
-                onChange={(event) => {
-                  setLink(event.target.value);
-                  setError(null);
-                }}
-              />
-              {canPaste && (
-                <button className="e-ppl-paste" type="button" onClick={paste}>
-                  <PasteIcon /> {t.peoplePaste}
-                </button>
-              )}
-            </span>
-          </label>
+        <form className="e-ppl-form" onSubmit={submit} noValidate>
+          {others.map((other, index) => (
+            <fieldset className="e-ppl-person" key={index}>
+              <legend className="e-ppl-cap">
+                {t.peopleOtherLabel(index + 1)}
+                {others.length > 1 && (
+                  <button className="e-ppl-remove" type="button" onClick={() => removeOther(index)} aria-label={t.peopleRemoveOther(index + 1)}>
+                    {t.peopleRemove}
+                  </button>
+                )}
+              </legend>
+
+              <label className="e-ppl-field">
+                <span className="e-ppl-cap">{t.peopleNameCaption}</span>
+                <span className="e-ppl-control">
+                  <UserIcon />
+                  <input
+                    ref={(node) => {
+                      nameRefs.current[index] = node;
+                    }}
+                    type="text"
+                    aria-label={t.peopleNameLabel}
+                    placeholder={t.peopleNamePlaceholder}
+                    maxLength={MAX_NAME_LENGTH}
+                    autoComplete="off"
+                    value={other.name}
+                    onChange={(event) => updateOther(index, { name: event.target.value })}
+                  />
+                </span>
+              </label>
+
+              <label className="e-ppl-field">
+                <span className="e-ppl-cap">{t.peopleUrlCaption}</span>
+                <span className="e-ppl-control" data-invalid={error && focusKey?.index === index ? '' : undefined}>
+                  <LinkIcon />
+                  <input
+                    ref={(node) => {
+                      linkRefs.current[index] = node;
+                    }}
+                    type="text"
+                    inputMode="text"
+                    aria-label={t.peopleUrlLabel}
+                    aria-invalid={error && focusKey?.index === index ? true : undefined}
+                    placeholder={t.peopleUrlPlaceholder}
+                    autoComplete="off"
+                    autoCapitalize="off"
+                    spellCheck={false}
+                    value={other.link}
+                    onChange={(event) => updateOther(index, { link: event.target.value })}
+                  />
+                  {canPaste && (
+                    <button className="e-ppl-paste" type="button" onClick={() => pasteInto(index)}>
+                      <PasteIcon /> {t.peoplePaste}
+                    </button>
+                  )}
+                </span>
+              </label>
+            </fieldset>
+          ))}
+
+          {canAdd && (
+            <button className="e-btn e-btn-ghost e-ppl-add" type="button" onClick={addOther}>
+              {t.peopleAddOther}
+            </button>
+          )}
 
           <button className="e-btn e-btn-primary e-ppl-submit" type="submit">
             {t.peopleCompare} <ArrowIcon />

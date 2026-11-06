@@ -12,7 +12,10 @@ import { DimList, FarList, MatchHero, Tabs, type DimItem, type FarItem } from '.
 interface PartiesSectionProps {
   current?: PartyMatch | null;
   historical?: PartyMatch | null;
+  /** Top 3 partis actifs. */
   top?: PartyMatch[];
+  /** Top 3 partis historiques (onglet Historique). */
+  topHistorical?: PartyMatch[];
   dimensions?: PartyDimensionMatch[];
   historicalDimensions?: PartyDimensionMatch[];
   distant: PartyMatch[];
@@ -98,6 +101,7 @@ export function PartiesSection({
   current,
   historical,
   top = [],
+  topHistorical = [],
   dimensions = [],
   historicalDimensions = [],
   distant,
@@ -109,7 +113,8 @@ export function PartiesSection({
   header
 }: PartiesSectionProps) {
   const currentMatch = current ?? top.find((m) => !m.historical) ?? top[0] ?? null;
-  const historicalMatch = historical ?? top.find((m) => m.historical) ?? null;
+  const historicalMatch =
+    historical ?? topHistorical.find((m) => m.historical) ?? top.find((m) => m.historical) ?? null;
   const [tab, setTab] = useState<'current' | 'historical'>('current');
   const [info, setInfo] = useState<PartyMatch | null>(null);
 
@@ -120,8 +125,10 @@ export function PartiesSection({
 
   const shownDimensions = tab === 'current' ? dimensions : historicalDimensions.length > 0 ? historicalDimensions : dimensions;
   const shownDistant = tab === 'current' ? distant : historicalDistant.length > 0 ? historicalDistant : distant;
-  // Liste claire des 3 plus proches (toutes époques confondues), comme les personnalités / domaines.
-  const ranking = top.slice(0, 3);
+  // Top 3 aligné sur l'onglet : actifs vs historiques (pas de partis disparus dans Actif).
+  const ranking = (tab === 'current' ? top : topHistorical.length > 0 ? topHistorical : top)
+    .filter((match) => (tab === 'current' ? !match.historical : match.historical))
+    .slice(0, 3);
 
   return (
     <section className="e-panel" id={id ?? 'partidos'} data-reveal>

@@ -144,9 +144,27 @@ class PartyCatalogTest {
         List<PartyMatch> top = partyMatcherService.findTopMatches(axes, QuizDataService.LANG_PT, null);
 
         assertThat(top).hasSize(3);
+        assertThat(top).allMatch(match -> !match.historical());
         assertThat(top.getFirst().partyId()).isEqualTo("vox");
         assertThat(top.getFirst().compatibility()).isGreaterThan(99.0);
         assertThat(top.getFirst().countryName()).isEqualTo("Espagne");
+    }
+
+    @Test
+    void franceTopMatchesExcludeHistoricalParties() {
+        var profile = dataService.getPartyProfiles().get("rassemblement-national");
+        var axes = scoringService.scoreFromLeftPercents(
+                dataService.getAxes().stream().map(axis -> profile.vector().get(axis.id())).toList(),
+                QuizDataService.LANG_FR);
+
+        List<PartyMatch> top = partyMatcherService.findTopMatches(axes, QuizDataService.LANG_FR, null, true);
+        List<PartyMatch> historical =
+                partyMatcherService.findTopHistoricalMatches(axes, QuizDataService.LANG_FR, null, true);
+
+        assertThat(top).isNotEmpty().allMatch(match -> !match.historical());
+        assertThat(historical).isNotEmpty().allMatch(PartyMatch::historical);
+        assertThat(top).extracting(PartyMatch::partyId).doesNotContain(
+                "front-national-marine", "front-national-jean-marie", "ump", "en-marche");
     }
 
     @Test

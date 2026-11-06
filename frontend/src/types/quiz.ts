@@ -267,6 +267,8 @@ export interface QuizResult {
   topPartyMatch?: PartyMatch;
   topPartyMatches?: PartyMatch[];
   topHistoricalPartyMatch?: PartyMatch;
+  /** Top 3 partis historiques (périmètre Monde). */
+  topHistoricalPartyMatches?: PartyMatch[];
   partyDimensionMatches?: PartyDimensionMatch[];
   partyHistoricalDimensionMatches?: PartyDimensionMatch[];
   bottomPartyMatches?: PartyMatch[];
@@ -288,6 +290,8 @@ export interface CatalogScopeMatches {
   topPartyMatch?: PartyMatch | null;
   topPartyMatches?: PartyMatch[];
   topHistoricalPartyMatch?: PartyMatch | null;
+  /** Top 3 partis historiques du périmètre. */
+  topHistoricalPartyMatches?: PartyMatch[];
   partyDimensionMatches?: PartyDimensionMatch[];
   partyHistoricalDimensionMatches?: PartyDimensionMatch[];
   bottomPartyMatches?: PartyMatch[];

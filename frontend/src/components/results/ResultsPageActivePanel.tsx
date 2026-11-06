@@ -131,6 +131,7 @@ export function ResultsPageActivePanel({
           current={view.topPartyMatch}
           historical={view.topHistoricalPartyMatch}
           top={view.topPartyMatches ?? []}
+          topHistorical={view.topHistoricalPartyMatches ?? []}
           dimensions={view.partyDimensionMatches ?? []}
           distant={view.bottomPartyMatches ?? []}
           axes={axes}

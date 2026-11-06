@@ -200,6 +200,15 @@ export interface Strings {
   peopleNamePlaceholder: string;
   peopleUrlLabel: string;
   peopleUrlPlaceholder: string;
+  /** Code 36 chiffres du résultat courant (à partager). */
+  peopleYourCodeCaption: string;
+  peopleYourCodeAria: string;
+  peopleCopyCode: string;
+  peopleCodeCopied: string;
+  peopleOtherLabel: (index: number) => string;
+  peopleAddOther: string;
+  peopleRemove: string;
+  peopleRemoveOther: (index: number) => string;
   peoplePaste: string;
   peoplePasteBlocked: string;
   peoplePasteBlockedTouch: string;

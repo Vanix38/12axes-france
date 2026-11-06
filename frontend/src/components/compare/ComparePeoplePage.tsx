@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
 import { HOME_AXES } from '../../data/homeAxes';
-import { LANG, t } from '../../i18n';
+import { t } from '../../i18n';
 import type { CompareProfile, CompareProfiles, QuizResult } from '../../types/quiz';
 import {
   cleanName,
@@ -19,11 +19,10 @@ import { CompareNav, CompareResults } from './ComparePage';
 import { buildDetail, pairProfiles, usePairResults, usePairShare, type Names } from './PairDetail';
 import { colorOf, PROFILE_COLORS } from './profileColors';
 
-const FALLBACK_NAMES: [string, string] = [t.peopleYou, t.peopleOther];
+const FALLBACK_NAMES = [t.peopleYou, t.peopleOther];
 const LINK = typeof window === 'undefined' ? null : parsePeopleCompareUrl(window.location.search, FALLBACK_NAMES);
 
-// Cada pessoa vira um "perfil" da comparação: o vetor é o dela e o rosto são as iniciais do nome, na cor da sua
-// ideologia mais próxima. Ideologia, país e partido mais próximos vêm do mesmo endpoint dos resultados.
+// Chaque personne devient un « profil » de comparaison : vecteur + initiales, voisins via /api/results/by-axes.
 function toProfile(id: string, name: string, person: PersonResult, result: QuizResult): CompareProfile {
   return {
     item: {
@@ -60,13 +59,12 @@ function PencilIcon() {
 }
 
 /**
- * /compare/people: duas pessoas, cada uma pelo link do seu resultado, lado a lado nos 12 eixos.
- * Os vetores vão na própria URL; os vizinhos de cada um vêm de /api/results/by-axes, o mesmo dos resultados.
+ * /compare/people: 2 à 4 personnes via lien/code de résultat, côte à côte sur les 12 axes.
  */
 export function ComparePeoplePage() {
   const axes = useMemo(() => HOME_AXES.map((axis) => ({ ...axis, ...(t.homeAxes[axis.id] ?? {}) })), []);
   const [names, setNames] = useState<Names>(LINK?.names ?? FALLBACK_NAMES);
-  const [editing, setEditing] = useState<0 | 1 | null>(null);
+  const [editing, setEditing] = useState<number | null>(null);
   const [draft, setDraft] = useState('');
   const nameInput = useRef<HTMLInputElement>(null);
   const { loaded, failed } = usePairResults(LINK?.people ?? null);
@@ -82,12 +80,12 @@ export function ComparePeoplePage() {
     if (editing !== null) nameInput.current?.select();
   }, [editing]);
 
-  // O nome é só rótulo: trocar não busca nada de novo, os perfis são remontados com o nome novo.
   const profiles = useMemo<CompareProfiles | null>(() => {
     if (!LINK || !loaded) return null;
-    const [first, second] = LINK.people;
     return pairProfiles(
-      [toProfile('a', names[0], first, loaded.results[0]), toProfile('b', names[1], second, loaded.results[1])],
+      LINK.people.map((person, index) =>
+        toProfile(String.fromCharCode(97 + index), names[index] ?? FALLBACK_NAMES[1], person, loaded.results[index])
+      ),
       LINK.people,
       loaded.common
     );
@@ -95,16 +93,15 @@ export function ComparePeoplePage() {
 
   const { actions: shareActions, stage } = usePairShare(loaded, profiles, names, LINK?.people ?? null, axes);
 
-  const startEdit = (index: 0 | 1) => {
-    setDraft(names[index]);
+  const startEdit = (index: number) => {
+    setDraft(names[index] ?? '');
     setEditing(index);
   };
-  // Nome vazio volta ao padrão ("Você" / "Outra pessoa"). O link da barra de endereço acompanha o nome.
   const commitEdit = (event?: FormEvent) => {
     event?.preventDefault();
     if (editing === null || !LINK) return;
-    const next: Names = [...names];
-    next[editing] = cleanName(draft, FALLBACK_NAMES[editing]);
+    const next = [...names];
+    next[editing] = cleanName(draft, editing === 0 ? FALLBACK_NAMES[0] : FALLBACK_NAMES[1]);
     setNames(next);
     setEditing(null);
     window.history.replaceState(null, '', peopleCompareUrl({ names: next, people: LINK.people }));
@@ -149,17 +146,24 @@ export function ComparePeoplePage() {
             {LINK && (
               <section className="e-panel" id="cmp-perfis">
                 <h2>{t.peoplePagePeopleTitle}</h2>
-                <ul className="e-cp-cards">
+                <ul className="e-cp-cards" data-count={names.length}>
                   {names.map((name, index) => {
                     const profile = profiles?.profiles[index];
-                    const slot = index as 0 | 1;
                     return (
-                      <li className="e-cp-card" key={index} style={profileColor(profile ? colorOf(profile, index) : PROFILE_COLORS[index])}>
+                      <li
+                        className="e-cp-card"
+                        key={index}
+                        style={profileColor(profile ? colorOf(profile, index) : PROFILE_COLORS[index % PROFILE_COLORS.length])}
+                      >
                         <span className="e-cmpp-ring e-cp-face">
-                          {profile ? <ProfileFace item={profile.item} className="e-avatar" /> : <span className="e-avatar e-cmp-dot" aria-hidden="true" />}
+                          {profile ? (
+                            <ProfileFace item={profile.item} className="e-avatar" />
+                          ) : (
+                            <span className="e-avatar e-cmp-dot" aria-hidden="true" />
+                          )}
                         </span>
                         <div className="e-cp-text">
-                          {editing === slot ? (
+                          {editing === index ? (
                             <form className="e-ppl-rename" onSubmit={commitEdit}>
                               <input
                                 ref={nameInput}
@@ -179,7 +183,13 @@ export function ComparePeoplePage() {
                           ) : (
                             <span className="e-ppl-nameline">
                               <strong>{name}</strong>
-                              <button className="e-ppl-edit" type="button" aria-label={t.peopleRename(name)} title={t.peopleRename(name)} onClick={() => startEdit(slot)}>
+                              <button
+                                className="e-ppl-edit"
+                                type="button"
+                                aria-label={t.peopleRename(name)}
+                                title={t.peopleRename(name)}
+                                onClick={() => startEdit(index)}
+                              >
                                 <PencilIcon />
                               </button>
                             </span>

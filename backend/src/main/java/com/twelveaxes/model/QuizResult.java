@@ -33,6 +33,7 @@ public record QuizResult(
         PartyMatch topPartyMatch,
         List<PartyMatch> topPartyMatches,
         PartyMatch topHistoricalPartyMatch,
+        List<PartyMatch> topHistoricalPartyMatches,
         List<PartyDimensionMatch> partyDimensionMatches,
         List<PartyDimensionMatch> partyHistoricalDimensionMatches,
         List<PartyMatch> bottomPartyMatches,

@@ -2,13 +2,21 @@ import { parseReligion, parseReligionList, type Religion } from './religion';
 import { publicPath } from './publicPath';
 import { parseShortResult } from './shortLinks';
 
-// Comparação entre duas pessoas: /compare/people?an=Você&a=65,32,...&bn=Julia&b=40,51,...
-// (a e b = % do polo esquerdo dos 12 eixos, na ordem de RESULT_URL_KEYS; ra e rb = religião, opcional).
+// Comparaison entre 2 à 4 personnes :
+// /compare/people?an=Vous&a=65,32,...&bn=Julia&b=40,51,...&cn=Paul&c=...
+// (a/b/c/d = % du pôle gauche des 12 axes, ordre RESULT_URL_KEYS ; ra/rb/… = religion, optionnel).
 export const PEOPLE_COMPARE_PATH = publicPath('/compare/people');
+export const MIN_PEOPLE = 2;
+export const MAX_PEOPLE = 4;
+/** Slots URL : a = vous, b/c/d = les autres. */
+export const PEOPLE_SLOTS = ['a', 'b', 'c', 'd'] as const;
 
 // URL de resultado compartilhável: /results?est=65&rep=32.5&... (uma chave por eixo, valor = % do polo
 // esquerdo, na mesma ordem de axes.json e dos ids de HOME_AXES).
 export const RESULT_URL_KEYS = ['est', 'rep', 'pod', 'imi', 'dip', 'int', 'eco', 'con', 'com', 'rel', 'mor', 'tec'] as const;
+
+/** 12 axes × 3 chiffres (dixièmes de % : 36.3 → 363). */
+export const RESULT_CODE_LENGTH = RESULT_URL_KEYS.length * 3;
 
 export const MAX_NAME_LENGTH = 40;
 
@@ -39,14 +47,49 @@ export type ResultLinkProblem = { kind: 'empty' } | { kind: 'missing'; keys: str
 export type ResultLinkParse = ({ ok: true } & PersonResult) | { ok: false; problem: ResultLinkProblem };
 
 /**
+ * Code compact des 12 scores : chaque % (1 décimale) → 3 chiffres (36.3 → 363, 25 → 250).
+ * 100 % est encodé 999 (99.9) pour rester sur 3 chiffres.
+ */
+export function encodeResultCode(values: number[]): string {
+  if (values.length !== RESULT_URL_KEYS.length) return '';
+  return values
+    .map((value) => {
+      const tenths = Math.round(Math.min(100, Math.max(0, value)) * 10);
+      return String(Math.min(999, tenths)).padStart(3, '0');
+    })
+    .join('');
+}
+
+/** Décode un code 36 chiffres (espaces / tirets ignorés). Null si invalide. */
+export function parseResultCode(raw: string): number[] | null {
+  const digits = raw.replace(/\D/g, '');
+  if (digits.length !== RESULT_CODE_LENGTH) return null;
+  const values: number[] = [];
+  for (let i = 0; i < RESULT_URL_KEYS.length; i += 1) {
+    const tenths = Number(digits.slice(i * 3, i * 3 + 3));
+    if (!Number.isFinite(tenths) || tenths < 0 || tenths > 999) return null;
+    values.push(tenths / 10);
+  }
+  return values;
+}
+
+/**
  * Lê o link de resultado de qualquer jeito que a pessoa o cole: URL completa, só o caminho
  * (/results?est=...), só a query (?est=... ou est=...), com #âncora, com &amp; ou com espaços em volta.
+ * Aceita aussi le code compact 36 chiffres (ex. 363758605788…).
  * Só importa o que vem depois do "?": domínio, caminho e idioma são ignorados e a ordem das chaves
  * não conta. Chaves desconhecidas passam; faltar um eixo ou trazer valor fora de 0 a 100 é erro.
  */
 export function parseResultLink(raw: string): ResultLinkParse {
   const text = raw.trim().replace(/&amp;/gi, '&').replace(/#.*$/, '');
   if (!text) return { ok: false, problem: { kind: 'empty' } };
+
+  // Code numérique seul (pas une query/URL avec =).
+  if (!text.includes('=') && !text.includes('?')) {
+    const coded = parseResultCode(text);
+    if (coded) return { ok: true, values: coded, religion: null };
+  }
+
   const query = text.includes('?') ? text.slice(text.indexOf('?') + 1) : text;
   const params = new URLSearchParams(query);
   const byKey = new Map<string, string>();
@@ -59,6 +102,12 @@ export function parseResultLink(raw: string): ResultLinkParse {
     if (short) return { ok: true, ...short };
     return { ok: false, problem: { kind: 'invalid', keys: ['v'] } };
   }
+  // ?code=3637… ou code=3637… dans une query.
+  if (missing.length === RESULT_URL_KEYS.length && byKey.has('code')) {
+    const coded = parseResultCode(byKey.get('code') ?? '');
+    if (coded) return { ok: true, values: coded, religion: parseReligion(byKey.get('religion')) };
+    return { ok: false, problem: { kind: 'invalid', keys: ['code'] } };
+  }
   if (missing.length > 0) return { ok: false, problem: { kind: 'missing', keys: missing } };
 
   const values = RESULT_URL_KEYS.map((key) => Number((byKey.get(key) ?? '').replace(',', '.')));
@@ -69,8 +118,8 @@ export function parseResultLink(raw: string): ResultLinkParse {
 }
 
 export interface PeopleCompareLink {
-  names: [string, string];
-  people: [PersonResult, PersonResult];
+  names: string[];
+  people: PersonResult[];
 }
 
 const round1 = (value: number): number => Math.round(value * 10) / 10;
@@ -97,29 +146,37 @@ export function firstName(name: string): string {
 }
 
 export function peopleCompareUrl({ names, people }: PeopleCompareLink): string {
+  const count = Math.min(names.length, people.length, MAX_PEOPLE);
+  if (count < MIN_PEOPLE) return PEOPLE_COMPARE_PATH;
   const params = new URLSearchParams();
-  params.set('an', names[0]);
-  params.set('a', people[0].values.map(round1).join(','));
-  if (religionPreference(people[0])) params.set('ra', religionPreference(people[0]) as string);
-  params.set('bn', names[1]);
-  params.set('b', people[1].values.map(round1).join(','));
-  if (religionPreference(people[1])) params.set('rb', religionPreference(people[1]) as string);
+  for (let i = 0; i < count; i += 1) {
+    const slot = PEOPLE_SLOTS[i];
+    params.set(`${slot}n`, names[i]);
+    params.set(slot, people[i].values.map(round1).join(','));
+    const religion = religionPreference(people[i]);
+    if (religion) params.set(`r${slot}`, religion);
+  }
   return `${PEOPLE_COMPARE_PATH}?${params.toString()}`;
 }
 
-/** Null quando o link não traz os dois vetores completos. */
-export function parsePeopleCompareUrl(search: string, fallbackNames: [string, string]): PeopleCompareLink | null {
+/**
+ * Null si moins de 2 vecteurs complets. Accepte 2–4 personnes (a/b obligatoires, c/d optionnels).
+ * `fallbackNames[0]` = vous ; les suivants = « quelqu’un d’autre » si le nom manque.
+ */
+export function parsePeopleCompareUrl(search: string, fallbackNames: string[]): PeopleCompareLink | null {
   const params = new URLSearchParams(search);
-  const first = parseVector(params.get('a'));
-  const second = parseVector(params.get('b'));
-  if (!first || !second) return null;
-  return {
-    names: [cleanName(params.get('an'), fallbackNames[0]), cleanName(params.get('bn'), fallbackNames[1])],
-    people: [
-      { values: first, ...personReligion(params.get('ra')) },
-      { values: second, ...personReligion(params.get('rb')) }
-    ]
-  };
+  const names: string[] = [];
+  const people: PersonResult[] = [];
+  for (let i = 0; i < MAX_PEOPLE; i += 1) {
+    const slot = PEOPLE_SLOTS[i];
+    const values = parseVector(params.get(slot));
+    if (!values) break;
+    const fallback = fallbackNames[Math.min(i, fallbackNames.length - 1)] ?? fallbackNames[0] ?? '';
+    names.push(cleanName(params.get(`${slot}n`), fallback));
+    people.push({ values, ...personReligion(params.get(`r${slot}`)) });
+  }
+  if (people.length < MIN_PEOPLE) return null;
+  return { names, people };
 }
 
 // Compatibilidade entre dois vetores: mesma fórmula do backend (ProfileMatchScorer.compatibility), para
@@ -179,7 +236,27 @@ export function pairCompatibility(first: number[], second: number[]): number {
   return round1(Math.max(0, Math.min(100, score)));
 }
 
+/** Vecteur moyen de N personnes (idéologie « en commun »). */
+export function midpointAll(vectors: number[][]): number[] {
+  if (vectors.length === 0) return [];
+  const size = vectors[0].length;
+  return Array.from({ length: size }, (_, index) =>
+    round1(vectors.reduce((sum, vector) => sum + vector[index], 0) / vectors.length)
+  );
+}
+
 /** Vetor médio das duas pessoas, para achar a ideologia que têm em comum. */
 export function midpoint(first: number[], second: number[]): number[] {
-  return first.map((value, index) => round1((value + second[index]) / 2));
+  return midpointAll([first, second]);
+}
+
+/** Tous les couples (i, j) avec i < j. */
+export function peoplePairIndexes(count: number): Array<[number, number]> {
+  const pairs: Array<[number, number]> = [];
+  for (let first = 0; first < count; first += 1) {
+    for (let second = first + 1; second < count; second += 1) {
+      pairs.push([first, second]);
+    }
+  }
+  return pairs;
 }
