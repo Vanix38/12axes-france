@@ -9,7 +9,6 @@ import type {
   CountryMatch,
   PartyDimensionMatch,
   PartyMatch,
-  PersonalityMatch,
   PremiumReport,
   QuizResult
 } from '../../types/quiz';
@@ -38,15 +37,13 @@ interface PdfReportProps {
   religion?: Religion | null;
   /** O Relatório completo, só para quem tem acesso: entra no PDF depois das seções grátis. */
   premium?: PremiumReport | null;
-  /** Onglet France : remplace la section pays par le classement présidentielle 2027. */
-  presidentielle2027?: PersonalityMatch[];
 }
 
 /**
  * Relatório completo para impressão/PDF (design em docs/nova-identidade/12axes-relatorio.html).
  * Só aparece em @media print; a paginação fica a cargo do navegador, com a capa numa página própria.
  */
-export function PdfReport({ result, axes, axisResults, answeredCount, religion, premium = null, presidentielle2027 }: PdfReportProps) {
+export function PdfReport({ result, axes, axisResults, answeredCount, religion, premium = null }: PdfReportProps) {
   const top = result.topMatch;
   const books = result.bookRecommendations ?? [];
   const others = result.matches.slice(1, 4);
@@ -56,11 +53,10 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
   const hasBooks = books.length > 0;
   const values = result.politicalValues ?? [];
   const hasValues = values.length > 0;
-  const showPresidentielle2027 = (presidentielle2027?.length ?? 0) > 0;
   const sections = [
     t.axesSectionTitle,
     t.signatureTitle,
-    showPresidentielle2027 ? t.presidentielle2027SectionTitle : t.countriesSectionTitle,
+    t.countriesSectionTitle,
     t.personalitiesSectionTitle,
     ...(result.personalityMatches.length > 0 ? [t.areasGeneralTitle] : []),
     ...(hasBooks ? [t.booksTitle] : []),
@@ -120,14 +116,9 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
               <span>{top.name}</span>
             </div>
             <div>
-              <small>{showPresidentielle2027 ? t.report.kpiPresidentielle2027 : t.report.kpiCountry}</small>
-              <b>
-                {formatPct(
-                  showPresidentielle2027 ? presidentielle2027![0].compatibility : result.topCountryMatch.compatibility,
-                  0
-                )}
-              </b>
-              <span>{showPresidentielle2027 ? presidentielle2027![0].name : result.topCountryMatch.name}</span>
+              <small>{t.report.kpiCountry}</small>
+              <b>{formatPct(result.topCountryMatch.compatibility, 0)}</b>
+              <span>{result.topCountryMatch.name}</span>
             </div>
             <div>
               <small>{t.report.kpiPersonality}</small>
@@ -186,65 +177,29 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
           </section>
         </div>
 
-        {/* PÁGINA 3: Pays ou présidentielle 2027 (onglet France) */}
+        {/* PÁGINA 3: Países (Atual + Histórico juntos) */}
         <div className="rp-page">
           <PageHeader topName={top.name} />
 
-          {showPresidentielle2027 ? (
-            <section className="rp-sec">
-              <SectionHead title={t.presidentielle2027SectionTitle} />
-              <p className="intro">{t.presidentielle2027Lead}</p>
-              <MatchCard
-                visual={
-                  <Img
-                    className="av-b"
-                    src={resolvePersonalityImageSrc(presidentielle2027![0].imagePath)}
-                    name={presidentielle2027![0].name}
-                  />
-                }
-                compatibility={presidentielle2027![0].compatibility}
-                name={presidentielle2027![0].name}
-                tags={[presidentielle2027![0].role, presidentielle2027![0].lifespan].filter(Boolean)}
-                description={presidentielle2027![0].description}
-              />
-              {presidentielle2027!.length > 1 && (
-                <>
-                  <p className="lbl">{t.presidentielle2027RankingTitle}</p>
-                  <ol className="rank">
-                    {presidentielle2027!.map((match, index) => (
-                      <li className="rk" key={match.personalityId}>
-                        <span className="rk-n">{String(index + 1).padStart(2, '0')}</span>
-                        <Img className="av-m" src={resolvePersonalityImageSrc(match.imagePath)} name={match.name} />
-                        <div className="rk-i">
-                          <b>{match.name}</b>
-                          <small>{match.role}</small>
-                          <div className="bar">
-                            <i style={{ width: `${Math.max(0, Math.min(100, match.compatibility))}%` }} />
-                          </div>
-                        </div>
-                        <strong>{Math.round(match.compatibility)}%</strong>
-                      </li>
-                    ))}
-                  </ol>
-                </>
-              )}
-            </section>
-          ) : (
-            <section className="rp-sec">
-              <SectionHead title={t.countriesSectionTitle} />
-              <CountryBlock
-                label={t.countryCurrentTab}
-                match={result.topCountryMatch}
-                dimensions={result.countryDimensionMatches}
-                distant={result.bottomCountryMatches}
-              />
-              {result.topHistoricalCountryMatch && (
-                <div style={{ marginTop: '5mm' }}>
-                  <CountryBlock label={t.countryHistoricalTab} match={result.topHistoricalCountryMatch} />
-                </div>
-              )}
-            </section>
-          )}
+          <section className="rp-sec">
+            <SectionHead title={t.countriesSectionTitle} />
+            <CountryBlock
+              label={t.countryCurrentTab}
+              match={result.topCountryMatch}
+              dimensions={result.countryDimensionMatches}
+              distant={result.bottomCountryMatches}
+            />
+            {result.topHistoricalCountryMatch && (
+              <div style={{ marginTop: '5mm' }}>
+                <CountryBlock
+                  label={t.countryHistoricalTab}
+                  match={result.topHistoricalCountryMatch}
+                  dimensions={result.countryHistoricalDimensionMatches}
+                  distant={result.bottomHistoricalCountryMatches ?? []}
+                />
+              </div>
+            )}
+          </section>
         </div>
 
         {/* PÁGINA 4: Personalidades (e Áreas se não houver livros recomendados) */}
@@ -379,7 +334,12 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
               />
               {result.topHistoricalPartyMatch && (
                 <div style={{ marginTop: '5mm' }}>
-                  <PartyBlock label={t.partyHistoricalTab} match={result.topHistoricalPartyMatch} />
+                  <PartyBlock
+                    label={t.partyHistoricalTab}
+                    match={result.topHistoricalPartyMatch}
+                    dimensions={result.partyHistoricalDimensionMatches}
+                    distant={result.bottomHistoricalPartyMatches ?? []}
+                  />
                 </div>
               )}
             </section>
