@@ -3,7 +3,7 @@
   "batchSize": 10,
   "parties": [
     {
-      "id": "union-pour-democratie-republique-1969",
+      "id": "union-pour-democratie-republique",
       "name": "União para a Democracia Republicana (UDR) (1969)",
       "nameFr": "Union pour la démocratie républicaine (1969)",
       "category": "Partido",
@@ -12,7 +12,7 @@
       "period": "1967–1976",
       "religions": [],
       "commonsFile": "French party RPR.svg",
-      "logoCopyFrom": "union-pour-democratie-republique-1974",
+      "logoCopyFrom": "union-pour-democratie-republique",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_RPR.svg",
       "candidates": ["georges-pompidou"]
     },
@@ -30,7 +30,7 @@
       "candidates": ["alain-poher"]
     },
     {
-      "id": "section-francaise-internationale-ouvriere-1969",
+      "id": "section-francaise-internationale-ouvriere",
       "name": "Secção Francesa da Internacional Operária (SFIO) (1969)",
       "nameFr": "Section française de l'Internationale ouvrière (1969)",
       "category": "Partido",
@@ -43,7 +43,7 @@
       "candidates": ["gaston-defferre"]
     },
     {
-      "id": "parti-comuniste-frances-1969",
+      "id": "parti-comuniste-frances",
       "name": "Partido Comunista Francês (PCF) (1969)",
       "nameFr": "Parti communiste français (1969)",
       "category": "Partido",
@@ -52,7 +52,7 @@
       "period": "1920–1990",
       "religions": [],
       "commonsFile": "French Communist Party logo.svg",
-      "logoCopyFrom": "parti-comuniste-frances-1981",
+      "logoCopyFrom": "parti-comuniste-frances",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_Communist_Party_logo.svg",
       "candidates": ["jacques-duclos"]
     },
@@ -66,12 +66,12 @@
       "period": "1969–1969",
       "religions": [],
       "commonsFile": "Logo LCR.svg",
-      "logoCopyFrom": "ligue-communiste-revolutionnaire-1974",
+      "logoCopyFrom": "ligue-communiste-revolutionnaire",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_LCR.svg",
       "candidates": ["alain-krivine"]
     },
     {
-      "id": "parti-socialiste-unifie-1969",
+      "id": "parti-socialiste-unifie",
       "name": "Partido Socialista Unificado (PSU) (1969)",
       "nameFr": "Parti socialiste unifié (1969)",
       "category": "Partido",
@@ -80,7 +80,7 @@
       "period": "1960–1990",
       "religions": [],
       "commonsFile": "Logo Parti Socialiste Unifié.svg",
-      "logoCopyFrom": "parti-socialiste-unifie-1981",
+      "logoCopyFrom": "parti-socialiste-unifie",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_Parti_Socialiste_Unifi%C3%A9.svg",
       "candidates": ["michel-rocard"]
     }

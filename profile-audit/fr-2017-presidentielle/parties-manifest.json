@@ -9,7 +9,7 @@
   },
   "parties": [
     {
-      "id": "front-national-2017",
+      "id": "front-national",
       "name": "Front National (FN) (2017)",
       "nameFr": "Front national (2017)",
       "category": "Partido",
@@ -23,7 +23,7 @@
       "candidates": ["marine-le-pen"]
     },
     {
-      "id": "en-marche-2017",
+      "id": "en-marche",
       "name": "En marche ! (2017)",
       "nameFr": "En marche ! (2017)",
       "category": "Partido",
@@ -32,12 +32,12 @@
       "period": "2016–2017",
       "religions": [],
       "commonsFile": "Logo En Marche !.svg",
-      "logoCopyFrom": "la-republique-en-marche-2022",
+      "logoCopyFrom": "la-republique-en-marche",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_En_Marche_!.svg",
       "candidates": ["macron"]
     },
     {
-      "id": "les-republicains-2017",
+      "id": "les-republicains",
       "name": "Os Republicanos (LR) (2017)",
       "nameFr": "Les Républicains (2017)",
       "category": "Partido",
@@ -51,7 +51,7 @@
       "candidates": ["francois-fillon"]
     },
     {
-      "id": "la-france-insoumise-2017",
+      "id": "la-france-insoumise",
       "name": "A França Insubmissa (LFI) (2017)",
       "nameFr": "La France insoumise (2017)",
       "category": "Partido",
@@ -65,7 +65,7 @@
       "candidates": ["jean-luc-melenchon"]
     },
     {
-      "id": "partido-socialista-franca-2017",
+      "id": "partido-socialista-franca",
       "name": "Partido Socialista (PS) (2017)",
       "nameFr": "Parti socialiste (2017)",
       "category": "Partido",

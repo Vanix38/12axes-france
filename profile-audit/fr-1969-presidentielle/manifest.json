@@ -17,7 +17,7 @@
       "lifespan": "1910–1986",
       "religions": [],
       "commonsTitle": "Gaston Defferre",
-      "partyId": "section-francaise-internationale-ouvriere-1969"
+      "partyId": "section-francaise-internationale-ouvriere"
     },
     {
       "id": "louis-ducatel",
@@ -43,7 +43,7 @@
       "lifespan": "1896–1975",
       "religions": [],
       "commonsTitle": "Jacques Duclos",
-      "partyId": "parti-comuniste-frances-1969"
+      "partyId": "parti-comuniste-frances"
     },
     {
       "id": "alain-poher",
@@ -69,7 +69,7 @@
       "lifespan": "1911–1974",
       "religions": ["catholic"],
       "commonsTitle": "Georges Pompidou",
-      "partyId": "union-pour-democratie-republique-1969"
+      "partyId": "union-pour-democratie-republique"
     },
     {
       "id": "michel-rocard",
@@ -82,7 +82,7 @@
       "lifespan": "1930–2016",
       "religions": [],
       "commonsTitle": "Michel Rocard",
-      "partyId": "parti-socialiste-unifie-1969"
+      "partyId": "parti-socialiste-unifie"
     }
   ]
 }

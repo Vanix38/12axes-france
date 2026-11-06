@@ -3,9 +3,9 @@
   "electionYear": 2007,
   "batchSize": 8,
   "existingCandidates": [
-    { "id": "nicolas-sarkozy", "partyId": "ump-2007" },
-    { "id": "francois-bayrou", "partyId": "union-democratique-francaise-2007" },
-    { "id": "jean-marie-le-pen", "partyId": "front-national-2007" },
+    { "id": "nicolas-sarkozy", "partyId": "ump" },
+    { "id": "francois-bayrou", "partyId": "union-democratique-francaise" },
+    { "id": "jean-marie-le-pen", "partyId": "front-national" },
     { "id": "jose-bove", "partyId": null }
   ],
   "candidates": [
@@ -20,7 +20,7 @@
       "lifespan": "1953–presente",
       "religions": [],
       "commonsTitle": "Ségolène Royal",
-      "partyId": "partido-socialista-franca-2007"
+      "partyId": "partido-socialista-franca"
     },
     {
       "id": "olivier-besancenot",
@@ -33,7 +33,7 @@
       "lifespan": "1974–presente",
       "religions": [],
       "commonsTitle": "Olivier Besancenot",
-      "partyId": "ligue-communiste-revolutionnaire-2007"
+      "partyId": "ligue-communiste-revolutionnaire"
     },
     {
       "id": "marie-george-buffet",
@@ -46,7 +46,7 @@
       "lifespan": "1949–presente",
       "religions": [],
       "commonsTitle": "Marie-George Buffet",
-      "partyId": "parti-comuniste-frances-2007"
+      "partyId": "parti-comuniste-frances"
     },
     {
       "id": "philippe-de-villiers",
@@ -59,7 +59,7 @@
       "lifespan": "1949–presente",
       "religions": ["catholic"],
       "commonsTitle": "Philippe de Villiers",
-      "partyId": "mouvement-pour-la-france-2007"
+      "partyId": "mouvement-pour-la-france"
     },
     {
       "id": "frederic-nihous",
@@ -72,7 +72,7 @@
       "lifespan": "1967–presente",
       "religions": [],
       "commonsTitle": "Frédéric Nihous",
-      "partyId": "chasse-peche-nature-traditions-2007"
+      "partyId": "chasse-peche-nature-traditions"
     },
     {
       "id": "gerard-schivardi",
@@ -85,7 +85,7 @@
       "lifespan": "1950–presente",
       "religions": [],
       "commonsTitle": "Gérard Schivardi",
-      "partyId": "parti-des-travailleurs-2007"
+      "partyId": "parti-des-travailleurs"
     },
     {
       "id": "arlette-laguiller",

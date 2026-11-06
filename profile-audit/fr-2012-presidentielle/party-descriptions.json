@@ -1,17 +1,17 @@
 {
-  "partido-socialista-franca-2012": {
+  "partido-socialista-franca": {
     "pt": "PS na campanha Hollande 2012, defendeu emprego, imposto sobre grandes fortunas, crescimento verde, laicidade e social-democracia antes da austeridade pós-2012.",
     "en": "PS in Hollande's 2012 campaign advocated jobs, a wealth tax, green growth, secularism and social democracy before post-2012 austerity.",
     "fr": "PS lors de la campagne Hollande 2012, défendait l'emploi, l'impôt sur les grandes fortunes, la croissance verte, la laïcité et la social-démocratie avant l'austérité post-2012.",
     "calibration": "Pratique : victoire 51,6% au second tour, programme de 60 propositions ; ideias : taxe 75%, recrutement jeunes. Differencier de PS 2017 (Hamon) et PS actuel."
   },
-  "ump-2012": {
+  "ump": {
     "pt": "UMP de Sarkozy au pouvoir em 2012, defendeu reforma pension/trabalho, ordem, identidade nacional, Merkozy, atlantismo e liberal-conservadorismo antes da fusão em LR.",
     "en": "Sarkozy's UMP in power in 2012 advocated pension/labour reform, order, national identity, Merkozy, Atlanticism and liberal-conservatism before merging into Les Républicains.",
     "fr": "UMP de Sarkozy au pouvoir en 2012, défendait la réforme des retraites/du travail, l'ordre, l'identité nationale, le Merkozy, l'atlantisme et le libéral-conservatisme avant la fusion LR.",
     "calibration": "Pratique : président sortant, loi travail, débat identité nationale ; ideias : droite réformiste sarkozyste. Differencier de LR 2017/2022 et Les Républicains actuels."
   },
-  "front-national-2012": {
+  "front-national": {
     "pt": "FN de Marine Le Pen em 2012 (~18%), defendeu preferência nacional, euroceticismo, ordem, laicidade de combate e programa identitário pré-RN.",
     "en": "Marine Le Pen's FN in 2012 (~18%) advocated national preference, Euroscepticism, order, militant secularism and an identity platform before the RN rebrand.",
     "fr": "FN de Marine Le Pen en 2012 (~18 %), défendait la préférence nationale, l'euro-scepticisme, l'ordre, la laïcité de combat et un programme identitaire avant le rebranding RN.",
@@ -29,7 +29,7 @@
     "fr": "MoDem de Bayrou 2012, défendait le centrisme fiscal responsable, la morale républicaine, l'éducation, la laïcité, l'européisme et l'équidistance PS-UMP.",
     "calibration": "Pratique : ~9%, pas d'alliance durable 2012 ; ideias : troisième voie bayrouiste. Profil unique au centre français."
   },
-  "europe-ecologie-les-verts-2012": {
+  "europe-ecologie-les-verts": {
     "pt": "EELV na candidatura Eva Joly 2012 (~2,3%), defendeu ecologia, justiça fiscal global, antinuclearismo, laicidade e oposição a Sarkozy/Le Pen.",
     "en": "EELV in Eva Joly's 2012 run (~2.3%) advocated ecology, global tax justice, anti-nuclear policy, secularism and opposition to Sarkozy/Le Pen.",
     "fr": "EELV lors de la candidature Eva Joly 2012 (~2,3 %), défendait l'écologie, la justice fiscale globale, l'antinucléaire, la laïcité et l'opposition à Sarkozy/Le Pen.",

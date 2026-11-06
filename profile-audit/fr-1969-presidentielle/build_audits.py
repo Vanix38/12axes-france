@@ -195,7 +195,7 @@ def main() -> None:
 
     # --- Parties ---
     build_party(
-        "union-pour-democratie-republique-1969",
+        "union-pour-democratie-republique",
         "party/pole-republicain-2002.json",
         "UDR Pompidou 1969, gaullisme continu",
         {"economia_05": "C", "economia_06": "C", "diplomacia_01": "CT", "controle_06": "C", "moral_08": "C"},
@@ -217,7 +217,7 @@ def main() -> None:
         auto_n=100,
     )
     build_party(
-        "section-francaise-internationale-ouvriere-1969",
+        "section-francaise-internationale-ouvriere",
         "party/partido-socialista-franca-1988.json",
         "SFIO Defferre 1969, social-démocratie réformiste",
         {
@@ -231,7 +231,7 @@ def main() -> None:
         auto_n=76,
     )
     build_party(
-        "parti-comuniste-frances-1969",
+        "parti-comuniste-frances",
         "party/parti-comuniste-frances-1981.json",
         "PCF Duclos 1969, communisme de l'époque",
         {"economia_01": "CT", "economia_15": "CT", "controle_06": "CT", "representacao_07": "CT"},
@@ -251,7 +251,7 @@ def main() -> None:
         auto_n=96,
     )
     build_party(
-        "parti-socialiste-unifie-1969",
+        "parti-socialiste-unifie",
         "party/parti-socialiste-unifie-1981.json",
         "PSU Rocard 1969, autogestion et écologie",
         {"economia_01": "C", "economia_15": "C", "tecnologia_01": "D", "moral_18": "C", "intervencao_18": "D"},

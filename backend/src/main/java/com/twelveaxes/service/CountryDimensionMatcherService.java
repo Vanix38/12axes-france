@@ -42,15 +42,38 @@ public class CountryDimensionMatcherService {
             String lang,
             List<String> excludeIds,
             String religion) {
+        return findAll(axisResults, lang, excludeIds, religion, null, false);
+    }
+
+    /**
+     * @param historical {@code true} = régimes historiques, {@code false} = actuel, {@code null} = les deux
+     * @param franceOnly restreint au catalogue France (onglet France)
+     */
+    public List<CountryDimensionMatch> findAll(
+            List<AxisResult> axisResults,
+            String lang,
+            List<String> excludeIds,
+            String religion,
+            Boolean historical) {
+        return findAll(axisResults, lang, excludeIds, religion, historical, false);
+    }
+
+    public List<CountryDimensionMatch> findAll(
+            List<AxisResult> axisResults,
+            String lang,
+            List<String> excludeIds,
+            String religion,
+            Boolean historical,
+            boolean franceOnly) {
         Set<String> excludedIds = new LinkedHashSet<>(excludeIds);
         List<CountryDimensionMatch> matches = new ArrayList<>();
 
         addIfPresent(matches, excludedIds, DimensionMatcherService.POLITICAL,
-                DimensionMatcherService.POLITICAL_AXES, axisResults, lang, religion);
+                DimensionMatcherService.POLITICAL_AXES, axisResults, lang, religion, historical, franceOnly);
         addIfPresent(matches, excludedIds, DimensionMatcherService.SOCIAL,
-                DimensionMatcherService.SOCIAL_AXES, axisResults, lang, religion);
+                DimensionMatcherService.SOCIAL_AXES, axisResults, lang, religion, historical, franceOnly);
         addIfPresent(matches, excludedIds, DimensionMatcherService.ECONOMIC,
-                DimensionMatcherService.ECONOMIC_AXES, axisResults, lang, religion);
+                DimensionMatcherService.ECONOMIC_AXES, axisResults, lang, religion, historical, franceOnly);
 
         return List.copyOf(matches);
     }
@@ -62,8 +85,10 @@ public class CountryDimensionMatcherService {
             List<String> axisIds,
             List<AxisResult> axisResults,
             String lang,
-            String religion) {
-        CountryMatch match = findBestFor(axisIds, axisResults, lang, religion, excludedIds);
+            String religion,
+            Boolean historical,
+            boolean franceOnly) {
+        CountryMatch match = findBestFor(axisIds, axisResults, lang, religion, excludedIds, historical, franceOnly);
         if (match != null) {
             matches.add(new CountryDimensionMatch(dimension, match));
             excludedIds.add(match.countryId());
@@ -75,9 +100,13 @@ public class CountryDimensionMatcherService {
             List<AxisResult> axisResults,
             String lang,
             String religion,
-            Set<String> excludedIds) {
+            Set<String> excludedIds,
+            Boolean historical,
+            boolean franceOnly) {
         Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
         List<Country> countries = dataService.getCountries(QuizDataService.normalizeLang(lang)).stream()
+                .filter(country -> FranceCatalogScope.matchesScope(franceOnly, FranceCatalogScope.isInScope(country)))
+                .filter(country -> historical == null || country.historical() == historical)
                 .filter(country -> !excludedIds.contains(country.id()))
                 .filter(country -> ReligionFilter.allows(country.religions(), religion))
                 .toList();

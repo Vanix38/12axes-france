@@ -207,7 +207,7 @@ def main() -> None:
         auto_n=102,
     )
     build_party(
-        "mouvement-republicain-populaire-1965",
+        "mouvement-republicain-populaire",
         "party/federation-nationale-republicains-independants-1974.json",
         "MRP Lecanuet 1965, christianisme démocrate",
         {

@@ -208,6 +208,35 @@ class ProfileMatchScorerTest {
                 .isEqualTo(1.0);
     }
 
+    @Test
+    void electionWeightsPreferImmigrationAndEconomyAlignment() {
+        Map<String, Double> user = vector(Map.of(
+                "economia", 20.0,
+                "imigracao", 20.0,
+                "tecnologia", 80.0
+        ));
+        Map<String, Double> electionAligned = vector(Map.of(
+                "economia", 22.0,
+                "imigracao", 22.0,
+                "tecnologia", 20.0
+        ));
+        Map<String, Double> techAligned = vector(Map.of(
+                "economia", 80.0,
+                "imigracao", 80.0,
+                "tecnologia", 78.0
+        ));
+
+        double equalWeightGap = scorer.compatibility(user, electionAligned)
+                - scorer.compatibility(user, techAligned);
+        double electionGap = scorer.compatibility(
+                        user, electionAligned, scorer.allAxisIds(), ProfileMatchScorer.ELECTION_2027_AXIS_WEIGHTS)
+                - scorer.compatibility(
+                        user, techAligned, scorer.allAxisIds(), ProfileMatchScorer.ELECTION_2027_AXIS_WEIGHTS);
+
+        assertThat(electionGap).isGreaterThan(equalWeightGap);
+        assertThat(electionGap).isPositive();
+    }
+
     private double expectedScore(double axisSimilarity, double directionSimilarity, double magnitudeSimilarity,
             double outlierSimilarity) {
         return round1(ProfileMatchScorer.AXIS_WEIGHT * axisSimilarity

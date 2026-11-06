@@ -312,6 +312,11 @@ export interface Strings {
   resultsNavReport: string;
   resultsNavAxes: string;
   resultsNavSignature: string;
+  resultsScopeAria: string;
+  resultsScopeWorld: string;
+  resultsScopeFrance: string;
+  /** Bandeau quand l'onglet France est actif : idéologie / livres / singularité restent mondiaux. */
+  franceContextBanner: string;
   resultsNavCountries: string;
   resultsNavPresidentielle2027: string;
   presidentielle2027SectionTitle: string;
@@ -359,7 +364,12 @@ export interface Strings {
   countryCurrentTab: string;
   countryHistoricalTab: string;
   countriesDistantTitle: string;
+  vote2027Title: string;
+  vote2027Tab: string;
+  vote2027Empty: string;
+  vote2027Percentile: (pct: number) => string;
   partiesSectionTitle: string;
+  partiesTopTitle: string;
   partyCurrentTab: string;
   partyHistoricalTab: string;
   partiesDistantTitle: string;
@@ -382,6 +392,7 @@ export interface Strings {
   areasTabsAria: string;
   areasGeneralTab: string;
   areasByAreaTab: string;
+  areasEmpty: string;
   exportCsv: string;
   paywallTitle: string;
   paywallLead: string;

@@ -3,8 +3,8 @@
   "electionYear": 1981,
   "batchSize": 6,
   "existingCandidates": [
-    { "id": "francois-mitterrand", "partyId": "partido-socialista-franca-1981" },
-    { "id": "jacques-chirac", "partyId": "rassemblement-pour-la-republique-1981" },
+    { "id": "francois-mitterrand", "partyId": "partido-socialista-franca" },
+    { "id": "jacques-chirac", "partyId": "rassemblement-pour-la-republique" },
     { "id": "arlette-laguiller", "partyId": "lutte-ouviere" }
   ],
   "candidates": [
@@ -19,7 +19,7 @@
       "lifespan": "1926–2020",
       "religions": ["catholic"],
       "commonsTitle": "Valéry Giscard d'Estaing",
-      "partyId": "union-democratique-francaise-1981"
+      "partyId": "union-democratique-francaise"
     },
     {
       "id": "georges-marchais",
@@ -32,7 +32,7 @@
       "lifespan": "1920–1997",
       "religions": [],
       "commonsTitle": "Georges Marchais",
-      "partyId": "parti-comuniste-frances-1981"
+      "partyId": "parti-comuniste-frances"
     },
     {
       "id": "michel-crepeau",
@@ -58,7 +58,7 @@
       "lifespan": "1929–2015",
       "religions": [],
       "commonsTitle": "Huguette Bouchardeau",
-      "partyId": "parti-socialiste-unifie-1981"
+      "partyId": "parti-socialiste-unifie"
     },
     {
       "id": "brice-lalonde",

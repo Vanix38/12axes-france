@@ -77,6 +77,8 @@ export function AreasSection({ generalMatches, areaMatches, axes, results, areaL
             )}
           </div>
         </div>
+      ) : matches.length === 0 ? (
+        <p className="e-empty">{t.areasEmpty}</p>
       ) : (
       <ol className="e-rank">
         {matches.map((match, index) => (
@@ -85,7 +87,7 @@ export function AreasSection({ generalMatches, areaMatches, axes, results, areaL
             <Portrait match={match} className="e-rk-av" />
             <div className="e-rk-i">
               <b>{match.name}</b>
-              <small>{t.personalityCategories[match.category]}</small>
+              <small>{t.personalityCategories[match.category] ?? match.category}</small>
               <div className="e-bar">
                 <i style={{ width: `${Math.max(0, Math.min(100, match.compatibility))}%` }} />
               </div>

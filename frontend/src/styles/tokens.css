@@ -1,47 +1,47 @@
 :root {
   color-scheme: light;
 
-  /* ── 12 axes — identidade editorial (Papel / Floresta / Carmim / Tinta) ── */
-  /* Marca / "concordo" — Floresta (verde-escuro) */
-  --green-50:  #E9EFEC;
-  --green-100: #D4E1DA;
-  --green-400: #3E5A4F;
-  --green-500: #102E24;
-  --green-600: #0C231B;
-  --green-700: #09241B;
-  --green-800: #071A14;
+  /* ── 12 axes France — Marine / Azur / Blanc / Corail / Rouge ───────────── */
+  /* Marque / "d'accord" — bleus #122274 / #0557a3 */
+  --green-50:  #E8F1F9;
+  --green-100: #D0E3F2;
+  --green-400: #0557a3;
+  --green-500: #122274;
+  --green-600: #0E1B5C;
+  --green-700: #0A1548;
+  --green-800: #08103A;
 
-  /* "Discordo" — Carmim */
-  --red-50:  #F7E7E8;
-  --red-100: #F0D0D2;
-  --red-400: #A83039;
-  --red-500: #880912;
-  --red-600: #6E070E;
-  --red-700: #56050B;
+  /* "Pas d'accord" — #f64135 / #c90000 */
+  --red-50:  #FDECEC;
+  --red-100: #FBD5D2;
+  --red-400: #f64135;
+  --red-500: #c90000;
+  --red-600: #A80000;
+  --red-700: #8B0000;
 
-  /* Neutros sobre Papel (Tinta mais clara → mais escura) */
-  --ink-950: #101010;
-  --ink-900: #1A1A18;
-  --ink-700: #5B5A55;
-  --ink-500: #7A776E;
-  --ink-400: #9C988C;
-  --ink-300: #C7C2B4;
-  --ink-100: #E2DDCF;
-  --ink-50:  #ECE8DC;
+  /* Neutres froids sur blanc (texte = marine) */
+  --ink-950: #122274;
+  --ink-900: #122274;
+  --ink-700: #3D4A6B;
+  --ink-500: #5C6A8A;
+  --ink-400: #8490A8;
+  --ink-300: #B8C0D0;
+  --ink-100: #DCE2EC;
+  --ink-50:  #EEF2F7;
 
-  --canvas: #F4F1E8;
-  --paper: #F4F1E8;
-  --paper-soft: #FBF9F3;
+  --canvas: #ffffff;
+  --paper: #ffffff;
+  --paper-soft: #F7F9FC;
 
   --bg: var(--canvas);
-  --surface: #FBF9F3;
-  --surface-soft: #FBF9F3;
+  --surface: #F7F9FC;
+  --surface-soft: #F7F9FC;
   --text: var(--ink-900);
-  --text-strong: #101010;
-  --text-muted: #5B5A55;
-  --text-soft: #9C988C;
-  --line: #E2DDCF;
-  --line-strong: rgba(16, 16, 16, 0.16);
+  --text-strong: #122274;
+  --text-muted: #3D4A6B;
+  --text-soft: #8490A8;
+  --line: #DCE2EC;
+  --line-strong: rgba(18, 34, 116, 0.16);
 
   --accent: var(--green-500);
   --accent-bright: var(--green-400);
@@ -51,19 +51,19 @@
   --critical-deep: var(--red-700);
   --critical-soft: var(--red-50);
 
-  --shadow-xs:  0 1px 2px rgba(16, 16, 16, 0.05);
-  --shadow-sm:  0 3px 10px rgba(16, 16, 16, 0.06);
-  --shadow-md:  0 14px 30px -18px rgba(16, 16, 16, 0.22);
-  --shadow-lg:  0 26px 52px -28px rgba(16, 16, 16, 0.28);
+  --shadow-xs:  0 1px 2px rgba(18, 34, 116, 0.06);
+  --shadow-sm:  0 3px 10px rgba(18, 34, 116, 0.08);
+  --shadow-md:  0 14px 30px -18px rgba(18, 34, 116, 0.22);
+  --shadow-lg:  0 26px 52px -28px rgba(18, 34, 116, 0.28);
 
-  --shadow-accent:    0 14px 34px -14px rgba(16, 46, 36, 0.38);
-  --shadow-accent-lg: 0 24px 54px -18px rgba(16, 46, 36, 0.46);
-  --shadow-critical:  0 14px 34px -14px rgba(136, 9, 18, 0.34);
+  --shadow-accent:    0 14px 34px -14px rgba(18, 34, 116, 0.38);
+  --shadow-accent-lg: 0 24px 54px -18px rgba(18, 34, 116, 0.46);
+  --shadow-critical:  0 14px 34px -14px rgba(201, 0, 0, 0.34);
 
-  --ring-accent: 0 0 0 4px rgba(16, 46, 36, 0.22);
+  --ring-accent: 0 0 0 4px rgba(5, 87, 163, 0.28);
 
-  --glass-tint: rgba(251, 249, 243, 0.92);
-  --glass-tint-strong: rgba(251, 249, 243, 0.97);
+  --glass-tint: rgba(255, 255, 255, 0.92);
+  --glass-tint-strong: rgba(255, 255, 255, 0.97);
   --glass-line: var(--line);
   --glass-blur: blur(14px);
 
@@ -73,33 +73,32 @@
   --radius-xl: 18px;
   --radius-pill: 999px;
 
-  /* Gradientes recoloridos para Floresta/Carmim (mecanica mantida) */
   --grad-accent: linear-gradient(135deg, var(--green-700) 0%, var(--green-500) 55%, var(--green-400) 100%);
   --grad-brand:  linear-gradient(120deg, var(--green-700) 0%, var(--green-500) 50%, var(--green-400) 100%);
   --grad-logo: linear-gradient(145deg, var(--green-800) 0%, var(--green-700) 38%, var(--green-500) 72%, var(--green-400) 100%);
-  --grad-critical: linear-gradient(135deg, var(--red-700) 0%, var(--red-500) 100%);
+  --grad-critical: linear-gradient(135deg, var(--red-700) 0%, var(--red-500) 55%, var(--red-400) 100%);
   --grad-mesh:
-    radial-gradient(42% 38% at 8% 2%, rgba(16, 46, 36, 0.06), transparent 70%),
-    radial-gradient(40% 36% at 96% 0%, rgba(136, 9, 18, 0.04), transparent 72%),
-    radial-gradient(52% 46% at 90% 98%, rgba(16, 46, 36, 0.04), transparent 74%);
+    radial-gradient(42% 38% at 8% 2%, rgba(18, 34, 116, 0.07), transparent 70%),
+    radial-gradient(40% 36% at 96% 0%, rgba(246, 65, 53, 0.05), transparent 72%),
+    radial-gradient(52% 46% at 90% 98%, rgba(5, 87, 163, 0.05), transparent 74%);
 
   --font-display: "Sora", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-body: "Poppins", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", "Fira Code", Menlo, Consolas, monospace;
 
-  /* ── Identidade — tokens nomeados conforme o guia de marca ───────────── */
-  --papel: #F4F1E8;
-  --floresta: #102E24;
-  --carmim: #880912;
-  --tinta: #101010;
+  /* ── Identité nommée (aliases historiques Papel / Floresta / Carmim) ───── */
+  --papel: #ffffff;
+  --floresta: #122274;
+  --carmim: #c90000;
+  --tinta: #122274;
 
-  --superficie: #FBF9F3;
-  --borda: #E2DDCF;
-  --neutro: #ECE8DC;
-  --texto-suave: #5B5A55;
-  --texto-sobre-escuro: #BFD1C6;
-  --destaque-sobre-escuro: #E7A9A4;
-  --floresta-claro: #DDE7E1;
+  --superficie: #F7F9FC;
+  --borda: #DCE2EC;
+  --neutro: #EEF2F7;
+  --texto-suave: #3D4A6B;
+  --texto-sobre-escuro: #C5D4F0;
+  --destaque-sobre-escuro: #F7A39C;
+  --floresta-claro: #D6E4F5;
 
   /* ── Cores por ideologia (base + pastel) ──────────────────────────────── */
   --i-esq-radical: #830214;

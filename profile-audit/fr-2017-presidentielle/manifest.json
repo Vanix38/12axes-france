@@ -3,9 +3,9 @@
   "electionYear": 2017,
   "batchSize": 6,
   "existingCandidates": [
-    { "id": "macron", "partyId": "en-marche-2017" },
-    { "id": "marine-le-pen", "partyId": "front-national-2017" },
-    { "id": "jean-luc-melenchon", "partyId": "la-france-insoumise-2017" },
+    { "id": "macron", "partyId": "en-marche" },
+    { "id": "marine-le-pen", "partyId": "front-national" },
+    { "id": "jean-luc-melenchon", "partyId": "la-france-insoumise" },
     { "id": "nicolas-dupont-aignan", "partyId": "debout-la-france" },
     { "id": "philippe-poutou", "partyId": "npa-franca" },
     { "id": "nathalie-arthaud", "partyId": "lutte-ouviere" },
@@ -24,7 +24,7 @@
       "lifespan": "1954–presente",
       "religions": ["catholic"],
       "commonsTitle": "François Fillon",
-      "partyId": "les-republicains-2017"
+      "partyId": "les-republicains"
     },
     {
       "id": "benoit-hamon",
@@ -37,7 +37,7 @@
       "lifespan": "1967–presente",
       "religions": [],
       "commonsTitle": "Benoît Hamon",
-      "partyId": "partido-socialista-franca-2017"
+      "partyId": "partido-socialista-franca"
     },
     {
       "id": "jacques-cheminade",

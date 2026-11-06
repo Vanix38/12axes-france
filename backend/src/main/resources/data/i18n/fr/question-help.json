@@ -81,11 +81,11 @@
   },
   {
     "id": "estrutura_11",
-    "agree": "En outre-mer et territoires à statut particulier, les populations appliquent leurs propres règles sur leurs terres.",
-    "disagree": "Le droit national s'applique partout de la même façon, y compris outre-mer.",
-    "agreeExample": "Statuts de la Polynésie française, de la Nouvelle-Calédonie ou coutume kanak.",
-    "disagreeExample": "Extension stricte du code civil métropolitain sans marge locale.",
-    "note": "Autonomie territoriale, pas votre opinion sur une culture donnée."
+    "agree": "Les outre-mer peuvent appliquer des règles adaptées à leur territoire, différentes de celles de la métropole.",
+    "disagree": "Les mêmes lois nationales s'appliquent partout, y compris en outre-mer, sans régime distinct.",
+    "agreeExample": "Nouvelle-Calédonie, qui dispose d'institutions et de compétences propres dans le cadre des accords de Nouméa.",
+    "disagreeExample": "Une logique purement jacobine : un seul droit de la République, identique de la métropole aux outre-mer.",
+    "note": "La question mesure qui fait les règles : le territoire d'outre-mer ou le cadre national unique. Elle ne mesure pas ce que vous pensez de l'outre-mer en soi."
   },
   {
     "id": "estrutura_12",

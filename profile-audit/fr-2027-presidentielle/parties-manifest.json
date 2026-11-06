@@ -14,7 +14,7 @@
   "parties": [
     {
       "id": "lutte-ouviere",
-      "name": "Luta Operária (LO)",
+      "name": "Lutte ouvrière (LO)",
       "category": "Partido",
       "countryId": "franca",
       "historical": false,
@@ -26,7 +26,7 @@
     },
     {
       "id": "upr",
-      "name": "União Popular Republicana (UPR)",
+      "name": "Union populaire républicaine (UPR)",
       "category": "Partido",
       "countryId": "franca",
       "historical": false,
@@ -38,7 +38,7 @@
     },
     {
       "id": "partido-socialista-franca",
-      "name": "Partido Socialista (PS)",
+      "name": "Parti socialiste (PS)",
       "category": "Partido",
       "countryId": "franca",
       "historical": false,
@@ -50,7 +50,7 @@
     },
     {
       "id": "les-ecologistes",
-      "name": "Os Ecologistas",
+      "name": "Les Écologistes",
       "category": "Partido",
       "countryId": "franca",
       "historical": false,
@@ -147,7 +147,7 @@
     },
     {
       "id": "les-patriotes",
-      "name": "Os Patriotas",
+      "name": "Les Patriotes",
       "category": "Partido",
       "countryId": "franca",
       "historical": false,
@@ -160,7 +160,7 @@
     },
     {
       "id": "parti-comuniste-frances",
-      "name": "Partido Comunista Francês (PCF)",
+      "name": "Parti communiste français (PCF)",
       "category": "Partido",
       "countryId": "franca",
       "historical": false,

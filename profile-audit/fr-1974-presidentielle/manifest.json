@@ -3,10 +3,10 @@
   "electionYear": 1974,
   "batchSize": 6,
   "existingCandidates": [
-    { "id": "francois-mitterrand", "partyId": "partido-socialista-franca-1974" },
+    { "id": "francois-mitterrand", "partyId": "partido-socialista-franca" },
     { "id": "valery-giscard-destaing", "partyId": "federation-nationale-republicains-independants-1974" },
     { "id": "arlette-laguiller", "partyId": "lutte-ouviere" },
-    { "id": "jean-marie-le-pen", "partyId": "front-national-1974" }
+    { "id": "jean-marie-le-pen", "partyId": "front-national" }
   ],
   "candidates": [
     {
@@ -20,7 +20,7 @@
       "lifespan": "1915–2000",
       "religions": ["catholic"],
       "commonsTitle": "Jacques Chaban-Delmas",
-      "partyId": "union-pour-democratie-republique-1974"
+      "partyId": "union-pour-democratie-republique"
     },
     {
       "id": "rene-dumont",
@@ -65,7 +65,7 @@
       "commonsTitle": "Alain Krivine",
       "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Alain_Krivine_1999.jpg",
       "portraitSourceUrl": "https://commons.wikimedia.org/wiki/File:Alain_Krivine_1999.jpg",
-      "partyId": "ligue-communiste-revolutionnaire-1974"
+      "partyId": "ligue-communiste-revolutionnaire"
     },
     {
       "id": "emile-muller",

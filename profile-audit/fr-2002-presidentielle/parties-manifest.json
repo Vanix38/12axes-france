@@ -7,7 +7,7 @@
   },
   "parties": [
     {
-      "id": "rassemblement-pour-la-republique-2002",
+      "id": "rassemblement-pour-la-republique",
       "name": "Rally for the Republic (RPR) (2002)",
       "nameFr": "Rassemblement pour la République (2002)",
       "category": "Partido",
@@ -20,7 +20,7 @@
       "candidates": ["jacques-chirac"]
     },
     {
-      "id": "partido-socialista-franca-2002",
+      "id": "partido-socialista-franca",
       "name": "Partido Socialista (PS) (2002)",
       "nameFr": "Parti socialiste (2002)",
       "category": "Partido",
@@ -29,12 +29,12 @@
       "period": "1997–2012",
       "religions": [],
       "commonsFile": "Le Parti socialiste wordmark.svg",
-      "logoCopyFrom": "partido-socialista-franca-2007",
+      "logoCopyFrom": "partido-socialista-franca",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
       "candidates": ["lionel-jospin"]
     },
     {
-      "id": "front-national-2002",
+      "id": "front-national",
       "name": "Front National (FN) (2002)",
       "nameFr": "Front national (2002)",
       "category": "Partido",
@@ -43,12 +43,12 @@
       "period": "2002–2011",
       "religions": [],
       "commonsFile": "Logo Front National (2017).svg",
-      "logoCopyFrom": "front-national-2007",
+      "logoCopyFrom": "front-national",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
       "candidates": ["jean-marie-le-pen"]
     },
     {
-      "id": "union-democratique-francaise-2002",
+      "id": "union-democratique-francaise",
       "name": "União Democrática Francesa (UDF) (2002)",
       "nameFr": "Union pour la démocratie française (2002)",
       "category": "Partido",
@@ -57,12 +57,12 @@
       "period": "1978–2007",
       "religions": [],
       "commonsFile": "French party UDF.svg",
-      "logoCopyFrom": "union-democratique-francaise-2007",
+      "logoCopyFrom": "union-democratique-francaise",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_UDF.svg",
       "candidates": ["francois-bayrou"]
     },
     {
-      "id": "ligue-communiste-revolutionnaire-2002",
+      "id": "ligue-communiste-revolutionnaire",
       "name": "Liga Comunista Revolucionária (LCR) (2002)",
       "nameFr": "Ligue communiste révolutionnaire (2002)",
       "category": "Partido",
@@ -71,12 +71,12 @@
       "period": "1974–2009",
       "religions": [],
       "commonsFile": "Logo LCR rouge.png",
-      "logoCopyFrom": "ligue-communiste-revolutionnaire-2007",
+      "logoCopyFrom": "ligue-communiste-revolutionnaire",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_LCR_rouge.png",
       "candidates": ["olivier-besancenot"]
     },
     {
-      "id": "mouvement-pour-la-france-2002",
+      "id": "mouvement-pour-la-france",
       "name": "Movimento pela França (MPF) (2002)",
       "nameFr": "Mouvement pour la France (2002)",
       "category": "Partido",
@@ -85,12 +85,12 @@
       "period": "1994–2015",
       "religions": ["catholic"],
       "commonsFile": "French party MPF.svg",
-      "logoCopyFrom": "mouvement-pour-la-france-2007",
+      "logoCopyFrom": "mouvement-pour-la-france",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_MPF.svg",
       "candidates": ["philippe-de-villiers"]
     },
     {
-      "id": "parti-comuniste-frances-2002",
+      "id": "parti-comuniste-frances",
       "name": "Partido Comunista Francês (PCF) (2002)",
       "nameFr": "Parti communiste français (2002)",
       "category": "Partido",
@@ -99,12 +99,12 @@
       "period": "1994–2010",
       "religions": [],
       "commonsFile": "Logo du Parti communiste français (2018)-étoile.svg",
-      "logoCopyFrom": "parti-comuniste-frances-2007",
+      "logoCopyFrom": "parti-comuniste-frances",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_du_Parti_communiste_fran%C3%A7ais_(2018)-%C3%A9toile.svg",
       "candidates": ["robert-hue"]
     },
     {
-      "id": "les-verts-2002",
+      "id": "les-verts",
       "name": "Os Verdes (Les Verts) (2002)",
       "nameFr": "Les Verts (2002)",
       "category": "Partido",
@@ -117,7 +117,7 @@
       "candidates": ["noel-mamere"]
     },
     {
-      "id": "chasse-peche-nature-traditions-2002",
+      "id": "chasse-peche-nature-traditions",
       "name": "Caça, Pesca, Nature e Tradições (CPNT) (2002)",
       "nameFr": "Chasse, pêche, nature et traditions (2002)",
       "category": "Partido",
@@ -126,7 +126,7 @@
       "period": "1989–2008",
       "religions": [],
       "commonsFile": "French party CPNT.svg",
-      "logoCopyFrom": "chasse-peche-nature-traditions-2007",
+      "logoCopyFrom": "chasse-peche-nature-traditions",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_CPNT.svg",
       "candidates": ["jean-saint-josse"]
     },
@@ -158,7 +158,7 @@
       "candidates": ["bruno-megret"]
     },
     {
-      "id": "parti-des-travailleurs-2002",
+      "id": "parti-des-travailleurs",
       "name": "Partido dos Trabalhadores (PT) (2002)",
       "nameFr": "Parti des travailleurs (2002)",
       "category": "Partido",
@@ -167,7 +167,7 @@
       "period": "2002–2016",
       "religions": [],
       "commonsFile": "Logo Parti des travailleurs.png",
-      "logoCopyFrom": "parti-des-travailleurs-2007",
+      "logoCopyFrom": "parti-des-travailleurs",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_Parti_des_travailleurs.png",
       "candidates": ["daniel-gluckstein"]
     },

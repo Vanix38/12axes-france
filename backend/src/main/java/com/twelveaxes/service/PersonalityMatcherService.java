@@ -37,9 +37,27 @@ public class PersonalityMatcherService {
     }
 
     public List<PersonalityMatch> findMatches(List<AxisResult> axisResults, String lang, String religion) {
-        return rankAll(axisResults, lang, religion).stream()
+        return findMatches(axisResults, lang, religion, null);
+    }
+
+    public List<PersonalityMatch> findMatches(
+            List<AxisResult> axisResults, String lang, String religion, Boolean franceOnly) {
+        return rankAll(axisResults, lang, religion, franceOnly).stream()
                 .limit(TOP_MATCHES)
                 .toList();
+    }
+
+    /**
+     * Classement « Qui voter en 2027 » : sous-ensemble d'ids, score avec poids d'axes
+     * électoraux ({@link ProfileMatchScorer#ELECTION_2027_AXIS_WEIGHTS}), percentiles
+     * calculés dans le pool candidats uniquement.
+     */
+    public List<PersonalityMatch> findMatchesForIds(
+            List<AxisResult> axisResults, String lang, String religion, Set<String> allowedIds) {
+        if (allowedIds == null || allowedIds.isEmpty()) {
+            return List.of();
+        }
+        return computeElectionRanking(axisResults, lang, religion, allowedIds);
     }
 
     public PersonalityMatch findTopMatch(List<AxisResult> axisResults) {
@@ -54,7 +72,7 @@ public class PersonalityMatcherService {
     // categoria da mais compativel: percorre o ranking de cima para baixo e
     // pega a primeira de cada categoria ainda nao vista.
     public List<PersonalityMatch> findCategoryMatches(List<AxisResult> axisResults, String lang) {
-        List<PersonalityMatch> ranking = rankAll(axisResults, lang, null);
+        List<PersonalityMatch> ranking = rankAll(axisResults, lang, null, null);
         if (ranking.isEmpty()) {
             return List.of();
         }
@@ -82,8 +100,13 @@ public class PersonalityMatcherService {
     }
 
     public List<PersonalityMatch> findBestPerCategory(List<AxisResult> axisResults, String lang, String religion) {
+        return findBestPerCategory(axisResults, lang, religion, null);
+    }
+
+    public List<PersonalityMatch> findBestPerCategory(
+            List<AxisResult> axisResults, String lang, String religion, Boolean franceOnly) {
         Map<String, PersonalityMatch> melhorPorCategoria = new LinkedHashMap<>();
-        for (PersonalityMatch match : rankAll(axisResults, lang, religion)) {
+        for (PersonalityMatch match : rankAll(axisResults, lang, religion, franceOnly)) {
             if (match.category() != null) {
                 melhorPorCategoria.putIfAbsent(match.category(), match);
             }
@@ -99,7 +122,12 @@ public class PersonalityMatcherService {
     }
 
     public List<PersonalityMatch> findBottomMatches(List<AxisResult> axisResults, String lang, String religion) {
-        List<PersonalityMatch> ranking = rankAll(axisResults, lang, religion);
+        return findBottomMatches(axisResults, lang, religion, null);
+    }
+
+    public List<PersonalityMatch> findBottomMatches(
+            List<AxisResult> axisResults, String lang, String religion, Boolean franceOnly) {
+        List<PersonalityMatch> ranking = rankAll(axisResults, lang, religion, franceOnly);
         return ranking.stream()
                 .skip(Math.max(0, ranking.size() - BOTTOM_MATCHES))
                 .sorted(Comparator.comparingDouble(PersonalityMatch::compatibility))
@@ -111,15 +139,19 @@ public class PersonalityMatcherService {
     // compara com o catalogo inteiro; a preferencia religiosa so tira perfis.
     // Ranking completo do catalogo (respeita a preferencia religiosa), do mais ao menos compativel.
     public List<PersonalityMatch> findAll(List<AxisResult> axisResults, String lang, String religion) {
-        return rankAll(axisResults, lang, religion);
+        return rankAll(axisResults, lang, religion, null);
     }
 
-    private List<PersonalityMatch> rankAll(List<AxisResult> axisResults, String lang, String religion) {
-        return rankingMemo.get(List.of(QuizDataService.normalizeLang(lang), axisResults, String.valueOf(religion)),
-                () -> computeRanking(axisResults, lang, religion));
+    private List<PersonalityMatch> rankAll(
+            List<AxisResult> axisResults, String lang, String religion, Boolean franceOnly) {
+        String scopeKey = franceOnly == null ? "all" : (franceOnly ? "france" : "world");
+        return rankingMemo.get(
+                List.of(scopeKey, QuizDataService.normalizeLang(lang), axisResults, String.valueOf(religion)),
+                () -> computeRanking(axisResults, lang, religion, franceOnly));
     }
 
-    private List<PersonalityMatch> computeRanking(List<AxisResult> axisResults, String lang, String religion) {
+    private List<PersonalityMatch> computeRanking(
+            List<AxisResult> axisResults, String lang, String religion, Boolean franceOnly) {
         Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
 
         Comparator<PersonalityCandidate> byScore =
@@ -127,6 +159,8 @@ public class PersonalityMatcherService {
         Comparator<PersonalityCandidate> byName = Comparator.comparing(candidate -> candidate.personality().name());
 
         List<PersonalityCandidate> candidates = dataService.getPersonalities(QuizDataService.normalizeLang(lang)).stream()
+                .filter(personality -> franceOnly == null
+                        || FranceCatalogScope.matchesScope(franceOnly, FranceCatalogScope.isInScope(personality)))
                 .map(personality -> toCandidate(personality, userVector))
                 .toList();
         List<Double> catalogScores = candidates.stream()
@@ -142,14 +176,40 @@ public class PersonalityMatcherService {
                 .toList();
     }
 
+    private List<PersonalityMatch> computeElectionRanking(
+            List<AxisResult> axisResults, String lang, String religion, Set<String> allowedIds) {
+        Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
+        List<String> axisIds = profileMatchScorer.allAxisIds();
+        Map<String, Double> electionWeights = ProfileMatchScorer.ELECTION_2027_AXIS_WEIGHTS;
+
+        Comparator<PersonalityCandidate> byScore =
+                Comparator.comparingDouble(PersonalityCandidate::compatibility).reversed();
+        Comparator<PersonalityCandidate> byName = Comparator.comparing(candidate -> candidate.personality().name());
+
+        List<PersonalityCandidate> candidates = dataService.getPersonalities(QuizDataService.normalizeLang(lang)).stream()
+                .filter(personality -> allowedIds.contains(personality.id()))
+                .map(personality -> new PersonalityCandidate(
+                        personality,
+                        profileMatchScorer.compatibility(
+                                userVector, targetVectorFor(personality), axisIds, electionWeights),
+                        0.0))
+                .toList();
+        List<Double> catalogScores = candidates.stream()
+                .map(PersonalityCandidate::compatibility)
+                .toList();
+        double[] percentiles = profileMatchScorer.percentiles(catalogScores);
+        return java.util.stream.IntStream.range(0, candidates.size())
+                .mapToObj(i -> new PersonalityCandidate(
+                        candidates.get(i).personality(), candidates.get(i).compatibility(), percentiles[i]))
+                .filter(candidate -> ReligionFilter.allows(candidate.personality().religions(), religion))
+                .sorted(byScore.thenComparing(byName))
+                .map(this::toMatch)
+                .toList();
+    }
+
     private PersonalityCandidate toCandidate(Personality personality, Map<String, Double> userVector) {
         double compatibility = profileMatchScorer.compatibility(userVector, targetVectorFor(personality));
         return new PersonalityCandidate(personality, compatibility, 0.0);
-    }
-
-    private PersonalityCandidate withPercentile(PersonalityCandidate candidate, List<Double> catalogScores) {
-        double percentile = profileMatchScorer.percentile(candidate.compatibility(), catalogScores);
-        return new PersonalityCandidate(candidate.personality(), candidate.compatibility(), percentile);
     }
 
     private PersonalityMatch toMatch(PersonalityCandidate candidate) {

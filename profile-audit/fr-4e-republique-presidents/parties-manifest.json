@@ -3,7 +3,7 @@
   "batchSize": 4,
   "parties": [
     {
-      "id": "section-francaise-internationale-ouvriere-4e-republique",
+      "id": "section-francaise-internationale-ouvriere",
       "name": "Secção Francesa da Internacional Operária (SFIO) (IV República)",
       "nameFr": "Section française de l'Internationale ouvrière (SFIO) (IVe République)",
       "category": "Partido",
@@ -12,7 +12,7 @@
       "period": "1946–1969",
       "religions": [],
       "commonsFile": "SFIO.svg",
-      "logoCopyFrom": "section-francaise-internationale-ouvriere-1969",
+      "logoCopyFrom": "section-francaise-internationale-ouvriere",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:SFIO.svg",
       "candidates": ["vincent-auriol"]
     },

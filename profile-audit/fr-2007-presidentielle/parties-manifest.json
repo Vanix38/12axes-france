@@ -6,7 +6,7 @@
   },
   "parties": [
     {
-      "id": "partido-socialista-franca-2007",
+      "id": "partido-socialista-franca",
       "name": "Partido Socialista (PS) (2007)",
       "nameFr": "Parti socialiste (2007)",
       "category": "Partido",
@@ -15,12 +15,12 @@
       "period": "2005–2012",
       "religions": [],
       "commonsFile": "Le Parti socialiste wordmark.svg",
-      "logoCopyFrom": "partido-socialista-franca-2012",
+      "logoCopyFrom": "partido-socialista-franca",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
       "candidates": ["segolene-royal"]
     },
     {
-      "id": "ump-2007",
+      "id": "ump",
       "name": "União por um Movimento Popular (UMP) (2007)",
       "nameFr": "Union pour un mouvement populaire (2007)",
       "category": "Partido",
@@ -29,12 +29,12 @@
       "period": "2002–2012",
       "religions": [],
       "commonsFile": "French party UMP.svg",
-      "logoCopyFrom": "ump-2012",
+      "logoCopyFrom": "ump",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_UMP.svg",
       "candidates": ["nicolas-sarkozy"]
     },
     {
-      "id": "front-national-2007",
+      "id": "front-national",
       "name": "Front National (FN) (2007)",
       "nameFr": "Front national (2007)",
       "category": "Partido",
@@ -43,12 +43,12 @@
       "period": "2002–2011",
       "religions": [],
       "commonsFile": "Logo Front National (2017).svg",
-      "logoCopyFrom": "front-national-2012",
+      "logoCopyFrom": "front-national",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
       "candidates": ["jean-marie-le-pen"]
     },
     {
-      "id": "union-democratique-francaise-2007",
+      "id": "union-democratique-francaise",
       "name": "União Democrática Francesa (UDF) (2007)",
       "nameFr": "Union pour la démocratie française (2007)",
       "category": "Partido",
@@ -61,7 +61,7 @@
       "candidates": ["francois-bayrou"]
     },
     {
-      "id": "parti-comuniste-frances-2007",
+      "id": "parti-comuniste-frances",
       "name": "Partido Comunista Francês (PCF) (2007)",
       "nameFr": "Parti communiste français (2007)",
       "category": "Partido",
@@ -75,7 +75,7 @@
       "candidates": ["marie-george-buffet"]
     },
     {
-      "id": "ligue-communiste-revolutionnaire-2007",
+      "id": "ligue-communiste-revolutionnaire",
       "name": "Liga Comunista Revolucionária (LCR) (2007)",
       "nameFr": "Ligue communiste révolutionnaire (2007)",
       "category": "Partido",
@@ -88,7 +88,7 @@
       "candidates": ["olivier-besancenot"]
     },
     {
-      "id": "mouvement-pour-la-france-2007",
+      "id": "mouvement-pour-la-france",
       "name": "Movimento pela França (MPF) (2007)",
       "nameFr": "Mouvement pour la France (2007)",
       "category": "Partido",
@@ -101,7 +101,7 @@
       "candidates": ["philippe-de-villiers"]
     },
     {
-      "id": "chasse-peche-nature-traditions-2007",
+      "id": "chasse-peche-nature-traditions",
       "name": "Caça, Pesca, Nature e Tradições (CPNT) (2007)",
       "nameFr": "Chasse, pêche, nature et traditions (2007)",
       "category": "Partido",
@@ -114,7 +114,7 @@
       "candidates": ["frederic-nihous"]
     },
     {
-      "id": "parti-des-travailleurs-2007",
+      "id": "parti-des-travailleurs",
       "name": "Partido dos Trabalhadores (PT) (2007)",
       "nameFr": "Parti des travailleurs (2007)",
       "category": "Partido",

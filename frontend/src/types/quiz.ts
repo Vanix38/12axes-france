@@ -119,6 +119,8 @@ export interface PartyMatch {
   historical: boolean;
   period: string;
   compatibility: number;
+  /** Percentil no catálogo filtrado (0–100); melhor que X % dos outros. */
+  compatibilityPercentile?: number;
   /** Vetor de 12 eixos (leftPercent) do perfil. */
   vector?: Record<string, number>;
 }
@@ -183,6 +185,8 @@ export interface PersonalityMatch {
   imageSourceUrl?: string;
   imageNote?: string;
   compatibility: number;
+  /** Percentil no pool comparado (ex. candidatos 2027) ; mieux que X % des autres. */
+  compatibilityPercentile?: number;
   /** Vetor de 12 eixos (leftPercent) da personalidade. */
   vector?: Record<string, number>;
 }
@@ -246,7 +250,9 @@ export interface QuizResult {
   topCountryMatches: CountryMatch[];
   topHistoricalCountryMatch: CountryMatch;
   countryDimensionMatches: CountryDimensionMatch[];
+  countryHistoricalDimensionMatches?: CountryDimensionMatch[];
   bottomCountryMatches: CountryMatch[];
+  bottomHistoricalCountryMatches?: CountryMatch[];
   topPersonalityMatch: PersonalityMatch;
   personalityMatches: PersonalityMatch[];
   dimensionMatches: DimensionMatch[];
@@ -257,18 +263,41 @@ export interface QuizResult {
   axisTension: AxisTension | null;
   /** Até 3 livros das personalidades mais compatíveis, com link de afiliado pronto. */
   bookRecommendations?: BookRecommendation[];
-  /** Partido atual mais compatível. */
+  /** Partido atual mais compatível (périmètre Monde). */
   topPartyMatch?: PartyMatch;
-  /** Os 3 partidos/organizações mais compatíveis (atuais e históricos); vazio com o catálogo vazio. */
   topPartyMatches?: PartyMatch[];
-  /** Partido histórico mais compatível. */
   topHistoricalPartyMatch?: PartyMatch;
-  /** Dimensões (política, social, econômica) dos partidos compatíveis. */
   partyDimensionMatches?: PartyDimensionMatch[];
-  /** Os 3 mais distantes, do menos ao mais distante. */
+  partyHistoricalDimensionMatches?: PartyDimensionMatch[];
   bottomPartyMatches?: PartyMatch[];
+  bottomHistoricalPartyMatches?: PartyMatch[];
+  /** Même structure pays/partis pour le périmètre France. */
+  france?: CatalogScopeMatches;
   /** Um valor político nomeado por categoria, derivado só dos eixos. */
   politicalValues?: PoliticalValue[];
+}
+
+/** Pays + partis + personnalités pour un périmètre (Monde ou France). */
+export interface CatalogScopeMatches {
+  topCountryMatch: CountryMatch;
+  topHistoricalCountryMatch: CountryMatch;
+  countryDimensionMatches: CountryDimensionMatch[];
+  countryHistoricalDimensionMatches: CountryDimensionMatch[];
+  bottomCountryMatches: CountryMatch[];
+  bottomHistoricalCountryMatches: CountryMatch[];
+  topPartyMatch?: PartyMatch | null;
+  topPartyMatches?: PartyMatch[];
+  topHistoricalPartyMatch?: PartyMatch | null;
+  partyDimensionMatches?: PartyDimensionMatch[];
+  partyHistoricalDimensionMatches?: PartyDimensionMatch[];
+  bottomPartyMatches?: PartyMatch[];
+  bottomHistoricalPartyMatches?: PartyMatch[];
+  topPersonalityMatch: PersonalityMatch;
+  personalityMatches: PersonalityMatch[];
+  dimensionMatches: DimensionMatch[];
+  bottomPersonalityMatches: PersonalityMatch[];
+  /** Classement candidats présidentielle 2027 (périmètre France). */
+  election2027Matches?: PersonalityMatch[];
 }
 
 

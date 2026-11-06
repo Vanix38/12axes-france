@@ -6,11 +6,11 @@
     { "id": "nathalie-arthaud", "partyId": "lutte-ouviere" },
     { "id": "francois-asselineau", "partyId": "upr" },
     { "id": "nicolas-dupont-aignan", "partyId": "debout-la-france" },
-    { "id": "marine-le-pen", "partyId": "rassemblement-national-2022" },
-    { "id": "jean-luc-melenchon", "partyId": "la-france-insoumise-2022" },
-    { "id": "macron", "partyId": "la-republique-en-marche-2022" },
+    { "id": "marine-le-pen", "partyId": "rassemblement-national" },
+    { "id": "jean-luc-melenchon", "partyId": "la-france-insoumise" },
+    { "id": "macron", "partyId": "la-republique-en-marche" },
     { "id": "fabien-roussel", "partyId": "parti-comuniste-frances" },
-    { "id": "eric-zemmour", "partyId": "reconquete-2022" }
+    { "id": "eric-zemmour", "partyId": "reconquete" }
   ],
   "candidates": [
     {
@@ -20,7 +20,7 @@
       "lifespan": "1959–presente",
       "religions": [],
       "commonsTitle": "Anne Hidalgo",
-      "partyId": "partido-socialista-franca-2022"
+      "partyId": "partido-socialista-franca"
     },
     {
       "id": "yannick-jadot",
@@ -29,7 +29,7 @@
       "lifespan": "1967–presente",
       "religions": [],
       "commonsTitle": "Yannick Jadot",
-      "partyId": "europe-ecologie-les-verts-2022"
+      "partyId": "europe-ecologie-les-verts"
     },
     {
       "id": "jean-lassalle",
@@ -47,7 +47,7 @@
       "lifespan": "1967–presente",
       "religions": [],
       "commonsTitle": "Valérie Pécresse",
-      "partyId": "les-republicains-2022"
+      "partyId": "les-republicains"
     },
     {
       "id": "philippe-poutou",

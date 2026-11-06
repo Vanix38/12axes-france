@@ -49,7 +49,7 @@ quatro catálogos** — só mudam os metadados de entrada e o arquivo de saída.
 | `NEW_PROFILE.md` | Guia completo passo a passo para criação de novos perfis nos quatro catálogos. |
 | `IDEOLOGY_CATEGORY_REVIEW.md` | Metodologia e critérios para revisão de categoria e consistência teórica de ideologias. |
 | `STATE.json` | **Fonte única de verdade** do progresso, um bloco por catálogo (`personality`, `ideology`, `country`, `party`), cada um com `pending` e `done`. |
-| `questions-template.txt` | As 240 perguntas (12 eixos × 20), prontas para colar em qualquer prompt novo, de qualquer catálogo. Não editar sem necessidade. |
+| `questions-template.txt` | As 240 perguntas (12 eixos × 20), prontas para colar em qualquer prompt novo, de qualquer catálogo. **Fork France:** textos alinhados ao overlay FR (`i18n/fr/questions.json`), com « La France » à la place de formulations génériques / brésiliennes. |
 | `profile_vector.py` | Cálculo único do vetor (240 perguntas + perguntas de arquétipo, igual ao `ScoringService.java`) e gerador do bloco de perguntas de arquétipo do prompt (`--prompt-block`). Usado pelo merge e pelo `validate.py`. |
 | `validate.py` | Validador rigoroso pré-merge (formato JSON, limites de neutros, integridade de campos, duplicatas e consistência de religiões). |
 | `compatibility.py` | Calculador de compatibilidade vetorial e proximidade entre perfis usando a mesma métrica do backend. |

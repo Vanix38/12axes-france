@@ -20,4 +20,10 @@ describe('publicPath', () => {
       '/12axes-france/tree-data/fr-ideologies.json'
     );
   });
+
+  it('préfixe aussi /results avec query (lien « voir les résultats »)', () => {
+    vi.stubEnv('BASE_URL', '/12axes-france/');
+    expect(publicPath('/results?est=65&rep=32')).toBe('/12axes-france/results?est=65&rep=32');
+    expect(publicPath('/12axes-france/results?est=65')).toBe('/12axes-france/results?est=65');
+  });
 });

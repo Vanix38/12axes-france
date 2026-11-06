@@ -194,7 +194,7 @@ def main() -> None:
     )
 
     build_party(
-        "section-francaise-internationale-ouvriere-4e-republique",
+        "section-francaise-internationale-ouvriere",
         "party/parti-comuniste-frances-1988.json",
         "SFIO IVe République 1947, social-démocratie",
         {

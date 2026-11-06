@@ -4,7 +4,7 @@ import { compassFromVector, compassRegion } from '../../utils/politicalCompass';
 
 // Cor de reserva por posição, para quando o perfil ainda não tem vetor (a resposta da API não chegou):
 // Floresta e Carmim da identidade e o azul do eixo Estrutura.
-export const PROFILE_COLORS = ['#102E24', '#880912', '#2F6DC0'];
+export const PROFILE_COLORS = ['#122274', '#c90000', '#0557a3'];
 
 /**
  * A cor de um perfil na comparação é a do seu espectro político: a categoria da região da bússola em que

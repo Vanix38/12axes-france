@@ -289,7 +289,7 @@ def main() -> None:
     )
 
     build_party(
-        "mouvement-republicain-populaire-gprf-1946",
+        "mouvement-republicain-populaire",
         "party/mouvement-republicain-populaire-1965.json",
         "MRP GPRF 1946, démocratie chrétienne",
         {

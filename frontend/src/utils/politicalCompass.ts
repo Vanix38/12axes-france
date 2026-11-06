@@ -121,11 +121,20 @@ export function compassRegion({ right, authoritarian }: CompassPosition): Ideolo
  * Quando a ideologia e a região da bússola são Centro e Esquerda (ou Centro e Direita), a posição
  * intermediária se chama centro-esquerda (ou centro-direita) em vez de "entre". Qualquer outro par,
  * ou o mesmo lado nos dois, devolve null.
+ *
+ * O côté (gauche/droite) suit la position visuelle sur l'axe gauche–droite (`right`), pour que le
+ * libellé « Centre droit » ne s'affiche pas quand le marqueur est à gauche du milieu.
  */
-export function centerSide(first: IdeologyColorKey, second: IdeologyColorKey): 'esquerda' | 'direita' | null {
+export function centerSide(
+  first: IdeologyColorKey,
+  second: IdeologyColorKey,
+  right?: number
+): 'esquerda' | 'direita' | null {
   if (first === second) return null;
   const keys = [first, second];
   if (!keys.includes('centro')) return null;
+  if (!keys.includes('esquerda') && !keys.includes('direita')) return null;
+  if (typeof right === 'number') return right < 50 ? 'esquerda' : 'direita';
   if (keys.includes('esquerda')) return 'esquerda';
   if (keys.includes('direita')) return 'direita';
   return null;
@@ -139,8 +148,12 @@ export type CompassNoteHint = 'terceira' | 'ext-direita' | 'esq-radical' | 'libe
  * que a própria frase já mostra), devolve o tema da explicação; caso contrário, null. A Terceira posição vem
  * primeiro porque mistura economia estatal com nação e tradição, o par que mais confunde.
  */
-export function compassNoteHint(category: IdeologyColorKey, region: IdeologyColorKey): CompassNoteHint | null {
-  if (category === region || centerSide(category, region)) return null;
+export function compassNoteHint(
+  category: IdeologyColorKey,
+  region: IdeologyColorKey,
+  right?: number
+): CompassNoteHint | null {
+  if (category === region || centerSide(category, region, right)) return null;
   const keys = [category, region];
   if (keys.includes('terceira')) return 'terceira';
   if (keys.includes('ext-direita')) return 'ext-direita';

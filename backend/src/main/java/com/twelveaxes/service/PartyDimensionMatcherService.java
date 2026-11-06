@@ -39,15 +39,38 @@ public class PartyDimensionMatcherService {
             String lang,
             List<String> excludeIds,
             String religion) {
+        return findAll(axisResults, lang, excludeIds, religion, null, false);
+    }
+
+    /**
+     * @param historical {@code true} = partis historiques, {@code false} = actifs, {@code null} = les deux
+     * @param franceOnly restreint aux partis rattachés à la France
+     */
+    public List<PartyDimensionMatch> findAll(
+            List<AxisResult> axisResults,
+            String lang,
+            List<String> excludeIds,
+            String religion,
+            Boolean historical) {
+        return findAll(axisResults, lang, excludeIds, religion, historical, false);
+    }
+
+    public List<PartyDimensionMatch> findAll(
+            List<AxisResult> axisResults,
+            String lang,
+            List<String> excludeIds,
+            String religion,
+            Boolean historical,
+            boolean franceOnly) {
         Set<String> excludedIds = new LinkedHashSet<>(excludeIds);
         List<PartyDimensionMatch> matches = new ArrayList<>();
 
         addIfPresent(matches, excludedIds, DimensionMatcherService.POLITICAL,
-                DimensionMatcherService.POLITICAL_AXES, axisResults, lang, religion);
+                DimensionMatcherService.POLITICAL_AXES, axisResults, lang, religion, historical, franceOnly);
         addIfPresent(matches, excludedIds, DimensionMatcherService.SOCIAL,
-                DimensionMatcherService.SOCIAL_AXES, axisResults, lang, religion);
+                DimensionMatcherService.SOCIAL_AXES, axisResults, lang, religion, historical, franceOnly);
         addIfPresent(matches, excludedIds, DimensionMatcherService.ECONOMIC,
-                DimensionMatcherService.ECONOMIC_AXES, axisResults, lang, religion);
+                DimensionMatcherService.ECONOMIC_AXES, axisResults, lang, religion, historical, franceOnly);
 
         return List.copyOf(matches);
     }
@@ -59,8 +82,10 @@ public class PartyDimensionMatcherService {
             List<String> axisIds,
             List<AxisResult> axisResults,
             String lang,
-            String religion) {
-        PartyMatch match = findBestFor(axisIds, axisResults, lang, religion, excludedIds);
+            String religion,
+            Boolean historical,
+            boolean franceOnly) {
+        PartyMatch match = findBestFor(axisIds, axisResults, lang, religion, excludedIds, historical, franceOnly);
         if (match != null) {
             matches.add(new PartyDimensionMatch(dimension, match));
             excludedIds.add(match.partyId());
@@ -72,27 +97,48 @@ public class PartyDimensionMatcherService {
             List<AxisResult> axisResults,
             String lang,
             String religion,
-            Set<String> excludedIds) {
+            Set<String> excludedIds,
+            Boolean historical,
+            boolean franceOnly) {
         Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
-        List<Party> parties = dataService.getParties(QuizDataService.normalizeLang(lang)).stream()
-                .filter(party -> !excludedIds.contains(party.id()))
+        List<Party> allInScope = dataService.getParties(QuizDataService.normalizeLang(lang)).stream()
+                .filter(party -> FranceCatalogScope.matchesScope(franceOnly, FranceCatalogScope.isInScope(party)))
+                .filter(party -> historical == null || party.historical() == historical)
                 .filter(party -> ReligionFilter.allows(party.religions(), religion))
+                .toList();
+        Set<String> excludedLineages = allInScope.stream()
+                .filter(party -> excludedIds.contains(party.id()))
+                .map(Party::lineageKey)
+                .collect(java.util.stream.Collectors.toCollection(LinkedHashSet::new));
+        List<Party> parties = allInScope.stream()
+                .filter(party -> !excludedIds.contains(party.id()))
+                .filter(party -> !excludedLineages.contains(party.lineageKey()))
                 .toList();
         if (parties.isEmpty()) {
             return null;
         }
 
         Comparator<Scored> byScore = Comparator.comparingDouble(Scored::score).reversed();
+        Comparator<Scored> byHistorical = Comparator.comparing(scored -> scored.party().historical());
         Comparator<Scored> byName = Comparator.comparing(scored -> scored.party().name());
         List<Scored> scored = parties.stream()
                 .map(party -> new Scored(
                         party,
                         profileMatchScorer.compatibility(userVector, targetVectorFor(party), axisIds)))
-                .sorted(byScore.thenComparing(byName))
+                .sorted(byScore.thenComparing(byHistorical).thenComparing(byName))
                 .toList();
 
-        List<Double> allScores = scored.stream().map(Scored::score).toList();
-        Scored best = scored.getFirst();
+        // Une lignée max par dimension (évite RN puis FN Marine sur deux axes).
+        Set<String> seenLineages = new LinkedHashSet<>();
+        List<Scored> deduped = new ArrayList<>();
+        for (Scored candidate : scored) {
+            if (seenLineages.add(candidate.party().lineageKey())) {
+                deduped.add(candidate);
+            }
+        }
+
+        List<Double> allScores = deduped.stream().map(Scored::score).toList();
+        Scored best = deduped.getFirst();
         return toMatch(best, profileMatchScorer.percentile(best.score(), allScores));
     }
 

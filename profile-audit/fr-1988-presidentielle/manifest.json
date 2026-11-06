@@ -3,9 +3,9 @@
   "electionYear": 1988,
   "batchSize": 6,
   "existingCandidates": [
-    { "id": "francois-mitterrand", "partyId": "partido-socialista-franca-1988" },
-    { "id": "jacques-chirac", "partyId": "rassemblement-pour-la-republique-1988" },
-    { "id": "jean-marie-le-pen", "partyId": "front-national-1988" },
+    { "id": "francois-mitterrand", "partyId": "partido-socialista-franca" },
+    { "id": "jacques-chirac", "partyId": "rassemblement-pour-la-republique" },
+    { "id": "jean-marie-le-pen", "partyId": "front-national" },
     { "id": "arlette-laguiller", "partyId": "lutte-ouviere" }
   ],
   "candidates": [
@@ -20,7 +20,7 @@
       "lifespan": "1924–2007",
       "religions": ["catholic"],
       "commonsTitle": "Raymond Barre",
-      "partyId": "union-democratique-francaise-1988"
+      "partyId": "union-democratique-francaise"
     },
     {
       "id": "pierre-juquin",
@@ -46,7 +46,7 @@
       "lifespan": "1928–2020",
       "religions": [],
       "commonsTitle": "André Lajoinie",
-      "partyId": "parti-comuniste-frances-1988"
+      "partyId": "parti-comuniste-frances"
     },
     {
       "id": "antoine-waechter",
@@ -59,7 +59,7 @@
       "lifespan": "1947–presente",
       "religions": [],
       "commonsTitle": "Antoine Waechter",
-      "partyId": "les-verts-1988"
+      "partyId": "les-verts"
     },
     {
       "id": "pierre-boussel",
@@ -72,7 +72,7 @@
       "lifespan": "1925–2008",
       "religions": [],
       "commonsTitle": "Pierre Boussel",
-      "partyId": "parti-des-travailleurs-1988"
+      "partyId": "parti-des-travailleurs"
     }
   ]
 }

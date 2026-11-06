@@ -13,7 +13,7 @@ interface ArchetypeCardProps {
 
 // Selo de cada tema, no mesmo formato do selo de eixo das perguntas comuns:
 // ícone preenchido sobre o verde da marca.
-const THEME_COLOR = '#102E24';
+const THEME_COLOR = '#122274';
 
 const THEME_ICONS: Record<string, { viewBox: string; d: string; evenOdd?: boolean }> = {
   sociedade: {

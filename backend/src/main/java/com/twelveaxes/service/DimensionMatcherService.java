@@ -88,14 +88,19 @@ public class DimensionMatcherService {
 
     public List<DimensionMatch> findAll(
             List<AxisResult> axisResults, String lang, String excludeId, String religion) {
+        return findAll(axisResults, lang, excludeId, religion, null);
+    }
+
+    public List<DimensionMatch> findAll(
+            List<AxisResult> axisResults, String lang, String excludeId, String religion, Boolean franceOnly) {
         List<DimensionMatch> matches = new ArrayList<>();
         Set<String> excludedIds = new LinkedHashSet<>();
         if (excludeId != null) {
             excludedIds.add(excludeId);
         }
-        addIfPresent(matches, excludedIds, POLITICAL, POLITICAL_CATEGORIES, axisResults, lang, religion);
-        addIfPresent(matches, excludedIds, SOCIAL, SOCIAL_CATEGORIES, axisResults, lang, religion);
-        addIfPresent(matches, excludedIds, ECONOMIC, ECONOMIC_CATEGORIES, axisResults, lang, religion);
+        addIfPresent(matches, excludedIds, POLITICAL, POLITICAL_CATEGORIES, axisResults, lang, religion, franceOnly);
+        addIfPresent(matches, excludedIds, SOCIAL, SOCIAL_CATEGORIES, axisResults, lang, religion, franceOnly);
+        addIfPresent(matches, excludedIds, ECONOMIC, ECONOMIC_CATEGORIES, axisResults, lang, religion, franceOnly);
         return List.copyOf(matches);
     }
 
@@ -110,8 +115,9 @@ public class DimensionMatcherService {
             Set<String> categories,
             List<AxisResult> axisResults,
             String lang,
-            String religion) {
-        PersonalityMatch match = findBestFor(dimension, categories, axisResults, lang, religion, excludedIds);
+            String religion,
+            Boolean franceOnly) {
+        PersonalityMatch match = findBestFor(dimension, categories, axisResults, lang, religion, excludedIds, franceOnly);
         if (match != null) {
             matches.add(new DimensionMatch(dimension, match));
             excludedIds.add(match.personalityId());
@@ -124,9 +130,12 @@ public class DimensionMatcherService {
             List<AxisResult> axisResults,
             String lang,
             String religion,
-            Set<String> excludedIds) {
+            Set<String> excludedIds,
+            Boolean franceOnly) {
         Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
         List<Personality> personalities = dataService.getPersonalities(QuizDataService.normalizeLang(lang)).stream()
+                .filter(personality -> franceOnly == null
+                        || FranceCatalogScope.matchesScope(franceOnly, FranceCatalogScope.isInScope(personality)))
                 .filter(personality -> !excludedIds.contains(personality.id()))
                 .filter(personality -> categories.contains(personality.category()))
                 .filter(personality -> ReligionFilter.allows(personality.religions(), religion))

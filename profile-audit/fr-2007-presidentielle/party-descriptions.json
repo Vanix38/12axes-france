@@ -1,53 +1,53 @@
 {
-  "partido-socialista-franca-2007": {
+  "partido-socialista-franca": {
     "pt": "PS na campanha Ségolène Royal 2007, defendeu participação cidadã, ecologia, laicidade, reforma institucional e social-democracia moderna antes do quinquénio Hollande.",
     "en": "PS in Ségolène Royal's 2007 campaign advocated citizen participation, ecology, secularism, institutional reform and modern social democracy before the Hollande presidency.",
     "fr": "PS lors de la campagne Ségolène Royal 2007, défendait la participation citoyenne, l'écologie, la laïcité, la réforme institutionnelle et la social-démocratie moderne avant le quinquennat Hollande.",
     "calibration": "Pratique : primaires PS, slogan participatif ; ideias : gauche réformiste Royal. Differencier de PS 2012/2017."
   },
-  "ump-2007": {
+  "ump": {
     "pt": "UMP na candidatura Sarkozy 2007, defendeu ruptura, ordem, identidade nacional, reforma económica, atlantismo e direita assertiva antes do mandato.",
     "en": "UMP in Sarkozy's 2007 candidacy advocated rupture, order, national identity, economic reform, Atlanticism and assertive right-wing politics before his term.",
     "fr": "UMP lors de la candidature Sarkozy 2007, défendait la rupture, l'ordre, l'identité nationale, la réforme économique, l'atlantisme et une droite assertive avant le quinquennat.",
     "calibration": "Pratique : candidat gagnant, discours de la rupture ; ideias : sarkozysme naissance. Differencier de UMP 2012 au pouvoir."
   },
-  "front-national-2007": {
+  "front-national": {
     "pt": "FN de Jean-Marie Le Pen em 2007 (~10%), defendeu preferência nacional, imigração zero, euroceticismo duro, ordem e linha identitária maximalista pré-Marine.",
     "en": "Jean-Marie Le Pen's FN in 2007 (~10%) advocated national preference, zero immigration, hard Euroscepticism, order and a maximalist identity line before Marine's leadership.",
     "fr": "FN de Jean-Marie Le Pen en 2007 (~10 %), défendait la préférence nationale, l'immigration zéro, l'euro-scepticisme dur, l'ordre et une ligne identitaire maximaliste avant Marine.",
     "calibration": "Pratique : Jean-Marie pas encore exclu ; ideias : FN historique. Differencier de FN 2012/2017 Marine."
   },
-  "union-democratique-francaise-2007": {
+  "union-democratique-francaise": {
     "pt": "UDF de Bayrou 2007 (~18%), defendeu centro cristão-liberal, moral republicana, educação, laicidade e terceira via antes da criação do MoDem.",
     "en": "Bayrou's 2007 UDF (~18%) advocated Christian-liberal centrism, republican morality, education, secularism and a third way before MoDem was founded.",
     "fr": "UDF de Bayrou 2007 (~18 %), défendait le centre chrétien-libéral, la morale républicaine, l'éducation, la laïcité et la troisième voie avant la création du MoDem.",
     "calibration": "Pratique : score centriste fort ; ideias : UDF pré-MoDem. Differencier de MoDem 2012."
   },
-  "parti-comuniste-frances-2007": {
+  "parti-comuniste-frances": {
     "pt": "PCF na candidatura Buffet 2007, defendeu comunismo de base, antifascismo, laicidade, paz, serviços públicos e frente anti-Sarkozy/Le Pen.",
     "en": "PCF in Buffet's 2007 run advocated grassroots communism, anti-fascism, secularism, peace, public services and an anti-Sarkozy/Le Pen front.",
     "fr": "PCF lors de la candidature Buffet 2007, défendait le communisme de base, l'antifascisme, la laïcité, la paix, les services publics et un front anti-Sarkozy/Le Pen.",
     "calibration": "Pratique : ~1,9% ; ideias : PCF classique. Differencier de PCF actuel (Roussel 2027)."
   },
-  "ligue-communiste-revolutionnaire-2007": {
+  "ligue-communiste-revolutionnaire": {
     "pt": "LCR de Besancenot 2007, trotskista revolucionária, defendeu 6e República, anticapitalismo, internacionalismo e oposição à UE neoliberal antes do NPA.",
     "en": "Besancenot's 2007 LCR, revolutionary Trotskyist, advocated a Sixth Republic, anti-capitalism, internationalism and opposition to the neoliberal EU before the NPA.",
     "fr": "LCR de Besancenot 2007, trotskiste révolutionnaire, défendait la 6e République, l'anticapitalisme, l'internationalisme et l'opposition à l'UE néolibérale avant le NPA.",
     "calibration": "Pratique : ~4,1% ; ideias : LCR pré-fusion NPA. Differencier de NPA 2017/2022."
   },
-  "mouvement-pour-la-france-2007": {
+  "mouvement-pour-la-france": {
     "pt": "MPF de Philippe de Villiers 2007, defendeu soberania, identidade cristã, euroceticismo, tradição e oposição à adesão da Turquia.",
     "en": "Philippe de Villiers' 2007 MPF advocated sovereignty, Christian identity, Euroscepticism, tradition and opposition to Turkey's EU accession.",
     "fr": "MPF de Philippe de Villiers 2007, défendait la souveraineté, l'identité chrétienne, l'euro-scepticisme, la tradition et l'opposition à l'adhésion turque.",
     "calibration": "Pratique : ~2,2% ; ideias : souverainisme villieriste. Profil distinct du RN/MPF actuel."
   },
-  "chasse-peche-nature-traditions-2007": {
+  "chasse-peche-nature-traditions": {
     "pt": "CPNT de Nihous 2007, defendeu ruralidade, caça/pesca, tradições, autonomia local e oposição à burocracia europeia.",
     "en": "Nihous's 2007 CPNT advocated rurality, hunting/fishing, traditions, local autonomy and opposition to European bureaucracy.",
     "fr": "CPNT de Nihous 2007, défendait la ruralité, la chasse/la pêche, les traditions, l'autonomie locale et l'opposition à la bureaucratie européenne.",
     "calibration": "Pratique : ~1,2% ; ideias : défense des territoires ruraux. Parti de niche unique."
   },
-  "parti-des-travailleurs-2007": {
+  "parti-des-travailleurs": {
     "pt": "Parti des travailleurs de Schivardi 2007, defendeu autogestão, serviços públicos locais, oposição à precarização e esquerda operária independente.",
     "en": "Schivardi's 2007 Workers' Party advocated self-management, local public services, opposition to precarious work and an independent workers' left.",
     "fr": "Parti des travailleurs de Schivardi 2007, défendait l'autogestion, les services publics locaux, l'opposition à la précarisation et une gauche ouvrière indépendante.",

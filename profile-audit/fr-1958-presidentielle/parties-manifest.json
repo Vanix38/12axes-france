@@ -17,7 +17,7 @@
       "candidates": ["charles-de-gaulle"]
     },
     {
-      "id": "parti-comuniste-frances-1958",
+      "id": "parti-comuniste-frances",
       "name": "Partido Comunista Francês (PCF) (1958)",
       "nameFr": "Parti communiste français (1958)",
       "category": "Partido",
@@ -26,7 +26,7 @@
       "period": "1920–1990",
       "religions": [],
       "commonsFile": "French Communist Party logo.svg",
-      "logoCopyFrom": "parti-comuniste-frances-1969",
+      "logoCopyFrom": "parti-comuniste-frances",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_Communist_Party_logo.svg",
       "candidates": ["georges-marrane"]
     },
@@ -40,7 +40,7 @@
       "period": "1958–1958",
       "religions": [],
       "commonsFile": "SFIO.svg",
-      "logoCopyFrom": "section-francaise-internationale-ouvriere-1969",
+      "logoCopyFrom": "section-francaise-internationale-ouvriere",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:SFIO.svg",
       "candidates": ["albert-chatelet"]
     }

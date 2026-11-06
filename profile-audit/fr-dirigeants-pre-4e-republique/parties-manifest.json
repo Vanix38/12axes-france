@@ -3,7 +3,7 @@
   "batchSize": 4,
   "parties": [
     {
-      "id": "mouvement-republicain-populaire-gprf-1946",
+      "id": "mouvement-republicain-populaire",
       "name": "Movimento Republicano Popular (MRP) (GPRF 1946)",
       "nameFr": "Mouvement républicain populaire (MRP) (GPRF 1946)",
       "category": "Partido",
@@ -12,7 +12,7 @@
       "period": "1944–1946",
       "religions": ["catholic"],
       "commonsFile": "MRP logo.svg",
-      "logoCopyFrom": "mouvement-republicain-populaire-1965",
+      "logoCopyFrom": "mouvement-republicain-populaire",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:MRP_logo.svg",
       "candidates": ["georges-bidault"]
     },
@@ -25,7 +25,7 @@
       "historical": true,
       "period": "1940–1944",
       "religions": ["catholic"],
-      "logoCopyFrom": "mouvement-republicain-populaire-1965",
+      "logoCopyFrom": "mouvement-republicain-populaire",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Embl%C3%A8me_du_Gouvernement_de_Vichy.svg",
       "logoNotePt": "Emblema histórico do regime de Vichy (francisque), via Wikimedia Commons — format quadrado 1:1.",
       "candidates": ["philippe-petain"]

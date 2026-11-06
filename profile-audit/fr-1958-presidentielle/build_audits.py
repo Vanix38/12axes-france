@@ -169,7 +169,7 @@ def main() -> None:
         auto_n=78,
     )
     build_party(
-        "parti-comuniste-frances-1958",
+        "parti-comuniste-frances",
         "party/parti-comuniste-frances-1969.json",
         "PCF Marrane 1958, opposition gaulliste",
         {

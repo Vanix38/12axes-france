@@ -6,7 +6,7 @@
   },
   "parties": [
     {
-      "id": "partido-socialista-franca-1981",
+      "id": "partido-socialista-franca",
       "name": "Partido Socialista (PS) (1981)",
       "nameFr": "Parti socialiste (1981)",
       "category": "Partido",
@@ -15,12 +15,12 @@
       "period": "1971–1994",
       "religions": [],
       "commonsFile": "Le Parti socialiste wordmark.svg",
-      "logoCopyFrom": "partido-socialista-franca-1988",
+      "logoCopyFrom": "partido-socialista-franca",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
       "candidates": ["francois-mitterrand"]
     },
     {
-      "id": "rassemblement-pour-la-republique-1981",
+      "id": "rassemblement-pour-la-republique",
       "name": "Rally for the Republic (RPR) (1981)",
       "nameFr": "Rassemblement pour la République (1981)",
       "category": "Partido",
@@ -29,12 +29,12 @@
       "period": "1976–2002",
       "religions": [],
       "commonsFile": "French party RPR.svg",
-      "logoCopyFrom": "rassemblement-pour-la-republique-1988",
+      "logoCopyFrom": "rassemblement-pour-la-republique",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_RPR.svg",
       "candidates": ["jacques-chirac"]
     },
     {
-      "id": "union-democratique-francaise-1981",
+      "id": "union-democratique-francaise",
       "name": "União Democrática Francesa (UDF) (1981)",
       "nameFr": "Union pour la démocratie française (1981)",
       "category": "Partido",
@@ -43,12 +43,12 @@
       "period": "1978–2007",
       "religions": [],
       "commonsFile": "French party UDF.svg",
-      "logoCopyFrom": "union-democratique-francaise-1988",
+      "logoCopyFrom": "union-democratique-francaise",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_UDF.svg",
       "candidates": ["valery-giscard-destaing"]
     },
     {
-      "id": "parti-comuniste-frances-1981",
+      "id": "parti-comuniste-frances",
       "name": "Partido Comunista Francês (PCF) (1981)",
       "nameFr": "Parti communiste français (1981)",
       "category": "Partido",
@@ -57,7 +57,7 @@
       "period": "1920–1994",
       "religions": [],
       "commonsFile": "Logo du Parti communiste français (2018)-étoile.svg",
-      "logoCopyFrom": "parti-comuniste-frances-1988",
+      "logoCopyFrom": "parti-comuniste-frances",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_du_Parti_communiste_fran%C3%A7ais_(2018)-%C3%A9toile.svg",
       "candidates": ["georges-marchais"]
     },
@@ -75,7 +75,7 @@
       "candidates": ["michel-crepeau"]
     },
     {
-      "id": "parti-socialiste-unifie-1981",
+      "id": "parti-socialiste-unifie",
       "name": "Partido Socialista Unificado (PSU) (1981)",
       "nameFr": "Parti socialiste unifié (1981)",
       "category": "Partido",

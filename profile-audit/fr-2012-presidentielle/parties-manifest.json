@@ -9,7 +9,7 @@
   },
   "parties": [
     {
-      "id": "partido-socialista-franca-2012",
+      "id": "partido-socialista-franca",
       "name": "Partido Socialista (PS) (2012)",
       "nameFr": "Parti socialiste (2012)",
       "category": "Partido",
@@ -23,7 +23,7 @@
       "candidates": ["francois-hollande"]
     },
     {
-      "id": "ump-2012",
+      "id": "ump",
       "name": "União por um Movimento Popular (UMP) (2012)",
       "nameFr": "Union pour un mouvement populaire (2012)",
       "category": "Partido",
@@ -36,7 +36,7 @@
       "candidates": ["nicolas-sarkozy"]
     },
     {
-      "id": "front-national-2012",
+      "id": "front-national",
       "name": "Front National (FN) (2012)",
       "nameFr": "Front national (2012)",
       "category": "Partido",
@@ -45,7 +45,7 @@
       "period": "2011–2017",
       "religions": [],
       "commonsFile": "Logo Front National (2017).svg",
-      "logoCopyFrom": "front-national-2017",
+      "logoCopyFrom": "front-national",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
       "candidates": ["marine-le-pen"]
     },
@@ -77,7 +77,7 @@
       "candidates": ["francois-bayrou"]
     },
     {
-      "id": "europe-ecologie-les-verts-2012",
+      "id": "europe-ecologie-les-verts",
       "name": "Europa Ecologia – Os Verdes (EELV) (2012)",
       "nameFr": "Europe Écologie Les Verts (2012)",
       "category": "Partido",
@@ -86,7 +86,7 @@
       "period": "2010–2017",
       "religions": [],
       "commonsFile": "Europe Ecologie-Les Verts Logo.svg",
-      "logoCopyFrom": "europe-ecologie-les-verts-2022",
+      "logoCopyFrom": "europe-ecologie-les-verts",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Europe_Ecologie-Les_Verts_Logo.svg",
       "candidates": ["eva-joly"]
     }

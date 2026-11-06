@@ -43,7 +43,17 @@ export function useScrollReveal(enabled: boolean = true, deps: unknown[] = []) {
       { rootMargin: '0px 0px -10% 0px', threshold: 0.08 }
     );
 
-    const observePending = () => pending().forEach((target) => observer.observe(target));
+    const observePending = () => {
+      pending().forEach((target) => {
+        observer.observe(target);
+        // Déjà dans le viewport (ex. ancre #paises) : l’IO peut ne pas renvoyer
+        // tout de suite avec rootMargin négatif — on révèle alors immédiatement.
+        const rect = target.getBoundingClientRect();
+        const viewH = window.innerHeight || document.documentElement.clientHeight;
+        const visible = rect.bottom > viewH * 0.08 && rect.top < viewH * 0.92;
+        if (visible) revealNow(target);
+      });
+    };
     observePending();
 
     // Conteudo que monta depois (lazy, Suspense, troca de tela) entra na

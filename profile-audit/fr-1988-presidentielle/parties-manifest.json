@@ -6,7 +6,7 @@
   },
   "parties": [
     {
-      "id": "partido-socialista-franca-1988",
+      "id": "partido-socialista-franca",
       "name": "Partido Socialista (PS) (1988)",
       "nameFr": "Parti socialiste (1988)",
       "category": "Partido",
@@ -15,12 +15,12 @@
       "period": "1981–1994",
       "religions": [],
       "commonsFile": "Le Parti socialiste wordmark.svg",
-      "logoCopyFrom": "partido-socialista-franca-1995",
+      "logoCopyFrom": "partido-socialista-franca",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
       "candidates": ["francois-mitterrand"]
     },
     {
-      "id": "rassemblement-pour-la-republique-1988",
+      "id": "rassemblement-pour-la-republique",
       "name": "Rally for the Republic (RPR) (1988)",
       "nameFr": "Rassemblement pour la République (1988)",
       "category": "Partido",
@@ -29,12 +29,12 @@
       "period": "1976–2002",
       "religions": [],
       "commonsFile": "French party RPR.svg",
-      "logoCopyFrom": "rassemblement-pour-la-republique-1995",
+      "logoCopyFrom": "rassemblement-pour-la-republique",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_RPR.svg",
       "candidates": ["jacques-chirac"]
     },
     {
-      "id": "union-democratique-francaise-1988",
+      "id": "union-democratique-francaise",
       "name": "União Democrática Francesa (UDF) (1988)",
       "nameFr": "Union pour la démocratie française (1988)",
       "category": "Partido",
@@ -43,12 +43,12 @@
       "period": "1978–2007",
       "religions": [],
       "commonsFile": "French party UDF.svg",
-      "logoCopyFrom": "union-democratique-francaise-1995",
+      "logoCopyFrom": "union-democratique-francaise",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_UDF.svg",
       "candidates": ["raymond-barre"]
     },
     {
-      "id": "front-national-1988",
+      "id": "front-national",
       "name": "Front National (FN) (1988)",
       "nameFr": "Front national (1988)",
       "category": "Partido",
@@ -57,12 +57,12 @@
       "period": "1988–1995",
       "religions": [],
       "commonsFile": "Logo Front National (2017).svg",
-      "logoCopyFrom": "front-national-1995",
+      "logoCopyFrom": "front-national",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
       "candidates": ["jean-marie-le-pen"]
     },
     {
-      "id": "parti-comuniste-frances-1988",
+      "id": "parti-comuniste-frances",
       "name": "Partido Comunista Francês (PCF) (1988)",
       "nameFr": "Parti communiste français (1988)",
       "category": "Partido",
@@ -71,12 +71,12 @@
       "period": "1981–1994",
       "religions": [],
       "commonsFile": "Logo du Parti communiste français (2018)-étoile.svg",
-      "logoCopyFrom": "parti-comuniste-frances-1995",
+      "logoCopyFrom": "parti-comuniste-frances",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_du_Parti_communiste_fran%C3%A7ais_(2018)-%C3%A9toile.svg",
       "candidates": ["andre-lajoinie"]
     },
     {
-      "id": "les-verts-1988",
+      "id": "les-verts",
       "name": "Os Verdes (Les Verts) (1988)",
       "nameFr": "Les Verts (1988)",
       "category": "Partido",
@@ -85,7 +85,7 @@
       "period": "1984–2010",
       "religions": [],
       "commonsFile": "French party Les Verts.svg",
-      "logoCopyFrom": "les-verts-1995",
+      "logoCopyFrom": "les-verts",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_Les_Verts.svg",
       "candidates": ["antoine-waechter"]
     },
@@ -99,12 +99,12 @@
       "period": "1987–1989",
       "religions": [],
       "commonsFile": "Logo du Parti communiste français (2018)-étoile.svg",
-      "logoCopyFrom": "parti-comuniste-frances-1995",
+      "logoCopyFrom": "parti-comuniste-frances",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_du_Parti_communiste_fran%C3%A7ais_(2018)-%C3%A9toile.svg",
       "candidates": ["pierre-juquin"]
     },
     {
-      "id": "parti-des-travailleurs-1988",
+      "id": "parti-des-travailleurs",
       "name": "Partido dos Trabalhadores (PT) (1988)",
       "nameFr": "Parti des travailleurs (1988)",
       "category": "Partido",
@@ -113,7 +113,7 @@
       "period": "1988–2016",
       "religions": [],
       "commonsFile": "Logo Parti des travailleurs.png",
-      "logoCopyFrom": "parti-des-travailleurs-2002",
+      "logoCopyFrom": "parti-des-travailleurs",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_Parti_des_travailleurs.png",
       "candidates": ["pierre-boussel"]
     }

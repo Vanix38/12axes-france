@@ -273,7 +273,7 @@ export const fr: Strings = {
   peoplePageLoading: 'Comparaison en cours…',
   axisExplanations: {
     estrutura:
-      'Mesure si vous préférez la décentralisation (régions, départements, communes, statuts particuliers) ou l’unité républicaine avec des lois et un commandement plus uniformes depuis Paris.',
+      'Mesure si vous préférez la décentralisation (régions, départements, communes, outre-mer) ou un État national centralisé avec des lois et un commandement plus uniformes depuis Paris.',
     representacao:
       'Compare la confiance dans les élections, l’opposition et les institutions démocratiques avec une préférence pour un leadership fort, la technocratie, la monarchie ou des régimes autoritaires.',
     poder:
@@ -298,7 +298,7 @@ export const fr: Strings = {
       'Mesure l’enthousiasme pour la technologie, l’IA, l’ingénierie génétique et le développement technique face à une prudence biologique, environnementale et préservationniste.'
   },
   homeAxes: {
-    estrutura: { label: 'Structure', leftPole: 'Décentralisé', rightPole: 'Unitaire' },
+    estrutura: { label: 'Structure', leftPole: 'Décentralisé', rightPole: 'Centralisé' },
     representacao: { label: 'Représentation', leftPole: 'Démocratie', rightPole: 'Autocratie' },
     poder: { label: 'Pouvoir', leftPole: 'Sécurité', rightPole: 'Liberté' },
     imigracao: { label: 'Immigration', leftPole: 'Assimilation', rightPole: 'Multiculturalisme' },
@@ -388,7 +388,7 @@ export const fr: Strings = {
     {
       question: 'Y a-t-il une bonne réponse ?',
       answer:
-        'Il n’y a pas de bonne réponse. Le test d’idéologie mesure des préférences sur la démocratie, la monarchie, le fédéralisme, l’immigration, la religion en politique, la politique économique, le commerce international, le libéralisme, le conservatisme, le progressisme et d’autres sujets.'
+        'Il n’y a pas de bonne réponse. Le test d’idéologie mesure des préférences sur la démocratie, la monarchie, la décentralisation, l’immigration, la religion en politique, la politique économique, le commerce international, le libéralisme, le conservatisme, le progressisme et d’autres sujets.'
     },
     {
       question: 'Comment l’algorithme calcule-t-il ?',
@@ -467,7 +467,7 @@ export const fr: Strings = {
   axesGuideEyebrow: '12 axes',
   axesGuideTitle: 'Que signifie chaque axe ?',
   axesGuideLead:
-    'Le test d’idéologie 12 Axes analyse le fédéralisme, la représentation politique, la démocratie, les élections, l’immigration, le commerce international, la religion en politique, la politique économique, la morale et la technologie dans des dimensions séparées.',
+    'Le test d’idéologie 12 Axes analyse la décentralisation, la représentation politique, la démocratie, les élections, l’immigration, le commerce international, la religion en politique, la politique économique, la morale et la technologie dans des dimensions séparées.',
   discoveryEyebrow: 'Ce que vous découvrirez',
   discoveryTitle: 'Un portrait complet de vos convictions politiques',
   discoveryLead:
@@ -543,6 +543,11 @@ export const fr: Strings = {
   resultsNavReport: 'Analyse complète',
   resultsNavAxes: '12 axes',
   resultsNavSignature: 'Singularité',
+  resultsScopeAria: 'Périmètre du résultat',
+  resultsScopeWorld: 'Monde',
+  resultsScopeFrance: 'France',
+  franceContextBanner:
+    'Contexte France : pays, personnalités et partis sont filtrés sur ce périmètre. L’idéologie principale, les livres, la singularité et les autres idéologies restent basés sur le catalogue mondial.',
   resultsNavCountries: 'Pays',
   resultsNavPresidentielle2027: 'Présidentielle 2027',
   presidentielle2027SectionTitle: 'Pour qui voter en 2027 ?',
@@ -620,9 +625,14 @@ export const fr: Strings = {
   countryCurrentTab: 'Actuels',
   countryHistoricalTab: 'Historiques',
   countriesDistantTitle: 'Les plus éloignés de vous',
+  vote2027Title: 'Qui voter en 2027',
+  vote2027Tab: '2027',
+  vote2027Empty: 'Aucun candidat disponible pour ce classement.',
+  vote2027Percentile: (pct) => `Mieux que ${pct} % des candidats`,
   partiesSectionTitle: 'Partis les plus proches de vous',
-  partyCurrentTab: 'Parti actif',
-  partyHistoricalTab: 'Parti historique',
+  partiesTopTitle: 'Les 3 plus proches',
+  partyCurrentTab: 'Actif',
+  partyHistoricalTab: 'Historique',
   partiesDistantTitle: 'Les plus éloignés de vous',
   partyLogoAlt: (name) => `Symbole ${de(name)}`,
   partyLogoUnavailable: 'Symbole indisponible',
@@ -647,6 +657,7 @@ export const fr: Strings = {
   areasTabsAria: 'Comment les figures sont regroupées',
   areasGeneralTab: 'Compatibilité globale',
   areasByAreaTab: 'Domaine',
+  areasEmpty: 'Aucune figure à afficher pour ce regroupement.',
   exportCsv: 'Exporter le tableur',
   paywallTitle: 'Rapport complet',
   paywallLead: 'Obtenez le rapport complet pour découvrir votre profil politique en profondeur.',

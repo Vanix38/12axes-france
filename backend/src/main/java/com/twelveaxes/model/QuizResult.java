@@ -7,30 +7,8 @@ import java.util.List;
  * de afinidade e de distancia em cada catalogo (ideologias, paises e
  * personalidades).
  *
- * @param axes resultado do usuario em cada um dos 12 eixos
- * @param topMatch ideologia mais compativel
- * @param matches ideologias mais compativeis, a comecar pela do topo
- * @param bottomIdeologyMatch ideologia mais distante do catalogo
- * @param topCountryMatch pais atual mais compativel
- * @param topCountryMatches os 3 mais compativeis do catalogo inteiro (paises e experiencias
- *     historicas juntos, sem distincao), a comecar pelo topo
- * @param topHistoricalCountryMatch experiencia historica mais compativel
- * @param bottomCountryMatches paises mais distantes do catalogo
- * @param topPersonalityMatch personalidade mais compativel, de qualquer categoria
- * @param personalityMatches personalidades mais compativeis, sem filtro por categoria
- * @param dimensionMatches personalidade mais compativel em cada dimensao (politica, social, economica)
- * @param bottomPersonalityMatches personalidades mais distantes do catalogo
- * @param mostUnusualAxis eixo em que o usuario mais destoa do catalogo de ideologias
- * @param mostCommonAxis eixo em que o usuario mais se aproxima do catalogo
- * @param axisTension par de eixos em que o usuario contraria o padrao do catalogo, ou null
- * @param bookRecommendations livros das personalidades mais compativeis (ate 3)
- * @param topPartyMatch partido atual mais compativel
- * @param topPartyMatches os 3 partidos, movimentos e organizacoes mais compativeis (atuais e
- *     historicos juntos); lista vazia enquanto o catalogo estiver vazio
- * @param topHistoricalPartyMatch partido historico mais compativel
- * @param partyDimensionMatches partido mais compativel em cada dimensao (politica, social, economica)
- * @param bottomPartyMatches os 3 menos compativeis, do menos ao mais distante
- * @param politicalValues um valor politico nomeado por categoria, derivado so dos eixos
+ * Les champs pays/partis du niveau racine correspondent au périmètre <strong>Monde</strong>.
+ * Le bloc {@code france} reprend la même structure pour le périmètre France.
  */
 public record QuizResult(
         List<AxisResult> axes,
@@ -41,7 +19,9 @@ public record QuizResult(
         List<CountryMatch> topCountryMatches,
         CountryMatch topHistoricalCountryMatch,
         List<CountryDimensionMatch> countryDimensionMatches,
+        List<CountryDimensionMatch> countryHistoricalDimensionMatches,
         List<CountryMatch> bottomCountryMatches,
+        List<CountryMatch> bottomHistoricalCountryMatches,
         PersonalityMatch topPersonalityMatch,
         List<PersonalityMatch> personalityMatches,
         List<DimensionMatch> dimensionMatches,
@@ -54,7 +34,10 @@ public record QuizResult(
         List<PartyMatch> topPartyMatches,
         PartyMatch topHistoricalPartyMatch,
         List<PartyDimensionMatch> partyDimensionMatches,
+        List<PartyDimensionMatch> partyHistoricalDimensionMatches,
         List<PartyMatch> bottomPartyMatches,
+        List<PartyMatch> bottomHistoricalPartyMatches,
+        CatalogScopeMatches france,
         List<PoliticalValue> politicalValues
 ) {
 }

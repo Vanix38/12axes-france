@@ -3,7 +3,7 @@
   "electionYear": 2012,
   "batchSize": 6,
   "existingCandidates": [
-    { "id": "marine-le-pen", "partyId": "front-national-2012" },
+    { "id": "marine-le-pen", "partyId": "front-national" },
     { "id": "jean-luc-melenchon", "partyId": "front-de-gauche-2012" },
     { "id": "nicolas-dupont-aignan", "partyId": "debout-la-france" },
     { "id": "philippe-poutou", "partyId": "npa-franca" },
@@ -22,7 +22,7 @@
       "lifespan": "1954–presente",
       "religions": [],
       "commonsTitle": "François Hollande",
-      "partyId": "partido-socialista-franca-2012"
+      "partyId": "partido-socialista-franca"
     },
     {
       "id": "nicolas-sarkozy",
@@ -35,7 +35,7 @@
       "lifespan": "1955–presente",
       "religions": ["catholic"],
       "commonsTitle": "Nicolas Sarkozy",
-      "partyId": "ump-2012"
+      "partyId": "ump"
     },
     {
       "id": "eva-joly",
@@ -48,7 +48,7 @@
       "lifespan": "1943–presente",
       "religions": [],
       "commonsTitle": "Eva Joly",
-      "partyId": "europe-ecologie-les-verts-2012"
+      "partyId": "europe-ecologie-les-verts"
     },
     {
       "id": "francois-bayrou",

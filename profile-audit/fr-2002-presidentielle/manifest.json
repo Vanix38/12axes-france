@@ -3,12 +3,12 @@
   "electionYear": 2002,
   "batchSize": 6,
   "existingCandidates": [
-    { "id": "jacques-chirac", "partyId": "rassemblement-pour-la-republique-2002" },
-    { "id": "jean-marie-le-pen", "partyId": "front-national-2002" },
-    { "id": "francois-bayrou", "partyId": "union-democratique-francaise-2002" },
+    { "id": "jacques-chirac", "partyId": "rassemblement-pour-la-republique" },
+    { "id": "jean-marie-le-pen", "partyId": "front-national" },
+    { "id": "francois-bayrou", "partyId": "union-democratique-francaise" },
     { "id": "arlette-laguiller", "partyId": "lutte-ouviere" },
-    { "id": "olivier-besancenot", "partyId": "ligue-communiste-revolutionnaire-2002" },
-    { "id": "philippe-de-villiers", "partyId": "mouvement-pour-la-france-2002" },
+    { "id": "olivier-besancenot", "partyId": "ligue-communiste-revolutionnaire" },
+    { "id": "philippe-de-villiers", "partyId": "mouvement-pour-la-france" },
     { "id": "jacques-cheminade", "partyId": "solidarite-et-progres" }
   ],
   "candidates": [
@@ -23,7 +23,7 @@
       "lifespan": "1937–presente",
       "religions": [],
       "commonsTitle": "Lionel Jospin",
-      "partyId": "partido-socialista-franca-2002"
+      "partyId": "partido-socialista-franca"
     },
     {
       "id": "christine-boutin",
@@ -62,7 +62,7 @@
       "lifespan": "1946–presente",
       "religions": [],
       "commonsTitle": "Robert Hue",
-      "partyId": "parti-comuniste-frances-2002"
+      "partyId": "parti-comuniste-frances"
     },
     {
       "id": "noel-mamere",
@@ -75,7 +75,7 @@
       "lifespan": "1948–presente",
       "religions": [],
       "commonsTitle": "Noël Mamère",
-      "partyId": "les-verts-2002"
+      "partyId": "les-verts"
     },
     {
       "id": "jean-saint-josse",
@@ -88,7 +88,7 @@
       "lifespan": "1948–presente",
       "religions": [],
       "commonsTitle": "Jean Saint-Josse",
-      "partyId": "chasse-peche-nature-traditions-2002"
+      "partyId": "chasse-peche-nature-traditions"
     },
     {
       "id": "alain-madelin",
@@ -127,7 +127,7 @@
       "lifespan": "1953–presente",
       "religions": [],
       "commonsTitle": "Daniel Gluckstein",
-      "partyId": "parti-des-travailleurs-2002"
+      "partyId": "parti-des-travailleurs"
     }
   ]
 }

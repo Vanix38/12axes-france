@@ -136,48 +136,103 @@ public class QuizController {
 
     private QuizResult computeResult(List<AxisResult> axes, String lang, String religion) {
         var matches = matcherService.findMatches(axes, lang, religion);
-        var personalityMatches = personalityMatcherService.findMatches(axes, lang, religion);
-        var topPersonality = personalityMatches.getFirst();
-        // A personalidade mais compativel de cada area e conteudo do Relatorio Completo: aqui so alimenta a escolha dos livros.
-        var categoryBestMatches = personalityMatcherService.findBestPerCategory(axes, lang, religion);
-        var topCountry = countryMatcherService.findTopMatch(axes, lang, religion);
-        var topHistoricalCountry = countryMatcherService.findTopHistoricalMatch(axes, lang, religion);
-        var topParty = partyMatcherService.findTopMatch(axes, lang, religion);
-        var topParties = partyMatcherService.findTopMatches(axes, lang, religion);
-        var topHistoricalParty = partyMatcherService.findTopHistoricalMatch(axes, lang, religion);
-        List<String> excludedPartyIds = new java.util.ArrayList<>();
-        if (topParty != null) {
-            excludedPartyIds.add(topParty.partyId());
-        }
-        if (topHistoricalParty != null) {
-            excludedPartyIds.add(topHistoricalParty.partyId());
-        }
-        var partyDimensionMatches = partyDimensionMatcherService.findAll(axes, lang, excludedPartyIds, religion);
+        var world = buildCatalogScope(axes, lang, religion, false);
+        var france = buildCatalogScope(axes, lang, religion, true);
+        var personalityMatches = world.personalityMatches();
+        // Livros: périmètre Monde (hors France), comme l'onglet par défaut.
+        var categoryBestMatches = personalityMatcherService.findBestPerCategory(axes, lang, religion, false);
         return new QuizResult(
                 axes,
                 matches.getFirst(),
                 matches,
                 matcherService.findBottomMatch(axes, lang, religion),
-                topCountry,
+                world.topCountryMatch(),
                 countryMatcherService.findTopMatchesAny(axes, lang, religion),
-                topHistoricalCountry,
-                countryDimensionMatcherService.findAll(
-                        axes, lang, List.of(topCountry.countryId(), topHistoricalCountry.countryId()), religion),
-                countryMatcherService.findBottomMatches(axes, lang, religion),
-                topPersonality,
+                world.topHistoricalCountryMatch(),
+                world.countryDimensionMatches(),
+                world.countryHistoricalDimensionMatches(),
+                world.bottomCountryMatches(),
+                world.bottomHistoricalCountryMatches(),
+                world.topPersonalityMatch(),
                 personalityMatches,
-                dimensionMatcherService.findAll(axes, lang, topPersonality.personalityId(), religion),
-                personalityMatcherService.findBottomMatches(axes, lang, religion),
+                world.dimensionMatches(),
+                world.bottomPersonalityMatches(),
                 axisOutlierService.findMostUnusual(axes, lang),
                 axisOutlierService.findMostCommon(axes, lang),
                 axisTensionService.findStrongest(axes, lang),
                 bookRecommendationService.recommend(personalityMatches, categoryBestMatches, lang),
+                world.topPartyMatch(),
+                world.topPartyMatches(),
+                world.topHistoricalPartyMatch(),
+                world.partyDimensionMatches(),
+                world.partyHistoricalDimensionMatches(),
+                world.bottomPartyMatches(),
+                world.bottomHistoricalPartyMatches(),
+                france,
+                politicalValuesService.resolve(axes, lang)
+        );
+    }
+
+    private com.twelveaxes.model.CatalogScopeMatches buildCatalogScope(
+            java.util.List<com.twelveaxes.model.AxisResult> axes,
+            String lang,
+            String religion,
+            boolean franceOnly) {
+        var topCountry = franceOnly
+                ? countryMatcherService.findFranceMatch(axes, lang, religion)
+                : countryMatcherService.findTopMatch(axes, lang, religion);
+        var topHistoricalCountry = franceOnly
+                ? countryMatcherService.findTopHistoricalFranceMatch(axes, lang, religion)
+                : countryMatcherService.findTopHistoricalMatch(axes, lang, religion);
+        var topParty = partyMatcherService.findTopMatch(axes, lang, religion, franceOnly);
+        var topParties = partyMatcherService.findTopMatches(axes, lang, religion, franceOnly);
+        var topHistoricalParty = partyMatcherService.findTopHistoricalMatch(axes, lang, religion, franceOnly);
+        java.util.List<String> excludedCurrentPartyIds = new java.util.ArrayList<>();
+        if (topParty != null) {
+            excludedCurrentPartyIds.add(topParty.partyId());
+        }
+        java.util.List<String> excludedHistoricalPartyIds = new java.util.ArrayList<>();
+        if (topHistoricalParty != null) {
+            excludedHistoricalPartyIds.add(topHistoricalParty.partyId());
+        }
+        var personalityMatches = personalityMatcherService.findMatches(axes, lang, religion, franceOnly);
+        var topPersonality = personalityMatches.getFirst();
+        var election2027Matches = franceOnly
+                ? personalityMatcherService.findMatchesForIds(
+                        axes, lang, religion, com.twelveaxes.service.FranceCatalogScope.ELECTION_2027_IDS)
+                : java.util.List.<com.twelveaxes.model.PersonalityMatch>of();
+        return new com.twelveaxes.model.CatalogScopeMatches(
+                topCountry,
+                topHistoricalCountry,
+                countryDimensionMatcherService.findAll(
+                        axes, lang, java.util.List.of(topCountry.countryId()), religion, false, franceOnly),
+                countryDimensionMatcherService.findAll(
+                        axes,
+                        lang,
+                        java.util.List.of(topHistoricalCountry.countryId()),
+                        religion,
+                        true,
+                        franceOnly),
+                franceOnly
+                        ? countryMatcherService.findBottomFranceMatches(axes, lang, religion, false)
+                        : countryMatcherService.findBottomMatches(axes, lang, religion, false),
+                franceOnly
+                        ? countryMatcherService.findBottomFranceMatches(axes, lang, religion, true)
+                        : countryMatcherService.findBottomMatches(axes, lang, religion, true),
                 topParty,
                 topParties,
                 topHistoricalParty,
-                partyDimensionMatches,
-                partyMatcherService.findBottomMatches(axes, lang, religion),
-                politicalValuesService.resolve(axes, lang)
+                partyDimensionMatcherService.findAll(
+                        axes, lang, excludedCurrentPartyIds, religion, false, franceOnly),
+                partyDimensionMatcherService.findAll(
+                        axes, lang, excludedHistoricalPartyIds, religion, true, franceOnly),
+                partyMatcherService.findBottomMatches(axes, lang, religion, false, franceOnly),
+                partyMatcherService.findBottomMatches(axes, lang, religion, true, franceOnly),
+                topPersonality,
+                personalityMatches,
+                dimensionMatcherService.findAll(axes, lang, topPersonality.personalityId(), religion, franceOnly),
+                personalityMatcherService.findBottomMatches(axes, lang, religion, franceOnly),
+                election2027Matches
         );
     }
 

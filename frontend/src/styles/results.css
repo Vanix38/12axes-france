@@ -760,6 +760,8 @@
 /* Rede de seguranca: se o JS nao revelar (falha, observer que nao rodou),
    o conteudo aparece sozinho depois de 1.2s. Conteudo nunca pode ficar
    preso em opacity: 0 por causa de animacao.                             */
+/* .e-res-main = résultats éditoriaux ; .results-main gardé pour d’anciennes classes. */
+.e-res-main [data-reveal]:not([data-revealed]),
 .results-main [data-reveal]:not([data-revealed]) {
   animation: reveal-failsafe 1ms var(--ease-settle) 1200ms forwards;
 }

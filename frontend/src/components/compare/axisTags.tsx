@@ -12,7 +12,7 @@ const BALANCED_DISTANCE = 7.5;
 const MERGE_DISTANCE = 12;
 // A etiqueta é larga: perto das pontas ela encosta na borda em vez de sair da trilha.
 // Carmim da identidade: cor da segunda etiqueta quando as duas cairiam na mesma.
-const DISTINCT_COLOR = '#880912';
+const DISTINCT_COLOR = '#c90000';
 const clampTag = (percent: number): number => Math.max(5, Math.min(95, percent));
 
 /** Valor de um perfil no eixo (% do polo esquerdo); 50 quando o vetor não traz o eixo. */

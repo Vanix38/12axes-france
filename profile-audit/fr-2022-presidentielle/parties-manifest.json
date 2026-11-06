@@ -9,7 +9,7 @@
   },
   "parties": [
     {
-      "id": "rassemblement-national-2022",
+      "id": "rassemblement-national",
       "name": "Reagrupamento Nacional (RN) (2022)",
       "nameFr": "Rassemblement national (2022)",
       "category": "Partido",
@@ -23,7 +23,7 @@
       "candidates": ["marine-le-pen"]
     },
     {
-      "id": "la-republique-en-marche-2022",
+      "id": "la-republique-en-marche",
       "name": "La République en Marche (LREM) (2022)",
       "nameFr": "La République en Marche (2022)",
       "category": "Partido",
@@ -36,7 +36,7 @@
       "candidates": ["macron"]
     },
     {
-      "id": "europe-ecologie-les-verts-2022",
+      "id": "europe-ecologie-les-verts",
       "name": "Europa Ecologia – Os Verdes (EELV) (2022)",
       "nameFr": "Europe Écologie Les Verts (2022)",
       "category": "Partido",
@@ -49,7 +49,7 @@
       "candidates": ["yannick-jadot"]
     },
     {
-      "id": "les-republicains-2022",
+      "id": "les-republicains",
       "name": "Os Republicanos (LR) (2022)",
       "nameFr": "Les Républicains (2022)",
       "category": "Partido",
@@ -63,7 +63,7 @@
       "candidates": ["valerie-pecresse"]
     },
     {
-      "id": "la-france-insoumise-2022",
+      "id": "la-france-insoumise",
       "name": "A França Insubmissa (LFI) (2022)",
       "nameFr": "La France insoumise (2022)",
       "category": "Partido",
@@ -77,7 +77,7 @@
       "candidates": ["jean-luc-melenchon"]
     },
     {
-      "id": "reconquete-2022",
+      "id": "reconquete",
       "name": "Reconquête (2022)",
       "nameFr": "Reconquête (2022)",
       "category": "Partido",
@@ -91,7 +91,7 @@
       "candidates": ["eric-zemmour"]
     },
     {
-      "id": "partido-socialista-franca-2022",
+      "id": "partido-socialista-franca",
       "name": "Partido Socialista (PS) (2022)",
       "nameFr": "Parti socialiste (2022)",
       "category": "Partido",

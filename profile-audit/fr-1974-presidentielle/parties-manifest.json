@@ -6,7 +6,7 @@
   },
   "parties": [
     {
-      "id": "partido-socialista-franca-1974",
+      "id": "partido-socialista-franca",
       "name": "Partido Socialista (PS) (1974)",
       "nameFr": "Parti socialiste (1974)",
       "category": "Partido",
@@ -15,7 +15,7 @@
       "period": "1971–1981",
       "religions": [],
       "commonsFile": "Le Parti socialiste wordmark.svg",
-      "logoCopyFrom": "partido-socialista-franca-1981",
+      "logoCopyFrom": "partido-socialista-franca",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
       "candidates": ["francois-mitterrand"]
     },
@@ -29,12 +29,12 @@
       "period": "1962–1978",
       "religions": [],
       "commonsFile": "French party UDF.svg",
-      "logoCopyFrom": "union-democratique-francaise-1981",
+      "logoCopyFrom": "union-democratique-francaise",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_UDF.svg",
       "candidates": ["valery-giscard-destaing"]
     },
     {
-      "id": "union-pour-democratie-republique-1974",
+      "id": "union-pour-democratie-republique",
       "name": "União para a Democracia Republicana (UDR) (1974)",
       "nameFr": "Union pour la démocratie républicaine (1974)",
       "category": "Partido",
@@ -43,12 +43,12 @@
       "period": "1967–1976",
       "religions": [],
       "commonsFile": "French party RPR.svg",
-      "logoCopyFrom": "rassemblement-pour-la-republique-1981",
+      "logoCopyFrom": "rassemblement-pour-la-republique",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_RPR.svg",
       "candidates": ["jacques-chaban-delmas"]
     },
     {
-      "id": "front-national-1974",
+      "id": "front-national",
       "name": "Front National (FN) (1974)",
       "nameFr": "Front national (1974)",
       "category": "Partido",
@@ -57,12 +57,12 @@
       "period": "1972–1995",
       "religions": [],
       "commonsFile": "Logo Front National (2017).svg",
-      "logoCopyFrom": "front-national-1995",
+      "logoCopyFrom": "front-national",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
       "candidates": ["jean-marie-le-pen"]
     },
     {
-      "id": "ligue-communiste-revolutionnaire-1974",
+      "id": "ligue-communiste-revolutionnaire",
       "name": "Liga Comunista Revolucionária (LCR/FCR) (1974)",
       "nameFr": "Ligue communiste révolutionnaire (1974)",
       "category": "Partido",
@@ -71,7 +71,7 @@
       "period": "1969–2009",
       "religions": [],
       "commonsFile": "Logo LCR.svg",
-      "logoCopyFrom": "ligue-communiste-revolutionnaire-2002",
+      "logoCopyFrom": "ligue-communiste-revolutionnaire",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_LCR.svg",
       "candidates": ["alain-krivine"]
     },
@@ -85,7 +85,7 @@
       "period": "1970–1978",
       "religions": [],
       "commonsFile": "French party Les Verts.svg",
-      "logoCopyFrom": "les-verts-1988",
+      "logoCopyFrom": "les-verts",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_Les_Verts.svg",
       "candidates": ["rene-dumont"]
     },

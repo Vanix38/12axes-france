@@ -89,8 +89,8 @@ interface View {
 }
 
 const MAX_ZOOM_FACTOR = 16;
-const PAPER = '244,241,232';
-const INK = '16,16,16';
+const PAPER = '255,255,255';
+const INK = '18,34,116';
 const IMAGE_ZOOM = 2.4;
 
 export default function TreePage({ kind: initialKind, locale }: { kind: TreeKind; locale: TreeLocale }) {

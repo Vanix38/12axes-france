@@ -29,6 +29,7 @@ import {
 import { InfoSheet } from './components/results/InfoSheet';
 import { RELIGION_ICONS, RELIGION_QUESTION_ICON } from './data/religionIcons';
 import { appPathname } from './utils/appPathname';
+import { publicPath } from './utils/publicPath';
 
 type Screen = 'home' | 'variant' | 'quiz' | 'archetype' | 'results';
 
@@ -706,8 +707,9 @@ function MainApp() {
     setIsSharedView(quiz === null);
     setReligion(chosenReligion);
     // URL compartilhável: quem abrir este link vê o mesmo resultado.
+    // Gardée sans préfixe en localStorage ; publicPath pour l’historique (GitHub Pages /repo/).
     const resultUrl = sharedResultUrl(nextResult, chosenReligion);
-    window.history.replaceState(null, '', resultUrl);
+    window.history.replaceState(null, '', publicPath(resultUrl));
     saveLastResult({ url: resultUrl, name: nextResult.topMatch.name, answers: saved });
     setLastResult(loadLastResult());
   }
@@ -958,7 +960,7 @@ function MainApp() {
                     </div>
                   </div>
                   <div className="e-resume-actions">
-                    <a className="e-btn e-btn-light" href={lastResult.url}>
+                    <a className="e-btn e-btn-light" href={publicPath(lastResult.url)}>
                       {t.doneView} <ArrowIcon />
                     </a>
                     <button className="e-btn e-btn-ghost" type="button" onClick={openVariantChooser}>

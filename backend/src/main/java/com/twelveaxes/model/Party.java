@@ -23,6 +23,8 @@ import java.util.List;
  * @param countryFlagPath bandeira do pais associado (a mesma do catalogo de paises); preenchida ao carregar
  * @param historical true para organizacoes de um periodo especifico, ja extintas ou muito diferentes
  * @param period periodo de referencia quando historical for true
+ * @param lineageId famille politique pour dédupliquer les snapshots d'ère (FN/RN, PS, PCF…) ;
+ *     null = pas de groupe (l'id sert de clé)
  * @param religions tradicoes religiosas que o perfil representa (ver ReligionFilter)
  */
 @JsonIgnoreProperties(ignoreUnknown = true)
@@ -40,6 +42,7 @@ public record Party(
         String countryFlagPath,
         boolean historical,
         String period,
+        String lineageId,
         List<String> religions
 ) {
     /** Categorias validas em portugues (o catalogo EN traduz o rotulo). */
@@ -51,13 +54,21 @@ public record Party(
             "Organização internacional"
     );
 
+    /** Clé de regroupement : {@code lineageId} si présent, sinon {@code id}. */
+    public String lineageKey() {
+        if (lineageId == null || lineageId.isBlank()) {
+            return id;
+        }
+        return lineageId;
+    }
+
     public Party withCountry(String newCountryName, String newCountryFlagPath) {
         return new Party(id, name, category, description, logoPath, logoSourceName, logoSourceUrl, logoNote,
-                countryId, newCountryName, newCountryFlagPath, historical, period, religions);
+                countryId, newCountryName, newCountryFlagPath, historical, period, lineageId, religions);
     }
 
     public Party withText(String newName, String newCategory, String newDescription) {
         return new Party(id, newName, newCategory, newDescription, logoPath, logoSourceName, logoSourceUrl,
-                logoNote, countryId, countryName, countryFlagPath, historical, period, religions);
+                logoNote, countryId, countryName, countryFlagPath, historical, period, lineageId, religions);
     }
 }

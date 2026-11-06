@@ -158,7 +158,7 @@ export function compassView(position: CompassPosition, category: string, moralAx
   // Só quando a ideologia mais compatível e a região da bússola são Centro e Esquerda (ou Centro e Direita) a frase
   // mostra a posição intermediária, centro-esquerda ou centro-direita; nos demais casos vale a categoria da ideologia.
   const compassKey = compassRegion(position);
-  const centerSideKey = centerSide(spectrum.key, compassKey);
+  const centerSideKey = centerSide(spectrum.key, compassKey, position.right);
   const centerLabel = centerSideKey === 'esquerda' ? t.compassCenterLeft : t.compassCenterRight;
   // "X" da grade: quando a ideologia e a região da bússola divergem e uma delas é o Centro, a cor é a mistura
   // da base do Centro com a base da outra; nos demais casos vale a cor da categoria da página (--cat).
@@ -170,7 +170,7 @@ export function compassView(position: CompassPosition, category: string, moralAx
   // "X" e grifo na cor cheia da mesma escala da barra.
   const socialColor = rgb(threeStop(progressive, NEUTRAL, traditionalist, traditional / 100));
   // Nota sob a bússola: só quando a categoria da ideologia e a região da grade divergem sem ser centro-esquerda/direita.
-  const noteHint = compassNoteHint(spectrum.key, compassKey);
+  const noteHint = compassNoteHint(spectrum.key, compassKey, position.right);
   const region = ideologyColorByKey(compassKey);
   return { spectrum, centerSideKey, centerLabel, markerColor, social, stripCells, socialColor, noteHint, region };
 }

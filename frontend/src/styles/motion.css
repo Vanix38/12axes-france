@@ -56,7 +56,7 @@
 }
 .e-hero-summary:hover {
   transform: translateY(-6px) rotate(-0.4deg);
-  box-shadow: 0 26px 60px rgba(16, 46, 36, 0.16);
+  box-shadow: 0 26px 60px rgba(18, 34, 116, 0.16);
 }
 
 /* ── Cascata dos cards quando a seção entra em cena ─────────────────────── */
@@ -158,7 +158,7 @@
   transition: transform 0.2s var(--m-ease), background 0.2s ease, box-shadow 0.25s var(--m-ease), color 0.2s ease;
 }
 .e-btn:hover { transform: translateY(-2px); }
-.e-btn-primary:hover { box-shadow: 0 10px 24px rgba(16, 46, 36, 0.25); }
+.e-btn-primary:hover { box-shadow: 0 10px 24px rgba(18, 34, 116, 0.25); }
 .e-btn:active,
 .e-read-btn:active,
 .e-oss-btn:active,
@@ -225,7 +225,7 @@ a:hover > .e-arr { transform: translateX(4px); }
 @supports (animation-timeline: scroll()) {
   @keyframes e-m-nav-shade {
     to {
-      background: rgba(244, 241, 232, 0.97);
+      background: rgba(255, 255, 255, 0.97);
       box-shadow: 0 10px 30px rgba(16, 16, 16, 0.07);
     }
   }

@@ -16,12 +16,12 @@ export function RoseOfAxes({ label }: { label: string }) {
   return (
     <svg className="e-rose" viewBox="0 0 440 440" role="img" aria-label={label}>
       {RINGS.map((radius) => (
-        <circle key={radius} cx={CENTER} cy={CENTER} r={radius} fill="none" stroke="#3E5A4F" strokeWidth="1.5" strokeDasharray="4 8" />
+        <circle key={radius} cx={CENTER} cy={CENTER} r={radius} fill="none" stroke="#0557a3" strokeWidth="1.5" strokeDasharray="4 8" />
       ))}
       {PROFILE.map((_, index) => {
         const [x, y] = point(index, MAX_RADIUS);
         return (
-          <line key={index} x1={CENTER} y1={CENTER} x2={x.toFixed(1)} y2={y.toFixed(1)} stroke="#F4F1E8" strokeOpacity=".35" strokeWidth="1.5" />
+          <line key={index} x1={CENTER} y1={CENTER} x2={x.toFixed(1)} y2={y.toFixed(1)} stroke="#ffffff" strokeOpacity=".35" strokeWidth="1.5" />
         );
       })}
       <polygon
@@ -36,7 +36,7 @@ export function RoseOfAxes({ label }: { label: string }) {
       {vertices.map(([x, y], index) => (
         <circle key={index} cx={x.toFixed(1)} cy={y.toFixed(1)} r="5" fill="#E7A9A4" />
       ))}
-      <circle cx={CENTER} cy={CENTER} r="5" fill="#F4F1E8" />
+      <circle cx={CENTER} cy={CENTER} r="5" fill="#ffffff" />
     </svg>
   );
 }

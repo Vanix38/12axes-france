@@ -24,8 +24,8 @@ export const SHARE_FONT_BODY = '"Poppins"';
 const SVG_NS = 'http://www.w3.org/2000/svg';
 
 export const SHARE_COLORS = {
-  papel: '#F4F1E8',
-  tinta: '#101010'
+  papel: '#ffffff',
+  tinta: '#122274'
 };
 
 type Style = Partial<CSSStyleDeclaration>;

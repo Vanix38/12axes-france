@@ -28,14 +28,18 @@ class QuizResultPayloadTest {
                 .andExpect(jsonPath("$.bottomIdeologyMatch.ideologyId").isNotEmpty())
                 .andExpect(jsonPath("$.topCountryMatch.historical").value(false))
                 .andExpect(jsonPath("$.topHistoricalCountryMatch.historical").value(true))
+                .andExpect(jsonPath("$.topCountryMatch.historical").value(false))
+                .andExpect(jsonPath("$.topHistoricalCountryMatch.historical").value(true))
                 .andExpect(jsonPath("$.countryDimensionMatches.length()").value(3))
                 .andExpect(jsonPath("$.countryDimensionMatches[0].dimension").value("political"))
-                .andExpect(jsonPath("$.bottomCountryMatches.length()").value(3))
+                .andExpect(jsonPath("$.countryHistoricalDimensionMatches.length()").value(3))
+                .andExpect(jsonPath("$.france.topCountryMatch.countryId").value("franca"))
+                .andExpect(jsonPath("$.france.topHistoricalCountryMatch.historical").value(true))
+                .andExpect(jsonPath("$.france.topPartyMatch.countryId").value("franca"))
                 .andExpect(jsonPath("$.topPersonalityMatch.category").isNotEmpty())
                 .andExpect(jsonPath("$.dimensionMatches.length()").value(3))
                 .andExpect(jsonPath("$.dimensionMatches[0].dimension").value("political"))
-                .andExpect(jsonPath("$.countryDimensionMatches.length()").value(3))
-                .andExpect(jsonPath("$.countryDimensionMatches[0].dimension").value("political"))
+                .andExpect(jsonPath("$.personalityMatches.length()").value(8))
                 .andExpect(jsonPath("$.bottomPersonalityMatches.length()").value(3))
                 .andExpect(jsonPath("$.mostUnusualAxis.axisId").isNotEmpty())
                 .andExpect(jsonPath("$.mostUnusualAxis.label").isNotEmpty())
@@ -51,7 +55,11 @@ class QuizResultPayloadTest {
                 .andExpect(jsonPath("$.partyDimensionMatches.length()").value(3))
                 .andExpect(jsonPath("$.partyDimensionMatches[0].dimension").value("political"))
                 .andExpect(jsonPath("$.partyDimensionMatches[0].match.partyId").isNotEmpty())
-                .andExpect(jsonPath("$.bottomPartyMatches.length()").value(3));
+                .andExpect(jsonPath("$.partyDimensionMatches[0].match.historical").value(false))
+                .andExpect(jsonPath("$.partyHistoricalDimensionMatches.length()").value(3))
+                .andExpect(jsonPath("$.partyHistoricalDimensionMatches[0].match.historical").value(true))
+                .andExpect(jsonPath("$.bottomPartyMatches.length()").value(3))
+                .andExpect(jsonPath("$.bottomHistoricalPartyMatches.length()").value(3));
     }
 
     @Test

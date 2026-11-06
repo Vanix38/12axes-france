@@ -4,6 +4,8 @@ import type { Axis, AxisResult, PartyDimensionMatch, PartyMatch, ProfileDimensio
 import { resolveCountryFlagSrc } from '../../utils/countryFlags';
 import { resolvePartyLogoSrc } from '../../utils/partyLogos';
 import { SafeImg } from '../editorial/primitives';
+import { CountUpValue } from './CountUpValue';
+import { clickableProps } from './InfoSheet';
 import { ProfileSheet } from './ProfileSheet';
 import { DimList, FarList, MatchHero, Tabs, type DimItem, type FarItem } from './parts';
 
@@ -12,7 +14,9 @@ interface PartiesSectionProps {
   historical?: PartyMatch | null;
   top?: PartyMatch[];
   dimensions?: PartyDimensionMatch[];
+  historicalDimensions?: PartyDimensionMatch[];
   distant: PartyMatch[];
+  historicalDistant?: PartyMatch[];
   axes?: Axis[];
   results?: Map<string, AxisResult>;
   /** Para reusar a seção fora dos resultados (página de comparação entre pessoas). */
@@ -95,7 +99,9 @@ export function PartiesSection({
   historical,
   top = [],
   dimensions = [],
+  historicalDimensions = [],
   distant,
+  historicalDistant = [],
   axes,
   results,
   title,
@@ -111,6 +117,11 @@ export function PartiesSection({
   if (!shown) {
     return null;
   }
+
+  const shownDimensions = tab === 'current' ? dimensions : historicalDimensions.length > 0 ? historicalDimensions : dimensions;
+  const shownDistant = tab === 'current' ? distant : historicalDistant.length > 0 ? historicalDistant : distant;
+  // Liste claire des 3 plus proches (toutes époques confondues), comme les personnalités / domaines.
+  const ranking = top.slice(0, 3);
 
   return (
     <section className="e-panel" id={id ?? 'partidos'} data-reveal>
@@ -131,9 +142,39 @@ export function PartiesSection({
 
       <PartyHero key={shown.partyId} match={shown} />
 
-      <DimList items={partyDimItems(dimensions, setInfo)} />
+      {ranking.length > 0 && (
+        <>
+          <p className="e-sub">{t.partiesTopTitle}</p>
+          <ol className="e-rank e-rank-single">
+            {ranking.map((match, index) => (
+              <li
+                key={match.partyId}
+                {...{
+                  ...clickableProps(t.personalityInfoAria(match.name), () => setInfo(match)),
+                  className: 'e-rk e-clickable'
+                }}
+              >
+                <span className="e-rk-n">{String(index + 1).padStart(2, '0')}</span>
+                <Logo match={match} className="e-rk-av e-rk-logo" />
+                <div className="e-rk-i">
+                  <b>{match.name}</b>
+                  <small>{tags(match).join(' · ')}</small>
+                  <div className="e-bar">
+                    <i style={{ width: `${Math.max(0, Math.min(100, match.compatibility))}%` }} />
+                  </div>
+                </div>
+                <span className="e-pctc">
+                  <CountUpValue value={match.compatibility} decimals={0} />
+                </span>
+              </li>
+            ))}
+          </ol>
+        </>
+      )}
 
-      <FarList title={t.partiesDistantTitle} items={partyFarItems(distant)} />
+      <DimList items={partyDimItems(shownDimensions, setInfo)} />
+
+      <FarList title={t.partiesDistantTitle} items={partyFarItems(shownDistant)} />
       {info && <PartyInfoSheet match={info} onClose={() => setInfo(null)} />}
     </section>
   );

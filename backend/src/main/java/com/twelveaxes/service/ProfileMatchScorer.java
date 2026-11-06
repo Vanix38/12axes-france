@@ -24,6 +24,22 @@ public class ProfileMatchScorer {
             "tecnologia"
     );
 
+    /**
+     * Poids relatifs des axes pour le classement « Qui voter en 2027 ».
+     * Les axes absents valent 1.0. Économie / immigration / moral / intervention
+     * pèsent plus pour mieux séparer les familles de candidats.
+     */
+    public static final Map<String, Double> ELECTION_2027_AXIS_WEIGHTS = Map.of(
+            "economia", 1.75,
+            "imigracao", 1.75,
+            "moral", 1.45,
+            "intervencao", 1.35,
+            "controle", 1.2,
+            "poder", 1.15,
+            "diplomacia", 1.1,
+            "comercio", 1.1
+    );
+
     private static final double CENTER = 50.0;
     private static final double AXIS_SPREAD = 50.0;
     static final double AXIS_WEIGHT = 0.42;
@@ -43,7 +59,7 @@ public class ProfileMatchScorer {
     }
 
     public double compatibility(Map<String, Double> userVector, Map<String, Double> targetVector) {
-        return compatibility(userVector, targetVector, AXIS_IDS);
+        return compatibility(userVector, targetVector, AXIS_IDS, Map.of());
     }
 
     /**
@@ -52,9 +68,22 @@ public class ProfileMatchScorer {
      * so os eixos daquele grupo entram na conta.
      */
     public double compatibility(Map<String, Double> userVector, Map<String, Double> targetVector, List<String> axisIds) {
-        double axisSimilarity = axisSimilarity(userVector, targetVector, axisIds);
-        double directionSimilarity = directionSimilarity(userVector, targetVector, axisIds);
-        double magnitudeSimilarity = magnitudeSimilarity(userVector, targetVector, axisIds);
+        return compatibility(userVector, targetVector, axisIds, Map.of());
+    }
+
+    /**
+     * Compatibilité avec poids relatifs par axe ({@code axisWeights} ; défaut 1.0).
+     * Utilisé notamment pour le mode élection 2027.
+     */
+    public double compatibility(
+            Map<String, Double> userVector,
+            Map<String, Double> targetVector,
+            List<String> axisIds,
+            Map<String, Double> axisWeights) {
+        Map<String, Double> weights = axisWeights == null ? Map.of() : axisWeights;
+        double axisSimilarity = axisSimilarity(userVector, targetVector, axisIds, weights);
+        double directionSimilarity = directionSimilarity(userVector, targetVector, axisIds, weights);
+        double magnitudeSimilarity = magnitudeSimilarity(userVector, targetVector, axisIds, weights);
         double outlierSimilarity = outlierSimilarity(userVector, targetVector, axisIds);
         return round1(clamp(
                 AXIS_WEIGHT * axisSimilarity
@@ -112,9 +141,19 @@ public class ProfileMatchScorer {
         return neutral;
     }
 
-    private double axisSimilarity(Map<String, Double> userVector, Map<String, Double> targetVector, List<String> axisIds) {
+    public List<String> allAxisIds() {
+        return AXIS_IDS;
+    }
+
+    private double axisSimilarity(
+            Map<String, Double> userVector,
+            Map<String, Double> targetVector,
+            List<String> axisIds,
+            Map<String, Double> axisWeights) {
         double totalSimilarity = 0.0;
+        double totalWeight = 0.0;
         for (String axisId : axisIds) {
+            double weight = axisWeight(axisId, axisWeights);
             double userValue = userVector.getOrDefault(axisId, CENTER);
             double targetValue = targetVector.getOrDefault(axisId, CENTER);
             double diff = Math.abs(userValue - targetValue);
@@ -124,45 +163,71 @@ public class ProfileMatchScorer {
                 similarity *= oppositeSideSimilarityFactor(userValue, targetValue);
             }
 
-            totalSimilarity += similarity;
+            totalSimilarity += weight * similarity;
+            totalWeight += weight;
         }
 
-        return 100.0 * totalSimilarity / axisIds.size();
+        if (totalWeight <= 0.0) {
+            return 0.0;
+        }
+        return 100.0 * totalSimilarity / totalWeight;
     }
 
-    private double directionSimilarity(Map<String, Double> userVector, Map<String, Double> targetVector, List<String> axisIds) {
+    private double directionSimilarity(
+            Map<String, Double> userVector,
+            Map<String, Double> targetVector,
+            List<String> axisIds,
+            Map<String, Double> axisWeights) {
         double dotProduct = 0.0;
         double userNormSquared = 0.0;
         double targetNormSquared = 0.0;
+        double weightSum = 0.0;
         for (String axisId : axisIds) {
-            double centeredUserValue = userVector.getOrDefault(axisId, CENTER) - CENTER;
-            double centeredTargetValue = targetVector.getOrDefault(axisId, CENTER) - CENTER;
+            double weight = axisWeight(axisId, axisWeights);
+            // sqrt(w) : cosinus pondéré standard sur les composantes centrées
+            double scale = Math.sqrt(weight);
+            double centeredUserValue = scale * (userVector.getOrDefault(axisId, CENTER) - CENTER);
+            double centeredTargetValue = scale * (targetVector.getOrDefault(axisId, CENTER) - CENTER);
             dotProduct += centeredUserValue * centeredTargetValue;
             userNormSquared += centeredUserValue * centeredUserValue;
             targetNormSquared += centeredTargetValue * centeredTargetValue;
+            weightSum += weight;
         }
 
         // Cosseno aumentado: soma uma componente constante aos dois vetores antes
         // do cosseno. Perto do centro a direção é ruído de resposta, e o termo
         // constante domina (centro x centro = 100); longe do centro converge ao
         // cosseno puro. Mesma fórmula para todo alvo, sem limiar nem caso especial.
-        double augment = axisIds.size() * DIRECTION_AUGMENT_RADIUS * DIRECTION_AUGMENT_RADIUS;
+        double effectiveAxes = weightSum > 0.0 ? weightSum : axisIds.size();
+        double augment = effectiveAxes * DIRECTION_AUGMENT_RADIUS * DIRECTION_AUGMENT_RADIUS;
         double cosine = (dotProduct + augment)
                 / Math.sqrt((userNormSquared + augment) * (targetNormSquared + augment));
         return CENTER + CENTER * cosine;
     }
 
-    private double magnitudeSimilarity(Map<String, Double> userVector, Map<String, Double> targetVector, List<String> axisIds) {
-        double userIntensity = averageDistanceFromCenter(userVector, axisIds);
-        double targetIntensity = averageDistanceFromCenter(targetVector, axisIds);
+    private double magnitudeSimilarity(
+            Map<String, Double> userVector,
+            Map<String, Double> targetVector,
+            List<String> axisIds,
+            Map<String, Double> axisWeights) {
+        double userIntensity = averageDistanceFromCenter(userVector, axisIds, axisWeights);
+        double targetIntensity = averageDistanceFromCenter(targetVector, axisIds, axisWeights);
         return 100.0 - 2.0 * Math.abs(userIntensity - targetIntensity);
     }
 
-    private double averageDistanceFromCenter(Map<String, Double> vector, List<String> axisIds) {
-        return axisIds.stream()
-                .mapToDouble(axisId -> Math.abs(vector.getOrDefault(axisId, CENTER) - CENTER))
-                .average()
-                .orElse(0.0);
+    private double averageDistanceFromCenter(
+            Map<String, Double> vector, List<String> axisIds, Map<String, Double> axisWeights) {
+        double weighted = 0.0;
+        double totalWeight = 0.0;
+        for (String axisId : axisIds) {
+            double weight = axisWeight(axisId, axisWeights);
+            weighted += weight * Math.abs(vector.getOrDefault(axisId, CENTER) - CENTER);
+            totalWeight += weight;
+        }
+        if (totalWeight <= 0.0) {
+            return 0.0;
+        }
+        return weighted / totalWeight;
     }
 
     private double outlierSimilarity(Map<String, Double> userVector, Map<String, Double> targetVector, List<String> axisIds) {
@@ -173,6 +238,11 @@ public class ProfileMatchScorer {
             maxDiff = Math.max(maxDiff, Math.abs(userValue - targetValue));
         }
         return 100.0 * Math.max(0.0, 1.0 - Math.pow(maxDiff / OUTLIER_FULL_SPREAD, OUTLIER_EXPONENT));
+    }
+
+    private static double axisWeight(String axisId, Map<String, Double> axisWeights) {
+        double weight = axisWeights.getOrDefault(axisId, 1.0);
+        return weight > 0.0 ? weight : 0.0;
     }
 
     private double oppositeSideSimilarityFactor(double userValue, double targetValue) {

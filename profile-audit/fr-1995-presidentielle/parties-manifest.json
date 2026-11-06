@@ -7,7 +7,7 @@
   },
   "parties": [
     {
-      "id": "rassemblement-pour-la-republique-1995",
+      "id": "rassemblement-pour-la-republique",
       "name": "Rally for the Republic (RPR) (1995)",
       "nameFr": "Rassemblement pour la République (1995)",
       "category": "Partido",
@@ -16,12 +16,12 @@
       "period": "1976–2002",
       "religions": [],
       "commonsFile": "French party RPR.svg",
-      "logoCopyFrom": "rassemblement-pour-la-republique-2002",
+      "logoCopyFrom": "rassemblement-pour-la-republique",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_RPR.svg",
       "candidates": ["jacques-chirac"]
     },
     {
-      "id": "partido-socialista-franca-1995",
+      "id": "partido-socialista-franca",
       "name": "Partido Socialista (PS) (1995)",
       "nameFr": "Parti socialiste (1995)",
       "category": "Partido",
@@ -30,12 +30,12 @@
       "period": "1994–1997",
       "religions": [],
       "commonsFile": "Le Parti socialiste wordmark.svg",
-      "logoCopyFrom": "partido-socialista-franca-2002",
+      "logoCopyFrom": "partido-socialista-franca",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
       "candidates": ["lionel-jospin"]
     },
     {
-      "id": "union-democratique-francaise-1995",
+      "id": "union-democratique-francaise",
       "name": "União Democrática Francesa (UDF) (1995)",
       "nameFr": "Union pour la démocratie française (1995)",
       "category": "Partido",
@@ -44,12 +44,12 @@
       "period": "1978–2007",
       "religions": [],
       "commonsFile": "French party UDF.svg",
-      "logoCopyFrom": "union-democratique-francaise-2002",
+      "logoCopyFrom": "union-democratique-francaise",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_UDF.svg",
       "candidates": ["edouard-balladur"]
     },
     {
-      "id": "front-national-1995",
+      "id": "front-national",
       "name": "Front National (FN) (1995)",
       "nameFr": "Front national (1995)",
       "category": "Partido",
@@ -58,12 +58,12 @@
       "period": "1995–2002",
       "religions": [],
       "commonsFile": "Logo Front National (2017).svg",
-      "logoCopyFrom": "front-national-2002",
+      "logoCopyFrom": "front-national",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
       "candidates": ["jean-marie-le-pen"]
     },
     {
-      "id": "parti-comuniste-frances-1995",
+      "id": "parti-comuniste-frances",
       "name": "Partido Comunista Francês (PCF) (1995)",
       "nameFr": "Parti communiste français (1995)",
       "category": "Partido",
@@ -72,12 +72,12 @@
       "period": "1994–2003",
       "religions": [],
       "commonsFile": "Logo du Parti communiste français (2018)-étoile.svg",
-      "logoCopyFrom": "parti-comuniste-frances-2002",
+      "logoCopyFrom": "parti-comuniste-frances",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_du_Parti_communiste_fran%C3%A7ais_(2018)-%C3%A9toile.svg",
       "candidates": ["robert-hue"]
     },
     {
-      "id": "mouvement-pour-la-france-1995",
+      "id": "mouvement-pour-la-france",
       "name": "Movimento pela França (MPF) (1995)",
       "nameFr": "Mouvement pour la France (1995)",
       "category": "Partido",
@@ -86,12 +86,12 @@
       "period": "1994–2015",
       "religions": ["catholic"],
       "commonsFile": "French party MPF.svg",
-      "logoCopyFrom": "mouvement-pour-la-france-2002",
+      "logoCopyFrom": "mouvement-pour-la-france",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_MPF.svg",
       "candidates": ["philippe-de-villiers"]
     },
     {
-      "id": "les-verts-1995",
+      "id": "les-verts",
       "name": "Os Verdes (Les Verts) (1995)",
       "nameFr": "Les Verts (1995)",
       "category": "Partido",
@@ -100,7 +100,7 @@
       "period": "1984–2010",
       "religions": [],
       "commonsFile": "French party Les Verts.svg",
-      "logoCopyFrom": "les-verts-2002",
+      "logoCopyFrom": "les-verts",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_Les_Verts.svg",
       "candidates": ["dominique-voynet"]
     }

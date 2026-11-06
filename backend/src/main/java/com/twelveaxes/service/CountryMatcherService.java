@@ -44,6 +44,38 @@ public class CountryMatcherService {
         return firstMatching(axisResults, lang, religion, true);
     }
 
+    /** Périmètre France: pays actuel ({@code franca}). */
+    public CountryMatch findFranceMatch(List<AxisResult> axisResults, String lang, String religion) {
+        return rankFrance(axisResults, lang, religion).stream()
+                .filter(match -> !match.historical())
+                .findFirst()
+                .orElseThrow(() -> new IllegalStateException("Profil France (franca) indisponible pour matching"));
+    }
+
+    /** Périmètre France: régime historique le plus compatible. */
+    public CountryMatch findTopHistoricalFranceMatch(List<AxisResult> axisResults, String lang, String religion) {
+        return rankFrance(axisResults, lang, religion).stream()
+                .filter(CountryMatch::historical)
+                .findFirst()
+                .orElseThrow(() -> new IllegalStateException("Aucun régime historique français pour matching"));
+    }
+
+    /** Régimes / pays français les plus éloignés. */
+    public List<CountryMatch> findBottomFranceMatches(
+            List<AxisResult> axisResults, String lang, String religion, Boolean historical) {
+        List<CountryMatch> ranking = rankFrance(axisResults, lang, religion).stream()
+                .filter(match -> historical == null || match.historical() == historical)
+                .toList();
+        if (ranking.size() <= 1) {
+            return List.of();
+        }
+        return ranking.stream()
+                .skip(1)
+                .sorted(Comparator.comparingDouble(CountryMatch::compatibility))
+                .limit(BOTTOM_MATCHES)
+                .toList();
+    }
+
     // Os tres paises atuais mais compativeis, em ordem decrescente (exclui experiencias historicas).
     public List<CountryMatch> findTopMatches(List<AxisResult> axisResults, String lang) {
         return rankAll(axisResults, lang, null).stream()
@@ -70,10 +102,22 @@ public class CountryMatcherService {
     }
 
     public List<CountryMatch> findBottomMatches(List<AxisResult> axisResults, String lang, String religion) {
-        List<CountryMatch> ranking = rankAll(axisResults, lang, religion);
+        return findBottomMatches(axisResults, lang, religion, null);
+    }
+
+    /** Os menos compatíveis; {@code historical} restringe a atuais ou históricos (null = ambos). */
+    public List<CountryMatch> findBottomMatches(
+            List<AxisResult> axisResults, String lang, String religion, Boolean historical) {
+        List<CountryMatch> ranking = rankAll(axisResults, lang, religion).stream()
+                .filter(match -> historical == null || match.historical() == historical)
+                .toList();
+        if (ranking.size() <= 1) {
+            return List.of();
+        }
         return ranking.stream()
-                .skip(Math.max(0, ranking.size() - BOTTOM_MATCHES))
+                .skip(1)
                 .sorted(Comparator.comparingDouble(CountryMatch::compatibility))
+                .limit(BOTTOM_MATCHES)
                 .toList();
     }
 
@@ -93,11 +137,17 @@ public class CountryMatcherService {
     }
 
     private List<CountryMatch> rankAll(List<AxisResult> axisResults, String lang, String religion) {
-        return rankingMemo.get(List.of(QuizDataService.normalizeLang(lang), axisResults, String.valueOf(religion)),
-                () -> computeRanking(axisResults, lang, religion));
+        return rankingMemo.get(List.of("world", QuizDataService.normalizeLang(lang), axisResults, String.valueOf(religion)),
+                () -> computeRanking(axisResults, lang, religion, false));
     }
 
-    private List<CountryMatch> computeRanking(List<AxisResult> axisResults, String lang, String religion) {
+    private List<CountryMatch> rankFrance(List<AxisResult> axisResults, String lang, String religion) {
+        return rankingMemo.get(List.of("france", QuizDataService.normalizeLang(lang), axisResults, String.valueOf(religion)),
+                () -> computeRanking(axisResults, lang, religion, true));
+    }
+
+    private List<CountryMatch> computeRanking(
+            List<AxisResult> axisResults, String lang, String religion, boolean franceOnly) {
         Map<String, Double> userVector = profileMatchScorer.userVectorFor(axisResults);
 
         Comparator<CountryCandidate> byCompatibility =
@@ -105,6 +155,7 @@ public class CountryMatcherService {
         Comparator<CountryCandidate> byName = Comparator.comparing(candidate -> candidate.country().name());
 
         List<CountryCandidate> candidates = dataService.getCountries(QuizDataService.normalizeLang(lang)).stream()
+                .filter(country -> FranceCatalogScope.matchesScope(franceOnly, FranceCatalogScope.isInScope(country)))
                 .map(country -> toCandidate(country, userVector))
                 .toList();
         List<Double> catalogScores = candidates.stream()

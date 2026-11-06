@@ -138,6 +138,12 @@ describe('centerSide', () => {
     expect(centerSide('esquerda', 'centro')).toBe('esquerda');
   });
 
+  it('avec right, le libellé suit la position visuelle du marqueur', () => {
+    expect(centerSide('direita', 'centro', 35)).toBe('esquerda');
+    expect(centerSide('direita', 'centro', 65)).toBe('direita');
+    expect(centerSide('centro', 'esquerda', 40)).toBe('esquerda');
+  });
+
   it('os demais pares, e o mesmo lado, não mudam', () => {
     expect(centerSide('centro', 'ext-direita')).toBeNull();
     expect(centerSide('esquerda', 'anarquismo')).toBeNull();

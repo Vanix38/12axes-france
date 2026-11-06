@@ -196,7 +196,7 @@ def main() -> None:
 
     # --- Parties ---
     build_party(
-        "partido-socialista-franca-1974",
+        "partido-socialista-franca",
         "party/partido-socialista-franca-1981.json",
         "PS Mitterrand 1974, programme commun",
         {"economia_01": "CT", "economia_16": "CT", "controle_06": "C", "comercio_04": "C"},
@@ -216,7 +216,7 @@ def main() -> None:
         auto_n=88,
     )
     build_party(
-        "union-pour-democratie-republique-1974",
+        "union-pour-democratie-republique",
         "party/pole-republicain-2002.json",
         "UDR Chaban 1974, gaullisme social",
         {"economia_05": "C", "economia_06": "C", "moral_08": "C", "controle_06": "C", "diplomacia_01": "CT"},
@@ -224,7 +224,7 @@ def main() -> None:
         ["poder_01", "moral_01", "religiao_10", "representacao_07"],
     )
     build_party(
-        "front-national-1974",
+        "front-national",
         "party/mouvement-national-republicain-2002.json",
         "FN Le Pen 1974, score faible mais ligne identitaire",
         {"imigracao_01": "CT", "imigracao_07": "C", "moral_01": "CT", "poder_01": "CT"},
@@ -232,7 +232,7 @@ def main() -> None:
         ["diplomacia_08", "intervencao_18", "controle_13", "moral_10"],
     )
     build_party(
-        "ligue-communiste-revolutionnaire-1974",
+        "ligue-communiste-revolutionnaire",
         "party/ligue-communiste-revolutionnaire-2002.json",
         "LCR Krivine 1974, révolution ouvrière",
         {"economia_01": "CT", "economia_15": "CT", "poder_01": "D", "comercio_06": "CT"},

@@ -12,7 +12,7 @@
       "period": "1958–1967",
       "religions": [],
       "commonsFile": "French party RPR.svg",
-      "logoCopyFrom": "union-pour-democratie-republique-1969",
+      "logoCopyFrom": "union-pour-democratie-republique",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:French_party_RPR.svg",
       "candidates": ["charles-de-gaulle"]
     },
@@ -26,12 +26,12 @@
       "period": "1965–1969",
       "religions": [],
       "commonsFile": "SFIO.svg",
-      "logoCopyFrom": "section-francaise-internationale-ouvriere-1969",
+      "logoCopyFrom": "section-francaise-internationale-ouvriere",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:SFIO.svg",
       "candidates": ["francois-mitterrand"]
     },
     {
-      "id": "mouvement-republicain-populaire-1965",
+      "id": "mouvement-republicain-populaire",
       "name": "Movimento Republicano Popular (MRP) (1965)",
       "nameFr": "Mouvement républicain populaire (1965)",
       "category": "Partido",
@@ -54,7 +54,7 @@
       "period": "1965–1965",
       "religions": [],
       "commonsFile": "Logo Front National (2017).svg",
-      "logoCopyFrom": "front-national-1974",
+      "logoCopyFrom": "front-national",
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
       "candidates": ["jean-louis-tixier-vignancour"]
     },

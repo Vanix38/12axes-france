@@ -795,7 +795,8 @@
     "countryId": "franca",
     "historical": false,
     "period": "",
-    "religions": []
+    "religions": [],
+    "lineageId": "rassemblement-national"
   },
   {
     "id": "la-france-insoumise",
@@ -3080,7 +3081,8 @@
     "countryId": "franca",
     "historical": false,
     "period": "",
-    "religions": []
+    "religions": [],
+    "lineageId": "partido-socialista-franca"
   },
   {
     "id": "les-ecologistes",
@@ -3220,7 +3222,8 @@
     "countryId": "franca",
     "historical": false,
     "period": "",
-    "religions": []
+    "religions": [],
+    "lineageId": "parti-comuniste-frances"
   },
   {
     "id": "debout",
@@ -3237,22 +3240,8 @@
     "religions": []
   },
   {
-    "id": "rassemblement-national-2022",
-    "name": "Reagrupamento Nacional (RN) (2022)",
-    "category": "Partido",
-    "description": "RN na campanha presidencial de 2022, com Marine Le Pen, defendeu preferência nacional, referendo sobre imigração, euroceticismo duro, ordem republicana e proteção social seletiva, antes da moderación posterior de Bardella.",
-    "logoPath": "/parties/logos/rassemblement-national-2022.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Rassemblement_National.svg",
-    "logoNote": "Símbolo oficial de Reagrupamento Nacional (RN) (2022) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2018–2024",
-    "religions": []
-  },
-  {
-    "id": "la-republique-en-marche-2022",
-    "name": "La République en Marche (LREM) (2022)",
+    "id": "la-republique-en-marche",
+    "name": "La République en Marche (LREM)",
     "category": "Partido",
     "description": "LREM de Macron em 2022, no poder, defendeu reforma trabalhista, corte de impostos, europeísmo, apoio à Ucrânia após fevereiro de 2022, pension reform adiada e centrista liberal.",
     "logoPath": "/parties/logos/la-republique-en-marche-2022.png",
@@ -3265,8 +3254,8 @@
     "religions": []
   },
   {
-    "id": "europe-ecologie-les-verts-2022",
-    "name": "Europa Ecologia – Os Verdes (EELV) (2022)",
+    "id": "europe-ecologie-les-verts",
+    "name": "Europa Ecologia – Os Verdes (EELV)",
     "category": "Partido",
     "description": "EELV de Yannick Jadot em 2022, na aliança NUPES, defendeu ecologia, antinuclearismo, justiça social, laicidade e frente única contra Macron e extrema-direita.",
     "logoPath": "/parties/logos/europe-ecologie-les-verts-2022.png",
@@ -3276,64 +3265,6 @@
     "countryId": "franca",
     "historical": true,
     "period": "2010–2023",
-    "religions": []
-  },
-  {
-    "id": "les-republicains-2022",
-    "name": "Os Republicanos (LR) (2022)",
-    "category": "Partido",
-    "description": "LR na candidatura Valérie Pécresse de 2022, defendeu austeridade, trabalho, ordem, laicidade, europeísmo e direita gaullista contra Macron e Le Pen.",
-    "logoPath": "/parties/logos/les-republicains-2022.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Les_R%C3%A9publicains_-_logo_%28France%2C_2023%29.svg",
-    "logoNote": "Símbolo oficial de Os Republicanos (LR) (2022) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2015–2024",
-    "religions": []
-  },
-  {
-    "id": "la-france-insoumise-2022",
-    "name": "A França Insubmissa (LFI) (2022)",
-    "category": "Partido",
-    "description": "LFI de Mélenchon em 2022, líder da NUPES, defendeu VI República, plano ecológico, saída da OTAN, ruptura com tratados UE e 22% no primeiro turno.",
-    "logoPath": "/parties/logos/la-france-insoumise-2022.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_France_Insoumise.svg",
-    "logoNote": "Símbolo oficial de A França Insubmissa (LFI) (2022) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2016–2024",
-    "religions": []
-  },
-  {
-    "id": "reconquete-2022",
-    "name": "Reconquête (2022)",
-    "category": "Partido",
-    "description": "Reconquête de Zemmour na estreia presidencial de 2022, defendeu remigração, identidade cristã, anti-Islam, soberania e 7% no primeiro turno.",
-    "logoPath": "/parties/logos/reconquete-2022.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Reconquest_(political_party).svg",
-    "logoNote": "Símbolo oficial de Reconquête (2022) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2021–2024",
-    "religions": [
-      "catholic"
-    ]
-  },
-  {
-    "id": "partido-socialista-franca-2022",
-    "name": "Partido Socialista (PS) (2022)",
-    "category": "Partido",
-    "description": "PS na debacle presidencial de 2022 com Anne Hidalgo (~1,7%), defendeu europeísmo social, ecologia urbana, laicidade e reformismo antes da recomposição pós-2024.",
-    "logoPath": "/parties/logos/partido-socialista-franca-2022.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
-    "logoNote": "Símbolo oficial de Partido Socialista (PS) (2022) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2017–2024",
     "religions": []
   },
   {
@@ -3365,22 +3296,8 @@
     "religions": []
   },
   {
-    "id": "front-national-2017",
-    "name": "Front National (FN) (2017)",
-    "category": "Partido",
-    "description": "Front National de Marine Le Pen em 2017, antes do rebranding RN, defendeu Frexit referendário, preferência nacional, euroceticismo, ordem republicana, laicidade de combate e programa identitário clássico do FN.",
-    "logoPath": "/parties/logos/front-national-2017.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
-    "logoNote": "Símbolo oficial de Front National (FN) (2017) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2011–2018",
-    "religions": []
-  },
-  {
-    "id": "en-marche-2017",
-    "name": "En marche ! (2017)",
+    "id": "en-marche",
+    "name": "En marche !",
     "category": "Partido",
     "description": "Movimento En marche! de Macron em 2017, candidatura outsider, defendeu reforma liberal, europeísmo, abertura à globalização, modernização do Estado e neither left nor right.",
     "logoPath": "/parties/logos/en-marche-2017.png",
@@ -3390,48 +3307,6 @@
     "countryId": "franca",
     "historical": true,
     "period": "2016–2017",
-    "religions": []
-  },
-  {
-    "id": "les-republicains-2017",
-    "name": "Os Republicanos (LR) (2017)",
-    "category": "Partido",
-    "description": "LR na candidatura Fillon 2017, defendeu choque de competividade, corte de 500 mil funcionários, redução de impostos, ordem, laicidade e direita gaullista antes da crise Penelope.",
-    "logoPath": "/parties/logos/les-republicains-2017.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Les_R%C3%A9publicains_-_logo_%28France%2C_2023%29.svg",
-    "logoNote": "Símbolo oficial de Os Republicanos (LR) (2017) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2015–2017",
-    "religions": []
-  },
-  {
-    "id": "la-france-insoumise-2017",
-    "name": "A França Insubmissa (LFI) (2017)",
-    "category": "Partido",
-    "description": "LFI na estreia presidencial de Mélenchon 2017, defendeu VI República, plano A/B contra austeridade, saída de tratados europeus, ecologia e 19,6% no primeiro turno.",
-    "logoPath": "/parties/logos/la-france-insoumise-2017.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_France_Insoumise.svg",
-    "logoNote": "Símbolo oficial de A França Insubmissa (LFI) (2017) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2016–2017",
-    "religions": []
-  },
-  {
-    "id": "partido-socialista-franca-2017",
-    "name": "Partido Socialista (PS) (2017)",
-    "category": "Partido",
-    "description": "PS na candidatura Hamon 2017 após primárias, defendeu renda universal, ecologia, ruptura com Hollande, europeísmo social e 6,4% no primeiro turno.",
-    "logoPath": "/parties/logos/partido-socialista-franca-2017.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
-    "logoNote": "Símbolo oficial de Partido Socialista (PS) (2017) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2012–2017",
     "religions": []
   },
   {
@@ -3449,22 +3324,8 @@
     "religions": []
   },
   {
-    "id": "partido-socialista-franca-2012",
-    "name": "Partido Socialista (PS) (2012)",
-    "category": "Partido",
-    "description": "PS na campanha Hollande 2012, defendeu emprego, imposto sobre grandes fortunas, crescimento verde, laicidade e social-democracia antes da austeridade pós-2012.",
-    "logoPath": "/parties/logos/partido-socialista-franca-2012.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
-    "logoNote": "Símbolo oficial de Partido Socialista (PS) (2012) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2008–2017",
-    "religions": []
-  },
-  {
-    "id": "ump-2012",
-    "name": "União por um Movimento Popular (UMP) (2012)",
+    "id": "ump",
+    "name": "União por um Movimento Popular (UMP)",
     "category": "Partido",
     "description": "UMP de Sarkozy au pouvoir em 2012, defendeu reforma pension/trabalho, ordem, identidade nacional, Merkozy, atlantismo e liberal-conservadorismo antes da fusão em LR.",
     "logoPath": "/parties/logos/ump-2012.png",
@@ -3474,20 +3335,6 @@
     "countryId": "franca",
     "historical": true,
     "period": "2002–2015",
-    "religions": []
-  },
-  {
-    "id": "front-national-2012",
-    "name": "Front National (FN) (2012)",
-    "category": "Partido",
-    "description": "FN de Marine Le Pen em 2012 (~18%), defendeu preferência nacional, euroceticismo, ordem, laicidade de combate e programa identitário pré-RN.",
-    "logoPath": "/parties/logos/front-national-2012.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
-    "logoNote": "Símbolo oficial de Front National (FN) (2012) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2011–2017",
     "religions": []
   },
   {
@@ -3519,66 +3366,8 @@
     "religions": []
   },
   {
-    "id": "europe-ecologie-les-verts-2012",
-    "name": "Europa Ecologia – Os Verdes (EELV) (2012)",
-    "category": "Partido",
-    "description": "EELV na candidatura Eva Joly 2012 (~2,3%), defendeu ecologia, justiça fiscal global, antinuclearismo, laicidade e oposição a Sarkozy/Le Pen.",
-    "logoPath": "/parties/logos/europe-ecologie-les-verts-2012.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Europe_Ecologie-Les_Verts_Logo.svg",
-    "logoNote": "Símbolo oficial de Europa Ecologia – Os Verdes (EELV) (2012) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2010–2017",
-    "religions": []
-  },
-  {
-    "id": "partido-socialista-franca-2007",
-    "name": "Partido Socialista (PS) (2007)",
-    "category": "Partido",
-    "description": "PS na campanha Ségolène Royal 2007, defendeu participação cidadã, ecologia, laicidade, reforma institucional e social-democracia moderna antes do quinquénio Hollande.",
-    "logoPath": "/parties/logos/partido-socialista-franca-2007.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
-    "logoNote": "Símbolo oficial de Partido Socialista (PS) (2007) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2005–2012",
-    "religions": []
-  },
-  {
-    "id": "ump-2007",
-    "name": "União por um Movimento Popular (UMP) (2007)",
-    "category": "Partido",
-    "description": "UMP na candidatura Sarkozy 2007, defendeu ruptura, ordem, identidade nacional, reforma económica, atlantismo e direita assertiva antes do mandato.",
-    "logoPath": "/parties/logos/ump-2007.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_UMP.svg",
-    "logoNote": "Símbolo oficial de União por um Movimento Popular (UMP) (2007) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2002–2012",
-    "religions": []
-  },
-  {
-    "id": "front-national-2007",
-    "name": "Front National (FN) (2007)",
-    "category": "Partido",
-    "description": "FN de Jean-Marie Le Pen em 2007 (~10%), defendeu preferência nacional, imigração zero, euroceticismo duro, ordem e linha identitária maximalista pré-Marine.",
-    "logoPath": "/parties/logos/front-national-2007.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
-    "logoNote": "Símbolo oficial de Front National (FN) (2007) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2002–2011",
-    "religions": [
-      "catholic"
-    ]
-  },
-  {
-    "id": "union-democratique-francaise-2007",
-    "name": "União Democrática Francesa (UDF) (2007)",
+    "id": "union-democratique-francaise",
+    "name": "União Democrática Francesa (UDF)",
     "category": "Partido",
     "description": "UDF de Bayrou 2007 (~18%), defendeu centro cristão-liberal, moral republicana, educação, laicidade e terceira via antes da criação do MoDem.",
     "logoPath": "/parties/logos/union-democratique-francaise-2007.png",
@@ -3591,22 +3380,8 @@
     "religions": []
   },
   {
-    "id": "parti-comuniste-frances-2007",
-    "name": "Partido Comunista Francês (PCF) (2007)",
-    "category": "Partido",
-    "description": "PCF na candidatura Buffet 2007, defendeu comunismo de base, antifascismo, laicidade, paz, serviços públicos e frente anti-Sarkozy/Le Pen.",
-    "logoPath": "/parties/logos/parti-comuniste-frances-2007.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_du_Parti_communiste_fran%C3%A7ais_(2018)-%C3%A9toile.svg",
-    "logoNote": "Símbolo oficial de Partido Comunista Francês (PCF) (2007) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2003–2010",
-    "religions": []
-  },
-  {
-    "id": "ligue-communiste-revolutionnaire-2007",
-    "name": "Liga Comunista Revolucionária (LCR) (2007)",
+    "id": "ligue-communiste-revolutionnaire",
+    "name": "Liga Comunista Revolucionária (LCR)",
     "category": "Partido",
     "description": "LCR de Besancenot 2007, trotskista revolucionária, defendeu 6e República, anticapitalismo, internacionalismo e oposição à UE neoliberal antes do NPA.",
     "logoPath": "/parties/logos/ligue-communiste-revolutionnaire-2007.png",
@@ -3619,8 +3394,8 @@
     "religions": []
   },
   {
-    "id": "mouvement-pour-la-france-2007",
-    "name": "Movimento pela França (MPF) (2007)",
+    "id": "mouvement-pour-la-france",
+    "name": "Movimento pela França (MPF)",
     "category": "Partido",
     "description": "MPF de Philippe de Villiers 2007, defendeu soberania, identidade cristã, euroceticismo, tradição e oposição à adesão da Turquia.",
     "logoPath": "/parties/logos/mouvement-pour-la-france-2007.png",
@@ -3635,8 +3410,8 @@
     ]
   },
   {
-    "id": "chasse-peche-nature-traditions-2007",
-    "name": "Caça, Pesca, Nature e Tradições (CPNT) (2007)",
+    "id": "chasse-peche-nature-traditions",
+    "name": "Caça, Pesca, Nature e Tradições (CPNT)",
     "category": "Partido",
     "description": "CPNT de Nihous 2007, defendeu ruralidade, caça/pesca, tradições, autonomia local e oposição à burocracia europeia.",
     "logoPath": "/parties/logos/chasse-peche-nature-traditions-2007.png",
@@ -3649,8 +3424,8 @@
     "religions": []
   },
   {
-    "id": "parti-des-travailleurs-2007",
-    "name": "Partido dos Trabalhadores (PT) (2007)",
+    "id": "parti-des-travailleurs",
+    "name": "Partido dos Trabalhadores (PT)",
     "category": "Partido",
     "description": "Parti des travailleurs de Schivardi 2007, defendeu autogestão, serviços públicos locais, oposição à precarização e esquerda operária independente.",
     "logoPath": "/parties/logos/parti-des-travailleurs-2007.png",
@@ -3663,8 +3438,8 @@
     "religions": []
   },
   {
-    "id": "rassemblement-pour-la-republique-2002",
-    "name": "Rally for the Republic (RPR) (2002)",
+    "id": "rassemblement-pour-la-republique",
+    "name": "Rally for the Republic (RPR)",
     "category": "Partido",
     "description": "RPR na reeleição Chirac 2002, defendeu gaullismo, ordem republicana, europeísmo pragmático, laicidade e frente anti-Le Pen no segundo turno após o choque de 21 de abril.",
     "logoPath": "/parties/logos/rassemblement-pour-la-republique-2002.png",
@@ -3677,96 +3452,8 @@
     "religions": []
   },
   {
-    "id": "partido-socialista-franca-2002",
-    "name": "Partido Socialista (PS) (2002)",
-    "category": "Partido",
-    "description": "PS na campanha Jospin 2002, defendeu os 35 horas, pleno emprego, laicidade, reforma do Estado e social-democracia antes da eliminação histórica no primeiro turno.",
-    "logoPath": "/parties/logos/partido-socialista-franca-2002.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
-    "logoNote": "Símbolo oficial de Partido Socialista (PS) (2002) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1997–2012",
-    "religions": []
-  },
-  {
-    "id": "front-national-2002",
-    "name": "Front National (FN) (2002)",
-    "category": "Partido",
-    "description": "FN de Jean-Marie Le Pen em 2002 (~16,9%), defendeu preferência nacional, imigração zero, euroceticismo, ordem e linha identitária que qualificou ao segundo turno.",
-    "logoPath": "/parties/logos/front-national-2002.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
-    "logoNote": "Símbolo oficial de Front National (FN) (2002) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2002–2011",
-    "religions": [
-      "catholic"
-    ]
-  },
-  {
-    "id": "union-democratique-francaise-2002",
-    "name": "União Democrática Francesa (UDF) (2002)",
-    "category": "Partido",
-    "description": "UDF de Bayrou 2002 (~6,8%), defendeu centro cristão-liberal, moral republicana, educação, laicidade e terceira via antes do score forte de 2007.",
-    "logoPath": "/parties/logos/union-democratique-francaise-2002.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_UDF.svg",
-    "logoNote": "Símbolo oficial de União Democrática Francesa (UDF) (2002) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1978–2007",
-    "religions": []
-  },
-  {
-    "id": "ligue-communiste-revolutionnaire-2002",
-    "name": "Liga Comunista Revolucionária (LCR) (2002)",
-    "category": "Partido",
-    "description": "LCR de Besancenot 2002 (~4,3%), trotskista revolucionária, defendeu anticapitalismo, internacionalismo, 6e República e oposição à UE neoliberal.",
-    "logoPath": "/parties/logos/ligue-communiste-revolutionnaire-2002.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_LCR_rouge.png",
-    "logoNote": "Símbolo oficial de Liga Comunista Revolucionária (LCR) (2002) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1974–2009",
-    "religions": []
-  },
-  {
-    "id": "mouvement-pour-la-france-2002",
-    "name": "Movimento pela França (MPF) (2002)",
-    "category": "Partido",
-    "description": "MPF de Philippe de Villiers 2002 (~4,2%), defendeu soberania, identidade cristã, euroceticismo, tradição e oposição à Turquia na UE.",
-    "logoPath": "/parties/logos/mouvement-pour-la-france-2002.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_MPF.svg",
-    "logoNote": "Símbolo oficial de Movimento pela França (MPF) (2002) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1994–2015",
-    "religions": [
-      "catholic"
-    ]
-  },
-  {
-    "id": "parti-comuniste-frances-2002",
-    "name": "Partido Comunista Francês (PCF) (2002)",
-    "category": "Partido",
-    "description": "PCF na candidatura Hue 2002 (~3,4%), defendeu comunismo renovado, antifascismo, laicidade, paz, serviços públicos e frente anti-Chirac/Le Pen.",
-    "logoPath": "/parties/logos/parti-comuniste-frances-2002.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_du_Parti_communiste_fran%C3%A7ais_(2018)-%C3%A9toile.svg",
-    "logoNote": "Símbolo oficial de Partido Comunista Francês (PCF) (2002) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1994–2010",
-    "religions": []
-  },
-  {
-    "id": "les-verts-2002",
-    "name": "Os Verdes (Les Verts) (2002)",
+    "id": "les-verts",
+    "name": "Os Verdes (Les Verts)",
     "category": "Partido",
     "description": "Les Verts na candidatura Mamère 2002 (~5,3%), defendeu ecologia política, alterglobalismo, laicidade, paz e direitos civis antes da fusão EELV.",
     "logoPath": "/parties/logos/les-verts-2002.png",
@@ -3776,20 +3463,6 @@
     "countryId": "franca",
     "historical": true,
     "period": "1984–2010",
-    "religions": []
-  },
-  {
-    "id": "chasse-peche-nature-traditions-2002",
-    "name": "Caça, Pesca, Nature e Tradições (CPNT) (2002)",
-    "category": "Partido",
-    "description": "CPNT de Saint-Josse 2002 (~4,2%), defendeu ruralidade, caça/pesca, tradições, autonomia local e oposição à burocracia europeia.",
-    "logoPath": "/parties/logos/chasse-peche-nature-traditions-2002.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_CPNT.svg",
-    "logoNote": "Símbolo oficial de Caça, Pesca, Nature e Tradições (CPNT) (2002) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1989–2008",
     "religions": []
   },
   {
@@ -3821,20 +3494,6 @@
     "religions": []
   },
   {
-    "id": "parti-des-travailleurs-2002",
-    "name": "Partido dos Trabalhadores (PT) (2002)",
-    "category": "Partido",
-    "description": "Parti des travailleurs de Gluckstein 2002 (~0,5%), defendeu autogestão, oposição à UE capitalista, laicidade e esquerda operária trotskista independente.",
-    "logoPath": "/parties/logos/parti-des-travailleurs-2002.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Parti_des_travailleurs.png",
-    "logoNote": "Símbolo oficial de Partido dos Trabalhadores (PT) (2002) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "2002–2016",
-    "religions": []
-  },
-  {
     "id": "pole-republicain-2002",
     "name": "Polo Republicano (2002)",
     "category": "Movimento",
@@ -3846,194 +3505,6 @@
     "countryId": "franca",
     "historical": true,
     "period": "2002",
-    "religions": []
-  },
-  {
-    "id": "rassemblement-pour-la-republique-1995",
-    "name": "Rally for the Republic (RPR) (1995)",
-    "category": "Partido",
-    "description": "RPR na candidatura Chirac 1995 (~20,8%), defendeu gaullismo, ordem republicana, coesão social, laicidade e frente de direita contra Jospin no segundo turno.",
-    "logoPath": "/parties/logos/rassemblement-pour-la-republique-1995.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_RPR.svg",
-    "logoNote": "Símbolo oficial de Rally for the Republic (RPR) (1995) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1976–2002",
-    "religions": []
-  },
-  {
-    "id": "partido-socialista-franca-1995",
-    "name": "Partido Socialista (PS) (1995)",
-    "category": "Partido",
-    "description": "PS na candidatura Jospin 1995 (~23,5%, 1er tour), defendeu justiça social, emprego, laicidade, reforma do Estado e social-democracia antes da derrota no segundo turno.",
-    "logoPath": "/parties/logos/partido-socialista-franca-1995.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
-    "logoNote": "Símbolo oficial de Partido Socialista (PS) (1995) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1994–1997",
-    "religions": []
-  },
-  {
-    "id": "union-democratique-francaise-1995",
-    "name": "União Democrática Francesa (UDF) (1995)",
-    "category": "Partido",
-    "description": "UDF na candidatura Balladur 1995 (~18,5%), PM sortant, defendeu liberalização moderada, estabilidade, laicidade, europeísmo e direita de gestão face à rupture Chirac.",
-    "logoPath": "/parties/logos/union-democratique-francaise-1995.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_UDF.svg",
-    "logoNote": "Símbolo oficial de União Democrática Francesa (UDF) (1995) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1978–2007",
-    "religions": []
-  },
-  {
-    "id": "front-national-1995",
-    "name": "Front National (FN) (1995)",
-    "category": "Partido",
-    "description": "FN de Jean-Marie Le Pen em 1995 (~15,1%), defendeu preferência nacional, imigração restrita, ordem, euroceticismo e linha identitária antes do score de 2002.",
-    "logoPath": "/parties/logos/front-national-1995.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
-    "logoNote": "Símbolo oficial de Front National (FN) (1995) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1995–2002",
-    "religions": [
-      "catholic"
-    ]
-  },
-  {
-    "id": "parti-comuniste-frances-1995",
-    "name": "Partido Comunista Francês (PCF) (1995)",
-    "category": "Partido",
-    "description": "PCF na candidatura Hue 1995 (~8,6%), defendeu comunismo renovado, justiça social, laicidade, antifascismo e frente de esquerda contra a ultra-direita.",
-    "logoPath": "/parties/logos/parti-comuniste-frances-1995.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_du_Parti_communiste_fran%C3%A7ais_(2018)-%C3%A9toile.svg",
-    "logoNote": "Símbolo oficial de Partido Comunista Francês (PCF) (1995) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1994–2003",
-    "religions": []
-  },
-  {
-    "id": "mouvement-pour-la-france-1995",
-    "name": "Movimento pela França (MPF) (1995)",
-    "category": "Partido",
-    "description": "MPF de Philippe de Villiers 1995 (~4,7%), primeira candidatura presidencial, defendeu soberania, tradição, euroceticismo e identidade cristã.",
-    "logoPath": "/parties/logos/mouvement-pour-la-france-1995.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_MPF.svg",
-    "logoNote": "Símbolo oficial de Movimento pela França (MPF) (1995) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1994–2015",
-    "religions": [
-      "catholic"
-    ]
-  },
-  {
-    "id": "les-verts-1995",
-    "name": "Os Verdes (Les Verts) (1995)",
-    "category": "Partido",
-    "description": "Les Verts na candidatura Voynet 1995 (~3,3%), defendeu ecologia política, laicidade, paz, alterglobalismo nascente e direitos civis antes de Mamère 2002.",
-    "logoPath": "/parties/logos/les-verts-1995.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_Les_Verts.svg",
-    "logoNote": "Símbolo oficial de Os Verdes (Les Verts) (1995) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1984–2010",
-    "religions": []
-  },
-  {
-    "id": "partido-socialista-franca-1988",
-    "name": "Partido Socialista (PS) (1988)",
-    "category": "Partido",
-    "description": "PS na reeleição Mitterrand 1988 (~34,1%), defendeu cohabitation, justiça social, laicidade, paz e continuidade reformista antes da vitória no segundo turno contra Chirac.",
-    "logoPath": "/parties/logos/partido-socialista-franca-1988.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
-    "logoNote": "Símbolo oficial de Partido Socialista (PS) (1988) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1981–1994",
-    "religions": []
-  },
-  {
-    "id": "rassemblement-pour-la-republique-1988",
-    "name": "Rally for the Republic (RPR) (1988)",
-    "category": "Partido",
-    "description": "RPR na candidatura Chirac 1988 (~19,9%), PM sortant, defendeu gaullismo, ordem republicana, coesão social, laicidade e ruptura com Mitterrand no segundo turno.",
-    "logoPath": "/parties/logos/rassemblement-pour-la-republique-1988.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_RPR.svg",
-    "logoNote": "Símbolo oficial de Rally for the Republic (RPR) (1988) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1976–2002",
-    "religions": []
-  },
-  {
-    "id": "union-democratique-francaise-1988",
-    "name": "União Democrática Francesa (UDF) (1988)",
-    "category": "Partido",
-    "description": "UDF na candidatura Barre 1988 (~16,6%), ex-PM, defendeu estabilidade, ordem moral republicano, liberalização moderada, laicidade e centro-direita de gestão.",
-    "logoPath": "/parties/logos/union-democratique-francaise-1988.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_UDF.svg",
-    "logoNote": "Símbolo oficial de União Democrática Francesa (UDF) (1988) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1978–2007",
-    "religions": []
-  },
-  {
-    "id": "front-national-1988",
-    "name": "Front National (FN) (1988)",
-    "category": "Partido",
-    "description": "FN de Jean-Marie Le Pen em 1988 (~14,4%), defendeu preferência nacional, imigração restrita, ordem, euroceticismo e linha identitária antes do score de 1995.",
-    "logoPath": "/parties/logos/front-national-1988.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
-    "logoNote": "Símbolo oficial de Front National (FN) (1988) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1988–1995",
-    "religions": [
-      "catholic"
-    ]
-  },
-  {
-    "id": "parti-comuniste-frances-1988",
-    "name": "Partido Comunista Francês (PCF) (1988)",
-    "category": "Partido",
-    "description": "PCF na candidatura Lajoinie 1988 (~6,8%), defendeu comunismo renovado, antifascismo, laicidade, paz e serviços públicos contra Le Pen e a cohabitation.",
-    "logoPath": "/parties/logos/parti-comuniste-frances-1988.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_du_Parti_communiste_fran%C3%A7ais_(2018)-%C3%A9toile.svg",
-    "logoNote": "Símbolo oficial de Partido Comunista Francês (PCF) (1988) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1981–1994",
-    "religions": []
-  },
-  {
-    "id": "les-verts-1988",
-    "name": "Os Verdes (Les Verts) (1988)",
-    "category": "Partido",
-    "description": "Les Verts na candidatura Waechter 1988 (~3,8%), primeira grande campagne verde presidencial, defendeu ecologia política, laicidade, paz e regionalismo antes de Voynet 1995.",
-    "logoPath": "/parties/logos/les-verts-1988.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_Les_Verts.svg",
-    "logoNote": "Símbolo oficial de Os Verdes (Les Verts) (1988) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1984–2010",
     "religions": []
   },
   {
@@ -4051,76 +3522,6 @@
     "religions": []
   },
   {
-    "id": "parti-des-travailleurs-1988",
-    "name": "Partido dos Trabalhadores (PT) (1988)",
-    "category": "Partido",
-    "description": "Parti des travailleurs de Boussel 1988 (~0,4%), trotskismo lambertista, defendeu autogestão, oposição à OTAN/UE, laicidade e revolução operária independente do PCF.",
-    "logoPath": "/parties/logos/parti-des-travailleurs-1988.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Parti_des_travailleurs.png",
-    "logoNote": "Símbolo oficial de Partido dos Trabalhadores (PT) (1988) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1988–2016",
-    "religions": []
-  },
-  {
-    "id": "partido-socialista-franca-1981",
-    "name": "Partido Socialista (PS) (1981)",
-    "category": "Partido",
-    "description": "PS na candidatura Mitterrand 1981 (~26,2%), defendeu 110 propostas, justiça social, laicidade, autogestão parcial, paz e alternância antes da vitória no segundo turno.",
-    "logoPath": "/parties/logos/partido-socialista-franca-1981.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
-    "logoNote": "Símbolo oficial de Partido Socialista (PS) (1981) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1971–1994",
-    "religions": []
-  },
-  {
-    "id": "rassemblement-pour-la-republique-1981",
-    "name": "Rally for the Republic (RPR) (1981)",
-    "category": "Partido",
-    "description": "RPR na candidatura Chirac 1981 (~18,0%), defendeu gaullismo, coesão social, ordem republicana, laicidade e oposição a Giscard antes da eliminação no primeiro turno.",
-    "logoPath": "/parties/logos/rassemblement-pour-la-republique-1981.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_RPR.svg",
-    "logoNote": "Símbolo oficial de Rally for the Republic (RPR) (1981) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1976–2002",
-    "religions": []
-  },
-  {
-    "id": "union-democratique-francaise-1981",
-    "name": "União Democrática Francesa (UDF) (1981)",
-    "category": "Partido",
-    "description": "UDF na reeleição Giscard 1981 (~28,9%), defendeu liberalização moderada, modernização, Europa, laicidade e continuidade reformista antes da derrota no segundo turno.",
-    "logoPath": "/parties/logos/union-democratique-francaise-1981.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_UDF.svg",
-    "logoNote": "Símbolo oficial de União Democrática Francesa (UDF) (1981) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1978–2007",
-    "religions": []
-  },
-  {
-    "id": "parti-comuniste-frances-1981",
-    "name": "Partido Comunista Francês (PCF) (1981)",
-    "category": "Partido",
-    "description": "PCF na candidatura Marchais 1981 (~15,4%), defendeu comunismo, frente popular, laicidade, antifascismo, paz e serviços públicos contra Giscard e a ultra-direita.",
-    "logoPath": "/parties/logos/parti-comuniste-frances-1981.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_du_Parti_communiste_fran%C3%A7ais_(2018)-%C3%A9toile.svg",
-    "logoNote": "Símbolo oficial de Partido Comunista Francês (PCF) (1981) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1920–1994",
-    "religions": []
-  },
-  {
     "id": "mouvement-radical-de-gauche-1981",
     "name": "Movimento Radical de Esquerda (MRG) (1981)",
     "category": "Partido",
@@ -4135,8 +3536,8 @@
     "religions": []
   },
   {
-    "id": "parti-socialiste-unifie-1981",
-    "name": "Partido Socialista Unificado (PSU) (1981)",
+    "id": "parti-socialiste-unifie",
+    "name": "Partido Socialista Unificado (PSU)",
     "category": "Partido",
     "description": "PSU na candidatura Bouchardeau 1981 (~1,2%), defendeu socialismo autogestionário, ecologia, antimilitarismo, laicidade e esquerda extraparlamentar independente.",
     "logoPath": "/parties/logos/parti-socialiste-unifie-1981.png",
@@ -4163,20 +3564,6 @@
     "religions": []
   },
   {
-    "id": "partido-socialista-franca-1974",
-    "name": "Partido Socialista (PS) (1974)",
-    "category": "Partido",
-    "description": "PS na candidatura Mitterrand 1974 (~43,3 %), defendeu programa comum de 1972, justiça social, laicidade, paz, nationalisations e alternância antes da derrota no segundo turno.",
-    "logoPath": "/parties/logos/partido-socialista-franca-1974.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
-    "logoNote": "Símbolo oficial de Partido Socialista (PS) (1974) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1971–1981",
-    "religions": []
-  },
-  {
     "id": "federation-nationale-republicains-independants-1974",
     "name": "Federação Nacional dos Republicanos Independentes (FNRI) (1974)",
     "category": "Partido",
@@ -4191,8 +3578,8 @@
     "religions": []
   },
   {
-    "id": "union-pour-democratie-republique-1974",
-    "name": "União para a Democracia Republicana (UDR) (1974)",
+    "id": "union-pour-democratie-republique",
+    "name": "União para a Democracia Republicana (UDR)",
     "category": "Partido",
     "description": "UDR na candidatura Chaban-Delmas 1974 (~15,1 %), defendeu gaullismo social, « nouvelle société », participação, laicidade e continuidé pompidolienne antes da eliminação.",
     "logoPath": "/parties/logos/union-pour-democratie-republique-1974.png",
@@ -4202,34 +3589,6 @@
     "countryId": "franca",
     "historical": true,
     "period": "1967–1976",
-    "religions": []
-  },
-  {
-    "id": "front-national-1974",
-    "name": "Front National (FN) (1974)",
-    "category": "Partido",
-    "description": "FN de Jean-Marie Le Pen em 1974 (~0,75 %), defendeu ordem, anticomunismo, imigração restrita, moral tradicional e linha identitária nascente.",
-    "logoPath": "/parties/logos/front-national-1974.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
-    "logoNote": "Símbolo oficial de Front National (FN) (1974) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1972–1995",
-    "religions": []
-  },
-  {
-    "id": "ligue-communiste-revolutionnaire-1974",
-    "name": "Liga Comunista Revolucionária (LCR/FCR) (1974)",
-    "category": "Partido",
-    "description": "LCR/FCR na candidatura Krivine 1974 (~0,36 %), defendeu revolução operária, autogestão, internacionalismo, laicidade, antifascismo e oposição ao PCF.",
-    "logoPath": "/parties/logos/ligue-communiste-revolutionnaire-1974.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_LCR.svg",
-    "logoNote": "Símbolo oficial de Liga Comunista Revolucionária (LCR/FCR) (1974) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1969–2009",
     "religions": []
   },
   {
@@ -4289,20 +3648,6 @@
     "religions": []
   },
   {
-    "id": "union-pour-democratie-republique-1969",
-    "name": "União para a Democracia Republicana (UDR) (1969)",
-    "category": "Partido",
-    "description": "UDR na candidatura Pompidou 1969 (~44,5 %), defendeu continuidé gaullista pós-Mai 68, modernização, coesão nacional, laicidade e independência estratégica antes da vitória presidencial.",
-    "logoPath": "/parties/logos/union-pour-democratie-republique-1969.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_party_RPR.svg",
-    "logoNote": "Símbolo oficial de União para a Democracia Republicana (UDR) (1969) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1967–1976",
-    "religions": []
-  },
-  {
     "id": "centre-democrate-1969",
     "name": "Centro Democrata (CD) (1969)",
     "category": "Partido",
@@ -4317,8 +3662,8 @@
     "religions": []
   },
   {
-    "id": "section-francaise-internationale-ouvriere-1969",
-    "name": "Secção Francesa da Internacional Operária (SFIO) (1969)",
+    "id": "section-francaise-internationale-ouvriere",
+    "name": "Secção Francesa da Internacional Operária (SFIO)",
     "category": "Partido",
     "description": "SFIO na candidatura Defferre 1969 (~5,5 %), defendeu socialismo reformista, frente da esquerda, laicidade, autonomia local e modernização partidária antes da fusão no PS.",
     "logoPath": "/parties/logos/section-francaise-internationale-ouvriere-1969.png",
@@ -4328,20 +3673,6 @@
     "countryId": "franca",
     "historical": true,
     "period": "1905–1969",
-    "religions": []
-  },
-  {
-    "id": "parti-comuniste-frances-1969",
-    "name": "Partido Comunista Francês (PCF) (1969)",
-    "category": "Partido",
-    "description": "PCF na candidatura Duclos 1969 (~21,3 %), defendeu comunismo, frente popular, laicidade, antifascismo, paz e serviços públicos sem acordo com a SFIO.",
-    "logoPath": "/parties/logos/parti-comuniste-frances-1969.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_Communist_Party_logo.svg",
-    "logoNote": "Símbolo oficial de Partido Comunista Francês (PCF) (1969) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1920–1990",
     "religions": []
   },
   {
@@ -4356,20 +3687,6 @@
     "countryId": "franca",
     "historical": true,
     "period": "1969–1969",
-    "religions": []
-  },
-  {
-    "id": "parti-socialiste-unifie-1969",
-    "name": "Partido Socialista Unificado (PSU) (1969)",
-    "category": "Partido",
-    "description": "PSU na candidatura Rocard 1969 (~3,6 %), defendeu socialismo autogestionário, ecologia precoce, antimilitarismo, laicidade e esquerda extraparlamentar independente.",
-    "logoPath": "/parties/logos/parti-socialiste-unifie-1969.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Parti_Socialiste_Unifi%C3%A9.svg",
-    "logoNote": "Símbolo oficial de Partido Socialista Unificado (PSU) (1969) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1960–1990",
     "religions": []
   },
   {
@@ -4401,8 +3718,8 @@
     "religions": []
   },
   {
-    "id": "mouvement-republicain-populaire-1965",
-    "name": "Movimento Republicano Popular (MRP) (1965)",
+    "id": "mouvement-republicain-populaire",
+    "name": "Movimento Republicano Popular (MRP)",
     "category": "Partido",
     "description": "MRP na candidatura Lecanuet 1965 (~15,9 %), defendeu christianismo democrático, europeísmo, ordem republicana, laicidade negociada e terceira via entre gaullismo e esquerda.",
     "logoPath": "/parties/logos/mouvement-republicain-populaire-1965.png",
@@ -4459,20 +3776,6 @@
     "religions": []
   },
   {
-    "id": "parti-comuniste-frances-1958",
-    "name": "Partido Comunista Francês (PCF) (1958)",
-    "category": "Partido",
-    "description": "PCF na candidatura Marrane 1958 (~13 % du collège électoral), defendeu comunismo, frente popular, laicidade, antifascismo, paz e oposição ao gaullismo e à Constituição presidencial.",
-    "logoPath": "/parties/logos/parti-comuniste-frances-1958.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:French_Communist_Party_logo.svg",
-    "logoNote": "Símbolo oficial de Partido Comunista Francês (PCF) (1958) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1920–1990",
-    "religions": []
-  },
-  {
     "id": "union-des-forces-democratiques-1958",
     "name": "União das Forças Democráticas (UFD) (1958)",
     "category": "Movimento",
@@ -4484,20 +3787,6 @@
     "countryId": "franca",
     "historical": true,
     "period": "1958–1958",
-    "religions": []
-  },
-  {
-    "id": "section-francaise-internationale-ouvriere-4e-republique",
-    "name": "Secção Francesa da Internacional Operária (SFIO) (IV República)",
-    "category": "Partido",
-    "description": "SFIO na IV República (~1946–1969), defendeu socialismo reformista, frentes com radicais e comunistas, laicidade, Monnet, segurança social ampliada e Europa ocidental, com tensão entre anticomunismo e coalizões de governo.",
-    "logoPath": "/parties/logos/section-francaise-internationale-ouvriere-4e-republique.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:SFIO.svg",
-    "logoNote": "Símbolo oficial de Secção Francesa da Internacional Operária (SFIO) (IV República) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1946–1969",
     "religions": []
   },
   {
@@ -4515,22 +3804,6 @@
     "religions": []
   },
   {
-    "id": "mouvement-republicain-populaire-gprf-1946",
-    "name": "Movimento Republicano Popular (MRP) (GPRF 1946)",
-    "category": "Partido",
-    "description": "MRP no GPRF (1944–1946), cristão-democracia resistente; defendeu Constituição democrática, laicidade negociada, propriedade social, Carta da ONU e integração europeia inicial, contra comunistas e restauração autoritária.",
-    "logoPath": "/parties/logos/mouvement-republicain-populaire-gprf-1946.png",
-    "logoSourceName": "Wikimedia Commons / Wikipédia",
-    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:MRP_logo.svg",
-    "logoNote": "Símbolo oficial de Movimento Republicano Popular (MRP) (GPRF 1946) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
-    "countryId": "franca",
-    "historical": true,
-    "period": "1944–1946",
-    "religions": [
-      "catholic"
-    ]
-  },
-  {
     "id": "revolution-nationale-etat-francais-1940",
     "name": "Révolution nationale (État français)",
     "category": "Movimento",
@@ -4545,5 +3818,82 @@
     "religions": [
       "catholic"
     ]
+  },
+  {
+    "id": "front-national-jean-marie",
+    "name": "Frente Nacional (Jean-Marie Le Pen)",
+    "category": "Partido",
+    "description": "FN sob Jean-Marie Le Pen: nacionalismo identitário duro, preferência nacional, ordem e anti-imigração, euroceticismo e tom de extrema direita clássica antes da desdiabolização.",
+    "logoPath": "/parties/logos/front-national-jean-marie.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
+    "logoNote": "Símbolo oficial de Frente Nacional (Jean-Marie Le Pen) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "franca",
+    "historical": true,
+    "period": "1972–2011",
+    "religions": [
+      "catholic"
+    ],
+    "lineageId": "rassemblement-national"
+  },
+  {
+    "id": "front-national-marine",
+    "name": "Frente Nacional (Marine Le Pen)",
+    "category": "Partido",
+    "description": "FN sob Marine Le Pen: desdiabolização, Estado-providência para os nacionais, soberanismo e anti-imigração, linha mais social que sob Jean-Marie Le Pen, antes da mudança para Rassemblement national.",
+    "logoPath": "/parties/logos/front-national-marine.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_Front_National_(2017).svg",
+    "logoNote": "Símbolo oficial de Frente Nacional (Marine Le Pen) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "franca",
+    "historical": true,
+    "period": "2011–2018",
+    "religions": [],
+    "lineageId": "rassemblement-national"
+  },
+  {
+    "id": "parti-comuniste-frances-marchais",
+    "name": "Partido Comunista Francês (era Marchais)",
+    "category": "Partido",
+    "description": "PCF sob Georges Marchais: marxismo-leninismo, defesa da URSS depois autonomia progressiva, nacionalizações, antiatlantismo e partido de massa operário antes da mutação dos anos 1990.",
+    "logoPath": "/parties/logos/parti-comuniste-frances-marchais.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Logo_du_Parti_communiste_fran%C3%A7ais_(2018)-%C3%A9toile.svg",
+    "logoNote": "Símbolo oficial de Partido Comunista Francês (era Marchais) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "franca",
+    "historical": true,
+    "period": "1972–1994",
+    "religions": [],
+    "lineageId": "parti-comuniste-frances"
+  },
+  {
+    "id": "partido-socialista-franca-mitterrand",
+    "name": "Partido Socialista (era Mitterrand)",
+    "category": "Partido",
+    "description": "PS de Épinay a Mitterrand/Jospin: união da esquerda, programa comum, nacionalizações depois rigor, laicidade republicana e europeísmo crescente.",
+    "logoPath": "/parties/logos/partido-socialista-franca-mitterrand.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
+    "logoNote": "Símbolo oficial de Partido Socialista (era Mitterrand) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "franca",
+    "historical": true,
+    "period": "1971–1995",
+    "religions": [],
+    "lineageId": "partido-socialista-franca"
+  },
+  {
+    "id": "partido-socialista-franca-hollande",
+    "name": "Partido Socialista (era Hollande)",
+    "category": "Partido",
+    "description": "PS sob Hollande e Aubry/Cambadélis: social-democracia de governo, europeísmo, casamento para todos e austeridade relativa, antes do refluxo pós-2017.",
+    "logoPath": "/parties/logos/partido-socialista-franca-hollande.png",
+    "logoSourceName": "Wikimedia Commons / Wikipédia",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
+    "logoNote": "Símbolo oficial de Partido Socialista (era Hollande) via Wikipédia/Wikimedia Commons, em formato quadrado 1:1.",
+    "countryId": "franca",
+    "historical": true,
+    "period": "1997–2017",
+    "religions": [],
+    "lineageId": "partido-socialista-franca"
   }
 ]
