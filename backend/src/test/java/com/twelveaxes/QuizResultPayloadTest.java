@@ -23,7 +23,7 @@ class QuizResultPayloadTest {
     void sharedResultCarriesEveryNewSection() throws Exception {
         mockMvc.perform(get("/api/results/by-axes").param("v", VETOR))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.axes.length()").value(12))
+                .andExpect(jsonPath("$.axes.length()").value(13))
                 .andExpect(jsonPath("$.matches.length()").value(4))
                 .andExpect(jsonPath("$.bottomIdeologyMatch.ideologyId").isNotEmpty())
                 .andExpect(jsonPath("$.topCountryMatch.historical").value(false))

@@ -82,5 +82,12 @@
   "tecnologia.balanced": "Vous ne penchez fermement ni pour la technologie ni pour la nature. Vous accueillez les innovations utiles, protégez ce qui est naturel et avez tendance à juger chaque nouveauté selon ses bénéfices et ses risques concrets.",
   "tecnologia.right.inclinado": "Vous avez tendance à regarder les nouvelles technologies avec prudence et à valoriser ce qui est naturel et humain. Vous acceptez les innovations dont la sûreté est avérée, mais préférez que le changement soit lent et soumis à des limites.",
   "tecnologia.right.forte": "Vous préférez que la vie reste plus proche de la nature et des rythmes humains : vous vous méfiez de l'automatisation généralisée, des interventions sur le corps et de la dépendance aux machines, et voulez des limites claires aux technologies qui modifient la vie et l'environnement.",
-  "tecnologia.right.muito_forte": "Vous défendez la primauté de la nature et de la biologie sur la technique : vous rejetez les technologies qui altèrent le corps humain ou l'équilibre naturel et voyez dans l'industrialisation et l'automatisation des menaces pour la vie et pour la liberté des personnes."
+  "tecnologia.right.muito_forte": "Vous défendez la primauté de la nature et de la biologie sur la technique : vous rejetez les technologies qui altèrent le corps humain ou l'équilibre naturel et voyez dans l'industrialisation et l'automatisation des menaces pour la vie et pour la liberté des personnes.",
+  "europa.left.muito_forte": "Vous voulez une Europe fédérale : un gouvernement européen élu, des impôts et une armée communs, et des États qui transfèrent l'essentiel de leur souveraineté à l'Union.",
+  "europa.left.forte": "Vous soutenez nettement l'intégration européenne : plus de décisions à la majorité, un budget commun plus fort et une politique d'asile et de défense partagée.",
+  "europa.left.inclinado": "Vous penchez pour plus d'Europe : vous acceptez de partager davantage de compétences avec l'Union, tout en gardant un rôle aux États.",
+  "europa.balanced": "Vous êtes partagé sur l'Europe : vous voyez l'intérêt de l'Union sur certains sujets, mais voulez que la France garde la main sur d'autres.",
+  "europa.right.inclinado": "Vous penchez pour la souveraineté nationale : vous restez dans l'Union, mais voulez que la France reprenne la main sur des sujets clés comme les frontières ou le budget.",
+  "europa.right.forte": "Vous êtes nettement souverainiste : le droit et les décisions françaises doivent primer sur ceux de l'Union, quitte à désobéir aux traités.",
+  "europa.right.muito_forte": "Vous voulez rendre à la France toute sa souveraineté : sortir de l'euro, de Schengen, voire de l'Union européenne elle-même."
 }

@@ -4,7 +4,7 @@
  * o relatório por um pedido de recuperação (por e-mail).
  */
 
-import { RESULT_URL_KEYS } from './peopleCompare';
+import { LEGACY_AXIS_COUNT, RESULT_URL_KEYS } from './peopleCompare';
 
 const KEY_PREFIX = '12axes:entitlement:';
 
@@ -144,8 +144,10 @@ export function accessTokenFromHash(hash: string): string | null {
 export function canonicalResultLink(resultUrl: string): string {
   const source = new URL(resultUrl);
   const query = new URLSearchParams();
-  for (const key of RESULT_URL_KEYS) {
+  for (const [index, key] of RESULT_URL_KEYS.entries()) {
     const value = source.searchParams.get(key);
+    // Les liens d'avant l'axe Europe n'ont pas « eur » : on les garde tels quels (12 valeurs).
+    if (value === null && index >= LEGACY_AXIS_COUNT) continue;
     if (value === null) return resultUrl;
     query.set(key, value);
   }

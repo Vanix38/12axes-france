@@ -29,7 +29,7 @@ class CountryDimensionMatcherServiceTest {
         return java.util.stream.IntStream.range(0, axes.size())
                 .mapToObj(index -> {
                     var axis = axes.get(index);
-                    double left = leftPercents.get(index);
+                    double left = index < leftPercents.size() ? leftPercents.get(index) : 50.0;
                     return new AxisResult(axis.id(), axis.label(), axis.leftPole(), axis.rightPole(),
                             left, 100.0 - left,
                             left >= 50 ? axis.leftPole() : axis.rightPole(), "Moderada");

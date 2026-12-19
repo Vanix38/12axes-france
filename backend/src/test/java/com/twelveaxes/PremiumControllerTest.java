@@ -157,7 +157,7 @@ class PremiumControllerTest {
 
         report(mixed(), token)
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.axisAnalysis.length()").value(12))
+                .andExpect(jsonPath("$.axisAnalysis.length()").value(13))
                 .andExpect(jsonPath("$.topCountries.length()").value(10))
                 .andExpect(jsonPath("$.idealGovernment.length()").value(9))
                 .andExpect(jsonPath("$.disagreements.length()").value(3))
@@ -171,7 +171,7 @@ class PremiumControllerTest {
 
         reportWith(body(mixed(), false), token)
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.axisAnalysis.length()").value(12))
+                .andExpect(jsonPath("$.axisAnalysis.length()").value(13))
                 .andExpect(jsonPath("$.axisAnalysis[0].impacts.length()").value(0))
                 .andExpect(jsonPath("$.axisAnalysis[0].text").isNotEmpty());
     }

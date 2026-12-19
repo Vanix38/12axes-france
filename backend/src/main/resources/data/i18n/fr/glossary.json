@@ -119,10 +119,10 @@
   },
   {
     "id": "faccoes",
-    "term": "Groupes criminels",
-    "definition": "Groupes du crime organisé qui contrôlent souvent un territoire et des activités illégales.",
+    "term": "Narcotrafic",
+    "definition": "Trafic de drogue organisé à grande échelle, souvent tenu par des réseaux qui contrôlent des points de vente dans certains quartiers.",
     "match": [
-      "groupes criminels"
+      "narcotrafic"
     ]
   },
   {
@@ -328,10 +328,7 @@
     "id": "reforma_agraria",
     "term": "Réforme agraire",
     "definition": "Diviser de grands domaines ruraux pour donner des terres à ceux qui veulent les cultiver.",
-    "match": [
-      "réforme agraire",
-      "exploitations agricoles"
-    ]
+    "match": []
   },
   {
     "id": "sindicatos",
@@ -385,9 +382,7 @@
     "id": "taxa_juros",
     "term": "Taux d'intérêt",
     "definition": "Le prix de l'argent emprunté. Des taux élevés renchérissent le crédit et tendent à ralentir les prix ; des taux bas font l'inverse.",
-    "match": [
-      "taux d'intérêt"
-    ]
+    "match": []
   },
   {
     "id": "inflacao",
@@ -424,9 +419,7 @@
     "id": "cambio",
     "term": "Taux de change",
     "definition": "Le prix de la monnaie d'un pays par rapport aux autres monnaies, comme le dollar.",
-    "match": [
-      "taux de change"
-    ]
+    "match": []
   },
   {
     "id": "criptomoedas",
@@ -688,9 +681,7 @@
     "id": "mineracao",
     "term": "Exploitation minière",
     "definition": "Extraire des minerais du sol, comme l'or, le fer et le niobium.",
-    "match": [
-      "exploitation minière"
-    ]
+    "match": []
   },
   {
     "id": "pecuaria",

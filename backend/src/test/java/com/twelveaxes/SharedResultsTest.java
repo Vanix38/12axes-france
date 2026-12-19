@@ -31,7 +31,7 @@ class SharedResultsTest {
                 .andReturn().getResponse().getContentAsString(StandardCharsets.UTF_8);
         QuizResult result = objectMapper.readValue(body, QuizResult.class);
 
-        assertThat(result.axes()).hasSize(12);
+        assertThat(result.axes()).hasSize(13);
         assertThat(result.axes().getFirst().leftPercent()).isEqualTo(70.0);
         assertThat(result.matches()).isNotEmpty();
         assertThat(result.topMatch().name()).isNotBlank();

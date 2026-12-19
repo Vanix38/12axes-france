@@ -1678,5 +1678,145 @@
     "text": "Sou contra implantes artificiais para ampliar as capacidades físicas de pessoas saudáveis.",
     "agreePole": "RIGHT",
     "weight": 1
+  },
+  {
+    "id": "europa_01",
+    "axisId": "europa",
+    "text": "A União Europeia deveria evoluir para uma federação, com um governo europeu eleito.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "europa_02",
+    "axisId": "europa",
+    "text": "A França deveria fazer um referendo sobre sua saída da União Europeia.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "europa_03",
+    "axisId": "europa",
+    "text": "As decisões europeias deveriam ser tomadas por maioria qualificada, sem direito de veto nacional.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "europa_04",
+    "axisId": "europa",
+    "text": "O direito francês deveria prevalecer sobre o direito europeu quando entrarem em conflito.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "europa_05",
+    "axisId": "europa",
+    "text": "A União Europeia deveria poder cobrar seus próprios impostos para financiar um orçamento comum.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "europa_06",
+    "axisId": "europa",
+    "text": "A França deveria sair do euro e voltar a ter uma moeda nacional.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "europa_07",
+    "axisId": "europa",
+    "text": "A Europa deveria ter um exército comum sob comando europeu.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "europa_08",
+    "axisId": "europa",
+    "text": "A dissuasão nuclear francesa deve continuar sob decisão exclusiva do presidente da República, sem compartilhamento europeu.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "europa_09",
+    "axisId": "europa",
+    "text": "O Parlamento Europeu deveria ter mais poder que os governos nacionais dentro da União.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "europa_10",
+    "axisId": "europa",
+    "text": "A França deveria poder restabelecer controles permanentes nas fronteiras, mesmo que isso signifique sair do espaço Schengen.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "europa_11",
+    "axisId": "europa",
+    "text": "A política de asilo e imigração deveria ser decidida no nível europeu, com divisão obrigatória dos solicitantes entre os países.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "europa_12",
+    "axisId": "europa",
+    "text": "A Comissão Europeia tem poder demais diante dos Estados eleitos.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "europa_13",
+    "axisId": "europa",
+    "text": "A União Europeia deveria poder se endividar em conjunto, como no plano de recuperação de 2020.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "europa_14",
+    "axisId": "europa",
+    "text": "A França deveria poder se recusar a aplicar as regras orçamentárias europeias (déficit, dívida).",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "europa_15",
+    "axisId": "europa",
+    "text": "Novos países, como a Ucrânia ou a Moldávia, deveriam poder entrar na União Europeia.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "europa_16",
+    "axisId": "europa",
+    "text": "A França deveria poder bloquear sozinha um acordo comercial europeu que considere contrário aos seus interesses.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "europa_17",
+    "axisId": "europa",
+    "text": "Eu me sinto tão europeu quanto francês.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "europa_18",
+    "axisId": "europa",
+    "text": "A França deveria contribuir menos para o orçamento europeu, mesmo recebendo menos ajudas em troca.",
+    "agreePole": "RIGHT",
+    "weight": 1
+  },
+  {
+    "id": "europa_19",
+    "axisId": "europa",
+    "text": "As eleições europeias deveriam ter listas transnacionais, comuns a todos os países.",
+    "agreePole": "LEFT",
+    "weight": 1
+  },
+  {
+    "id": "europa_20",
+    "axisId": "europa",
+    "text": "A França deveria poder deixar a Corte Europeia de Direitos Humanos se suas decisões bloquearem a política nacional.",
+    "agreePole": "RIGHT",
+    "weight": 1
   }
 ]

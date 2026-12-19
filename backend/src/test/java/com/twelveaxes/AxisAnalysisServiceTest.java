@@ -128,7 +128,7 @@ class AxisAnalysisServiceTest {
         assertThat(fr.values()).allSatisfy(text -> assertThat(text).isNotBlank());
     }
 
-    // Os quatro lotes de textos estao escritos: 12 eixos x 7 inclinacoes, em PT e FR.
+    // Os quatro lotes de textos estao escritos: 13 eixos x 7 inclinacoes, em PT e FR.
     @Test
     void allTwelveAxesAreCovered() throws Exception {
         Map<String, String> pt = texts("/data/axis-analysis.json");
@@ -140,8 +140,8 @@ class AxisAnalysisServiceTest {
                 assertThat(fr).containsKey(axis.id() + "." + levelKey);
             }
         }
-        assertThat(pt).hasSize(84);
-        assertThat(fr).hasSize(84);
+        assertThat(pt).hasSize(91);
+        assertThat(fr).hasSize(91);
     }
 
     @Test

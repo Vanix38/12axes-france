@@ -49,7 +49,7 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 ### Axe "poder" — sécurité / surveillance / coercition étatique vs. liberté individuelle et civile
 Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précisément, puis répondre aux 20 questions.
 1. [id=poder_03] L'État devrait être autorisé à surveiller les conversations numériques pour prévenir et combattre la criminalité.
-2. [id=poder_15] La peine de mort devrait être instaurée pour des crimes tels que le viol et le meurtre.
+2. [id=poder_15] La peine de mort devrait être rétablie pour les crimes les plus graves (terrorisme, meurtre d'enfant).
 3. [id=poder_13] La vaccination devrait être obligatoire, même contre la volonté de ceux qui la refusent.
 4. [id=poder_02] La consommation de cannabis par les adultes ne devrait pas constituer une infraction pénale.
 5. [id=poder_12] L'euthanasie volontaire devrait être légalisée pour les personnes atteintes d'une maladie en phase terminale.
@@ -60,13 +60,13 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 10. [id=poder_16] Les comportements privés entre adultes consentants ne devraient pas être criminalisés.
 11. [id=poder_11] Dans des situations graves, le gouvernement devrait être autorisé à imposer un couvre-feu.
 12. [id=poder_06] Les activités consensuelles entre adultes, comme la consommation de drogue, les jeux d'argent et le travail du sexe, ne devraient pas être criminalisées.
-13. [id=poder_01] Des opérations policières musclées devraient être menées contre la criminalité dans les zones contrôlées par des groupes criminels.
+13. [id=poder_01] Les forces de l'ordre devraient mener des opérations massives contre le narcotrafic dans les quartiers touchés, même au prix de contrôles généralisés.
 14. [id=poder_19] Les suspects de terrorisme devraient être détenus sans procès jusqu'à ce que la menace soit écartée.
 15. [id=poder_04] La liberté d'expression devrait protéger même les opinions considérées comme offensantes.
 16. [id=poder_10] Les adultes devraient être autorisés à détenir des armes à feu chez eux pour leur protection personnelle.
 17. [id=poder_05] Les caméras de reconnaissance faciale dans les rues devraient être multipliées pour réduire la criminalité.
 18. [id=poder_07] L'État devrait pouvoir dissoudre les partis politiques qui menacent l'ordre public.
-19. [id=poder_09] L'accès des civils aux armes à feu devrait être sévèrement restreint par la loi.
+19. [id=poder_09] Les contrôles d'identité devraient pouvoir être effectués sans motif particulier pour prévenir la délinquance.
 20. [id=poder_08] Toutes les drogues, y compris la cocaïne, devraient être légalisées pour les adultes.
 
 ### Axe "imigracao" — assimilation culturelle exigée vs. multiculturalisme
@@ -81,13 +81,13 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 8. [id=imigracao_20] Je préfère une identité de citoyen du monde à une identité nationale.
 9. [id=imigracao_17] L'immigration devrait être limitée afin de préserver la culture prédominante du pays.
 10. [id=imigracao_13] La maîtrise de la langue principale du pays devrait être une priorité de la politique d'immigration.
-11. [id=imigracao_11] Les personnes qui immigrent dans un pays devraient être tenues de s'adapter aux coutumes locales.
+11. [id=imigracao_11] Le droit du sol devrait être supprimé ou fortement restreint.
 12. [id=imigracao_08] La coexistence de différentes langues et cultures devrait être encouragée dans un pays.
 13. [id=imigracao_02] Une société multiculturelle devrait accueillir plusieurs langues dans la vie quotidienne.
 14. [id=imigracao_18] Les frontières devraient être ouvertes à toute personne pacifique.
 15. [id=imigracao_05] Un pays devrait refuser l'entrée aux immigrants qui rejettent les coutumes locales.
 16. [id=imigracao_03] Je soutiens la fermeture des frontières à l'immigration afin de préserver l'identité culturelle du pays.
-17. [id=imigracao_01] Ceux qui immigrent dans un pays devraient apprendre la langue et adopter les coutumes locales.
+17. [id=imigracao_01] L'assimilation, c'est-à-dire adopter les mœurs et usages français, devrait être exigée des immigrés, et pas seulement le respect des lois.
 18. [id=imigracao_14] Les immigrants ne devraient pas être jugés selon des coutumes attribuées à leur pays d'origine.
 19. [id=imigracao_16] Les enfants d'immigrants devraient aussi pouvoir étudier dans la langue de leurs parents dans des écoles bilingues.
 20. [id=imigracao_12] La France devrait continuer à accueillir des immigrants provenant de pays confrontés à de graves crises.
@@ -153,7 +153,7 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 11. [id=economia_04] Les soins de santé devraient être assurés principalement par des entreprises privées.
 12. [id=economia_11] L'État devrait garantir un revenu minimum à chaque citoyen dans le besoin.
 13. [id=economia_18] La propriété privée doit être respectée même lorsqu'elle génère une grande inégalité.
-14. [id=economia_15] La France devrait redistribuer les grands domaines ruraux par une réforme agraire.
+14. [id=economia_15] L'âge légal de départ à la retraite devrait revenir à 62 ans ou moins, financé par des cotisations plus élevées.
 15. [id=economia_20] Les entreprises privées devraient avoir la priorité dans la gestion des services publics.
 16. [id=economia_01] Je soutiens une révolution pour redistribuer le pouvoir économique concentré entre les mains de quelques-uns.
 17. [id=economia_10] Les impôts devraient être facultatifs.
@@ -168,20 +168,20 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 3. [id=controle_19] Je préfère un salaire minimum légal à la libre négociation salariale.
 4. [id=controle_14] L'État devrait éviter de nouvelles réglementations sur l'activité économique.
 5. [id=controle_07] L'État devrait subventionner les industries nationales stratégiquement importantes.
-6. [id=controle_04] Les entreprises devraient fixer les conditions d'emploi avec une ingérence minimale du gouvernement.
+6. [id=controle_04] Les entreprises devraient pouvoir fixer la durée du travail au-delà des 35 heures par accord interne, sans majoration légale des heures supplémentaires.
 7. [id=controle_02] Les prix et les salaires devraient être fixés par le marché sans intervention du gouvernement.
-8. [id=controle_17] Le gouvernement devrait pouvoir contrôler le taux de change pour protéger l'économie nationale.
-9. [id=controle_16] La banque centrale devrait fixer les taux d'intérêt sans avoir besoin de l'approbation du gouvernement.
+8. [id=controle_17] L'État devrait pouvoir plafonner les prix de l'énergie (bouclier tarifaire) pour protéger les ménages et les entreprises.
+9. [id=controle_16] L'indépendance de la Banque centrale européenne doit être préservée face aux pressions des gouvernements.
 10. [id=controle_10] Le gouvernement ne devrait pas geler les prix, même en période de forte inflation.
 11. [id=controle_06] Les impôts devraient être réduits pour encourager la croissance économique.
-12. [id=controle_08] La préservation des emplois devrait primer sur les hausses du salaire minimum.
+12. [id=controle_08] Le système de retraite devrait inclure une part de capitalisation individuelle à côté de la répartition.
 13. [id=controle_13] Je préfère une économie planifiée par l'État à une économie de libre marché.
 14. [id=controle_01] Le gouvernement devrait planifier des secteurs stratégiques tels que l'énergie, le logement et l'industrie.
 15. [id=controle_11] Le gouvernement devrait sélectionner et soutenir les principales entreprises nationales dans les secteurs stratégiques.
-16. [id=controle_03] La banque centrale devrait obéir au gouvernement élu, et non agir en totale indépendance.
+16. [id=controle_03] La Banque centrale européenne devrait avoir pour mission le plein emploi et le financement de la transition écologique, pas seulement la stabilité des prix.
 17. [id=controle_15] En période de récession, le gouvernement devrait dépenser davantage pour stimuler l'économie, même si la dette augmente.
 18. [id=controle_12] Les cryptomonnaies comme le Bitcoin devraient pouvoir concurrencer librement la monnaie émise par l'État.
-19. [id=controle_18] La banque centrale devrait être abolie, en laissant la monnaie et les taux d'intérêt au marché.
+19. [id=controle_18] Les professions réglementées (pharmacies, notaires, taxis) devraient être pleinement ouvertes à la concurrence.
 20. [id=controle_09] En cas de crise grave, le gouvernement devrait pouvoir geler les loyers.
 
 ### Axe "comercio" — protectionnisme vs. mondialisme commercial
@@ -224,7 +224,7 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 13. [id=religiao_06] La pratique religieuse devrait être encouragée dans la vie communautaire.
 14. [id=religiao_16] Je préfère chercher le sens de ma vie dans la foi religieuse.
 15. [id=religiao_08] La France devrait adopter officiellement une identité religieuse.
-16. [id=religiao_07] Les bâtiments publics, tels que les écoles et les tribunaux, ne devraient pas afficher de symboles religieux.
+16. [id=religiao_07] La neutralité religieuse devrait s'appliquer à toutes les religions de la même façon, y compris aux crèches de Noël dans les mairies.
 17. [id=religiao_09] Les décisions politiques ne devraient pas être fondées sur des croyances religieuses.
 18. [id=religiao_17] La religion ne devrait pas faire partie de l'éducation des jeunes enfants.
 19. [id=religiao_20] L'État devrait protéger la foi religieuse comme partie de l'identité nationale.
@@ -240,7 +240,7 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 6. [id=moral_01] Les couples de même sexe devraient avoir le même droit d'adopter des enfants que les autres couples.
 7. [id=moral_09] Je considère l'avortement en début de grossesse comme moralement acceptable.
 8. [id=moral_06] Le mariage ne devrait être reconnu qu'entre un homme et une femme.
-9. [id=moral_19] La nudité dans les films, l'art et sur les plages ne devrait pas être considérée comme offensante.
+9. [id=moral_19] La PMA devrait rester ouverte à toutes les femmes, y compris seules ou en couple de femmes.
 10. [id=moral_02] La famille traditionnelle devrait servir de modèle à la société.
 11. [id=moral_05] Je soutiens des mesures de discrimination positive dans l'accès à l'enseignement supérieur (Parcoursup, grandes écoles) pour réduire les inégalités sociales et territoriales.
 12. [id=moral_17] Les relations ouvertes et le polyamour devraient être aussi respectés que le mariage.
@@ -248,7 +248,7 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 14. [id=moral_11] Les adolescents devraient recevoir une éducation sur l'identité de genre.
 15. [id=moral_10] Je considère l'avortement comme moralement répréhensible.
 16. [id=moral_18] Prendre soin de la famille devrait être la principale priorité dans la vie d'une femme.
-17. [id=moral_16] Je considère l'usage de la pornographie comme moralement répréhensible.
+17. [id=moral_16] La GPA devrait rester interdite en France, y compris lorsqu'elle est pratiquée à l'étranger par des Français.
 18. [id=moral_14] Le langage neutre du point de vue du genre ne devrait pas être adopté par la société.
 19. [id=moral_08] Je m'oppose aux objectifs chiffrés de diversité ou aux quotas dans les concours de la fonction publique et les nominations aux hautes fonctions.
 20. [id=moral_20] Les parents devraient avoir le dernier mot dans l'éducation morale de leurs enfants.
@@ -258,13 +258,13 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 1. [id=tecnologia_01] La société devrait donner la priorité à l'innovation technologique et à l'industrialisation.
 2. [id=tecnologia_13] Je préfère la vie dans les grandes villes à la vie à la campagne.
 3. [id=tecnologia_19] Pour lutter contre le réchauffement climatique, je préfère privilégier les solutions technologiques plutôt que la réduction de la consommation.
-4. [id=tecnologia_12] L'exploitation minière dans les forêts protégées devrait être interdite, même avec une technologie à faible impact.
+4. [id=tecnologia_12] La France devrait sortir progressivement du nucléaire en misant sur la sobriété énergétique.
 5. [id=tecnologia_18] Je préfère une vie simple à la campagne à la vie dans les grandes villes.
 6. [id=tecnologia_10] La réduction de l'usage des ressources naturelles devrait primer dans la lutte contre le réchauffement climatique.
 7. [id=tecnologia_05] Les cultures génétiquement modifiées devraient continuer à être développées.
 8. [id=tecnologia_04] Les technologies qui altèrent le corps humain, l'esprit ou la reproduction devraient être restreintes.
 9. [id=tecnologia_16] Les dépenses d'exploration spatiale devraient être moins prioritaires que la protection de l'environnement sur Terre.
-10. [id=tecnologia_07] L'exploitation minière devrait être autorisée dans les forêts protégées, même avec un certain impact environnemental.
+10. [id=tecnologia_07] La France devrait construire de nouveaux réacteurs nucléaires (EPR2) pour décarboner son électricité.
 11. [id=tecnologia_08] Je préfère une nature préservée à une croissance industrielle accélérée.
 12. [id=tecnologia_03] Nous devrions étendre l'usage de l'IA et de l'automatisation, même si cela élimine de nombreuses professions.
 13. [id=tecnologia_15] Les implants cérébraux destinés à améliorer les capacités mentales des personnes en bonne santé devraient être autorisés.

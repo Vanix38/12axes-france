@@ -24,7 +24,7 @@ class AxisTensionServiceTest {
         return java.util.stream.IntStream.range(0, axes.size())
                 .mapToObj(i -> {
                     var axis = axes.get(i);
-                    double left = valores.get(i);
+                    double left = i < valores.size() ? valores.get(i) : 50.0;
                     return new AxisResult(
                             axis.id(), axis.label(), axis.leftPole(), axis.rightPole(),
                             left, 100.0 - left,

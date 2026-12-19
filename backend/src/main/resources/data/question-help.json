@@ -1845,5 +1845,105 @@
     "agreeExample": "Estados Unidos, onde 24% disseram que exoesqueletos que dão força extra aos trabalhadores seriam ruins para a sociedade (Pew, 2022).",
     "disagreeExample": "Estados Unidos, onde 33% disseram que seriam bons para a sociedade.",
     "note": "Mede só o aprimoramento de pessoas saudáveis, e não o uso médico. Quem aceita implantes só para tratar deficiência ou doença concorda com 'sou contra'."
+  },
+  {
+    "id": "europa_01",
+    "agree": "Ir rumo a uma federação europeia, com um Executivo europeu escolhido pelos cidadãos.",
+    "disagree": "Manter uma União de Estados soberanos, em que os governos nacionais decidem."
+  },
+  {
+    "id": "europa_02",
+    "agree": "Os franceses deveriam poder votar sobre um « Frexit ».",
+    "disagree": "A saída da União não deveria ir a referendo."
+  },
+  {
+    "id": "europa_03",
+    "agree": "Um país sozinho não deveria mais poder bloquear uma decisão europeia.",
+    "disagree": "Cada país deve manter direito de veto nas decisões importantes."
+  },
+  {
+    "id": "europa_04",
+    "agree": "Em caso de conflito, a lei francesa vence as regras da União.",
+    "disagree": "O direito europeu deve prevalecer, como preveem os tratados."
+  },
+  {
+    "id": "europa_05",
+    "agree": "A União teria impostos próprios, por exemplo sobre carbono ou gigantes digitais.",
+    "disagree": "Só os Estados deveriam poder cobrar impostos."
+  },
+  {
+    "id": "europa_06",
+    "agree": "Voltar ao franco ou a outra moeda nacional.",
+    "disagree": "Continuar na zona do euro."
+  },
+  {
+    "id": "europa_07",
+    "agree": "Criar um exército europeu comandado no nível da União.",
+    "disagree": "Manter exércitos nacionais, no máximo com cooperação."
+  },
+  {
+    "id": "europa_08",
+    "agree": "A arma nuclear francesa nunca deve ser compartilhada nem ficar sob controle europeu.",
+    "disagree": "A dissuasão francesa poderia proteger ou envolver os parceiros europeus."
+  },
+  {
+    "id": "europa_09",
+    "agree": "O Parlamento Europeu, eleito diretamente, deveria pesar mais que o Conselho dos governos.",
+    "disagree": "Os governos nacionais devem ter a última palavra na União."
+  },
+  {
+    "id": "europa_10",
+    "agree": "Restabelecer controles permanentes nas fronteiras francesas, mesmo fora de Schengen.",
+    "disagree": "Manter a livre circulação do espaço Schengen."
+  },
+  {
+    "id": "europa_11",
+    "agree": "A União define a política de asilo e divide os solicitantes entre os países.",
+    "disagree": "Cada país decide sozinho quem acolhe."
+  },
+  {
+    "id": "europa_12",
+    "agree": "A Comissão impõe regras demais aos Estados e seus eleitos.",
+    "disagree": "A Comissão tem um papel útil e seus poderes são justificados."
+  },
+  {
+    "id": "europa_13",
+    "agree": "A União pode tomar empréstimos em seu nome para financiar projetos comuns.",
+    "disagree": "Cada país deve se endividar sozinho, sem dívida comum."
+  },
+  {
+    "id": "europa_14",
+    "agree": "A França pode ignorar os limites de déficit e dívida fixados pela União.",
+    "disagree": "A França deve respeitar as regras orçamentárias comuns."
+  },
+  {
+    "id": "europa_15",
+    "agree": "Abrir a União a novos membros como a Ucrânia ou a Moldávia.",
+    "disagree": "Não ampliar mais a União a novos países."
+  },
+  {
+    "id": "europa_16",
+    "agree": "A França deveria poder bloquear sozinha um acordo como o do Mercosul.",
+    "disagree": "A política comercial é decidida em conjunto, mesmo se a França ficar em minoria."
+  },
+  {
+    "id": "europa_17",
+    "agree": "Sua identidade europeia pesa tanto quanto a francesa.",
+    "disagree": "Você se sente primeiro, ou só, francês."
+  },
+  {
+    "id": "europa_18",
+    "agree": "Reduzir a contribuição da França ao orçamento da União.",
+    "disagree": "Manter ou aumentar a contribuição francesa."
+  },
+  {
+    "id": "europa_19",
+    "agree": "Votar em listas comuns a toda a Europa nas eleições europeias.",
+    "disagree": "Manter listas nacionais para eleger os eurodeputados."
+  },
+  {
+    "id": "europa_20",
+    "agree": "Sair da Convenção Europeia de Direitos Humanos se as decisões atrapalharem a política francesa.",
+    "disagree": "Continuar submetido à Corte Europeia de Direitos Humanos."
   }
 ]

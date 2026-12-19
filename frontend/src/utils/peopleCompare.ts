@@ -4,7 +4,7 @@ import { parseShortResult } from './shortLinks';
 
 // Comparaison entre 2 à 4 personnes :
 // /compare/people?an=Vous&a=65,32,...&bn=Julia&b=40,51,...&cn=Paul&c=...
-// (a/b/c/d = % du pôle gauche des 12 axes, ordre RESULT_URL_KEYS ; ra/rb/… = religion, optionnel).
+// (a/b/c/d = % du pôle gauche des 13 axes, ordre RESULT_URL_KEYS ; ra/rb/… = religion, optionnel).
 export const PEOPLE_COMPARE_PATH = publicPath('/compare/people');
 export const MIN_PEOPLE = 2;
 export const MAX_PEOPLE = 4;
@@ -13,9 +13,19 @@ export const PEOPLE_SLOTS = ['a', 'b', 'c', 'd'] as const;
 
 // URL de resultado compartilhável: /results?est=65&rep=32.5&... (uma chave por eixo, valor = % do polo
 // esquerdo, na mesma ordem de axes.json e dos ids de HOME_AXES).
-export const RESULT_URL_KEYS = ['est', 'rep', 'pod', 'imi', 'dip', 'int', 'eco', 'con', 'com', 'rel', 'mor', 'tec'] as const;
+export const RESULT_URL_KEYS = ['est', 'rep', 'pod', 'imi', 'dip', 'int', 'eco', 'con', 'com', 'rel', 'mor', 'tec', 'eur'] as const;
 
-/** 12 axes × 3 chiffres (dixièmes de % : 36.3 → 363). */
+/** Nombre d'axes avant l'ajout de l'axe Europe : les liens de cette époque restent lisibles. */
+export const LEGACY_AXIS_COUNT = 12;
+
+/** Complète un vecteur à 12 valeurs (ancien lien) avec l'axe Europe au centre ; null si la taille ne colle pas. */
+export function withLegacyAxes(values: number[]): number[] | null {
+  if (values.length === RESULT_URL_KEYS.length) return values;
+  if (values.length === LEGACY_AXIS_COUNT) return [...values, ...Array(RESULT_URL_KEYS.length - LEGACY_AXIS_COUNT).fill(50)];
+  return null;
+}
+
+/** 13 axes × 3 chiffres (dixièmes de % : 36.3 → 363). Les anciens codes à 36 chiffres restent acceptés. */
 export const RESULT_CODE_LENGTH = RESULT_URL_KEYS.length * 3;
 
 export const MAX_NAME_LENGTH = 40;
@@ -63,14 +73,14 @@ export function encodeResultCode(values: number[]): string {
 /** Décode un code 36 chiffres (espaces / tirets ignorés). Null si invalide. */
 export function parseResultCode(raw: string): number[] | null {
   const digits = raw.replace(/\D/g, '');
-  if (digits.length !== RESULT_CODE_LENGTH) return null;
+  if (digits.length !== RESULT_CODE_LENGTH && digits.length !== LEGACY_AXIS_COUNT * 3) return null;
   const values: number[] = [];
-  for (let i = 0; i < RESULT_URL_KEYS.length; i += 1) {
+  for (let i = 0; i < digits.length / 3; i += 1) {
     const tenths = Number(digits.slice(i * 3, i * 3 + 3));
     if (!Number.isFinite(tenths) || tenths < 0 || tenths > 999) return null;
     values.push(tenths / 10);
   }
-  return values;
+  return withLegacyAxes(values);
 }
 
 /**
@@ -95,6 +105,13 @@ export function parseResultLink(raw: string): ResultLinkParse {
   const byKey = new Map<string, string>();
   params.forEach((value, key) => byKey.set(key.trim().toLowerCase(), value.trim()));
 
+  // Ancien lien sans l'axe Europe : on le place au centre.
+  const legacyKeys = RESULT_URL_KEYS.slice(LEGACY_AXIS_COUNT);
+  if (RESULT_URL_KEYS.slice(0, LEGACY_AXIS_COUNT).every((key) => byKey.get(key))) {
+    legacyKeys.forEach((key) => {
+      if (!byKey.get(key)) byKey.set(key, '50');
+    });
+  }
   const missing = RESULT_URL_KEYS.filter((key) => !byKey.get(key));
   // Link curto do QR do cartão (/r?v=70-80-…&r=c): os 12 valores num só parâmetro.
   if (missing.length === RESULT_URL_KEYS.length && byKey.has('v')) {
@@ -125,8 +142,8 @@ export interface PeopleCompareLink {
 const round1 = (value: number): number => Math.round(value * 10) / 10;
 
 function parseVector(raw: string | null): number[] | null {
-  const values = (raw ?? '').split(',').map((part) => Number(part));
-  if (values.length !== RESULT_URL_KEYS.length) return null;
+  const values = withLegacyAxes((raw ?? '').split(',').map((part) => Number(part)));
+  if (!values) return null;
   return values.every((value) => Number.isFinite(value) && value >= 0 && value <= 100) ? values : null;
 }
 

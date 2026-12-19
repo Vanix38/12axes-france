@@ -16,7 +16,7 @@ import { loadLastResult, saveLastResult, type LastResult } from './utils/lastRes
 import { parseShortResult, SHORT_RESULT_PATH } from './utils/shortLinks';
 import type { AnswerSet } from './utils/editAnswers';
 import { CHRISTIAN_DENOMINATIONS, parseReligion, type Religion } from './utils/religion';
-import { PEOPLE_COMPARE_PATH, RESULT_URL_KEYS } from './utils/peopleCompare';
+import { LEGACY_AXIS_COUNT, PEOPLE_COMPARE_PATH, RESULT_URL_KEYS } from './utils/peopleCompare';
 import {
   answeredCount as savedAnsweredCount,
   clearProgress,
@@ -90,7 +90,9 @@ function parseSharedResultUrl(): number[] | null {
     return null;
   }
   const params = new URLSearchParams(window.location.search);
-  const rawValues = AXIS_URL_KEYS.map((key) => params.get(key));
+  // Les liens d'avant l'axe Europe n'ont pas « eur » : il vaut alors 50.
+  const rawValues = AXIS_URL_KEYS.map((key, index) =>
+    params.get(key) ?? (index >= LEGACY_AXIS_COUNT && params.get(AXIS_URL_KEYS[0]) !== null ? '50' : null));
   if (rawValues.some((raw) => raw === null || raw.trim() === '')) {
     return null;
   }

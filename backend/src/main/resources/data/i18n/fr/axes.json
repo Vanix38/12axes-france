@@ -10,5 +10,6 @@
   { "id": "comercio", "label": "Commerce", "leftPole": "Protectionnisme", "rightPole": "Mondialisme" },
   { "id": "religiao", "label": "Religion", "leftPole": "Non religieux", "rightPole": "Religieux" },
   { "id": "moral", "label": "Morale", "leftPole": "Progressiste", "rightPole": "Traditionaliste" },
-  { "id": "tecnologia", "label": "Technologie", "leftPole": "Technologie", "rightPole": "Biologie" }
+  { "id": "tecnologia", "label": "Technologie", "leftPole": "Technologie", "rightPole": "Biologie" },
+  { "id": "europa", "label": "Europe", "leftPole": "Fédéraliste", "rightPole": "Souverainiste" }
 ]

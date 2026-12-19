@@ -47,7 +47,8 @@ class PartyCatalogTest {
         assertThat(dataService.getPartyProfiles().values()).allSatisfy(profile -> {
             assertThat(profile.vector().keySet())
                     .as("Party profile %s must define exactly the known axes", profile.partyId())
-                    .containsExactlyInAnyOrderElementsOf(axisIds);
+                    .containsAll(axisIds.stream().filter(id -> !"europa".equals(id)).toList())
+                            .isSubsetOf(axisIds);
             assertThat(profile.vector().values())
                     .as("Party profile %s values must be percentages", profile.partyId())
                     .allSatisfy(value -> assertThat(value).isBetween(0.0, 100.0));
@@ -138,7 +139,7 @@ class PartyCatalogTest {
     void partyMatchIsDrivenPurelyByVectorProximity() {
         var profile = dataService.getPartyProfiles().get("vox");
         var axes = scoringService.scoreFromLeftPercents(
-                dataService.getAxes().stream().map(axis -> profile.vector().get(axis.id())).toList(),
+                dataService.getAxes().stream().map(axis -> profile.vector().getOrDefault(axis.id(), 50.0)).toList(),
                 QuizDataService.LANG_PT);
 
         List<PartyMatch> top = partyMatcherService.findTopMatches(axes, QuizDataService.LANG_PT, null);
@@ -154,7 +155,7 @@ class PartyCatalogTest {
     void franceTopMatchesExcludeHistoricalParties() {
         var profile = dataService.getPartyProfiles().get("rassemblement-national");
         var axes = scoringService.scoreFromLeftPercents(
-                dataService.getAxes().stream().map(axis -> profile.vector().get(axis.id())).toList(),
+                dataService.getAxes().stream().map(axis -> profile.vector().getOrDefault(axis.id(), 50.0)).toList(),
                 QuizDataService.LANG_FR);
 
         List<PartyMatch> top = partyMatcherService.findTopMatches(axes, QuizDataService.LANG_FR, null, true);

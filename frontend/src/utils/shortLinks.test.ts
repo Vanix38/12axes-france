@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { qrModules } from './qrMatrix';
 import { compactCompareUrl, parseShortResult, PUBLIC_ORIGIN, shortResultQuery, shortResultUrl } from './shortLinks';
 
-const VALUES = [88.8, 13.8, 50, 87.5, 68.8, 41.3, 20, 30.25, 40, 66, 27.6, 88.9];
+const VALUES = [88.8, 13.8, 50, 87.5, 68.8, 41.3, 20, 30.25, 40, 66, 27.6, 88.9, 55];
 
 // Rasteriza a matriz do QR (com a margem de silêncio) e decodifica com o jsQR, como faria um leitor.
 function decode(modules: boolean[][]): string | null {
@@ -28,10 +28,10 @@ function decode(modules: boolean[][]): string | null {
 describe('link curto do resultado', () => {
   it('usa uma casa decimal só quando precisa e vai e volta', () => {
     const query = shortResultQuery(VALUES, 'catholic');
-    expect(query).toBe('v=88.8-13.8-50-87.5-68.8-41.3-20-30.3-40-66-27.6-88.9&r=c');
+    expect(query).toBe('v=88.8-13.8-50-87.5-68.8-41.3-20-30.3-40-66-27.6-88.9-55&r=c');
     const parsed = parseShortResult(`?${query}`);
     expect(parsed?.religion).toBe('catholic');
-    expect(parsed?.values).toEqual([88.8, 13.8, 50, 87.5, 68.8, 41.3, 20, 30.3, 40, 66, 27.6, 88.9]);
+    expect(parsed?.values).toEqual([88.8, 13.8, 50, 87.5, 68.8, 41.3, 20, 30.3, 40, 66, 27.6, 88.9, 55]);
   });
 
   it("n'inclut pas la langue (le français est la valeur par défaut)", () => {
@@ -49,11 +49,15 @@ describe('link curto do resultado', () => {
     expect(parseShortResult(`?v=${VALUES.join('-')}&r=z`)?.religion).toBeNull();
   });
 
+  it('lê os links antigos de 12 valores com o eixo Europa no centro', () => {
+    expect(parseShortResult(`?v=${VALUES.slice(0, 12).join('-')}`)?.values).toEqual([...VALUES.slice(0, 12), 50]);
+  });
+
   it('recusa links incompletos ou com valores fora de 0 a 100', () => {
     expect(parseShortResult('?v=1-2-3')).toBeNull();
     expect(parseShortResult('')).toBeNull();
-    expect(parseShortResult(`?v=${[...VALUES.slice(0, 11), 101].join('-')}`)).toBeNull();
-    expect(parseShortResult(`?v=${[...VALUES.slice(0, 11), 'x'].join('-')}`)).toBeNull();
+    expect(parseShortResult(`?v=${[...VALUES.slice(0, 12), 101].join('-')}`)).toBeNull();
+    expect(parseShortResult(`?v=${[...VALUES.slice(0, 12), 'x'].join('-')}`)).toBeNull();
   });
 });
 
@@ -75,7 +79,7 @@ describe('QR code do cartão', () => {
   });
 
   it('no pior caso (todos os eixos em 100, religião e inglês) o QR sobe só para 37x37', () => {
-    const url = shortResultUrl(Array(12).fill(100), 'protestant');
+    const url = shortResultUrl(Array(13).fill(100), 'protestant');
     expect(qrModules(url, 'L').length).toBeLessThanOrEqual(37);
     expect(decode(qrModules(url, 'L'))).toBe(url);
   });

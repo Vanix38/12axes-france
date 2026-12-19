@@ -82,5 +82,12 @@
   "tecnologia.balanced": "Você não pende com firmeza nem para a tecnologia nem para a natureza. Acolhe inovações úteis, protege o que é natural e costuma julgar cada novidade pelos seus benefícios e riscos concretos.",
   "tecnologia.right.inclinado": "Você tende a olhar com cautela as novas tecnologias e a valorizar o que é natural e humano. Aceita inovações que provaram ser seguras, mas prefere que a mudança seja lenta e sujeita a limites.",
   "tecnologia.right.forte": "Você prefere que a vida siga mais perto da natureza e dos ritmos humanos: desconfia de automação ampla, de intervenções no corpo e da dependência de máquinas, e quer limites claros para tecnologias que alteram a vida e o ambiente.",
-  "tecnologia.right.muito_forte": "Você defende a primazia da natureza e da biologia sobre a técnica: rejeita tecnologias que alterem o corpo humano ou o equilíbrio natural e vê a industrialização e a automação como ameaças à vida e à liberdade das pessoas."
+  "tecnologia.right.muito_forte": "Você defende a primazia da natureza e da biologia sobre a técnica: rejeita tecnologias que alterem o corpo humano ou o equilíbrio natural e vê a industrialização e a automação como ameaças à vida e à liberdade das pessoas.",
+  "europa.left.muito_forte": "Você quer uma Europa federal: um governo europeu eleito, impostos e exército comuns, e Estados que transferem o essencial da soberania à União.",
+  "europa.left.forte": "Você apoia claramente a integração europeia: mais decisões por maioria, um orçamento comum mais forte e políticas de asilo e defesa compartilhadas.",
+  "europa.left.inclinado": "Você tende a querer mais Europa: aceita compartilhar mais competências com a União, mantendo um papel para os Estados.",
+  "europa.balanced": "Você está dividido sobre a Europa: vê vantagens na União em alguns temas, mas quer que a França mantenha o controle de outros.",
+  "europa.right.inclinado": "Você tende à soberania nacional: fica na União, mas quer que a França retome o controle de temas-chave como fronteiras ou orçamento.",
+  "europa.right.forte": "Você é claramente soberanista: o direito e as decisões francesas devem prevalecer sobre os da União, mesmo desobedecendo aos tratados.",
+  "europa.right.muito_forte": "Você quer devolver à França toda a sua soberania: sair do euro, de Schengen e até da própria União Europeia."
 }

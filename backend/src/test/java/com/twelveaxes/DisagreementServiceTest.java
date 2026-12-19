@@ -86,7 +86,7 @@ class DisagreementServiceTest {
         List<Disagreement> result = disagreementService.compute(axes("pt"), "pt", null);
 
         assertThat(result).allSatisfy(disagreement -> {
-            assertThat(disagreement.axes()).hasSize(12);
+            assertThat(disagreement.axes()).hasSize(13);
             assertThat(disagreement.axes())
                     .extracting(divergence -> Math.abs(divergence.difference()))
                     .isSortedAccordingTo(Comparator.reverseOrder());

@@ -412,7 +412,7 @@ public class QuizDataService {
         int questionCount = normalizedVariant.equals(EXTREME_VARIANT)
                 ? data.questions().size()
                 : questionsPerAxis * data.axes().size();
-        String description = "Un quiz de " + questionCount + " questions pour estimer votre position sur les 12 axes politiques.";
+        String description = "Un quiz de " + questionCount + " questions pour estimer votre position sur les " + data.axes().size() + " axes politiques.";
         return new QuizPayload(
                 "12 Axes",
                 description,
