@@ -427,7 +427,7 @@
     "id": "poder_15",
     "agree": "Rétablir la peine capitale, abolie en 1981, pour certains crimes.",
     "disagree": "Maintenir l'abolition de la peine de mort.",
-    "agreeExample": "Les États-Unis, où plusieurs États l'appliquent.",
+    "agreeExample": "Le Japon, qui l'applique encore pour les meurtres les plus graves.",
     "disagreeExample": "La France depuis 1981 et l'interdiction inscrite dans la Constitution en 2007.",
     "note": "La question mesure jusqu'où l'État peut aller dans la punition."
   },
@@ -1104,7 +1104,7 @@
     "id": "controle_03",
     "agree": "La BCE devrait aussi viser l'emploi et financer des priorités politiques comme la transition, sous un mandat fixé par les élus.",
     "disagree": "La BCE doit garder un mandat centré sur la stabilité des prix, sans objectifs politiques supplémentaires.",
-    "agreeExample": "La Réserve fédérale américaine, dont le mandat inclut le plein emploi.",
+    "agreeExample": "La banque centrale américaine, dont le mandat inclut le plein emploi.",
     "disagreeExample": "Le mandat actuel de la BCE, centré sur une inflation proche de 2 %.",
     "note": "La question mesure si la politique monétaire doit servir des objectifs économiques choisis par les élus. Ceux qui veulent abolir la banque centrale ou sortir de l'euro doivent penser à la BCE tant qu'elle existe."
   },
@@ -1668,7 +1668,7 @@
     "agree": "Interdire la gestation pour autrui et en limiter les effets quand elle a lieu à l'étranger.",
     "disagree": "Autoriser ou encadrer la GPA.",
     "agreeExample": "L'interdiction actuelle en France.",
-    "disagreeExample": "Le Royaume-Uni ou certains États américains, qui l'autorisent.",
+    "disagreeExample": "Le Royaume-Uni ou le Canada, qui l'autorisent sous conditions.",
     "note": "La question mesure l'attachement à une vision traditionnelle de la filiation. Une opposition à la GPA par refus de la marchandisation du corps, venue de la gauche, est possible : ceux-là peuvent répondre selon leur conviction."
   },
   {
@@ -1859,5 +1859,106 @@
     "agreeExample": "France, où des sondages Ifop montrent une majorité méfiante envers des prothèses de performance pour personnes valides.",
     "disagreeExample": "Allemagne, où des entreprises testent des exosquelettes industriels pour réduire la pénibilité, distincts des « super-pouvoirs ».",
     "note": "Cela mesure seulement l'amélioration de personnes en bonne santé, pas l'usage médical. Ceux qui n'acceptent les implants que pour traiter un handicap ou une maladie sont d'accord avec « Je suis contre »."
+  },
+  {
+    "id": "europa_01",
+    "agree": "Aller vers une fédération européenne, avec un exécutif européen choisi par les citoyens.",
+    "disagree": "Garder une Union d'États souverains, où les gouvernements nationaux décident."
+  },
+  {
+    "id": "europa_02",
+    "agree": "Les Français devraient pouvoir voter sur un « Frexit ».",
+    "disagree": "La sortie de l'Union ne devrait pas être soumise à référendum."
+  },
+  {
+    "id": "europa_03",
+    "agree": "Un pays seul ne devrait plus pouvoir bloquer une décision européenne.",
+    "disagree": "Chaque pays doit garder un droit de veto sur les décisions importantes."
+  },
+  {
+    "id": "europa_04",
+    "agree": "En cas de conflit, la loi française l'emporte sur les règles de l'Union.",
+    "disagree": "Le droit européen doit primer, comme le prévoient les traités."
+  },
+  {
+    "id": "europa_05",
+    "agree": "L'Union aurait ses propres impôts, par exemple sur le carbone ou les géants du numérique.",
+    "disagree": "Seuls les États devraient pouvoir lever l'impôt."
+  },
+  {
+    "id": "europa_06",
+    "agree": "Revenir au franc ou à une autre monnaie nationale.",
+    "disagree": "Rester dans la zone euro."
+  },
+  {
+    "id": "europa_07",
+    "agree": "Créer une armée européenne commandée au niveau de l'Union.",
+    "disagree": "Garder des armées nationales, avec au plus des coopérations."
+  },
+  {
+    "id": "europa_08",
+    "agree": "L'arme nucléaire française ne doit jamais être partagée ou placée sous contrôle européen.",
+    "disagree": "La dissuasion française pourrait couvrir ou associer les partenaires européens."
+  },
+  {
+    "id": "europa_09",
+    "agree": "Le Parlement européen, élu directement, devrait peser plus que le Conseil des gouvernements.",
+    "disagree": "Les gouvernements nationaux doivent garder le dernier mot dans l'Union."
+  },
+  {
+    "id": "europa_10",
+    "agree": "Rétablir des contrôles permanents aux frontières françaises, même hors de Schengen.",
+    "disagree": "Garder la libre circulation de l'espace Schengen."
+  },
+  {
+    "id": "europa_11",
+    "agree": "L'Union fixe la politique d'asile et répartit les demandeurs entre les pays.",
+    "disagree": "Chaque pays décide seul de qui il accueille."
+  },
+  {
+    "id": "europa_12",
+    "agree": "La Commission impose trop de règles aux États et à leurs élus.",
+    "disagree": "La Commission joue un rôle utile et ses pouvoirs sont justifiés."
+  },
+  {
+    "id": "europa_13",
+    "agree": "L'Union peut emprunter en son nom pour financer des projets communs.",
+    "disagree": "Chaque pays doit s'endetter seul, sans dette commune."
+  },
+  {
+    "id": "europa_14",
+    "agree": "La France peut ignorer les limites de déficit et de dette fixées par l'Union.",
+    "disagree": "La France doit respecter les règles budgétaires communes."
+  },
+  {
+    "id": "europa_15",
+    "agree": "Ouvrir l'Union à de nouveaux membres comme l'Ukraine ou la Moldavie.",
+    "disagree": "Ne plus élargir l'Union à de nouveaux pays."
+  },
+  {
+    "id": "europa_16",
+    "agree": "La France devrait pouvoir bloquer seule un accord comme celui avec le Mercosur.",
+    "disagree": "La politique commerciale se décide en commun, même si la France est mise en minorité."
+  },
+  {
+    "id": "europa_17",
+    "agree": "Votre identité européenne compte autant que votre identité française.",
+    "disagree": "Vous vous sentez d'abord, ou seulement, français."
+  },
+  {
+    "id": "europa_18",
+    "agree": "Réduire la contribution de la France au budget de l'Union.",
+    "disagree": "Maintenir ou augmenter la contribution française."
+  },
+  {
+    "id": "europa_19",
+    "agree": "Voter pour des listes communes à toute l'Europe aux élections européennes.",
+    "disagree": "Garder des listes nationales pour élire les eurodéputés."
+  },
+  {
+    "id": "europa_20",
+    "agree": "Sortir de la Convention européenne des droits de l'homme si ses arrêts gênent la politique française.",
+    "disagree": "Rester soumis à la Cour européenne des droits de l'homme.",
+    "note": "La Cour européenne des droits de l'homme dépend du Conseil de l'Europe, pas de l'Union européenne. La question mesure l'attachement aux engagements européens face à la souveraineté nationale."
   }
 ]

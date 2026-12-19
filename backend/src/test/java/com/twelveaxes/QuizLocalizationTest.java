@@ -57,7 +57,7 @@ class QuizLocalizationTest {
 
     @Test
     void everyQuestionAndEntityIsServedInFrench() {
-        assertThat(dataService.getQuestionsForLang("fr")).hasSize(240);
+        assertThat(dataService.getQuestionsForLang("fr")).hasSize(260);
         assertThat(dataService.getQuestionsForLang("fr"))
                 .noneMatch(question -> question.text() == null || question.text().isBlank());
         assertThat(dataService.getQuestionsForLang("fr"))
@@ -67,7 +67,7 @@ class QuizLocalizationTest {
         assertThat(dataService.getQuestionsForLang("fr"))
                 .filteredOn(question -> "poder_09".equals(question.id()))
                 .singleElement()
-                .satisfies(question -> assertThat(question.text()).contains("gendarmerie"));
+                .satisfies(question -> assertThat(question.text()).contains("contrôles d'identité"));
         assertThat(dataService.getQuestionsForLang("fr"))
                 .filteredOn(question -> "moral_05".equals(question.id()))
                 .singleElement()
@@ -79,7 +79,7 @@ class QuizLocalizationTest {
         assertThat(dataService.getQuestionsForLang("fr"))
                 .filteredOn(question -> "religiao_07".equals(question.id()))
                 .singleElement()
-                .satisfies(question -> assertThat(question.text()).contains("ostensibles"));
+                .satisfies(question -> assertThat(question.text()).contains("crèches"));
         assertThat(dataService.getQuestionsForLang("fr"))
                 .filteredOn(question -> "intervencao_01".equals(question.id()))
                 .singleElement()

@@ -31,7 +31,7 @@ class DimensionMatcherServiceTest {
         return java.util.stream.IntStream.range(0, axes.size())
                 .mapToObj(i -> {
                     var axis = axes.get(i);
-                    double left = valores.get(i);
+                    double left = i < valores.size() ? valores.get(i) : 50.0;
                     return new AxisResult(
                             axis.id(), axis.label(), axis.leftPole(), axis.rightPole(),
                             left, 100.0 - left,
@@ -49,7 +49,7 @@ class DimensionMatcherServiceTest {
         assertThat(DimensionMatcherService.POLITICAL_AXES).containsExactly(
                 "estrutura", "representacao", "poder", "diplomacia", "imigracao",
                 "intervencao", "tecnologia", "controle", "comercio", "religiao",
-                "economia", "moral");
+                "economia", "moral", "europa");
         assertThat(DimensionMatcherService.SOCIAL_AXES).containsExactly(
                 "representacao", "moral", "religiao", "economia", "controle", "comercio",
                 "imigracao", "poder", "tecnologia");

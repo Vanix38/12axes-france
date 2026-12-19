@@ -92,17 +92,28 @@ public class ScoringService {
 
     // Reconstrói o resultado a partir de um vetor de leftPercent (um valor por
     // eixo, na ordem de axes.json) — usado pelas URLs de resultado compartilhado.
+    /** Nombre d'axes avant l'ajout de l'axe « europa ». */
+    static final int LEGACY_AXIS_COUNT = 12;
+
     public List<AxisResult> scoreFromLeftPercents(List<Double> leftPercents, String lang) {
         String normalizedLang = QuizDataService.normalizeLang(lang);
         List<Axis> axes = dataService.getAxes(normalizedLang);
-        if (leftPercents.size() != axes.size()) {
+        // Les liens partagés avant l'ajout de l'axe « europa » portent 12 valeurs :
+        // les axes manquants en fin de vecteur sont complétés au centre (50).
+        List<Double> values = new java.util.ArrayList<>(leftPercents);
+        if (values.size() >= LEGACY_AXIS_COUNT) {
+            while (values.size() < axes.size()) {
+                values.add(50.0);
+            }
+        }
+        if (values.size() != axes.size()) {
             throw new ResponseStatusException(
                     HttpStatus.BAD_REQUEST,
                     "Vetor de eixos inválido: esperados " + axes.size() + " valores"
             );
         }
         return java.util.stream.IntStream.range(0, axes.size())
-                .mapToObj(index -> buildAxisResult(axes.get(index), leftPercents.get(index), normalizedLang))
+                .mapToObj(index -> buildAxisResult(axes.get(index), values.get(index), normalizedLang))
                 .toList();
     }
 

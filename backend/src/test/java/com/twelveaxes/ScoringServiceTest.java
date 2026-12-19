@@ -28,8 +28,8 @@ class ScoringServiceTest {
         var questionsByAxis = questions.stream()
                 .collect(Collectors.groupingBy(question -> question.axisId(), Collectors.counting()));
 
-        assertThat(questions).hasSize(240);
-        assertThat(questionsByAxis).hasSize(12);
+        assertThat(questions).hasSize(260);
+        assertThat(questionsByAxis).hasSize(13);
         assertThat(questionsByAxis).allSatisfy((axisId, count) -> assertThat(count).isEqualTo(20));
     }
 
@@ -56,7 +56,7 @@ class ScoringServiceTest {
 
         var results = scoringService.score(new ResultRequest(answers));
 
-        assertThat(results).hasSize(12);
+        assertThat(results).hasSize(13);
         assertThat(results).allSatisfy(axis -> {
             assertThat(axis.leftPercent()).isEqualTo(50.0);
             assertThat(axis.rightPercent()).isEqualTo(50.0);
@@ -91,23 +91,23 @@ class ScoringServiceTest {
     void shortQuizPayloadHasCorrectQuestionsPerAxis() {
         var payload = dataService.getQuiz(QuizDataService.SHORT_VARIANT);
         assertThat(payload.questionsPerAxis()).isEqualTo(3);
-        assertThat(payload.questionCount()).isEqualTo(36);
-        assertThat(payload.questions()).hasSize(240);
+        assertThat(payload.questionCount()).isEqualTo(39);
+        assertThat(payload.questions()).hasSize(260);
     }
 
     @Test
     void extendedQuizPayloadHasCorrectQuestionsPerAxis() {
         var payload = dataService.getQuiz(QuizDataService.EXTENDED_VARIANT);
         assertThat(payload.questionsPerAxis()).isEqualTo(5);
-        assertThat(payload.questionCount()).isEqualTo(60);
-        assertThat(payload.questions()).hasSize(240);
+        assertThat(payload.questionCount()).isEqualTo(65);
+        assertThat(payload.questions()).hasSize(260);
     }
 
     @Test
     void extremeQuizPayloadUsesTheFullQuestionPool() {
         var payload = dataService.getQuiz(QuizDataService.EXTREME_VARIANT);
         assertThat(payload.questionsPerAxis()).isZero();
-        assertThat(payload.questionCount()).isEqualTo(240);
-        assertThat(payload.questions()).hasSize(240);
+        assertThat(payload.questionCount()).isEqualTo(260);
+        assertThat(payload.questions()).hasSize(260);
     }
 }

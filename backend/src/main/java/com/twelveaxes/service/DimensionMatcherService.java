@@ -35,7 +35,7 @@ public class DimensionMatcherService {
      */
     public static final List<String> POLITICAL_AXES = List.of(
             "estrutura", "representacao", "poder", "diplomacia", "imigracao",
-            "intervencao", "tecnologia", "controle", "comercio", "religiao", "economia", "moral");
+            "intervencao", "tecnologia", "controle", "comercio", "religiao", "economia", "moral", "europa");
 
     /** Costumes, fe, economia, imigracao, poder e tecnologia. */
     public static final List<String> SOCIAL_AXES = List.of("representacao", "moral", "religiao", "economia", "controle",

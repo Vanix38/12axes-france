@@ -21,7 +21,8 @@ public class ProfileMatchScorer {
             "comercio",
             "religiao",
             "moral",
-            "tecnologia"
+            "tecnologia",
+            "europa"
     );
 
     /**
@@ -81,6 +82,12 @@ public class ProfileMatchScorer {
             List<String> axisIds,
             Map<String, Double> axisWeights) {
         Map<String, Double> weights = axisWeights == null ? Map.of() : axisWeights;
+        // Un axe absent du profil cible (ex. « europa », ajouté après l'audit des
+        // profils) est ignoré plutôt que compté au centre, pour ne pas fausser le score.
+        List<String> scoredAxes = axisIds.stream().filter(targetVector::containsKey).toList();
+        if (!scoredAxes.isEmpty()) {
+            axisIds = scoredAxes;
+        }
         double axisSimilarity = axisSimilarity(userVector, targetVector, axisIds, weights);
         double directionSimilarity = directionSimilarity(userVector, targetVector, axisIds, weights);
         double magnitudeSimilarity = magnitudeSimilarity(userVector, targetVector, axisIds, weights);

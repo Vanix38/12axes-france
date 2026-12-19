@@ -80,12 +80,13 @@ class ProfileMatchScorerTest {
                 "poder", 100.0
         ));
 
-        double augment = 12 * ProfileMatchScorer.DIRECTION_AUGMENT_RADIUS * ProfileMatchScorer.DIRECTION_AUGMENT_RADIUS;
+        double augment = scorer.allAxisIds().size() * ProfileMatchScorer.DIRECTION_AUGMENT_RADIUS * ProfileMatchScorer.DIRECTION_AUGMENT_RADIUS;
         double targetNormSquared = 3 * 50.0 * 50.0;
         double direction = 50.0 + 50.0 * augment / Math.sqrt(augment * (targetNormSquared + augment));
         double outlierScore = 100.0 * (1.0 - Math.pow(
                 50.0 / ProfileMatchScorer.OUTLIER_FULL_SPREAD, ProfileMatchScorer.OUTLIER_EXPONENT));
-        double expected = expectedScore(75.0, direction, 75.0, outlierScore);
+        double axisCount = scorer.allAxisIds().size();
+        double expected = expectedScore(100.0 - 300.0 / axisCount, direction, 100.0 - 300.0 / axisCount, outlierScore);
         assertThat(scorer.compatibility(neutral, target)).isEqualTo(expected);
         assertThat(scorer.compatibility(target, neutral)).isEqualTo(expected);
     }

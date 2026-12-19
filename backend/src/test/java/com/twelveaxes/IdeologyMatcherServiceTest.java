@@ -50,7 +50,8 @@ class IdeologyMatcherServiceTest {
                 .allSatisfy(profile -> {
                     assertThat(profile.vector().keySet())
                             .as("Profile %s must define exactly the known axes", profile.ideologyId())
-                            .containsExactlyInAnyOrderElementsOf(axisIds);
+                            .containsAll(axisIds.stream().filter(id -> !"europa".equals(id)).toList())
+                            .isSubsetOf(axisIds);
                     assertThat(profile.vector().values())
                             .as("Profile %s values must be percentages", profile.ideologyId())
                             .allSatisfy(value -> assertThat(value).isBetween(0.0, 100.0));

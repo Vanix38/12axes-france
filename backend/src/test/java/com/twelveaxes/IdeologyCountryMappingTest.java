@@ -42,7 +42,8 @@ class IdeologyCountryMappingTest {
                 .allSatisfy(profile -> {
                     assertThat(profile.vector().keySet())
                             .as("Country profile %s must define exactly the known axes", profile.countryId())
-                            .containsExactlyInAnyOrderElementsOf(axisIds);
+                            .containsAll(axisIds.stream().filter(id -> !"europa".equals(id)).toList())
+                            .isSubsetOf(axisIds);
                     assertThat(profile.vector().values())
                             .as("Country profile %s values must be percentages", profile.countryId())
                             .allSatisfy(value -> assertThat(value).isBetween(0.0, 100.0));
