@@ -34,7 +34,7 @@ function toProfile(id: string, name: string, person: PersonResult, result: QuizR
       historical: false,
       initials: personInitials(name)
     },
-    vector: Object.fromEntries(HOME_AXES.map((axis, index) => [axis.id, person.values[index]])),
+    vector: Object.fromEntries(HOME_AXES.map((axis, index) => [axis.id, person.values[index] ?? 50])),
     nearest: {
       ideology: result.topMatch,
       country: result.topCountryMatch ?? null,

@@ -96,5 +96,13 @@ export const HOME_AXES: Axis[] = [
     rightPole: 'Biologia',
     leftColor: '#5376B0',
     rightColor: '#4E9020'
+  },
+  {
+    id: 'europa',
+    label: 'Europa',
+    leftPole: 'Federalista',
+    rightPole: 'Soberanista',
+    leftColor: '#1F4FA8',
+    rightColor: '#A8323A'
   }
 ];

@@ -14,12 +14,12 @@ import {
 } from './peopleCompare';
 import { parseReligionList } from './religion';
 
-const QUERY = 'est=65&rep=32.5&pod=10&imi=90&dip=50&int=0&eco=100&con=44&com=12&rel=70&mor=33&tec=51';
-const VALUES = [65, 32.5, 10, 90, 50, 0, 100, 44, 12, 70, 33, 51];
+const QUERY = 'est=65&rep=32.5&pod=10&imi=90&dip=50&int=0&eco=100&con=44&com=12&rel=70&mor=33&tec=51&eur=40';
+const VALUES = [65, 32.5, 10, 90, 50, 0, 100, 44, 12, 70, 33, 51, 40];
 const EXAMPLE_QUERY =
-  'est=36.3&rep=75.8&pod=60.5&imi=78.8&dip=38.8&int=46.8&eco=54.3&con=42.3&com=66.8&rel=95.5&mor=25&tec=43.8';
-const EXAMPLE_VALUES = [36.3, 75.8, 60.5, 78.8, 38.8, 46.8, 54.3, 42.3, 66.8, 95.5, 25, 43.8];
-const EXAMPLE_CODE = '363758605788388468543423668955250438';
+  'est=36.3&rep=75.8&pod=60.5&imi=78.8&dip=38.8&int=46.8&eco=54.3&con=42.3&com=66.8&rel=95.5&mor=25&tec=43.8&eur=61.2';
+const EXAMPLE_VALUES = [36.3, 75.8, 60.5, 78.8, 38.8, 46.8, 54.3, 42.3, 66.8, 95.5, 25, 43.8, 61.2];
+const EXAMPLE_CODE = '363758605788388468543423668955250438612';
 
 describe('parseResultLink', () => {
   it.each([
@@ -48,12 +48,12 @@ describe('parseResultLink', () => {
   });
 
   it('aceita o link curto do cartão (/r?v=...)', () => {
-    const short = 'v=65-32.5-10-90-50-0-100-44-12-70-33-51';
+    const short = 'v=65-32.5-10-90-50-0-100-44-12-70-33-51-40';
     expect(parseResultLink(`https://12axes.vercel.app/r?${short}`)).toEqual({ ok: true, values: VALUES, religion: null });
     expect(parseResultLink(`/r?${short}&r=c&l=en`)).toMatchObject({ ok: true, values: VALUES, religion: 'catholic' });
   });
 
-  it('aceita o code compact 36 chiffres', () => {
+  it('aceita o code compact 39 chiffres', () => {
     expect(encodeResultCode(EXAMPLE_VALUES)).toBe(EXAMPLE_CODE);
     expect(parseResultCode(EXAMPLE_CODE)).toEqual(EXAMPLE_VALUES);
     expect(parseResultLink(EXAMPLE_CODE)).toEqual({ ok: true, values: EXAMPLE_VALUES, religion: null });
@@ -68,8 +68,18 @@ describe('parseResultLink', () => {
 
   it('100 % dans le code devient 99.9 (3 chiffres)', () => {
     const coded = encodeResultCode(VALUES);
-    expect(coded).toHaveLength(36);
+    expect(coded).toHaveLength(39);
     expect(parseResultCode(coded)?.[6]).toBe(99.9);
+  });
+
+  it('lit les anciens liens à 12 axes en plaçant l’axe Europe au centre', () => {
+    const legacyQuery = QUERY.replace('&eur=40', '');
+    const legacyValues = [...VALUES.slice(0, 12), 50];
+    expect(parseResultLink(`/results?${legacyQuery}`)).toEqual({ ok: true, values: legacyValues, religion: null });
+    expect(parseResultLink('/r?v=65-32.5-10-90-50-0-100-44-12-70-33-51')).toMatchObject({ ok: true, values: legacyValues });
+    expect(parseResultCode(EXAMPLE_CODE.slice(0, 36))).toEqual([...EXAMPLE_VALUES.slice(0, 12), 50]);
+    expect(parsePeopleCompareUrl(`?a=${legacyValues.slice(0, 12).join(',')}&b=${VALUES.join(',')}`, ['A', 'B'])?.people[0].values)
+      .toEqual(legacyValues);
   });
 
   it('link curto incompleto é inválido', () => {
@@ -151,8 +161,10 @@ describe('pairCompatibility', () => {
 
   // Valores de referência calculados por ProfileMatchScorer.compatibility no backend.
   it('bate com a fórmula do backend', () => {
-    expect(pairCompatibility(VALUES, other)).toBe(42.7);
-    expect(pairCompatibility(VALUES, VALUES.map((value) => 100 - value))).toBe(36.4);
+    // Valeurs de référence calculées sur les 12 axes historiques.
+    const legacy = VALUES.slice(0, 12);
+    expect(pairCompatibility(legacy, other)).toBe(42.7);
+    expect(pairCompatibility(legacy, legacy.map((value) => 100 - value))).toBe(36.4);
   });
 
   it('é simétrica e fica entre 0 e 100', () => {

@@ -303,7 +303,9 @@ export const fr: Strings = {
     moral:
       'Évalue le progressisme culturel, les droits civils et le changement social face à la tradition, à la famille, aux coutumes et au conservatisme moral.',
     tecnologia:
-      'Mesure l’enthousiasme pour la technologie, l’IA, l’ingénierie génétique et le développement technique face à une prudence biologique, environnementale et préservationniste.'
+      'Mesure l’enthousiasme pour la technologie, l’IA, l’ingénierie génétique et le développement technique face à une prudence biologique, environnementale et préservationniste.',
+    europa:
+      'Mesure le souhait d’une Union européenne plus intégrée, voire fédérale (budget, armée, décisions à la majorité), face à la souveraineté nationale, au droit de veto et à la sortie de l’euro ou de l’Union.'
   },
   homeAxes: {
     estrutura: { label: 'Structure', leftPole: 'Décentralisé', rightPole: 'Centralisé' },
@@ -317,7 +319,8 @@ export const fr: Strings = {
     comercio: { label: 'Commerce', leftPole: 'Protectionnisme', rightPole: 'Mondialisme' },
     religiao: { label: 'Religion', leftPole: 'Non religieux', rightPole: 'Religieux' },
     moral: { label: 'Morale', leftPole: 'Progressiste', rightPole: 'Traditionaliste' },
-    tecnologia: { label: 'Technologie', leftPole: 'Technologie', rightPole: 'Biologie' }
+    tecnologia: { label: 'Technologie', leftPole: 'Technologie', rightPole: 'Biologie' },
+    europa: { label: 'Europe', leftPole: 'Fédéraliste', rightPole: 'Souverainiste' }
   },
   spectrumItems: [
     {

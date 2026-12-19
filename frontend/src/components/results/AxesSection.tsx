@@ -12,7 +12,8 @@ export const DISPLAY_ORDER = [
   'poder', 'comercio',
   'imigracao', 'religiao',
   'diplomacia', 'moral',
-  'intervencao', 'tecnologia'
+  'intervencao', 'tecnologia',
+  'europa'
 ];
 
 // Posicao na grade de duas colunas (desktop); no mobile vale a ordem original.
