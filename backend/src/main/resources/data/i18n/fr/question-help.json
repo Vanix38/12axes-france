@@ -316,11 +316,11 @@
   },
   {
     "id": "poder_01",
-    "agree": "La police utilise la force et des opérations musclées, comme des raids armés, pour reprendre des zones contrôlées par des groupes criminels.",
-    "disagree": "L'action de la police dans ces zones est plus retenue, s'appuyant davantage sur le renseignement et la prévention que sur la confrontation.",
-    "agreeExample": "El Salvador, sous état d'exception depuis mars 2022, qui suspend certaines garanties légales pour lutter contre les gangs.",
-    "disagreeExample": "Écosse, dont la police a créé en 2005 une unité qui traite la violence comme un problème de santé publique.",
-    "note": "La question mesure la fermeté de l'État contre le crime. Ceux qui veulent abolir la police d'État, ou la remplacer par une police communautaire ou privée, sont du côté du désaccord."
+    "agree": "Des opérations d'ampleur, avec fouilles et contrôles de masse, pour reprendre les points de deal.",
+    "disagree": "Éviter les contrôles généralisés et privilégier l'enquête ciblée ou la prévention.",
+    "agreeExample": "Les opérations « place nette » menées en 2024 à Marseille et ailleurs.",
+    "disagreeExample": "Les approches fondées sur l'enquête judiciaire et la prévention.",
+    "note": "La question mesure la place accordée à l'ordre face aux libertés individuelles."
   },
   {
     "id": "poder_02",
@@ -379,11 +379,11 @@
   },
   {
     "id": "poder_09",
-    "agree": "L'État renforce les contrôles, les saisies et les sanctions pénales contre la détention et le trafic illégaux d'armes à feu.",
-    "disagree": "Les contrôles et les peines pour armes illégales ne devraient pas être alourdis au-delà du cadre actuel.",
-    "agreeExample": "France, où la directive européenne « armes à feu » de 2017 a durci le marquage, la traçabilité et les contrôles en gendarmerie.",
-    "disagreeExample": "Pays où l'accent est mis sur la prévention sociale plutôt que sur le durcissement pénal, sans élargir les contrôles.",
-    "note": "La question porte sur la réponse sécuritaire de l'État (contrôles et répression du trafic), pas sur un « droit des civils à s'armer ». Ceux qui veulent moins d'État en général peuvent être en désaccord même s'ils condamnent les armes illégales."
+    "agree": "La police peut contrôler l'identité de n'importe qui, sans soupçon précis.",
+    "disagree": "Un contrôle d'identité doit reposer sur un motif précis et pouvoir être justifié.",
+    "agreeExample": "Les contrôles préventifs autorisés sur réquisition du procureur.",
+    "disagreeExample": "Les demandes de récépissé ou de motivation des contrôles.",
+    "note": "La question mesure l'équilibre entre pouvoirs de police et libertés."
   },
   {
     "id": "poder_10",
@@ -425,11 +425,11 @@
   },
   {
     "id": "poder_15",
-    "agree": "L'État peut exécuter des personnes qui commettent des crimes comme le viol et le meurtre.",
-    "disagree": "L'État n'applique pas la peine de mort.",
-    "agreeExample": "Japon, où le meurtre peut être puni de la pendaison.",
-    "disagreeExample": "Allemagne, dont la Loi fondamentale a aboli la peine de mort en 1949.",
-    "note": "Ceux qui sont durs contre le crime mais se méfient du pouvoir de l'État de tuer, comme beaucoup de libertariens, devraient penser à ce pouvoir et tendent à être en désaccord."
+    "agree": "Rétablir la peine capitale, abolie en 1981, pour certains crimes.",
+    "disagree": "Maintenir l'abolition de la peine de mort.",
+    "agreeExample": "Les États-Unis, où plusieurs États l'appliquent.",
+    "disagreeExample": "La France depuis 1981 et l'interdiction inscrite dans la Constitution en 2007.",
+    "note": "La question mesure jusqu'où l'État peut aller dans la punition."
   },
   {
     "id": "poder_16",
@@ -470,11 +470,11 @@
   },
   {
     "id": "imigracao_01",
-    "agree": "Ceux qui s'installent en France apprennent le français et respectent les principes républicains (laïcité, égalité).",
-    "disagree": "Ceux qui s'installent en France peuvent conserver leur langue et leurs coutumes sans devoir adopter les usages républicains.",
-    "agreeExample": "France, où le contrat d'intégration républicaine et les tests de langue conditionnent certains titres de séjour.",
-    "disagreeExample": "Canada, avec une politique officielle de multiculturalisme depuis 1971.",
-    "note": "La question mesure ce que l'on attend des personnes déjà présentes dans le pays, pas combien devraient entrer. Ceux qui soutiennent des frontières ouvertes mais attendent que les immigrés s'intègrent d'eux-mêmes sont d'accord."
+    "agree": "Les immigrés doivent adopter le mode de vie français, au-delà du respect des lois.",
+    "disagree": "Respecter les lois suffit : chacun garde ses usages dans la vie privée et sociale.",
+    "agreeExample": "Le Code civil, qui conditionne la naturalisation à l'assimilation à la communauté française.",
+    "disagreeExample": "Les modèles d'intégration qui n'exigent que le respect des lois.",
+    "note": "La question distingue l'assimilation de la simple intégration."
   },
   {
     "id": "imigracao_02",
@@ -547,11 +547,11 @@
   },
   {
     "id": "imigracao_11",
-    "agree": "Ceux qui immigrent sont tenus de s'adapter aux coutumes locales.",
-    "disagree": "Ceux qui immigrent ne sont pas tenus de s'adapter aux coutumes locales.",
-    "agreeExample": "Danemark, qui exige une poignée de main à la cérémonie de naturalisation.",
-    "disagreeExample": "Union européenne, où les citoyens d'un État membre peuvent s'installer dans un autre sans test d'intégration.",
-    "note": "La question mesure ce que l'on attend des personnes déjà présentes dans le pays, pas combien devraient entrer. Ceux qui attendent une adaptation mais pensent que l'État ne devrait forcer personne devraient penser à l'attente, pas à l'obligation légale."
+    "agree": "Naître en France ne devrait plus donner accès à la nationalité, ou seulement sous conditions strictes.",
+    "disagree": "Garder le droit du sol tel qu'il existe.",
+    "agreeExample": "La restriction du droit du sol à Mayotte votée en 2025.",
+    "disagreeExample": "Le régime actuel qui donne la nationalité à 18 ans aux enfants nés et élevés en France.",
+    "note": "La question mesure l'ouverture de la communauté nationale aux enfants d'immigrés."
   },
   {
     "id": "imigracao_12",
@@ -1039,11 +1039,11 @@
   },
   {
     "id": "economia_15",
-    "agree": "Les très grandes exploitations agricoles sont morcelées ou expropriées au profit de jeunes agriculteurs ou de la SAFER.",
-    "disagree": "Les grandes propriétés agricoles ne sont pas redistribuées par une réforme agraire.",
-    "agreeExample": "Japon, qui a acheté des terres aux propriétaires et les a vendues à leurs fermiers à partir de 1946.",
-    "disagreeExample": "France, où la SAFER intervient au cas par cas mais où il n'existe pas de réforme agraire généralisée.",
-    "note": "La question mesure l'appétit pour une redistribution foncière, pas la régulation environnementale des exploitations."
+    "agree": "Abaisser l'âge de départ, quitte à augmenter les cotisations ou les prélèvements.",
+    "disagree": "Garder ou relever l'âge de départ plutôt qu'augmenter les cotisations.",
+    "agreeExample": "Le retour à 60 ou 62 ans défendu par plusieurs partis après la réforme de 2023.",
+    "disagreeExample": "La réforme de 2023 qui porte l'âge légal à 64 ans.",
+    "note": "La question mesure la préférence pour un système public de retraite généreux financé collectivement."
   },
   {
     "id": "economia_16",
@@ -1102,19 +1102,19 @@
   },
   {
     "id": "controle_03",
-    "agree": "Le gouvernement élu commande la banque centrale et peut diriger la politique des taux d'intérêt et de la monnaie.",
-    "disagree": "La banque centrale agit en totale indépendance, sans recevoir d'ordres du gouvernement.",
-    "agreeExample": "Royaume-Uni avant 1997, lorsque le Trésor fixait les taux d'intérêt.",
-    "disagreeExample": "Royaume-Uni depuis 1997, où la Banque d'Angleterre fixe les taux de son propre chef.",
-    "note": "La question mesure si le gouvernement élu commande la banque centrale. Ceux qui veulent l'abolir pour laisser la monnaie au marché (anarcho-capitalistes) devraient penser seulement à qui la commande tant qu'elle existe, et être en désaccord. Ceux qui veulent l'abolir parce qu'ils rejettent à la fois l'État et le marché, comme les anarchistes, peuvent répondre Neutre."
+    "agree": "La BCE devrait aussi viser l'emploi et financer des priorités politiques comme la transition, sous un mandat fixé par les élus.",
+    "disagree": "La BCE doit garder un mandat centré sur la stabilité des prix, sans objectifs politiques supplémentaires.",
+    "agreeExample": "La Réserve fédérale américaine, dont le mandat inclut le plein emploi.",
+    "disagreeExample": "Le mandat actuel de la BCE, centré sur une inflation proche de 2 %.",
+    "note": "La question mesure si la politique monétaire doit servir des objectifs économiques choisis par les élus. Ceux qui veulent abolir la banque centrale ou sortir de l'euro doivent penser à la BCE tant qu'elle existe."
   },
   {
     "id": "controle_04",
-    "agree": "Les entreprises et les travailleurs fixent les conditions de travail entre eux, et le gouvernement intervient le moins possible.",
-    "disagree": "Le gouvernement fixe des règles pour les relations de travail, comme la durée du travail et les droits.",
-    "agreeExample": "Royaume-Uni, où la plupart des contrats de travail peuvent être rompus avec un préavis court sans motif économique obligatoire.",
-    "disagreeExample": "France, dont le code du travail fixe une semaine légale de 35 heures et encadre les licenciements.",
-    "note": "La question compare le gouvernement au marché. Ceux qui rejettent les deux, par exemple en favorisant une coordination volontaire entre les travailleurs eux-mêmes, peuvent répondre Neutre."
+    "agree": "Le temps de travail et sa rémunération se décident dans l'entreprise, sans plancher légal pour les heures supplémentaires.",
+    "disagree": "La loi doit garder une durée légale et une majoration obligatoire des heures supplémentaires.",
+    "agreeExample": "Les pays sans durée légale hebdomadaire, où tout se règle par contrat.",
+    "disagreeExample": "Les 35 heures avec majoration d'au moins 10 % des heures supplémentaires.",
+    "note": "La question mesure la place de la loi face à la négociation dans l'entreprise."
   },
   {
     "id": "controle_05",
@@ -1140,11 +1140,11 @@
   },
   {
     "id": "controle_08",
-    "agree": "Lorsqu'ils entrent en conflit, protéger les emplois passe avant d'augmenter le salaire minimum.",
-    "disagree": "Lorsqu'ils entrent en conflit, augmenter le salaire minimum passe avant de protéger les emplois.",
-    "agreeExample": "Suisse, dont les électeurs ont rejeté un salaire minimum national en 2014.",
-    "disagreeExample": "Allemagne, qui a relevé son salaire minimum à 12 euros de l'heure en 2022.",
-    "note": "Cela mesure la priorité en cas de conflit, pas si un salaire minimum devrait exister. Ceux qui pensent qu'il n'y a pas de conflit peuvent répondre Neutre."
+    "agree": "Une partie de la retraite de chacun viendrait d'une épargne placée sur les marchés.",
+    "disagree": "Les retraites doivent rester financées par les cotisations des actifs, sans capitalisation obligatoire.",
+    "agreeExample": "La Suède, où une partie des cotisations alimente des comptes individuels placés.",
+    "disagreeExample": "Le régime général français, fondé sur la répartition.",
+    "note": "La question mesure la place du marché dans le financement des retraites."
   },
   {
     "id": "controle_09",
@@ -1200,26 +1200,27 @@
   },
   {
     "id": "controle_16",
-    "agree": "La banque centrale fixe le taux d'intérêt de son propre chef, sans avoir besoin de l'approbation du gouvernement.",
-    "disagree": "Le gouvernement intervient dans le taux d'intérêt ou a le dernier mot sur celui-ci.",
-    "agreeExample": "Banque centrale européenne, qui par traité ne reçoit aucune instruction des gouvernements.",
-    "disagreeExample": "Nouvelle-Zélande avant 1989, lorsque le gouvernement dirigeait la politique monétaire.",
-    "note": "La question compare deux modèles de banque centrale : indépendante ou subordonnée au gouvernement. Ceux qui veulent abolir la banque centrale pour laisser la monnaie au marché (anarcho-capitalistes) rejettent le contrôle gouvernemental des taux et sont d'accord. Ceux qui veulent l'abolir parce qu'ils rejettent à la fois l'État et le marché, comme les anarchistes, peuvent répondre Neutre."
+    "agree": "La BCE décide seule de ses taux et de sa politique, sans recevoir d'ordres des États.",
+    "disagree": "Les gouvernements élus devraient pouvoir orienter ou contrôler les décisions de la BCE.",
+    "agreeExample": "Le traité de Maastricht, qui interdit à la BCE de recevoir des instructions des gouvernements.",
+    "disagreeExample": "Les propositions de placer la politique monétaire sous contrôle politique européen ou national.",
+    "note": "La question porte sur l'indépendance de la banque centrale. Ceux qui veulent supprimer toute banque centrale pour laisser la monnaie au marché peuvent être d'accord, puisqu'ils refusent surtout le contrôle de l'État."
   },
   {
     "id": "controle_17",
-    "agree": "Le gouvernement contrôle le taux de change, par exemple en achetant ou vendant de la monnaie, pour protéger l'économie nationale.",
-    "disagree": "Le marché fixe le taux de change, sans contrôle du gouvernement.",
-    "agreeExample": "Singapour, dont la banque centrale gère la monnaie par rapport à un panier d'autres.",
-    "disagreeExample": "Australie, qui laisse flotter son dollar depuis 1983."
+    "agree": "L'État fixe un plafond aux prix de l'électricité ou du gaz quand ils flambent, quitte à compenser les fournisseurs.",
+    "disagree": "Les prix de l'énergie doivent suivre le marché, avec au plus des aides ciblées aux ménages modestes.",
+    "agreeExample": "Le bouclier tarifaire français de 2022-2023 sur l'électricité et le gaz.",
+    "disagreeExample": "Les pays qui ont laissé les prix monter en ne versant que des chèques ciblés.",
+    "note": "La question mesure l'acceptation d'un contrôle direct des prix par l'État."
   },
   {
     "id": "controle_18",
-    "agree": "La banque centrale est abolie, et la monnaie et les taux d'intérêt sont fixés par le marché.",
-    "disagree": "La banque centrale continue d'exister.",
-    "agreeExample": "Panama, qui n'a pas de banque centrale et utilise le dollar américain.",
-    "disagreeExample": "Suède, dont la Riksbank, fondée en 1668, est la plus ancienne banque centrale encore en activité.",
-    "note": "Être en désaccord ici signifie accepter que la banque centrale existe, pas, en soi, vouloir que le gouvernement contrôle les taux d'intérêt. Être d'accord est la position de ceux qui veulent la monnaie et les taux entre les mains du marché (anarcho-capitalistes). Ceux qui veulent l'abolir parce qu'ils rejettent à la fois l'État et le marché, comme les anarchistes, n'acceptent pas de tout remettre au marché et peuvent répondre Neutre."
+    "agree": "Supprimer les monopoles, numerus clausus et tarifs fixés qui protègent ces professions.",
+    "disagree": "Garder ces règles qui encadrent le nombre, l'installation ou les tarifs de ces professions.",
+    "agreeExample": "La libéralisation des autocars et l'ouverture aux VTC.",
+    "disagreeExample": "Le monopole des pharmacies sur la vente de médicaments.",
+    "note": "La question mesure la confiance dans la concurrence plutôt que dans la réglementation des marchés."
   },
   {
     "id": "controle_19",
@@ -1433,11 +1434,11 @@
   },
   {
     "id": "religiao_07",
-    "agree": "Dans les écoles publiques et les services de l'État, les signes ou tenues religieux ostensibles sont interdits.",
-    "disagree": "Les agents ou élèves peuvent porter des signes religieux visibles dans les écoles publiques et services publics.",
-    "agreeExample": "France, dont la loi de 2004 interdit les signes religieux ostensibles à l'école publique.",
-    "disagreeExample": "Royaume-Uni, où de nombreuses écoles publiques autorisent le voile ou d'autres signes selon la direction.",
-    "note": "La question porte sur le rôle de l'État, pas sur votre foi personnelle : une personne religieuse qui défend un État neutre peut être d'accord."
+    "agree": "Aucun symbole religieux dans les bâtiments publics, qu'il soit chrétien, musulman ou autre.",
+    "disagree": "Les symboles chrétiens liés à la tradition française peuvent avoir leur place dans l'espace public.",
+    "agreeExample": "Les associations laïques qui contestent les crèches dans les mairies.",
+    "disagreeExample": "Les maires qui installent une crèche au nom de la tradition.",
+    "note": "La question mesure la laïcité comme principe appliqué à toutes les religions, et non comme opposition à une seule."
   },
   {
     "id": "religiao_08",
@@ -1664,11 +1665,11 @@
   },
   {
     "id": "moral_16",
-    "agree": "Pour moi, consommer de la pornographie est moralement mauvais.",
-    "disagree": "Pour moi, consommer de la pornographie n'est pas moralement mauvais.",
-    "agreeExample": "Indonésie, dont la loi de 2008 interdit la pornographie.",
-    "disagreeExample": "Japon, où produire et vendre de la pornographie pour adultes est légal.",
-    "note": "La question mesure ce que vous considérez comme moralement juste, pas si cela devrait être interdit par la loi."
+    "agree": "Interdire la gestation pour autrui et en limiter les effets quand elle a lieu à l'étranger.",
+    "disagree": "Autoriser ou encadrer la GPA.",
+    "agreeExample": "L'interdiction actuelle en France.",
+    "disagreeExample": "Le Royaume-Uni ou certains États américains, qui l'autorisent.",
+    "note": "La question mesure l'attachement à une vision traditionnelle de la filiation. Une opposition à la GPA par refus de la marchandisation du corps, venue de la gauche, est possible : ceux-là peuvent répondre selon leur conviction."
   },
   {
     "id": "moral_17",
@@ -1688,10 +1689,11 @@
   },
   {
     "id": "moral_19",
-    "agree": "La nudité dans les films, dans l'art et sur les plages ne devrait pas être vue comme offensante.",
-    "disagree": "La nudité dans les films, dans l'art et sur les plages peut être considérée comme offensante.",
-    "agreeExample": "Allemagne, avec sa culture du corps libre (FKK) et ses plages nudistes.",
-    "disagreeExample": "France, où le CSA (ARCOM) peut sanctionner les diffuseurs pour des contenus violant les règles de protection des mineurs."
+    "agree": "Garder l'accès à la PMA pour les femmes seules et les couples de femmes.",
+    "disagree": "Réserver la PMA aux couples formés d'un homme et d'une femme.",
+    "agreeExample": "La loi de bioéthique de 2021.",
+    "disagreeExample": "La règle d'avant 2021, qui réservait la PMA aux couples hétérosexuels infertiles.",
+    "note": "La question mesure l'ouverture à de nouvelles formes de famille."
   },
   {
     "id": "moral_20",
@@ -1750,11 +1752,11 @@
   },
   {
     "id": "tecnologia_07",
-    "agree": "L'exploitation minière peut être autorisée dans des forêts ou parcs protégés, même avec un certain impact environnemental.",
-    "disagree": "L'exploitation minière ne peut pas être autorisée dans des forêts ou parcs protégés, en raison de l'impact environnemental.",
-    "agreeExample": "France, où des projets de mines (lithium, or) en Guyane ou en métropole suscitent des débats sur les zones Natura 2000.",
-    "disagreeExample": "France, qui a classé de nouvelles réserves naturelles et renforcé l'interdiction d'extraire dans certains parcs nationaux.",
-    "note": "La question mesure si le développement économique peut avoir un impact sur la nature. Ceux qui soutiennent l'exploitation minière seulement avec propriété privée et responsabilité des dommages peuvent être d'accord."
+    "agree": "Lancer de nouveaux réacteurs pour produire une électricité abondante et peu carbonée.",
+    "disagree": "Ne pas construire de nouveaux réacteurs et miser sur d'autres solutions.",
+    "agreeExample": "Le programme de six EPR2 annoncé en 2022.",
+    "disagreeExample": "L'Allemagne, qui a fermé ses dernières centrales en 2023.",
+    "note": "La question mesure la confiance dans les grandes solutions technologiques face au climat."
   },
   {
     "id": "tecnologia_08",
@@ -1788,11 +1790,11 @@
   },
   {
     "id": "tecnologia_12",
-    "agree": "L'exploitation minière dans les forêts protégées devrait être interdite, même avec une technologie à faible impact.",
-    "disagree": "L'exploitation minière dans les forêts protégées peut être autorisée si elle utilise une technologie à faible impact.",
-    "agreeExample": "Costa Rica, qui a interdit les nouvelles mines métalliques à ciel ouvert en 2010.",
-    "disagreeExample": "France, où certains projets miniers en zones forestières avancent sous conditions strictes d'étude d'impact.",
-    "note": "Cela mesure si l'interdiction est absolue ou dépend de la technologie utilisée. Ceux qui acceptent l'exploitation sous des règles strictes ne sont pas d'accord."
+    "agree": "Fermer peu à peu les centrales et réduire la consommation d'énergie.",
+    "disagree": "Garder le nucléaire plutôt que compter sur une baisse de la consommation.",
+    "agreeExample": "La sortie du nucléaire allemande, accompagnée d'objectifs d'économies d'énergie.",
+    "disagreeExample": "La prolongation des réacteurs français au-delà de 40 ans.",
+    "note": "La question oppose la sobriété à la solution technologique. Ceux qui veulent sortir du nucléaire mais seulement par plus de technologie (renouvelables, stockage) sans baisse de consommation peuvent répondre Neutre."
   },
   {
     "id": "tecnologia_13",

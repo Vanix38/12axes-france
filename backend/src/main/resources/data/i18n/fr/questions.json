@@ -161,7 +161,7 @@
   },
   {
     "id": "poder_01",
-    "text": "Des opérations policières musclées devraient être menées contre la criminalité dans les zones contrôlées par des groupes criminels."
+    "text": "Les forces de l'ordre devraient mener des opérations massives contre le narcotrafic dans les quartiers touchés, même au prix de contrôles généralisés."
   },
   {
     "id": "poder_02",
@@ -193,7 +193,7 @@
   },
   {
     "id": "poder_09",
-    "text": "Les contrôles en gendarmerie, les saisies et les peines pour détention ou trafic illégal d'armes à feu devraient être renforcés pour lutter contre la criminalité armée."
+    "text": "Les contrôles d'identité devraient pouvoir être effectués sans motif particulier pour prévenir la délinquance."
   },
   {
     "id": "poder_10",
@@ -217,7 +217,7 @@
   },
   {
     "id": "poder_15",
-    "text": "La peine de mort devrait être instaurée pour des crimes tels que le viol et le meurtre."
+    "text": "La peine de mort devrait être rétablie pour les crimes les plus graves (terrorisme, meurtre d'enfant)."
   },
   {
     "id": "poder_16",
@@ -241,7 +241,7 @@
   },
   {
     "id": "imigracao_01",
-    "text": "Ceux qui s'installent en France devraient apprendre le français et respecter les principes républicains (laïcité, égalité, respect des lois)."
+    "text": "L'assimilation, c'est-à-dire adopter les mœurs et usages français, devrait être exigée des immigrés, et pas seulement le respect des lois."
   },
   {
     "id": "imigracao_02",
@@ -281,7 +281,7 @@
   },
   {
     "id": "imigracao_11",
-    "text": "L'adaptation aux valeurs républicaines (langue, laïcité, respect des lois) devrait être exigée de toute personne immigrée."
+    "text": "Le droit du sol devrait être supprimé ou fortement restreint."
   },
   {
     "id": "imigracao_12",
@@ -537,7 +537,7 @@
   },
   {
     "id": "economia_15",
-    "text": "La France devrait morceler ou exproprier les très grandes exploitations agricoles au profit de l'installation de jeunes agriculteurs."
+    "text": "L'âge légal de départ à la retraite devrait revenir à 62 ans ou moins, financé par des cotisations plus élevées."
   },
   {
     "id": "economia_16",
@@ -569,11 +569,11 @@
   },
   {
     "id": "controle_03",
-    "text": "La banque centrale devrait obéir au gouvernement élu, et non agir en totale indépendance."
+    "text": "La Banque centrale européenne devrait avoir pour mission le plein emploi et le financement de la transition écologique, pas seulement la stabilité des prix."
   },
   {
     "id": "controle_04",
-    "text": "Les entreprises devraient fixer les conditions d'emploi avec une ingérence minimale du gouvernement."
+    "text": "Les entreprises devraient pouvoir fixer la durée du travail au-delà des 35 heures par accord interne, sans majoration légale des heures supplémentaires."
   },
   {
     "id": "controle_05",
@@ -589,7 +589,7 @@
   },
   {
     "id": "controle_08",
-    "text": "La préservation des emplois devrait primer sur les hausses du salaire minimum."
+    "text": "Le système de retraite devrait inclure une part de capitalisation individuelle à côté de la répartition."
   },
   {
     "id": "controle_09",
@@ -621,15 +621,15 @@
   },
   {
     "id": "controle_16",
-    "text": "La banque centrale devrait fixer les taux d'intérêt sans avoir besoin de l'approbation du gouvernement."
+    "text": "L'indépendance de la Banque centrale européenne doit être préservée face aux pressions des gouvernements."
   },
   {
     "id": "controle_17",
-    "text": "Le gouvernement devrait pouvoir contrôler le taux de change pour protéger l'économie nationale."
+    "text": "L'État devrait pouvoir plafonner les prix de l'énergie (bouclier tarifaire) pour protéger les ménages et les entreprises."
   },
   {
     "id": "controle_18",
-    "text": "La banque centrale devrait être abolie, en laissant la monnaie et les taux d'intérêt au marché."
+    "text": "Les professions réglementées (pharmacies, notaires, taxis) devraient être pleinement ouvertes à la concurrence."
   },
   {
     "id": "controle_19",
@@ -745,7 +745,7 @@
   },
   {
     "id": "religiao_07",
-    "text": "Dans les écoles publiques et les services de l'État, les signes ou tenues religieux ostensibles ne devraient pas être autorisés."
+    "text": "La neutralité religieuse devrait s'appliquer à toutes les religions de la même façon, y compris aux crèches de Noël dans les mairies."
   },
   {
     "id": "religiao_08",
@@ -861,7 +861,7 @@
   },
   {
     "id": "moral_16",
-    "text": "Je considère l'usage de la pornographie comme moralement répréhensible."
+    "text": "La GPA devrait rester interdite en France, y compris lorsqu'elle est pratiquée à l'étranger par des Français."
   },
   {
     "id": "moral_17",
@@ -873,7 +873,7 @@
   },
   {
     "id": "moral_19",
-    "text": "La nudité dans les films, l'art et sur les plages ne devrait pas être considérée comme offensante."
+    "text": "La PMA devrait rester ouverte à toutes les femmes, y compris seules ou en couple de femmes."
   },
   {
     "id": "moral_20",
@@ -905,7 +905,7 @@
   },
   {
     "id": "tecnologia_07",
-    "text": "L'exploitation minière devrait être autorisée dans les forêts protégées, même avec un certain impact environnemental."
+    "text": "La France devrait construire de nouveaux réacteurs nucléaires (EPR2) pour décarboner son électricité."
   },
   {
     "id": "tecnologia_08",
@@ -925,7 +925,7 @@
   },
   {
     "id": "tecnologia_12",
-    "text": "L'exploitation minière dans les forêts protégées devrait être interdite, même avec une technologie à faible impact."
+    "text": "La France devrait sortir progressivement du nucléaire en misant sur la sobriété énergétique."
   },
   {
     "id": "tecnologia_13",
