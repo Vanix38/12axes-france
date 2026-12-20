@@ -70,14 +70,14 @@
       "poder_10": "DT",
       "poder_05": "CT",
       "poder_07": "CT",
-      "poder_09": "CT",
+      "poder_09": "C",
       "poder_08": "DT"
     }
   },
   "imigracao": {
     "personaBrief": "Singapura é uma sociedade multirracial planejada (chinesa, malaia, indiana, eurasiana) com harmonia inter-racial gerida ativamente pelo Estado, mas exige integração funcional e ordem social, com política de imigração seletiva e meritocrática para atrair talento e mão de obra.",
     "answers": {
-      "imigracao_09": "C",
+      "imigracao_09": "D",
       "imigracao_10": "C",
       "imigracao_06": "N",
       "imigracao_19": "D",
@@ -85,24 +85,24 @@
       "imigracao_15": "C",
       "imigracao_07": "C",
       "imigracao_20": "DT",
-      "imigracao_17": "DT",
+      "imigracao_17": "C",
       "imigracao_13": "C",
       "imigracao_11": "C",
       "imigracao_08": "N",
       "imigracao_02": "C",
-      "imigracao_18": "DT",
+      "imigracao_18": "CT",
       "imigracao_05": "D",
       "imigracao_03": "D",
-      "imigracao_01": "CT",
-      "imigracao_14": "D",
+      "imigracao_01": "D",
+      "imigracao_14": "C",
       "imigracao_16": "N",
-      "imigracao_12": "N"
+      "imigracao_12": "CT"
     }
   },
   "diplomacia": {
     "personaBrief": "Singapura pratica a doutrina da 'dissuasão do gafanhoto venenoso' (poisonous shrimp): pequena mas com serviço militar obrigatório e Forças Armadas tecnologicamente avançadas, priorizando dissuasão e diplomacia pragmática sobre confronto aberto.",
     "answers": {
-      "diplomacia_02": "C",
+      "diplomacia_02": "D",
       "diplomacia_08": "N",
       "diplomacia_15": "C",
       "diplomacia_19": "C",
@@ -115,7 +115,7 @@
       "diplomacia_07": "DT",
       "diplomacia_06": "C",
       "diplomacia_14": "N",
-      "diplomacia_20": "N",
+      "diplomacia_20": "D",
       "diplomacia_16": "C",
       "diplomacia_01": "CT",
       "diplomacia_04": "C",
@@ -163,7 +163,7 @@
       "economia_17": "C",
       "economia_12": "CT",
       "economia_04": "C",
-      "economia_11": "D",
+      "economia_11": "DT",
       "economia_18": "CT",
       "economia_15": "DT",
       "economia_20": "C",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "O modelo de Singapura combina livre mercado com planejamento estatal seletivo e eficiente: baixa tributação e regulação leve para negócios privados, mas o governo intervém diretamente em habitação, poupança compulsória (CPF) e indústrias estratégicas via empresas estatais.",
     "answers": {
-      "controle_05": "D",
+      "controle_05": "DT",
       "controle_20": "C",
       "controle_19": "D",
       "controle_14": "D",
@@ -188,14 +188,14 @@
       "controle_16": "C",
       "controle_10": "CT",
       "controle_06": "C",
-      "controle_08": "C",
+      "controle_08": "CT",
       "controle_13": "DT",
       "controle_01": "C",
       "controle_11": "C",
       "controle_03": "D",
       "controle_15": "N",
       "controle_12": "N",
-      "controle_18": "DT",
+      "controle_18": "C",
       "controle_09": "D"
     }
   },
@@ -236,15 +236,15 @@
       "religiao_12": "D",
       "religiao_15": "C",
       "religiao_18": "D",
-      "religiao_05": "N",
+      "religiao_05": "D",
       "religiao_01": "C",
       "religiao_14": "C",
       "religiao_06": "C",
       "religiao_16": "D",
       "religiao_08": "DT",
-      "religiao_07": "C",
+      "religiao_07": "D",
       "religiao_09": "C",
-      "religiao_17": "D",
+      "religiao_17": "C",
       "religiao_20": "N",
       "religiao_04": "D"
     }
@@ -260,7 +260,7 @@
       "moral_01": "D",
       "moral_09": "D",
       "moral_06": "C",
-      "moral_19": "D",
+      "moral_19": "DT",
       "moral_02": "C",
       "moral_05": "D",
       "moral_17": "DT",
@@ -268,7 +268,7 @@
       "moral_11": "D",
       "moral_10": "N",
       "moral_18": "N",
-      "moral_16": "C",
+      "moral_16": "CT",
       "moral_14": "C",
       "moral_08": "N",
       "moral_20": "C"
@@ -280,13 +280,13 @@
       "tecnologia_01": "CT",
       "tecnologia_13": "CT",
       "tecnologia_19": "C",
-      "tecnologia_12": "N",
+      "tecnologia_12": "D",
       "tecnologia_18": "D",
       "tecnologia_10": "C",
       "tecnologia_05": "C",
       "tecnologia_04": "D",
       "tecnologia_16": "D",
-      "tecnologia_07": "N",
+      "tecnologia_07": "C",
       "tecnologia_08": "D",
       "tecnologia_03": "C",
       "tecnologia_15": "C",
@@ -297,6 +297,31 @@
       "tecnologia_02": "DT",
       "tecnologia_14": "N",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Transposé à l'ASEAN, Singapour soutient une coopération régionale intergouvernementale et le libre-échange, mais refuse toute supranationalité, toute juridiction extérieure et tout partage de souveraineté sur ses frontières.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "DT",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "DT",
+      "europa_06": "C",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "DT",
+      "europa_10": "CT",
+      "europa_11": "DT",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "D",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "D",
+      "europa_18": "D",
+      "europa_19": "DT",
+      "europa_20": "C"
     }
   }
 }

@@ -64,7 +64,7 @@
       "poder_16": "DT",
       "poder_11": "CT",
       "poder_06": "DT",
-      "poder_01": "CT",
+      "poder_01": "C",
       "poder_19": "CT",
       "poder_04": "DT",
       "poder_10": "D",
@@ -77,7 +77,7 @@
   "imigracao": {
     "personaBrief": "O Catar depende massivamente de trabalhadores migrantes (maioria da população), mas exige forte assimilação aos costumes locais e não concede cidadania nem integração cultural plena aos estrangeiros.",
     "answers": {
-      "imigracao_09": "CT",
+      "imigracao_09": "C",
       "imigracao_10": "D",
       "imigracao_06": "D",
       "imigracao_19": "C",
@@ -85,24 +85,24 @@
       "imigracao_15": "C",
       "imigracao_07": "CT",
       "imigracao_20": "DT",
-      "imigracao_17": "C",
+      "imigracao_17": "D",
       "imigracao_13": "CT",
       "imigracao_11": "CT",
       "imigracao_08": "D",
       "imigracao_02": "D",
-      "imigracao_18": "DT",
+      "imigracao_18": "D",
       "imigracao_05": "C",
-      "imigracao_03": "C",
-      "imigracao_01": "CT",
-      "imigracao_14": "D",
+      "imigracao_03": "DT",
+      "imigracao_01": "C",
+      "imigracao_14": "CT",
       "imigracao_16": "N",
-      "imigracao_12": "N"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
     "personaBrief": "O Catar projeta poder por diplomacia, mediação e investimento em vez de força militar bruta, embora mantenha Forças Armadas modernas e hospede grande base americana como garantia de segurança.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "C",
       "diplomacia_08": "C",
       "diplomacia_15": "N",
       "diplomacia_19": "C",
@@ -165,7 +165,7 @@
       "economia_04": "D",
       "economia_11": "D",
       "economia_18": "CT",
-      "economia_15": "N",
+      "economia_15": "C",
       "economia_20": "D",
       "economia_01": "DT",
       "economia_10": "D",
@@ -177,25 +177,25 @@
   "controle": {
     "personaBrief": "O Estado catariano planeja diretamente setores estratégicos de energia e investimento soberano, ao mesmo tempo em que mantém ambiente de baixíssima tributação e forte liberdade para negócios privados fora do setor de hidrocarbonetos.",
     "answers": {
-      "controle_05": "D",
+      "controle_05": "DT",
       "controle_20": "N",
       "controle_19": "N",
       "controle_14": "D",
       "controle_07": "CT",
       "controle_04": "C",
       "controle_02": "C",
-      "controle_17": "C",
+      "controle_17": "CT",
       "controle_16": "D",
       "controle_10": "C",
       "controle_06": "C",
-      "controle_08": "N",
+      "controle_08": "D",
       "controle_13": "DT",
       "controle_01": "CT",
       "controle_15": "C",
       "controle_03": "C",
       "controle_11": "C",
       "controle_12": "N",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "C"
     }
   },
@@ -236,7 +236,7 @@
       "religiao_12": "CT",
       "religiao_15": "DT",
       "religiao_18": "CT",
-      "religiao_05": "DT",
+      "religiao_05": "D",
       "religiao_01": "DT",
       "religiao_14": "CT",
       "religiao_06": "CT",
@@ -286,7 +286,7 @@
       "tecnologia_05": "C",
       "tecnologia_04": "D",
       "tecnologia_16": "N",
-      "tecnologia_07": "C",
+      "tecnologia_07": "D",
       "tecnologia_08": "D",
       "tecnologia_03": "C",
       "tecnologia_15": "C",
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "N",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Transposto ao CCG, o Catar, marcado pelo bloqueio de 2017, defende soberania plena e cooperação apenas intergovernamental.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "D",
+      "europa_03": "DT",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "C",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "DT",
+      "europa_10": "C",
+      "europa_11": "DT",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "N",
+      "europa_16": "CT",
+      "europa_17": "D",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "C"
     }
   }
 }

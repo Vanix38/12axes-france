@@ -32,7 +32,7 @@
       "representacao_20": "C",
       "representacao_11": "D",
       "representacao_04": "C",
-      "representacao_03": "DT",
+      "representacao_03": "D",
       "representacao_08": "C",
       "representacao_12": "C",
       "representacao_17": "DT",
@@ -70,7 +70,7 @@
       "poder_10": "D",
       "poder_05": "C",
       "poder_07": "CT",
-      "poder_09": "C",
+      "poder_09": "CT",
       "poder_08": "DT"
     }
   },
@@ -87,22 +87,22 @@
       "imigracao_20": "DT",
       "imigracao_17": "D",
       "imigracao_13": "C",
-      "imigracao_11": "CT",
+      "imigracao_11": "C",
       "imigracao_08": "D",
       "imigracao_02": "D",
-      "imigracao_18": "DT",
+      "imigracao_18": "D",
       "imigracao_05": "C",
-      "imigracao_03": "C",
-      "imigracao_01": "CT",
-      "imigracao_14": "D",
+      "imigracao_03": "DT",
+      "imigracao_01": "C",
+      "imigracao_14": "CT",
       "imigracao_16": "D",
-      "imigracao_12": "N"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
     "personaBrief": "Sob sanções e cercado de rivais regionais, o Irã investe pesadamente em capacidade militar própria, mísseis e dissuasão, combinando retórica de resistência com apelos ocasionais à diplomacia quando conveniente.",
     "answers": {
-      "diplomacia_02": "N",
+      "diplomacia_02": "CT",
       "diplomacia_08": "D",
       "diplomacia_15": "C",
       "diplomacia_19": "CT",
@@ -115,7 +115,7 @@
       "diplomacia_07": "C",
       "diplomacia_06": "N",
       "diplomacia_14": "D",
-      "diplomacia_20": "D",
+      "diplomacia_20": "C",
       "diplomacia_16": "N",
       "diplomacia_01": "CT",
       "diplomacia_04": "D",
@@ -163,9 +163,9 @@
       "economia_17": "C",
       "economia_12": "N",
       "economia_04": "D",
-      "economia_11": "N",
+      "economia_11": "D",
       "economia_18": "N",
-      "economia_15": "N",
+      "economia_15": "C",
       "economia_20": "D",
       "economia_01": "N",
       "economia_10": "DT",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "O governo iraniano planeja e controla diretamente setores estratégicos (petróleo, energia, indústria pesada), subsidia preços essenciais e mantém o Banco Central subordinado às diretrizes políticas do Estado.",
     "answers": {
-      "controle_05": "C",
+      "controle_05": "D",
       "controle_20": "DT",
       "controle_19": "C",
       "controle_14": "D",
@@ -188,7 +188,7 @@
       "controle_16": "DT",
       "controle_10": "N",
       "controle_06": "N",
-      "controle_08": "N",
+      "controle_08": "D",
       "controle_13": "N",
       "controle_01": "CT",
       "controle_11": "C",
@@ -236,7 +236,7 @@
       "religiao_12": "CT",
       "religiao_15": "DT",
       "religiao_18": "CT",
-      "religiao_05": "D",
+      "religiao_05": "DT",
       "religiao_01": "DT",
       "religiao_14": "CT",
       "religiao_06": "CT",
@@ -244,7 +244,7 @@
       "religiao_08": "CT",
       "religiao_07": "DT",
       "religiao_09": "D",
-      "religiao_17": "D",
+      "religiao_17": "DT",
       "religiao_20": "CT",
       "religiao_04": "CT"
     }
@@ -268,7 +268,7 @@
       "moral_11": "DT",
       "moral_10": "CT",
       "moral_18": "CT",
-      "moral_16": "CT",
+      "moral_16": "D",
       "moral_14": "C",
       "moral_08": "N",
       "moral_20": "CT"
@@ -280,13 +280,13 @@
       "tecnologia_01": "C",
       "tecnologia_13": "N",
       "tecnologia_19": "C",
-      "tecnologia_12": "N",
+      "tecnologia_12": "DT",
       "tecnologia_18": "N",
       "tecnologia_10": "D",
       "tecnologia_05": "N",
       "tecnologia_04": "C",
       "tecnologia_16": "C",
-      "tecnologia_07": "C",
+      "tecnologia_07": "CT",
       "tecnologia_11": "N",
       "tecnologia_03": "N",
       "tecnologia_08": "N",
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "C",
       "tecnologia_17": "N"
+    }
+  },
+  "europa": {
+    "personaBrief": "Transposé à ses alliances (OCS, BRICS, OCE), l'Iran recherche des partenariats sans jamais céder de souveraineté et rejette toute juridiction internationale des droits de l'homme.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "D",
+      "europa_03": "DT",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "C",
+      "europa_07": "D",
+      "europa_08": "CT",
+      "europa_09": "DT",
+      "europa_10": "CT",
+      "europa_11": "DT",
+      "europa_12": "CT",
+      "europa_13": "D",
+      "europa_14": "CT",
+      "europa_15": "D",
+      "europa_16": "CT",
+      "europa_17": "DT",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "CT"
     }
   }
 }
