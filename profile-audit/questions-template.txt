@@ -30,7 +30,7 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 3. [id=representacao_20] Je préfère un régime autoritaire stable à une démocratie instable.
 4. [id=representacao_11] Les électeurs devraient pouvoir révoquer un mauvais responsable politique avant la fin de son mandat.
 5. [id=representacao_04] Je préfère que les décisions soient prises par un petit groupe de dirigeants plutôt que le pouvoir soit réparti entre plusieurs institutions.
-6. [id=representacao_03] L'opposition politique devrait avoir le droit de critiquer publiquement tout gouvernement.
+6. [id=representacao_03] Les députés devraient être élus à la proportionnelle intégrale.
 7. [id=representacao_08] Un dirigeant efficace devrait pouvoir rester au pouvoir sans faire face à des élections régulières.
 8. [id=representacao_12] Je préférerais un régime autoritaire à la démocratie s'il accélérait le développement de la France.
 9. [id=representacao_17] Je préférerais une société gouvernée par des assemblées populaires plutôt que par des dirigeants politiques.
@@ -38,7 +38,7 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 11. [id=representacao_13] Je préfère l'alternance du pouvoir entre les partis à un même groupe qui gouverne pendant des décennies.
 12. [id=representacao_09] Le peuple devrait pouvoir abroger des lois par référendum, sans passer par le pouvoir législatif.
 13. [id=representacao_02] En cas de crise grave, un dirigeant fort devrait pouvoir gouverner sans dépendre du pouvoir législatif.
-14. [id=representacao_15] Ceux qui gouvernent devraient avoir le consentement et l'approbation des personnes affectées par leurs décisions.
+14. [id=representacao_15] Le gouvernement ne devrait plus pouvoir faire adopter une loi sans vote grâce au 49.3.
 15. [id=representacao_19] Même un gouvernement élu à une très large majorité doit respecter tous les droits de l'opposition.
 16. [id=representacao_06] Un bon dirigeant ne devrait pas être soumis à une limitation du nombre de mandats.
 17. [id=representacao_16] Le droit de vote ne devrait pas être accordé à tous les adultes ; il devrait être restreint.
@@ -71,7 +71,7 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 
 ### Axe "imigracao" — assimilation culturelle exigée vs. multiculturalisme
 Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précisément, puis répondre aux 20 questions.
-1. [id=imigracao_09] Le pays devrait donner la préférence aux immigrants issus de cultures similaires à la sienne.
+1. [id=imigracao_09] Les enfants d'immigrés devraient d'abord apprendre la culture et l'histoire françaises, plutôt que celles de leurs parents.
 2. [id=imigracao_10] Les cultures apportées par les immigrants devraient avoir une place dans l'identité nationale d'un pays.
 3. [id=imigracao_06] Les immigrants ne devraient pas avoir à abandonner leurs coutumes pour bien vivre dans le pays.
 4. [id=imigracao_19] Les immigrants qui rejettent les coutumes locales devraient perdre le droit de rester dans le pays.
@@ -79,22 +79,22 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 6. [id=imigracao_15] Les quartiers dont les résidents immigrés restent culturellement isolés créent des problèmes pour le pays.
 7. [id=imigracao_07] Je préfère préserver les traditions nationales plutôt que d'accueillir des coutumes étrangères.
 8. [id=imigracao_20] Je préfère une identité de citoyen du monde à une identité nationale.
-9. [id=imigracao_17] L'immigration devrait être limitée afin de préserver la culture prédominante du pays.
+9. [id=imigracao_17] Le communautarisme devrait être combattu, même si cela restreint certaines pratiques religieuses ou culturelles.
 10. [id=imigracao_13] La maîtrise de la langue principale du pays devrait être une priorité de la politique d'immigration.
 11. [id=imigracao_11] Le droit du sol devrait être supprimé ou fortement restreint.
 12. [id=imigracao_08] La coexistence de différentes langues et cultures devrait être encouragée dans un pays.
 13. [id=imigracao_02] Une société multiculturelle devrait accueillir plusieurs langues dans la vie quotidienne.
-14. [id=imigracao_18] Les frontières devraient être ouvertes à toute personne pacifique.
+14. [id=imigracao_18] Les statistiques ethniques devraient être autorisées pour mesurer et combattre les discriminations.
 15. [id=imigracao_05] Un pays devrait refuser l'entrée aux immigrants qui rejettent les coutumes locales.
-16. [id=imigracao_03] Je soutiens la fermeture des frontières à l'immigration afin de préserver l'identité culturelle du pays.
+16. [id=imigracao_03] Le port du voile devrait être interdit à l'université et pour les usagers des services publics.
 17. [id=imigracao_01] L'assimilation, c'est-à-dire adopter les mœurs et usages français, devrait être exigée des immigrés, et pas seulement le respect des lois.
-18. [id=imigracao_14] Les immigrants ne devraient pas être jugés selon des coutumes attribuées à leur pays d'origine.
+18. [id=imigracao_14] Les mères qui accompagnent les sorties scolaires devraient pouvoir porter le voile.
 19. [id=imigracao_16] Les enfants d'immigrants devraient aussi pouvoir étudier dans la langue de leurs parents dans des écoles bilingues.
-20. [id=imigracao_12] La France devrait continuer à accueillir des immigrants provenant de pays confrontés à de graves crises.
+20. [id=imigracao_12] L'État devrait soutenir les associations qui aident chaque communauté à faire vivre sa langue et sa culture.
 
 ### Axe "diplomacia" — militarisme / force armée vs. pacifisme / diplomatie
 Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précisément, puis répondre aux 20 questions.
-1. [id=diplomacia_02] La négociation et la diplomatie doivent avoir été épuisées avant toute action militaire.
+1. [id=diplomacia_02] La France devrait cesser de livrer des armes à l'Ukraine pour favoriser une négociation.
 2. [id=diplomacia_08] Le pays devrait réduire ses dépenses militaires.
 3. [id=diplomacia_15] La France devrait développer des armes autonomes létales.
 4. [id=diplomacia_19] Le pays devrait menacer d'une réponse militaire dévastatrice pour dissuader les attaques.
@@ -107,7 +107,7 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 11. [id=diplomacia_07] La France devrait développer des armes nucléaires.
 12. [id=diplomacia_06] Le pays devrait rechercher des accords diplomatiques même s'il doit faire des concessions à ses adversaires.
 13. [id=diplomacia_14] La France devrait soutenir les tribunaux internationaux pour crimes de guerre, même lorsque des alliés sont jugés.
-14. [id=diplomacia_20] Les Nations Unies devraient pouvoir servir de médiateur dans les conflits avant toute action militaire.
+14. [id=diplomacia_20] La France devrait signer le traité d'interdiction des armes nucléaires.
 15. [id=diplomacia_16] La France devrait dialoguer même avec des régimes hostiles avant de menacer une action militaire.
 16. [id=diplomacia_01] Un pays devrait maintenir des forces armées fortes pour obtenir le respect à l'étranger.
 17. [id=diplomacia_04] Je préfère éviter la guerre même lorsqu'elle pourrait profiter à la France.
@@ -151,7 +151,7 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 9. [id=economia_17] Les banques publiques devraient continuer à financer le développement du pays.
 10. [id=economia_12] La sécurité de l'emploi à vie des agents publics devrait être limitée ou supprimée.
 11. [id=economia_04] Les soins de santé devraient être assurés principalement par des entreprises privées.
-12. [id=economia_11] L'État devrait garantir un revenu minimum à chaque citoyen dans le besoin.
+12. [id=economia_11] Les droits de succession devraient être fortement relevés sur les gros héritages.
 13. [id=economia_18] La propriété privée doit être respectée même lorsqu'elle génère une grande inégalité.
 14. [id=economia_15] L'âge légal de départ à la retraite devrait revenir à 62 ans ou moins, financé par des cotisations plus élevées.
 15. [id=economia_20] Les entreprises privées devraient avoir la priorité dans la gestion des services publics.
@@ -163,7 +163,7 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 
 ### Axe "controle" — planification et direction étatique de l'économie vs. libre marché
 Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précisément, puis répondre aux 20 questions.
-1. [id=controle_05] Les personnes les plus riches devraient payer plus d'impôts pour financer les programmes publics.
+1. [id=controle_05] L'impôt sur la fortune (ISF) devrait être rétabli.
 2. [id=controle_20] Les gens devraient pouvoir envoyer leur argent à l'étranger sans demander l'autorisation du gouvernement.
 3. [id=controle_19] Je préfère un salaire minimum légal à la libre négociation salariale.
 4. [id=controle_14] L'État devrait éviter de nouvelles réglementations sur l'activité économique.
@@ -212,13 +212,13 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 1. [id=religiao_02] La foi devrait guider mes choix moraux et politiques.
 2. [id=religiao_11] Je préfère une société sans religion à une société religieuse.
 3. [id=religiao_19] La morale publique devrait être fondée sur des principes qui ne dépendent pas de la croyance en Dieu.
-4. [id=religiao_03] Les lois devraient être neutres et ne pas suivre les valeurs d'aucune religion.
-5. [id=religiao_10] Les traditions religieuses devraient être transmises aux générations futures.
+4. [id=religiao_03] La laïcité veut dire que l'État ne favorise aucune religion, pas même le catholicisme qui a façonné l'histoire de la France.
+5. [id=religiao_10] Les responsables religieux devraient être consultés sur les lois de bioéthique (fin de vie, PMA).
 6. [id=religiao_13] Les fêtes religieuses ne devraient pas être des jours fériés nationaux.
 7. [id=religiao_12] La société devrait laisser davantage de place à la foi religieuse.
 8. [id=religiao_15] Le mot « Dieu » ne devrait pas apparaître dans la constitution.
 9. [id=religiao_18] Lorsqu'une loi entre en conflit avec ma foi religieuse, je devrais suivre ma foi.
-10. [id=religiao_05] Les églises et les temples devraient payer des impôts comme toute autre organisation.
+10. [id=religiao_05] Les écoles privées catholiques sous contrat ne devraient plus être financées par l'État.
 11. [id=religiao_01] La religion est une affaire personnelle et ne devrait pas influencer les politiques publiques.
 12. [id=religiao_14] Le mariage devrait être reconnu comme une institution religieuse.
 13. [id=religiao_06] La pratique religieuse devrait être encouragée dans la vie communautaire.
@@ -226,7 +226,7 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 15. [id=religiao_08] La France devrait adopter officiellement une identité religieuse.
 16. [id=religiao_07] La neutralité religieuse devrait s'appliquer à toutes les religions de la même façon, y compris aux crèches de Noël dans les mairies.
 17. [id=religiao_09] Les décisions politiques ne devraient pas être fondées sur des croyances religieuses.
-18. [id=religiao_17] La religion ne devrait pas faire partie de l'éducation des jeunes enfants.
+18. [id=religiao_17] Le régime d'Alsace-Moselle (cultes payés par l'État, cours de religion à l'école) devrait être supprimé.
 19. [id=religiao_20] L'État devrait protéger la foi religieuse comme partie de l'identité nationale.
 20. [id=religiao_04] Les lois du pays devraient refléter les valeurs de la religion majoritaire.
 

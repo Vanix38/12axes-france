@@ -231,10 +231,10 @@
   },
   {
     "id": "onu",
-    "term": "Nations Unies",
-    "definition": "Une organisation qui réunit presque tous les pays pour travailler à la paix, aux droits humains et à la coopération.",
+    "term": "Traité d'interdiction des armes nucléaires",
+    "definition": "Traité de l'ONU adopté en 2017 qui interdit de fabriquer, détenir ou utiliser des armes nucléaires. Les puissances nucléaires ne l'ont pas signé.",
     "match": [
-      "Nations Unies"
+      "traité d'interdiction des armes nucléaires"
     ]
   },
   {
@@ -340,10 +340,10 @@
   },
   {
     "id": "renda_basica",
-    "term": "Revenu minimum",
-    "definition": "Somme que l'État verse régulièrement aux personnes dans le besoin pour garantir un niveau de vie de base.",
+    "term": "Proportionnelle",
+    "definition": "Mode de scrutin où chaque parti obtient un nombre de sièges proportionnel à son nombre de voix.",
     "match": [
-      "revenu minimum"
+      "proportionnelle intégrale"
     ]
   },
   {
