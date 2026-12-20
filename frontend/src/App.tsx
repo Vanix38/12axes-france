@@ -3,7 +3,7 @@ import { pickReplacement, replacementCandidates, selectAllQuestionsBalanced, sel
 import { HOME_AXES } from './data/homeAxes';
 import type { ExampleResult } from './data/exampleResult';
 import { t } from './i18n';
-import { fetchQuiz, fetchSharedResult, submitResults } from './services/quizApi';
+import { apiErrorMessage, fetchQuiz, fetchSharedResult, submitResults } from './services/quizApi';
 import type { AnswerValue, ArchetypeQuestion, QuizPayload, QuizResult, QuizVariant } from './types/quiz';
 import { HomeScreen } from './components/editorial/HomeScreen';
 import { VariantScreen } from './components/editorial/VariantScreen';
@@ -16,7 +16,7 @@ import { loadLastResult, saveLastResult, type LastResult } from './utils/lastRes
 import { parseShortResult, SHORT_RESULT_PATH } from './utils/shortLinks';
 import type { AnswerSet } from './utils/editAnswers';
 import { CHRISTIAN_DENOMINATIONS, parseReligion, type Religion } from './utils/religion';
-import { LEGACY_AXIS_COUNT, PEOPLE_COMPARE_PATH, RESULT_URL_KEYS } from './utils/peopleCompare';
+import { LEGACY_AXIS_COUNT, PEOPLE_COMPARE_ROUTE, RESULT_URL_KEYS } from './utils/peopleCompare';
 import {
   answeredCount as savedAnsweredCount,
   clearProgress,
@@ -63,7 +63,9 @@ const INITIAL_VARIANT: QuizVariant = FULL_MODE ? 'extreme' : 'short';
 const COMPARE_MODE = typeof window !== 'undefined' && ['/compare'].includes(appPathname());
 
 // /compare/people: duas pessoas pelo link do resultado de cada uma (vetores na própria URL).
-const COMPARE_PEOPLE_MODE = typeof window !== 'undefined' && appPathname() === PEOPLE_COMPARE_PATH;
+// appPathname() retire le préfixe GitHub Pages (/12axes-france) : on compare donc à la route nue, sinon la page
+// de comparaison retombait sur l'accueil une fois déployée sous /12axes-france/.
+const COMPARE_PEOPLE_MODE = typeof window !== 'undefined' && appPathname() === PEOPLE_COMPARE_ROUTE;
 
 const ComparePeoplePage = lazy(() =>
   import('./components/compare/ComparePeoplePage').then((module) => ({ default: module.ComparePeoplePage }))
@@ -291,7 +293,7 @@ function MainApp() {
           setIsSharedView(true);
           setScreen('results');
         })
-        .catch((err: Error) => setError(err.message))
+        .catch((err: unknown) => setError(apiErrorMessage(err, t.errCalc)))
         .finally(() => setIsLoading(false));
       return;
     }
@@ -317,7 +319,7 @@ function MainApp() {
         setQuiz(buildQuizForVariant(payload, INITIAL_VARIANT));
         setScreen('quiz');
       })
-      .catch((err: Error) => setError(err.message && err.message !== 'Failed to fetch' ? err.message : t.errLoadQuiz))
+      .catch((err: unknown) => setError(apiErrorMessage(err, t.errLoadQuiz)))
       .finally(() => setIsLoading(false));
   }, []);
 
@@ -475,8 +477,10 @@ function MainApp() {
       setQuiz(buildQuizForVariant(nextQuiz, variant));
       setScreen('quiz');
     } catch (err) {
-      const msg = err instanceof Error ? err.message : '';
-      setError(msg && msg !== 'Failed to fetch' ? msg : t.errLoadQuiz);
+      setError(apiErrorMessage(err, t.errLoadQuiz));
+      // Lancé depuis l'accueil, un échec laissait la personne sur l'accueil, avec l'erreur dans un bandeau facile à
+      // rater : on ouvre le choix de version, qui affiche l'erreur à côté des boutons pour réessayer.
+      setScreen('variant');
     } finally {
       setIsLoading(false);
     }
@@ -527,8 +531,7 @@ function MainApp() {
       applyProgress(restored, savedProgress);
       setSavedProgress(null);
     } catch (err) {
-      const msg = err instanceof Error ? err.message : '';
-      setError(msg && msg !== 'Failed to fetch' ? msg : t.errLoadQuiz);
+      setError(apiErrorMessage(err, t.errLoadQuiz));
     } finally {
       setIsLoading(false);
     }
@@ -775,7 +778,7 @@ function MainApp() {
       closeEditAnswers();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } catch (err) {
-      setEditError(err instanceof Error ? err.message : t.errCalc);
+      setEditError(apiErrorMessage(err, t.errCalc));
     } finally {
       setIsSavingEdit(false);
     }
@@ -816,7 +819,7 @@ function MainApp() {
       });
       setScreen('results');
     } catch (err) {
-      setError(err instanceof Error ? err.message : t.errCalc);
+      setError(apiErrorMessage(err, t.errCalc));
     } finally {
       setIsSubmitting(false);
     }

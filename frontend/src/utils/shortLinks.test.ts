@@ -65,16 +65,16 @@ describe('QR code do cartão', () => {
   it('o link curto do resultado cabe num QR pequeno e é lido de volta', () => {
     const url = shortResultUrl(VALUES, 'catholic');
     expect(url.startsWith(`${PUBLIC_ORIGIN}/r?v=`)).toBe(true);
-    expect(url.length).toBeLessThan(100);
+    expect(url.length).toBeLessThan(110);
     const modules = qrModules(url);
     expect(modules.length).toBeLessThanOrEqual(41);
     expect(decode(modules)).toBe(url);
   });
 
-  it('com religião e inglês o link curto típico ainda cabe num QR de 33x33', () => {
+  it('com religião o link curto típico cabe num QR de 37x37 (endereço GitHub Pages mais longo)', () => {
     const url = shortResultUrl(VALUES.map(Math.round), 'protestant');
-    expect(url.length).toBeLessThanOrEqual(78);
-    expect(qrModules(url, 'L').length).toBe(33);
+    expect(url.length).toBeLessThanOrEqual(86);
+    expect(qrModules(url, 'L').length).toBe(37);
     expect(decode(qrModules(url, 'L'))).toBe(url);
   });
 
@@ -84,10 +84,10 @@ describe('QR code do cartão', () => {
     expect(decode(qrModules(url, 'L'))).toBe(url);
   });
 
-  it('com valores inteiros e nível L o QR do resultado cai para 33x33 e continua legível', () => {
+  it('com valores inteiros e nível L o QR do resultado fica em 37x37 e continua legível', () => {
     const url = shortResultUrl(VALUES.map(Math.round), null);
     const modules = qrModules(url, 'L');
-    expect(modules.length).toBe(33);
+    expect(modules.length).toBe(37);
     expect(decode(modules)).toBe(url);
   });
 

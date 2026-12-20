@@ -246,7 +246,7 @@ export const fr: Strings = {
   peopleShare: 'Partager la comparaison',
   shareCompareLabel: 'COMPARAISON',
   shareCompareFilePrefix: '12axes-comparaison',
-  shareCompareTitle: (percent) => `Notre compatibilité politique : ${percent}% | 12axes.vercel.app`,
+  shareCompareTitle: (percent) => `Notre compatibilité politique : ${percent}% | vanix38.github.io/12axes-france`,
   shareCompareMessage: (other, percent, mine, theirs, url) =>
     `J'ai comparé mon profil politique avec celui ${de(other)} sur le quiz politique 12 Axes !\n\n` +
     `🤝 Compatibilité entre nous : ${percent}%\n\n` +
@@ -530,8 +530,8 @@ export const fr: Strings = {
   seeResult: 'Voir les résultats',
   archetypeSkip: 'Passer',
   errMissingAnswer: 'Vous devez encore répondre à cette question avant de voir le résultat.',
-  errLoadQuiz: 'Impossible de charger le quiz.',
-  errCalc: 'Impossible de calculer le résultat.',
+  errLoadQuiz: 'Impossible de charger le quiz : le serveur ne répond pas. Réessayez dans un instant.',
+  errCalc: 'Impossible de calculer le résultat : le serveur ne répond pas. Réessayez dans un instant.',
   errImage: "Impossible de générer l'image du résultat.",
   errHttp: (status) => `Erreur HTTP ${status}`,
   resultsEyebrow: 'Analyse terminée',
@@ -844,7 +844,7 @@ export const fr: Strings = {
     `${country} - ${countryPct}% de compatibilité\n\n` +
     `👤 Personnalité la plus compatible :\n` +
     `${personality} - ${personalityPct}% de compatibilité\n\n` +
-    `👉 Passez le test et partagez votre résultat :\nhttps://12axes.vercel.app/`,
+    `👉 Passez le test et partagez votre résultat :\nhttps://vanix38.github.io/12axes-france/`,
   progress: (current, total) => `Question ${current} sur ${total}`,
   progressDone: (percent) => `${percent}% terminé`,
   archetypeHeader: 'Identification de votre archétype',
@@ -869,7 +869,7 @@ export const fr: Strings = {
     low: 'Compatibilité faible',
     veryLow: 'Compatibilité très faible'
   },
-  shareTitle: 'Mon profil idéologique | 12axes.vercel.app',
+  shareTitle: 'Mon profil idéologique | vanix38.github.io/12axes-france',
   shareTopMatch: 'Meilleure affinité',
   shareCountry: 'Pays le plus compatible',
   sharePersonality: 'Personnalité',
@@ -879,7 +879,7 @@ export const fr: Strings = {
   shareOtherPersonalities: 'AUTRES PERSONNALITÉS',
   shareNearbyCountries: 'PAYS PROCHES',
   shareFooterCta: 'DÉCOUVREZ VOTRE PROFIL',
-  shareFooterUrl: '12AXES.VERCEL.APP',
+  shareFooterUrl: 'VANIX38.GITHUB.IO/12AXES-FRANCE',
   supportEyebrow: 'Soutenir le projet',
   supportTitle: '',
   ossEyebrow: 'Open source',

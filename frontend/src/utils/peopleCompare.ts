@@ -5,7 +5,10 @@ import { parseShortResult } from './shortLinks';
 // Comparaison entre 2 à 4 personnes :
 // /compare/people?an=Vous&a=65,32,...&bn=Julia&b=40,51,...&cn=Paul&c=...
 // (a/b/c/d = % du pôle gauche des 13 axes, ordre RESULT_URL_KEYS ; ra/rb/… = religion, optionnel).
-export const PEOPLE_COMPARE_PATH = publicPath('/compare/people');
+/** Route interne (sans le préfixe GitHub Pages), à comparer avec appPathname(). */
+export const PEOPLE_COMPARE_ROUTE = '/compare/people';
+/** Lien public (avec le préfixe de déploiement), pour les href et l'historique. */
+export const PEOPLE_COMPARE_PATH = publicPath(PEOPLE_COMPARE_ROUTE);
 export const MIN_PEOPLE = 2;
 export const MAX_PEOPLE = 4;
 /** Slots URL : a = vous, b/c/d = les autres. */

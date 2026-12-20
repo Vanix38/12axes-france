@@ -2,8 +2,13 @@ import type { Lang } from '../i18n';
 import { parseReligion, type Religion } from './religion';
 import { withLegacyAxes } from './peopleCompare';
 
-/** Origem pública do site: o QR do cartão aponta para ela, não para o endereço de onde a pessoa gerou a imagem. */
-export const PUBLIC_ORIGIN = 'https://12axes.vercel.app';
+/**
+ * Adresse publique du site français (GitHub Pages, préfixe /12axes-france compris) : le QR de la carte pointe
+ * vers elle, pas vers l'adresse d'où la personne a généré l'image. Avant, c'était le site brésilien 12axes.vercel.app.
+ */
+export const PUBLIC_ORIGIN = 'https://vanix38.github.io/12axes-france';
+/** Même adresse, sans https:// : pour les textes et pieds de page. */
+export const PUBLIC_SITE_LABEL = PUBLIC_ORIGIN.replace(/^https?:\/\//, '');
 
 /** Caminho do link curto de resultado: /r?v=70-80-20-… (os 13 eixos, % do polo esquerdo, separados por traço). */
 export const SHORT_RESULT_PATH = '/r';

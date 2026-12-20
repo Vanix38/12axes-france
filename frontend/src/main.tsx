@@ -19,6 +19,7 @@ import './styles/results.css';
 import './styles/editorial.css';
 import './styles/motion.css';
 import { appPathname } from './utils/appPathname';
+import { wakeBackend } from './services/quizApi';
 
 // Depois de um deploy, uma aba aberta pede blocos com hash antigo que não existem mais.
 // Recarrega uma vez para pegar a versão nova; a trava evita laço se o bloco estiver mesmo quebrado.
@@ -39,6 +40,12 @@ window.addEventListener('vite:preloadError', (event) => {
 // Visualisation en toile des catalogues : /tree/...
 const TreePage = lazy(() => import('./tree/TreePage'));
 const TREE_ROUTE = /^\/tree(?:\/(ideologies|personalities|countries|parties))?\/?$/.exec(appPathname());
+
+// Le backend (Render, offre gratuite) met jusqu'à une minute à se réveiller : on le réveille dès l'arrivée,
+// pas au clic sur « Commencer ».
+if (!TREE_ROUTE) {
+  wakeBackend();
+}
 
 const root = document.getElementById('root') as HTMLElement;
 protectTranslatedText(root);

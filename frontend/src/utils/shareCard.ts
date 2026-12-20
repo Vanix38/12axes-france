@@ -185,7 +185,7 @@ export function buildShareCard(
     buildShareLists(result, color),
     buildShareFooter(
       t.shareFooterCta,
-      // Inteiros (meio ponto a menos de precisão): link mais curto, QR 33x33 e não 37x37.
+      // Inteiros (meio ponto a menos de precisão): link mais curto, QR 37x37 e não 41x41.
       shortResultUrl(
         result.axes.map((axis) => Math.round(axis.leftPercent)),
         religion
