@@ -32,7 +32,7 @@
       "representacao_20": "D",
       "representacao_11": "C",
       "representacao_04": "C",
-      "representacao_03": "C",
+      "representacao_03": "D",
       "representacao_08": "N",
       "representacao_12": "C",
       "representacao_17": "D",
@@ -53,7 +53,7 @@
     "personaBrief": "Peterson privilegia ordem, lei e combate ao caos social, mas tambem faz forte defesa de liberdades civis, especialmente de expressao e consciencia. O resultado tende a combinar dureza contra crime e radical ceticismo com censura moral ou estatal ampla.",
     "answers": {
       "poder_03": "N",
-      "poder_15": "C",
+      "poder_15": "D",
       "poder_13": "D",
       "poder_02": "D",
       "poder_12": "D",
@@ -70,7 +70,7 @@
       "poder_10": "C",
       "poder_05": "D",
       "poder_07": "D",
-      "poder_09": "N",
+      "poder_09": "D",
       "poder_08": "DT"
     }
   },
@@ -85,24 +85,24 @@
       "imigracao_15": "C",
       "imigracao_07": "C",
       "imigracao_20": "DT",
-      "imigracao_17": "D",
+      "imigracao_17": "C",
       "imigracao_13": "C",
-      "imigracao_11": "C",
+      "imigracao_11": "D",
       "imigracao_08": "D",
       "imigracao_02": "D",
       "imigracao_18": "DT",
       "imigracao_05": "C",
-      "imigracao_03": "C",
-      "imigracao_01": "CT",
+      "imigracao_03": "D",
+      "imigracao_01": "C",
       "imigracao_14": "C",
       "imigracao_16": "N",
-      "imigracao_12": "N"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
     "personaBrief": "Peterson nao e um teorico militarista classico, mas enxerga ameacas civilizacionais e considera ingenuo o pacifismo automatico. Ele tende a aceitar defesa forte e instrumentos duros de Estado, sem glorificar guerra por si mesma.",
     "answers": {
-      "diplomacia_02": "C",
+      "diplomacia_02": "D",
       "diplomacia_08": "N",
       "diplomacia_15": "C",
       "diplomacia_19": "C",
@@ -115,7 +115,7 @@
       "diplomacia_07": "N",
       "diplomacia_06": "C",
       "diplomacia_14": "C",
-      "diplomacia_20": "N",
+      "diplomacia_20": "DT",
       "diplomacia_16": "C",
       "diplomacia_01": "C",
       "diplomacia_04": "N",
@@ -163,7 +163,7 @@
       "economia_17": "N",
       "economia_12": "C",
       "economia_04": "D",
-      "economia_11": "D",
+      "economia_11": "DT",
       "economia_18": "C",
       "economia_15": "D",
       "economia_20": "C",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "Peterson tende a desconfiar de burocracias centralizadas, engenharia social e planejamento economico amplo, vendo no mercado um mecanismo informacional superior. Ele aceita algumas regras de protecao, mas em geral pende para menor intervencao e menor concentracao tecnocratica de poder economico.",
     "answers": {
-      "controle_05": "C",
+      "controle_05": "DT",
       "controle_20": "C",
       "controle_19": "N",
       "controle_14": "C",
@@ -192,10 +192,10 @@
       "controle_13": "DT",
       "controle_01": "N",
       "controle_11": "D",
-      "controle_03": "D",
+      "controle_03": "DT",
       "controle_15": "D",
       "controle_12": "N",
-      "controle_18": "DT",
+      "controle_18": "C",
       "controle_09": "D"
     }
   },
@@ -230,13 +230,13 @@
       "religiao_02": "C",
       "religiao_11": "DT",
       "religiao_19": "D",
-      "religiao_03": "N",
+      "religiao_03": "D",
       "religiao_10": "C",
       "religiao_13": "D",
       "religiao_12": "C",
       "religiao_15": "D",
       "religiao_18": "N",
-      "religiao_05": "N",
+      "religiao_05": "DT",
       "religiao_01": "D",
       "religiao_14": "C",
       "religiao_06": "C",
@@ -244,7 +244,7 @@
       "religiao_08": "D",
       "religiao_07": "D",
       "religiao_09": "D",
-      "religiao_17": "DT",
+      "religiao_17": "D",
       "religiao_20": "C",
       "religiao_04": "N"
     }
@@ -280,13 +280,13 @@
       "tecnologia_01": "N",
       "tecnologia_13": "N",
       "tecnologia_19": "C",
-      "tecnologia_12": "N",
+      "tecnologia_12": "DT",
       "tecnologia_18": "C",
       "tecnologia_10": "N",
       "tecnologia_05": "C",
       "tecnologia_04": "C",
       "tecnologia_16": "C",
-      "tecnologia_07": "N",
+      "tecnologia_07": "CT",
       "tecnologia_08": "N",
       "tecnologia_03": "N",
       "tecnologia_15": "D",
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "CT",
       "tecnologia_11": "N"
+    }
+  },
+  "europa": {
+    "personaBrief": "Transposto ao Canadá, é hostil ao globalismo (ONU, OMS, Fórum Econômico Mundial) e à transferência de soberania a burocracias supranacionais, simpatizando com o Brexit.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "C",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "DT",
+      "europa_06": "C",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "D",
+      "europa_10": "C",
+      "europa_11": "DT",
+      "europa_12": "CT",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "C",
+      "europa_16": "C",
+      "europa_17": "D",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "C"
     }
   }
 }

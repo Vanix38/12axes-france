@@ -70,14 +70,14 @@
       "poder_10": "C",
       "poder_05": "C",
       "poder_07": "CT",
-      "poder_09": "D",
+      "poder_09": "CT",
       "poder_08": "DT"
     }
   },
   "imigracao": {
     "personaBrief": "Carlos Magno subjugou e impôs cristianização forçada aos saxões e outros povos, mas ao mesmo tempo preservou as leis próprias de cada povo conquistado (lei sálica para os francos, lei saxã para os saxões) — exige submissão política e religiosa, não homogeneização cultural total, um traço que o distingue do nacionalismo etnocêntrico moderno.",
     "answers": {
-      "imigracao_09": "C",
+      "imigracao_09": "CT",
       "imigracao_10": "N",
       "imigracao_06": "D",
       "imigracao_19": "C",
@@ -85,24 +85,24 @@
       "imigracao_15": "C",
       "imigracao_07": "C",
       "imigracao_20": "DT",
-      "imigracao_17": "D",
+      "imigracao_17": "CT",
       "imigracao_13": "C",
       "imigracao_11": "C",
       "imigracao_08": "D",
       "imigracao_02": "C",
-      "imigracao_18": "DT",
+      "imigracao_18": "N",
       "imigracao_05": "C",
       "imigracao_03": "C",
-      "imigracao_01": "C",
+      "imigracao_01": "CT",
       "imigracao_14": "D",
       "imigracao_16": "N",
-      "imigracao_12": "N"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
     "personaBrief": "Carlos Magno passou quase todo o seu reinado em campanha militar quase anual (saxões, lombardos, ávaros, mouros na Espanha), construindo o maior exército da Europa pós-romana — a força militar é o instrumento central e constante de seu governo, não um último recurso.",
     "answers": {
-      "diplomacia_02": "DT",
+      "diplomacia_02": "D",
       "diplomacia_08": "D",
       "diplomacia_15": "N",
       "diplomacia_19": "CT",
@@ -163,9 +163,9 @@
       "economia_17": "N",
       "economia_12": "DT",
       "economia_04": "D",
-      "economia_11": "DT",
+      "economia_11": "D",
       "economia_18": "C",
-      "economia_15": "DT",
+      "economia_15": "D",
       "economia_20": "D",
       "economia_01": "DT",
       "economia_10": "D",
@@ -177,22 +177,22 @@
   "controle": {
     "personaBrief": "Sem indústria, moeda unificada de fato ou banco algum, o capitulare de villis de Carlos Magno regula diretamente suas próprias propriedades reais e fixa pesos e medidas no império, mas isso é administração patrimonial de um senhor sobre suas terras, não planejamento macroeconômico de um Estado moderno.",
     "answers": {
-      "controle_05": "C",
+      "controle_05": "D",
       "controle_20": "D",
       "controle_19": "C",
       "controle_14": "D",
       "controle_07": "D",
       "controle_04": "D",
       "controle_02": "D",
-      "controle_17": "C",
-      "controle_16": "D",
+      "controle_17": "CT",
+      "controle_16": "DT",
       "controle_10": "N",
       "controle_06": "N",
       "controle_08": "N",
       "controle_13": "D",
       "controle_01": "D",
       "controle_15": "D",
-      "controle_03": "C",
+      "controle_03": "D",
       "controle_12": "N",
       "controle_18": "D",
       "controle_09": "C",
@@ -244,7 +244,7 @@
       "religiao_08": "CT",
       "religiao_07": "DT",
       "religiao_09": "D",
-      "religiao_17": "D",
+      "religiao_17": "DT",
       "religiao_20": "CT",
       "religiao_04": "CT"
     }
@@ -260,7 +260,7 @@
       "moral_01": "DT",
       "moral_09": "DT",
       "moral_06": "CT",
-      "moral_19": "D",
+      "moral_19": "DT",
       "moral_02": "CT",
       "moral_05": "DT",
       "moral_17": "DT",
@@ -268,7 +268,7 @@
       "moral_11": "DT",
       "moral_10": "CT",
       "moral_18": "C",
-      "moral_16": "C",
+      "moral_16": "CT",
       "moral_14": "N",
       "moral_08": "N",
       "moral_20": "CT"
@@ -286,7 +286,7 @@
       "tecnologia_05": "N",
       "tecnologia_04": "C",
       "tecnologia_16": "C",
-      "tecnologia_07": "N",
+      "tecnologia_07": "C",
       "tecnologia_08": "D",
       "tecnologia_03": "C",
       "tecnologia_15": "DT",
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "CT",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Pater Europae, Carlos Magno uniu boa parte da Europa ocidental num império cristão com moeda, leis e exército comuns, mas centralizado no imperador e não em instituições eleitas.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "DT",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "C",
+      "europa_06": "DT",
+      "europa_07": "CT",
+      "europa_08": "D",
+      "europa_09": "D",
+      "europa_10": "D",
+      "europa_11": "C",
+      "europa_12": "DT",
+      "europa_13": "C",
+      "europa_14": "D",
+      "europa_15": "CT",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "DT",
+      "europa_19": "D",
+      "europa_20": "C"
     }
   }
 }

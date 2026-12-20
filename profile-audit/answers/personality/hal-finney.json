@@ -32,7 +32,7 @@
       "representacao_20": "DT",
       "representacao_11": "C",
       "representacao_04": "N",
-      "representacao_03": "CT",
+      "representacao_03": "C",
       "representacao_08": "D",
       "representacao_12": "DT",
       "representacao_17": "C",
@@ -64,13 +64,13 @@
       "poder_16": "C",
       "poder_11": "DT",
       "poder_06": "C",
-      "poder_01": "D",
+      "poder_01": "DT",
       "poder_19": "DT",
       "poder_04": "CT",
       "poder_10": "C",
       "poder_05": "DT",
       "poder_07": "DT",
-      "poder_09": "D",
+      "poder_09": "DT",
       "poder_08": "C"
     }
   },
@@ -85,18 +85,18 @@
       "imigracao_15": "N",
       "imigracao_07": "D",
       "imigracao_20": "C",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_13": "N",
       "imigracao_11": "D",
       "imigracao_08": "C",
       "imigracao_02": "C",
-      "imigracao_18": "C",
+      "imigracao_18": "D",
       "imigracao_05": "D",
       "imigracao_03": "D",
       "imigracao_01": "D",
       "imigracao_14": "C",
       "imigracao_16": "C",
-      "imigracao_12": "C"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
@@ -163,7 +163,7 @@
       "economia_17": "DT",
       "economia_12": "C",
       "economia_04": "C",
-      "economia_11": "N",
+      "economia_11": "D",
       "economia_18": "C",
       "economia_15": "D",
       "economia_20": "C",
@@ -182,10 +182,10 @@
       "controle_19": "D",
       "controle_14": "C",
       "controle_07": "DT",
-      "controle_04": "CT",
+      "controle_04": "C",
       "controle_02": "CT",
-      "controle_17": "DT",
-      "controle_16": "N",
+      "controle_17": "D",
+      "controle_16": "D",
       "controle_10": "CT",
       "controle_06": "C",
       "controle_08": "C",
@@ -230,8 +230,8 @@
       "religiao_02": "DT",
       "religiao_11": "N",
       "religiao_19": "CT",
-      "religiao_03": "CT",
-      "religiao_10": "N",
+      "religiao_03": "C",
+      "religiao_10": "D",
       "religiao_13": "C",
       "religiao_12": "D",
       "religiao_15": "C",
@@ -244,7 +244,7 @@
       "religiao_08": "DT",
       "religiao_07": "C",
       "religiao_09": "CT",
-      "religiao_17": "N",
+      "religiao_17": "C",
       "religiao_20": "D",
       "religiao_04": "DT"
     }
@@ -297,6 +297,31 @@
       "tecnologia_02": "DT",
       "tecnologia_14": "D",
       "tecnologia_11": "CT"
+    }
+  },
+  "europa": {
+    "personaBrief": "Transposto, Finney desconfiaria de centralização supranacional e de dívida comum, preferindo descentralização e livre circulação, sem posição forte sobre identidade.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "N",
+      "europa_03": "D",
+      "europa_04": "N",
+      "europa_05": "D",
+      "europa_06": "N",
+      "europa_07": "D",
+      "europa_08": "N",
+      "europa_09": "D",
+      "europa_10": "D",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "N",
+      "europa_16": "D",
+      "europa_17": "N",
+      "europa_18": "C",
+      "europa_19": "D",
+      "europa_20": "D"
     }
   }
 }

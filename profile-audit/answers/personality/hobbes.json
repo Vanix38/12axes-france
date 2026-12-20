@@ -40,7 +40,7 @@
       "representacao_13": "D",
       "representacao_09": "DT",
       "representacao_02": "CT",
-      "representacao_15": "D",
+      "representacao_15": "DT",
       "representacao_19": "D",
       "representacao_06": "CT",
       "representacao_16": "C",
@@ -64,20 +64,20 @@
       "poder_16": "DT",
       "poder_11": "CT",
       "poder_06": "D",
-      "poder_01": "C",
+      "poder_01": "CT",
       "poder_19": "C",
       "poder_04": "D",
       "poder_10": "D",
       "poder_05": "C",
       "poder_07": "C",
-      "poder_09": "C",
+      "poder_09": "CT",
       "poder_08": "DT"
     }
   },
   "imigracao": {
     "personaBrief": "A description nada diz sobre etnia, nação ou cultura — o contratualismo de Hobbes é um argumento abstrato sobre qualquer conjunto de indivíduos sob um soberano comum; mas seu foco obsessivo em unidade e obediência a uma única lei civil (contra a discórdia faccional que gera guerra civil) empurra-o a favorecer coesão sob um único conjunto de regras, sem hostilidade étnica ou cultural como tal.",
     "answers": {
-      "imigracao_09": "N",
+      "imigracao_09": "C",
       "imigracao_10": "C",
       "imigracao_06": "D",
       "imigracao_19": "D",
@@ -85,18 +85,18 @@
       "imigracao_15": "C",
       "imigracao_07": "D",
       "imigracao_20": "D",
-      "imigracao_17": "D",
+      "imigracao_17": "CT",
       "imigracao_13": "C",
       "imigracao_11": "C",
       "imigracao_08": "D",
       "imigracao_02": "D",
-      "imigracao_18": "DT",
+      "imigracao_18": "D",
       "imigracao_05": "C",
-      "imigracao_03": "D",
+      "imigracao_03": "C",
       "imigracao_01": "C",
-      "imigracao_14": "N",
+      "imigracao_14": "D",
       "imigracao_16": "D",
-      "imigracao_12": "N"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "Como toda propriedade e todo contrato dependem, para Hobbes, da força do soberano que os garante, ele não tem compromisso ideológico com livre-mercado como limite ao poder estatal — pelo contrário, o soberano deve poder regular, taxar e até planejar setores quando isso serve à ordem, à segurança e à prevenção do caos econômico que alimenta a discórdia.",
     "answers": {
-      "controle_05": "N",
+      "controle_05": "D",
       "controle_20": "D",
       "controle_19": "C",
       "controle_14": "D",
@@ -185,7 +185,7 @@
       "controle_04": "D",
       "controle_02": "D",
       "controle_17": "C",
-      "controle_16": "D",
+      "controle_16": "DT",
       "controle_10": "C",
       "controle_06": "N",
       "controle_08": "N",
@@ -194,7 +194,7 @@
       "controle_15": "C",
       "controle_03": "C",
       "controle_12": "D",
-      "controle_18": "DT",
+      "controle_18": "N",
       "controle_09": "C",
       "controle_11": "C"
     }
@@ -230,8 +230,8 @@
       "religiao_02": "DT",
       "religiao_11": "D",
       "religiao_19": "C",
-      "religiao_03": "C",
-      "religiao_10": "N",
+      "religiao_03": "D",
+      "religiao_10": "DT",
       "religiao_13": "C",
       "religiao_12": "D",
       "religiao_15": "N",
@@ -242,9 +242,9 @@
       "religiao_06": "D",
       "religiao_16": "N",
       "religiao_08": "D",
-      "religiao_07": "C",
+      "religiao_07": "D",
       "religiao_09": "C",
-      "religiao_17": "C",
+      "religiao_17": "D",
       "religiao_20": "D",
       "religiao_04": "D"
     }
@@ -260,7 +260,7 @@
       "moral_01": "C",
       "moral_09": "N",
       "moral_06": "D",
-      "moral_19": "C",
+      "moral_19": "N",
       "moral_02": "C",
       "moral_05": "D",
       "moral_17": "D",
@@ -268,7 +268,7 @@
       "moral_11": "D",
       "moral_10": "N",
       "moral_18": "D",
-      "moral_16": "D",
+      "moral_16": "N",
       "moral_14": "D",
       "moral_08": "D",
       "moral_20": "C"
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "N",
       "tecnologia_11": "N"
+    }
+  },
+  "europa": {
+    "personaBrief": "Para Hobbes a soberania é absoluta e indivisível: nenhum poder estrangeiro ou supranacional pode estar acima do soberano.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "C",
+      "europa_03": "DT",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "CT",
+      "europa_07": "DT",
+      "europa_08": "CT",
+      "europa_09": "DT",
+      "europa_10": "CT",
+      "europa_11": "DT",
+      "europa_12": "CT",
+      "europa_13": "D",
+      "europa_14": "CT",
+      "europa_15": "D",
+      "europa_16": "CT",
+      "europa_17": "DT",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "CT"
     }
   }
 }
