@@ -32,7 +32,7 @@
       "representacao_20": "DT",
       "representacao_11": "CT",
       "representacao_04": "C",
-      "representacao_03": "CT",
+      "representacao_03": "C",
       "representacao_08": "D",
       "representacao_12": "D",
       "representacao_17": "CT",
@@ -70,14 +70,14 @@
       "poder_10": "C",
       "poder_05": "DT",
       "poder_07": "DT",
-      "poder_09": "D",
+      "poder_09": "DT",
       "poder_08": "N"
     }
   },
   "imigracao": {
     "personaBrief": "Proudhon foi um nacionalista cultural que valorizava a identidade dos povos e a nação como corpo histórico orgânico, com desconfiança de cosmopolitismo abstrato, ainda que sua federação de povos livres pressupusesse respeito mútuo entre nações distintas.",
     "answers": {
-      "imigracao_09": "C",
+      "imigracao_09": "N",
       "imigracao_10": "N",
       "imigracao_06": "D",
       "imigracao_19": "D",
@@ -85,24 +85,24 @@
       "imigracao_15": "C",
       "imigracao_07": "C",
       "imigracao_20": "DT",
-      "imigracao_17": "C",
+      "imigracao_17": "D",
       "imigracao_13": "CT",
-      "imigracao_11": "C",
+      "imigracao_11": "D",
       "imigracao_08": "D",
       "imigracao_02": "N",
       "imigracao_18": "D",
       "imigracao_05": "C",
       "imigracao_03": "C",
-      "imigracao_01": "CT",
-      "imigracao_14": "N",
+      "imigracao_01": "D",
+      "imigracao_14": "D",
       "imigracao_16": "N",
-      "imigracao_12": "N"
+      "imigracao_12": "C"
     }
   },
   "diplomacia": {
     "personaBrief": "Federalista europeu que sonhava com uma confederação de povos livres substituindo os grandes Estados militares, Proudhon era hostil ao militarismo dos impérios e via a guerra sistemática como instrumento das classes dominantes, embora não fosse pacifista absoluto sobre a legitimidade da força popular.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "C",
       "diplomacia_08": "C",
       "diplomacia_15": "DT",
       "diplomacia_19": "D",
@@ -115,7 +115,7 @@
       "diplomacia_07": "DT",
       "diplomacia_06": "CT",
       "diplomacia_14": "C",
-      "diplomacia_20": "N",
+      "diplomacia_20": "C",
       "diplomacia_16": "C",
       "diplomacia_01": "D",
       "diplomacia_04": "C",
@@ -163,9 +163,9 @@
       "economia_17": "N",
       "economia_12": "N",
       "economia_04": "D",
-      "economia_11": "N",
+      "economia_11": "C",
       "economia_18": "DT",
-      "economia_15": "CT",
+      "economia_15": "C",
       "economia_20": "N",
       "economia_01": "CT",
       "economia_10": "CT",
@@ -184,8 +184,8 @@
       "controle_07": "DT",
       "controle_04": "D",
       "controle_02": "D",
-      "controle_17": "D",
-      "controle_16": "D",
+      "controle_17": "C",
+      "controle_16": "N",
       "controle_10": "C",
       "controle_06": "N",
       "controle_08": "D",
@@ -195,7 +195,7 @@
       "controle_03": "C",
       "controle_15": "N",
       "controle_12": "C",
-      "controle_18": "CT",
+      "controle_18": "C",
       "controle_09": "N"
     }
   },
@@ -231,7 +231,7 @@
       "religiao_11": "C",
       "religiao_19": "CT",
       "religiao_03": "CT",
-      "religiao_10": "C",
+      "religiao_10": "DT",
       "religiao_13": "C",
       "religiao_12": "D",
       "religiao_15": "C",
@@ -242,9 +242,9 @@
       "religiao_06": "D",
       "religiao_16": "D",
       "religiao_08": "DT",
-      "religiao_07": "C",
+      "religiao_07": "CT",
       "religiao_09": "C",
-      "religiao_17": "C",
+      "religiao_17": "CT",
       "religiao_20": "D",
       "religiao_04": "DT"
     }
@@ -260,7 +260,7 @@
       "moral_01": "D",
       "moral_09": "D",
       "moral_06": "CT",
-      "moral_19": "D",
+      "moral_19": "DT",
       "moral_02": "CT",
       "moral_05": "D",
       "moral_17": "DT",
@@ -280,7 +280,7 @@
       "tecnologia_01": "C",
       "tecnologia_13": "D",
       "tecnologia_19": "N",
-      "tecnologia_12": "C",
+      "tecnologia_12": "D",
       "tecnologia_18": "C",
       "tecnologia_10": "N",
       "tecnologia_05": "C",
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "D",
       "tecnologia_11": "N"
+    }
+  },
+  "europa": {
+    "personaBrief": "Teórico do 'princípio federativo' que anunciava a era das federações, Proudhon quer uma Europa federal construída de baixo para cima, contra o Estado-nação centralizado e o poder pessoal, mas sem burocracia central nem dívida pública.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "D",
+      "europa_05": "D",
+      "europa_06": "D",
+      "europa_07": "D",
+      "europa_08": "DT",
+      "europa_09": "C",
+      "europa_10": "D",
+      "europa_11": "C",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "D",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "C",
+      "europa_19": "C",
+      "europa_20": "D"
     }
   }
 }

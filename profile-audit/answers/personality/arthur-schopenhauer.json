@@ -32,7 +32,7 @@
       "representacao_20": "D",
       "representacao_11": "D",
       "representacao_04": "CT",
-      "representacao_03": "C",
+      "representacao_03": "D",
       "representacao_08": "D",
       "representacao_12": "D",
       "representacao_17": "DT",
@@ -40,7 +40,7 @@
       "representacao_13": "DT",
       "representacao_09": "D",
       "representacao_02": "C",
-      "representacao_15": "N",
+      "representacao_15": "D",
       "representacao_19": "D",
       "representacao_06": "C",
       "representacao_16": "C",
@@ -53,7 +53,7 @@
     "personaBrief": "O medo real de desordem popular (episodio de 1848) e o desdem elitista pela mediocridade das massas inclinam Schopenhauer a aceitar coercao estatal para conter a Vontade destrutiva coletiva, ainda que sua etica de compaixao universal modere excessos contra inocentes.",
     "answers": {
       "poder_03": "C",
-      "poder_15": "N",
+      "poder_15": "CT",
       "poder_13": "C",
       "poder_02": "D",
       "poder_12": "C",
@@ -70,7 +70,7 @@
       "poder_10": "C",
       "poder_05": "C",
       "poder_07": "C",
-      "poder_09": "N",
+      "poder_09": "C",
       "poder_08": "D"
     }
   },
@@ -85,9 +85,9 @@
       "imigracao_15": "C",
       "imigracao_07": "C",
       "imigracao_20": "D",
-      "imigracao_17": "D",
+      "imigracao_17": "C",
       "imigracao_13": "C",
-      "imigracao_11": "C",
+      "imigracao_11": "N",
       "imigracao_08": "D",
       "imigracao_02": "D",
       "imigracao_14": "D",
@@ -95,8 +95,8 @@
       "imigracao_03": "C",
       "imigracao_01": "C",
       "imigracao_16": "D",
-      "imigracao_12": "N",
-      "imigracao_18": "D"
+      "imigracao_12": "D",
+      "imigracao_18": "N"
     }
   },
   "diplomacia": {
@@ -115,7 +115,7 @@
       "diplomacia_07": "N",
       "diplomacia_06": "C",
       "diplomacia_14": "C",
-      "diplomacia_20": "C",
+      "diplomacia_20": "D",
       "diplomacia_16": "C",
       "diplomacia_01": "D",
       "diplomacia_04": "CT",
@@ -163,7 +163,7 @@
       "economia_17": "D",
       "economia_12": "C",
       "economia_04": "C",
-      "economia_11": "D",
+      "economia_11": "DT",
       "economia_18": "C",
       "economia_15": "D",
       "economia_20": "C",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "A mesma desconfianca de projetos coletivos de 'melhorar' a sociedade via planejamento leva Schopenhauer a favorecer o mercado livre por ceticismo de qualquer intervencao redentora do Estado, incluindo a vontade politica de governos de plantao.",
     "answers": {
-      "controle_05": "D",
+      "controle_05": "DT",
       "controle_20": "C",
       "controle_19": "D",
       "controle_14": "C",
@@ -188,14 +188,14 @@
       "controle_16": "C",
       "controle_10": "C",
       "controle_06": "C",
-      "controle_08": "C",
+      "controle_08": "CT",
       "controle_13": "DT",
       "controle_01": "D",
       "controle_11": "D",
       "controle_03": "D",
       "controle_15": "D",
       "controle_12": "N",
-      "controle_18": "N",
+      "controle_18": "C",
       "controle_09": "D"
     }
   },
@@ -231,7 +231,7 @@
       "religiao_11": "D",
       "religiao_19": "CT",
       "religiao_03": "C",
-      "religiao_10": "N",
+      "religiao_10": "D",
       "religiao_13": "C",
       "religiao_12": "D",
       "religiao_15": "C",
@@ -260,7 +260,7 @@
       "moral_01": "D",
       "moral_09": "D",
       "moral_06": "D",
-      "moral_19": "C",
+      "moral_19": "DT",
       "moral_02": "D",
       "moral_05": "D",
       "moral_17": "D",
@@ -268,7 +268,7 @@
       "moral_11": "D",
       "moral_10": "N",
       "moral_18": "D",
-      "moral_16": "D",
+      "moral_16": "C",
       "moral_14": "N",
       "moral_08": "D",
       "moral_20": "C"
@@ -297,6 +297,31 @@
       "tecnologia_02": "C",
       "tecnologia_14": "CT",
       "tecnologia_11": "D"
+    }
+  },
+  "europa": {
+    "personaBrief": "Antinacionalista e cosmopolita culturalmente, mas antidemocrático e avesso a parlamentos, endividamento e aventuras fiscais; preferia a autoridade dos príncipes a qualquer assembleia supranacional eleita.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "N",
+      "europa_05": "D",
+      "europa_06": "D",
+      "europa_07": "N",
+      "europa_08": "C",
+      "europa_09": "DT",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "D",
+      "europa_13": "D",
+      "europa_14": "D",
+      "europa_15": "N",
+      "europa_16": "C",
+      "europa_17": "C",
+      "europa_18": "C",
+      "europa_19": "D",
+      "europa_20": "C"
     }
   }
 }

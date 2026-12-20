@@ -70,14 +70,14 @@
       "poder_10": "D",
       "poder_05": "C",
       "poder_07": "CT",
-      "poder_09": "C",
+      "poder_09": "CT",
       "poder_08": "DT"
     }
   },
   "imigracao": {
     "personaBrief": "Luís XIV não conhecia política migratória nem multiculturalismo modernos; sua França era o patrimônio dinástico do rei, não uma nação étnica, e ele não tinha posição sobre fronteiras ou etnia como categoria política. O que ele exigia era uniformidade RELIGIOSA dentro do reino — a Revogação do Édito de Nantes (1685) expulsou os huguenotes por heresia, não por origem estrangeira, e essa lógica confessional só se projeta nas perguntas que tratam de unidade cultural/religiosa interna, não nas que tratam de fronteiras, etnia ou nacionalidade.",
     "answers": {
-      "imigracao_09": "N",
+      "imigracao_09": "CT",
       "imigracao_10": "N",
       "imigracao_06": "D",
       "imigracao_19": "D",
@@ -85,18 +85,18 @@
       "imigracao_15": "D",
       "imigracao_07": "C",
       "imigracao_20": "D",
-      "imigracao_17": "D",
+      "imigracao_17": "CT",
       "imigracao_13": "C",
       "imigracao_11": "D",
       "imigracao_08": "D",
       "imigracao_02": "D",
-      "imigracao_18": "D",
+      "imigracao_18": "DT",
       "imigracao_05": "D",
-      "imigracao_03": "D",
-      "imigracao_01": "D",
-      "imigracao_14": "N",
+      "imigracao_03": "C",
+      "imigracao_01": "CT",
+      "imigracao_14": "DT",
       "imigracao_16": "D",
-      "imigracao_12": "N"
+      "imigracao_12": "DT"
     }
   },
   "diplomacia": {
@@ -163,9 +163,9 @@
       "economia_17": "C",
       "economia_12": "N",
       "economia_04": "D",
-      "economia_11": "DT",
+      "economia_11": "D",
       "economia_18": "C",
-      "economia_15": "N",
+      "economia_15": "D",
       "economia_20": "D",
       "economia_01": "DT",
       "economia_10": "D",
@@ -184,11 +184,11 @@
       "controle_07": "CT",
       "controle_04": "D",
       "controle_02": "D",
-      "controle_17": "CT",
-      "controle_16": "D",
+      "controle_17": "C",
+      "controle_16": "DT",
       "controle_10": "C",
       "controle_06": "D",
-      "controle_08": "N",
+      "controle_08": "C",
       "controle_13": "D",
       "controle_01": "C",
       "controle_15": "C",
@@ -231,7 +231,7 @@
       "religiao_11": "DT",
       "religiao_19": "D",
       "religiao_03": "DT",
-      "religiao_10": "CT",
+      "religiao_10": "C",
       "religiao_13": "DT",
       "religiao_12": "CT",
       "religiao_15": "DT",
@@ -260,7 +260,7 @@
       "moral_01": "DT",
       "moral_09": "DT",
       "moral_06": "CT",
-      "moral_19": "D",
+      "moral_19": "DT",
       "moral_02": "CT",
       "moral_05": "DT",
       "moral_17": "DT",
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "D",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Encarnação da soberania absoluta ('L'État, c'est moi'), rejeita qualquer autoridade supranacional, parlamento comum ou partilha do comando das armas do reino.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "C",
+      "europa_03": "DT",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "CT",
+      "europa_07": "DT",
+      "europa_08": "CT",
+      "europa_09": "DT",
+      "europa_10": "CT",
+      "europa_11": "DT",
+      "europa_12": "CT",
+      "europa_13": "DT",
+      "europa_14": "CT",
+      "europa_15": "D",
+      "europa_16": "CT",
+      "europa_17": "DT",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "CT"
     }
   }
 }
