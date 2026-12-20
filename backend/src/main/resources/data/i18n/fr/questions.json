@@ -89,7 +89,7 @@
   },
   {
     "id": "representacao_03",
-    "text": "L'opposition à l'Assemblée, au Sénat et dans la société civile doit pouvoir critiquer publiquement le gouvernement sans être punie."
+    "text": "Les députés devraient être élus à la proportionnelle intégrale."
   },
   {
     "id": "representacao_04",
@@ -137,7 +137,7 @@
   },
   {
     "id": "representacao_15",
-    "text": "Ceux qui gouvernent en France doivent avoir le consentement des citoyens affectés par leurs décisions."
+    "text": "Le gouvernement ne devrait plus pouvoir faire adopter une loi sans vote grâce au 49.3."
   },
   {
     "id": "representacao_16",
@@ -249,7 +249,7 @@
   },
   {
     "id": "imigracao_03",
-    "text": "Je soutiens une réduction drastique de l'immigration pour préserver l'identité culturelle française."
+    "text": "Le port du voile devrait être interdit à l'université et pour les usagers des services publics."
   },
   {
     "id": "imigracao_04",
@@ -273,7 +273,7 @@
   },
   {
     "id": "imigracao_09",
-    "text": "La France devrait favoriser l'immigration en provenance de la Francophonie et de l'Europe plutôt que de traiter toutes les origines à égalité."
+    "text": "Les enfants d'immigrés devraient d'abord apprendre la culture et l'histoire françaises, plutôt que celles de leurs parents."
   },
   {
     "id": "imigracao_10",
@@ -285,7 +285,7 @@
   },
   {
     "id": "imigracao_12",
-    "text": "La France devrait continuer à accueillir réfugiés et demandeurs d'asile fuyant des conflits graves (Ukraine, Syrie, Afghanistan, etc.)."
+    "text": "L'État devrait soutenir les associations qui aident chaque communauté à faire vivre sa langue et sa culture."
   },
   {
     "id": "imigracao_13",
@@ -293,7 +293,7 @@
   },
   {
     "id": "imigracao_14",
-    "text": "Les personnes immigrées ne devraient pas être jugées selon des stéréotypes liés à leur pays d'origine ou à leur religion."
+    "text": "Les mères qui accompagnent les sorties scolaires devraient pouvoir porter le voile."
   },
   {
     "id": "imigracao_15",
@@ -305,11 +305,11 @@
   },
   {
     "id": "imigracao_17",
-    "text": "L'immigration devrait être limitée pour préserver la culture républicaine et la cohésion nationale."
+    "text": "Le communautarisme devrait être combattu, même si cela restreint certaines pratiques religieuses ou culturelles."
   },
   {
     "id": "imigracao_18",
-    "text": "Les frontières françaises devraient être ouvertes à toute personne pacifique, sans quotas ni sélection."
+    "text": "Les statistiques ethniques devraient être autorisées pour mesurer et combattre les discriminations."
   },
   {
     "id": "imigracao_19",
@@ -325,7 +325,7 @@
   },
   {
     "id": "diplomacia_02",
-    "text": "La négociation et la diplomatie doivent avoir été épuisées avant toute action militaire."
+    "text": "La France devrait cesser de livrer des armes à l'Ukraine pour favoriser une négociation."
   },
   {
     "id": "diplomacia_03",
@@ -397,7 +397,7 @@
   },
   {
     "id": "diplomacia_20",
-    "text": "Les Nations Unies devraient pouvoir servir de médiateur dans les conflits avant toute action militaire."
+    "text": "La France devrait signer le traité d'interdiction des armes nucléaires."
   },
   {
     "id": "intervencao_01",
@@ -521,7 +521,7 @@
   },
   {
     "id": "economia_11",
-    "text": "L'État devrait garantir un revenu minimum (RSA ou équivalent) à chaque personne en situation de besoin."
+    "text": "Les droits de succession devraient être fortement relevés sur les gros héritages."
   },
   {
     "id": "economia_12",
@@ -577,7 +577,7 @@
   },
   {
     "id": "controle_05",
-    "text": "Les personnes les plus riches devraient payer plus d'impôts pour financer les programmes publics."
+    "text": "L'impôt sur la fortune (ISF) devrait être rétabli."
   },
   {
     "id": "controle_06",
@@ -729,7 +729,7 @@
   },
   {
     "id": "religiao_03",
-    "text": "Les lois de la République devraient rester laïques et indépendantes de toute Église ou culte."
+    "text": "La laïcité veut dire que l'État ne favorise aucune religion, pas même le catholicisme qui a façonné l'histoire de la France."
   },
   {
     "id": "religiao_04",
@@ -737,7 +737,7 @@
   },
   {
     "id": "religiao_05",
-    "text": "Les associations cultuelles (églises, mosquées, temples) devraient payer l'impôt comme les autres organisations, sans régime dérogatoire."
+    "text": "Les écoles privées catholiques sous contrat ne devraient plus être financées par l'État."
   },
   {
     "id": "religiao_06",
@@ -757,7 +757,7 @@
   },
   {
     "id": "religiao_10",
-    "text": "Les traditions religieuses (cultes, rites, enseignements) devraient être transmises aux générations futures."
+    "text": "Les responsables religieux devraient être consultés sur les lois de bioéthique (fin de vie, PMA)."
   },
   {
     "id": "religiao_11",
@@ -785,7 +785,7 @@
   },
   {
     "id": "religiao_17",
-    "text": "L'enseignement religieux confessionnel ne devrait pas avoir lieu dans les écoles publiques (hors cadres dérogatoires comme l'Alsace-Moselle)."
+    "text": "Le régime d'Alsace-Moselle (cultes payés par l'État, cours de religion à l'école) devrait être supprimé."
   },
   {
     "id": "religiao_18",

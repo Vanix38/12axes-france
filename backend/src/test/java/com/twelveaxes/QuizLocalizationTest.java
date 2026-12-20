@@ -87,7 +87,7 @@ class QuizLocalizationTest {
         assertThat(dataService.getQuestionsForLang("fr"))
                 .filteredOn(question -> "imigracao_12".equals(question.id()))
                 .singleElement()
-                .satisfies(question -> assertThat(question.text()).contains("Ukraine"));
+                .satisfies(question -> assertThat(question.text()).contains("communauté"));
         assertThat(dataService.getQuestionsForLang("fr"))
                 .filteredOn(question -> "representacao_05".equals(question.id()))
                 .singleElement()
