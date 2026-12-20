@@ -32,7 +32,7 @@
       "representacao_20": "DT",
       "representacao_11": "D",
       "representacao_04": "C",
-      "representacao_03": "CT",
+      "representacao_03": "C",
       "representacao_08": "D",
       "representacao_12": "DT",
       "representacao_17": "D",
@@ -40,7 +40,7 @@
       "representacao_13": "DT",
       "representacao_09": "D",
       "representacao_02": "D",
-      "representacao_15": "CT",
+      "representacao_15": "D",
       "representacao_19": "CT",
       "representacao_06": "D",
       "representacao_16": "DT",
@@ -70,7 +70,7 @@
       "poder_10": "D",
       "poder_05": "D",
       "poder_07": "D",
-      "poder_09": "C",
+      "poder_09": "D",
       "poder_08": "D"
     }
   },
@@ -85,12 +85,12 @@
       "imigracao_15": "D",
       "imigracao_07": "D",
       "imigracao_20": "D",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_13": "C",
       "imigracao_11": "D",
       "imigracao_08": "C",
       "imigracao_02": "C",
-      "imigracao_18": "D",
+      "imigracao_18": "CT",
       "imigracao_05": "D",
       "imigracao_03": "D",
       "imigracao_01": "D",
@@ -102,7 +102,7 @@
   "diplomacia": {
     "personaBrief": "Formado militarmente em Cuba na resistencia armada, Dirceu e antiimperialista assertivo, cetico de intervencionismo militar ocidental e defensor de soberania e diplomacia, sem ser pacifista absoluto.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "C",
       "diplomacia_08": "C",
       "diplomacia_15": "D",
       "diplomacia_19": "D",
@@ -115,7 +115,7 @@
       "diplomacia_07": "D",
       "diplomacia_06": "CT",
       "diplomacia_14": "CT",
-      "diplomacia_20": "C",
+      "diplomacia_20": "CT",
       "diplomacia_16": "C",
       "diplomacia_01": "D",
       "diplomacia_04": "C",
@@ -165,7 +165,7 @@
       "economia_04": "DT",
       "economia_11": "C",
       "economia_18": "D",
-      "economia_15": "CT",
+      "economia_15": "C",
       "economia_20": "D",
       "economia_01": "C",
       "economia_10": "DT",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "Marxista de formacao, Dirceu defende planejamento estatal robusto, bancos publicos e Banco Central subordinado ao governo eleito - mais dirigista que a media petista.",
     "answers": {
-      "controle_05": "CT",
+      "controle_05": "C",
       "controle_20": "D",
       "controle_19": "C",
       "controle_14": "D",
@@ -192,9 +192,9 @@
       "controle_13": "D",
       "controle_01": "C",
       "controle_11": "C",
-      "controle_03": "CT",
+      "controle_03": "C",
       "controle_15": "CT",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "C",
       "controle_12": "D"
     }
@@ -230,13 +230,13 @@
       "religiao_02": "DT",
       "religiao_11": "C",
       "religiao_19": "CT",
-      "religiao_03": "CT",
+      "religiao_03": "C",
       "religiao_10": "D",
       "religiao_13": "C",
       "religiao_12": "D",
       "religiao_15": "C",
       "religiao_18": "DT",
-      "religiao_05": "C",
+      "religiao_05": "N",
       "religiao_01": "CT",
       "religiao_14": "D",
       "religiao_06": "D",
@@ -268,7 +268,7 @@
       "moral_11": "C",
       "moral_10": "D",
       "moral_18": "DT",
-      "moral_16": "D",
+      "moral_16": "N",
       "moral_14": "C",
       "moral_08": "D",
       "moral_20": "D"
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "D",
       "tecnologia_11": "D"
+    }
+  },
+  "europa": {
+    "personaBrief": "Defensor da integração latino-americana (Mercosul, Unasul, Celac) como projeto político contra a hegemonia americana, Dirceu é integracionista regional, embora preserve a soberania estratégica nacional e rejeite a austeridade imposta.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "DT",
+      "europa_03": "N",
+      "europa_04": "N",
+      "europa_05": "N",
+      "europa_06": "D",
+      "europa_07": "C",
+      "europa_08": "C",
+      "europa_09": "C",
+      "europa_10": "D",
+      "europa_11": "C",
+      "europa_12": "N",
+      "europa_13": "C",
+      "europa_14": "C",
+      "europa_15": "C",
+      "europa_16": "N",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "C",
+      "europa_20": "D"
     }
   }
 }

@@ -32,7 +32,7 @@
       "representacao_20": "D",
       "representacao_11": "D",
       "representacao_04": "C",
-      "representacao_03": "C",
+      "representacao_03": "D",
       "representacao_08": "N",
       "representacao_12": "N",
       "representacao_17": "DT",
@@ -53,7 +53,7 @@
     "personaBrief": "Como estadista da elite agroexportadora e católico formal da Belle Époque, Rio Branco tinha visão convencional de ordem pública e moralidade, sem qualquer pauta libertária sobre costumes ou vícios privados, mas também sem vocação totalitária ou perseguição ideológica sistemática.",
     "answers": {
       "poder_03": "C",
-      "poder_15": "N",
+      "poder_15": "D",
       "poder_13": "C",
       "poder_02": "DT",
       "poder_12": "DT",
@@ -70,7 +70,7 @@
       "poder_10": "C",
       "poder_05": "C",
       "poder_07": "C",
-      "poder_09": "D",
+      "poder_09": "C",
       "poder_08": "DT"
     }
   },
@@ -85,24 +85,24 @@
       "imigracao_15": "C",
       "imigracao_07": "C",
       "imigracao_20": "DT",
-      "imigracao_17": "D",
+      "imigracao_17": "C",
       "imigracao_13": "C",
-      "imigracao_11": "C",
+      "imigracao_11": "D",
       "imigracao_08": "D",
       "imigracao_02": "D",
-      "imigracao_18": "DT",
+      "imigracao_18": "D",
       "imigracao_05": "D",
       "imigracao_03": "D",
       "imigracao_01": "C",
       "imigracao_14": "D",
       "imigracao_16": "N",
-      "imigracao_12": "C"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
     "personaBrief": "O maior diplomata brasileiro resolveu quase todos os litígios de fronteira por negociação e arbitragem, mas apoiou o rearmamento naval de 1904-1906 como dissuasão: realismo pacífico com poder militar de respaldo, não pacifismo doutrinário nem militarismo agressivo.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "C",
       "diplomacia_08": "D",
       "diplomacia_15": "N",
       "diplomacia_19": "C",
@@ -163,7 +163,7 @@
       "economia_17": "N",
       "economia_12": "C",
       "economia_04": "C",
-      "economia_11": "DT",
+      "economia_11": "D",
       "economia_18": "CT",
       "economia_15": "D",
       "economia_20": "C",
@@ -192,10 +192,10 @@
       "controle_13": "DT",
       "controle_01": "D",
       "controle_11": "C",
-      "controle_03": "N",
+      "controle_03": "D",
       "controle_15": "D",
       "controle_12": "N",
-      "controle_18": "D",
+      "controle_18": "C",
       "controle_09": "D"
     }
   },
@@ -236,7 +236,7 @@
       "religiao_12": "N",
       "religiao_15": "D",
       "religiao_18": "D",
-      "religiao_05": "N",
+      "religiao_05": "D",
       "religiao_01": "D",
       "religiao_14": "C",
       "religiao_06": "C",
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "D",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Pan-americanista e idealizador do pacto ABC, Rio Branco buscava a cooperação continental sob estrita soberania brasileira e intergovernamentalismo, aceitando arbitragem e direito internacional, mas nunca uma autoridade supranacional.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "DT",
+      "europa_06": "C",
+      "europa_07": "D",
+      "europa_08": "CT",
+      "europa_09": "D",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "C",
+      "europa_16": "C",
+      "europa_17": "D",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "D"
     }
   }
 }

@@ -29,7 +29,7 @@
     "answers": {
       "representacao_01": "C",
       "representacao_02": "D",
-      "representacao_03": "C",
+      "representacao_03": "N",
       "representacao_04": "N",
       "representacao_05": "C",
       "representacao_06": "D",
@@ -41,7 +41,7 @@
       "representacao_12": "DT",
       "representacao_13": "N",
       "representacao_14": "D",
-      "representacao_15": "C",
+      "representacao_15": "N",
       "representacao_16": "DT",
       "representacao_17": "N",
       "representacao_18": "D",
@@ -60,7 +60,7 @@
       "poder_06": "D",
       "poder_07": "N",
       "poder_08": "DT",
-      "poder_09": "C",
+      "poder_09": "D",
       "poder_10": "D",
       "poder_11": "D",
       "poder_12": "DT",
@@ -77,7 +77,7 @@
   "imigracao": {
     "personaBrief": "Francisco foi um dos maiores defensores globais dos migrantes e refugiados, insistindo em 'acolher, proteger, promover e integrar', celebrando a diversidade cultural como riqueza, mas também valorizando raízes e identidade dos povos.",
     "answers": {
-      "imigracao_01": "N",
+      "imigracao_01": "D",
       "imigracao_02": "C",
       "imigracao_03": "DT",
       "imigracao_04": "CT",
@@ -85,15 +85,15 @@
       "imigracao_06": "C",
       "imigracao_07": "D",
       "imigracao_08": "C",
-      "imigracao_09": "DT",
+      "imigracao_09": "D",
       "imigracao_10": "CT",
-      "imigracao_11": "D",
-      "imigracao_12": "CT",
+      "imigracao_11": "DT",
+      "imigracao_12": "C",
       "imigracao_13": "N",
-      "imigracao_14": "C",
+      "imigracao_14": "CT",
       "imigracao_15": "N",
       "imigracao_16": "C",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_18": "N",
       "imigracao_19": "DT",
       "imigracao_20": "D"
@@ -121,7 +121,7 @@
       "diplomacia_17": "DT",
       "diplomacia_18": "C",
       "diplomacia_19": "D",
-      "diplomacia_20": "C"
+      "diplomacia_20": "CT"
     }
   },
   "intervencao": {
@@ -179,12 +179,12 @@
     "answers": {
       "controle_01": "C",
       "controle_02": "D",
-      "controle_03": "N",
+      "controle_03": "C",
       "controle_04": "D",
-      "controle_05": "CT",
+      "controle_05": "C",
       "controle_06": "D",
       "controle_07": "C",
-      "controle_08": "D",
+      "controle_08": "N",
       "controle_09": "C",
       "controle_10": "N",
       "controle_11": "N",
@@ -192,8 +192,8 @@
       "controle_13": "D",
       "controle_14": "D",
       "controle_15": "C",
-      "controle_16": "N",
-      "controle_17": "N",
+      "controle_16": "D",
+      "controle_17": "C",
       "controle_18": "D",
       "controle_19": "C",
       "controle_20": "D"
@@ -229,9 +229,9 @@
     "answers": {
       "religiao_01": "D",
       "religiao_02": "CT",
-      "religiao_03": "D",
+      "religiao_03": "C",
       "religiao_04": "D",
-      "religiao_05": "D",
+      "religiao_05": "DT",
       "religiao_06": "CT",
       "religiao_07": "D",
       "religiao_08": "D",
@@ -267,10 +267,10 @@
       "moral_13": "D",
       "moral_14": "N",
       "moral_15": "N",
-      "moral_16": "N",
+      "moral_16": "CT",
       "moral_17": "DT",
       "moral_18": "D",
-      "moral_19": "D",
+      "moral_19": "DT",
       "moral_20": "C"
     }
   },
@@ -283,7 +283,7 @@
       "tecnologia_04": "C",
       "tecnologia_05": "N",
       "tecnologia_06": "C",
-      "tecnologia_07": "N",
+      "tecnologia_07": "D",
       "tecnologia_08": "CT",
       "tecnologia_09": "DT",
       "tecnologia_10": "CT",
@@ -297,6 +297,31 @@
       "tecnologia_18": "C",
       "tecnologia_19": "D",
       "tecnologia_20": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Prêmio Carlos Magno, apelou a uma Europa unida e solidária no acolhimento, embora crítico da tecnocracia de Bruxelas.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "D",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "N",
+      "europa_06": "D",
+      "europa_07": "D",
+      "europa_08": "D",
+      "europa_09": "N",
+      "europa_10": "D",
+      "europa_11": "CT",
+      "europa_12": "C",
+      "europa_13": "C",
+      "europa_14": "C",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "N",
+      "europa_20": "D"
     }
   }
 }

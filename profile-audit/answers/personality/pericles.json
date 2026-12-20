@@ -85,16 +85,16 @@
       "imigracao_15": "C",
       "imigracao_07": "CT",
       "imigracao_20": "DT",
-      "imigracao_17": "C",
+      "imigracao_17": "D",
       "imigracao_13": "C",
       "imigracao_11": "CT",
       "imigracao_08": "DT",
       "imigracao_02": "D",
-      "imigracao_18": "DT",
+      "imigracao_18": "D",
       "imigracao_05": "C",
-      "imigracao_03": "C",
-      "imigracao_01": "CT",
-      "imigracao_14": "D",
+      "imigracao_03": "D",
+      "imigracao_01": "C",
+      "imigracao_14": "C",
       "imigracao_16": "D",
       "imigracao_12": "D"
     }
@@ -102,7 +102,7 @@
   "diplomacia": {
     "personaBrief": "Péricles construiu os Longos Muros e a frota ateniense, adotando uma estratégia de dissuasão pela força naval e evitando batalha terrestre direta com Esparta, mas nunca abrindo mão do poderio militar como garantia da posição de Atenas.",
     "answers": {
-      "diplomacia_02": "C",
+      "diplomacia_02": "DT",
       "diplomacia_08": "D",
       "diplomacia_15": "C",
       "diplomacia_19": "C",
@@ -165,7 +165,7 @@
       "economia_04": "D",
       "economia_11": "C",
       "economia_18": "C",
-      "economia_15": "D",
+      "economia_15": "C",
       "economia_20": "D",
       "economia_01": "D",
       "economia_10": "DT",
@@ -192,10 +192,10 @@
       "controle_13": "D",
       "controle_01": "C",
       "controle_11": "C",
-      "controle_03": "C",
+      "controle_03": "CT",
       "controle_15": "C",
       "controle_12": "D",
-      "controle_18": "D",
+      "controle_18": "C",
       "controle_09": "C"
     }
   },
@@ -231,7 +231,7 @@
       "religiao_11": "D",
       "religiao_19": "C",
       "religiao_03": "D",
-      "religiao_10": "C",
+      "religiao_10": "N",
       "religiao_13": "D",
       "religiao_12": "D",
       "religiao_15": "C",
@@ -242,7 +242,7 @@
       "religiao_06": "C",
       "religiao_16": "D",
       "religiao_08": "D",
-      "religiao_07": "DT",
+      "religiao_07": "D",
       "religiao_09": "C",
       "religiao_17": "D",
       "religiao_20": "C",
@@ -260,7 +260,7 @@
       "moral_01": "D",
       "moral_09": "C",
       "moral_06": "C",
-      "moral_19": "C",
+      "moral_19": "D",
       "moral_02": "C",
       "moral_05": "D",
       "moral_17": "D",
@@ -268,7 +268,7 @@
       "moral_11": "D",
       "moral_10": "D",
       "moral_18": "C",
-      "moral_16": "D",
+      "moral_16": "C",
       "moral_14": "C",
       "moral_08": "C",
       "moral_20": "C"
@@ -297,6 +297,31 @@
       "tecnologia_02": "DT",
       "tecnologia_14": "D",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Péricles aprofundou a Liga de Delos: tesouro comum transferido para Atenas, tributo dos aliados, frota comum, impedimento de saída (Naxos) e um projeto de congresso pan-helênico, uma integração forte mas sob hegemonia ateniense.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "DT",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "CT",
+      "europa_06": "DT",
+      "europa_07": "CT",
+      "europa_08": "C",
+      "europa_09": "C",
+      "europa_10": "D",
+      "europa_11": "N",
+      "europa_12": "D",
+      "europa_13": "C",
+      "europa_14": "D",
+      "europa_15": "CT",
+      "europa_16": "C",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "C",
+      "europa_20": "D"
     }
   }
 }

@@ -70,7 +70,7 @@
       "poder_10": "C",
       "poder_05": "C",
       "poder_07": "C",
-      "poder_09": "D",
+      "poder_09": "C",
       "poder_08": "DT"
     }
   },
@@ -85,24 +85,24 @@
       "imigracao_15": "D",
       "imigracao_07": "D",
       "imigracao_20": "C",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_13": "D",
       "imigracao_11": "D",
       "imigracao_08": "C",
       "imigracao_02": "C",
-      "imigracao_18": "C",
+      "imigracao_18": "D",
       "imigracao_05": "D",
       "imigracao_03": "DT",
       "imigracao_01": "D",
-      "imigracao_14": "C",
+      "imigracao_14": "CT",
       "imigracao_16": "C",
-      "imigracao_12": "C"
+      "imigracao_12": "N"
     }
   },
   "diplomacia": {
     "personaBrief": "Paulo aceitava que a autoridade estatal legitimamente porta a espada (Romanos 13), mas pessoalmente pregava paz e reconciliação em vez de conflito, resultando numa posição que aceita a força do Estado sem exaltar o militarismo ou a guerra.",
     "answers": {
-      "diplomacia_02": "C",
+      "diplomacia_02": "N",
       "diplomacia_08": "C",
       "diplomacia_15": "C",
       "diplomacia_19": "C",
@@ -115,7 +115,7 @@
       "diplomacia_07": "D",
       "diplomacia_06": "C",
       "diplomacia_14": "C",
-      "diplomacia_20": "C",
+      "diplomacia_20": "D",
       "diplomacia_16": "C",
       "diplomacia_01": "D",
       "diplomacia_04": "C",
@@ -163,9 +163,9 @@
       "economia_17": "C",
       "economia_12": "N",
       "economia_04": "D",
-      "economia_11": "D",
+      "economia_11": "N",
       "economia_18": "C",
-      "economia_15": "C",
+      "economia_15": "D",
       "economia_20": "D",
       "economia_01": "DT",
       "economia_10": "DT",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "A coleta organizada para os pobres de Jerusalém e a comunidade de bens entre os primeiros cristãos mostram preferência por coordenação coletiva do bem comum e cuidado dos vulneráveis, mas sua ordem de pagar tributos sem reclamar (Romanos 13:7) afasta qualquer ideologia de baixa tributação ou mercado irrestrito.",
     "answers": {
-      "controle_05": "C",
+      "controle_05": "N",
       "controle_20": "D",
       "controle_19": "C",
       "controle_14": "D",
@@ -192,10 +192,10 @@
       "controle_13": "D",
       "controle_01": "C",
       "controle_11": "C",
-      "controle_03": "C",
+      "controle_03": "N",
       "controle_15": "C",
       "controle_12": "D",
-      "controle_18": "DT",
+      "controle_18": "N",
       "controle_09": "C"
     }
   },
@@ -242,9 +242,9 @@
       "religiao_06": "CT",
       "religiao_16": "CT",
       "religiao_08": "C",
-      "religiao_07": "DT",
+      "religiao_07": "D",
       "religiao_09": "DT",
-      "religiao_17": "DT",
+      "religiao_17": "D",
       "religiao_20": "C",
       "religiao_04": "C"
     }
@@ -280,13 +280,13 @@
       "tecnologia_01": "D",
       "tecnologia_13": "C",
       "tecnologia_19": "N",
-      "tecnologia_12": "C",
+      "tecnologia_12": "N",
       "tecnologia_18": "D",
       "tecnologia_10": "N",
       "tecnologia_05": "C",
       "tecnologia_04": "C",
       "tecnologia_16": "C",
-      "tecnologia_07": "D",
+      "tecnologia_07": "N",
       "tecnologia_08": "C",
       "tecnologia_03": "D",
       "tecnologia_15": "D",
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "CT",
       "tecnologia_11": "D"
+    }
+  },
+  "europa": {
+    "personaBrief": "Cidadão romano e judeu de Tarso, Paulo pregou um universalismo que supera as nações, circulou livremente pelo Império, apelou ao tribunal de César contra a jurisdição local e organizou a partilha de recursos entre igrejas; transposto, tende à integração supranacional.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "D",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "C",
+      "europa_06": "D",
+      "europa_07": "N",
+      "europa_08": "D",
+      "europa_09": "N",
+      "europa_10": "D",
+      "europa_11": "C",
+      "europa_12": "D",
+      "europa_13": "C",
+      "europa_14": "D",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "C",
+      "europa_20": "D"
     }
   }
 }
