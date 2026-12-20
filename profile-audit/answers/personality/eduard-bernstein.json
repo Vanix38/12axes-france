@@ -70,7 +70,7 @@
       "poder_10": "N",
       "poder_05": "D",
       "poder_07": "D",
-      "poder_09": "N",
+      "poder_09": "D",
       "poder_08": "N"
     }
   },
@@ -85,15 +85,15 @@
       "imigracao_15": "N",
       "imigracao_07": "D",
       "imigracao_20": "N",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_13": "N",
-      "imigracao_11": "N",
+      "imigracao_11": "D",
       "imigracao_08": "C",
       "imigracao_02": "C",
-      "imigracao_18": "N",
+      "imigracao_18": "C",
       "imigracao_05": "D",
       "imigracao_03": "D",
-      "imigracao_01": "N",
+      "imigracao_01": "D",
       "imigracao_14": "C",
       "imigracao_16": "C",
       "imigracao_12": "C"
@@ -102,7 +102,7 @@
   "diplomacia": {
     "personaBrief": "Bernstein foi um dos principais expoentes do pacifismo dentro da social-democracia alemã, rompendo publicamente com a maioria do SPD ao se opor à Primeira Guerra Mundial e aos créditos de guerra, defendendo desarmamento e arbitragem internacional como caminhos socialistas.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "D",
       "diplomacia_08": "C",
       "diplomacia_15": "DT",
       "diplomacia_19": "D",
@@ -115,7 +115,7 @@
       "diplomacia_07": "DT",
       "diplomacia_06": "CT",
       "diplomacia_14": "C",
-      "diplomacia_20": "C",
+      "diplomacia_20": "CT",
       "diplomacia_16": "C",
       "diplomacia_01": "D",
       "diplomacia_04": "C",
@@ -163,7 +163,7 @@
       "economia_17": "C",
       "economia_12": "N",
       "economia_04": "DT",
-      "economia_11": "N",
+      "economia_11": "C",
       "economia_18": "D",
       "economia_15": "C",
       "economia_20": "D",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "Bernstein via a intervenção democrática do Estado na economia (regulação, tributação progressiva, legislação trabalhista, bancos públicos) como o instrumento prático da transição gradual ao socialismo, em contraste explícito com o dogma da queda automática do capitalismo — mas sua ênfase era reforma dentro do capitalismo, não planejamento central total.",
     "answers": {
-      "controle_05": "CT",
+      "controle_05": "C",
       "controle_20": "D",
       "controle_19": "C",
       "controle_14": "D",
@@ -195,7 +195,7 @@
       "controle_03": "C",
       "controle_15": "C",
       "controle_12": "N",
-      "controle_18": "DT",
+      "controle_18": "C",
       "controle_09": "C"
     }
   },
@@ -230,8 +230,8 @@
       "religiao_02": "D",
       "religiao_11": "N",
       "religiao_19": "CT",
-      "religiao_03": "C",
-      "religiao_10": "N",
+      "religiao_03": "CT",
+      "religiao_10": "D",
       "religiao_13": "N",
       "religiao_12": "D",
       "religiao_15": "N",
@@ -242,9 +242,9 @@
       "religiao_06": "N",
       "religiao_16": "D",
       "religiao_08": "DT",
-      "religiao_07": "N",
+      "religiao_07": "C",
       "religiao_09": "C",
-      "religiao_17": "N",
+      "religiao_17": "C",
       "religiao_20": "D",
       "religiao_04": "DT"
     }
@@ -260,7 +260,7 @@
       "moral_01": "C",
       "moral_09": "C",
       "moral_06": "D",
-      "moral_19": "N",
+      "moral_19": "C",
       "moral_02": "D",
       "moral_05": "C",
       "moral_17": "N",
@@ -268,7 +268,7 @@
       "moral_11": "C",
       "moral_10": "D",
       "moral_18": "D",
-      "moral_16": "D",
+      "moral_16": "C",
       "moral_14": "N",
       "moral_08": "D",
       "moral_20": "D"
@@ -286,7 +286,7 @@
       "tecnologia_05": "C",
       "tecnologia_04": "D",
       "tecnologia_16": "N",
-      "tecnologia_07": "N",
+      "tecnologia_07": "C",
       "tecnologia_08": "D",
       "tecnologia_03": "N",
       "tecnologia_15": "N",
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "N",
       "tecnologia_11": "N"
+    }
+  },
+  "europa": {
+    "personaBrief": "Internacionalista, livre-cambista e defensor da Sociedade das Nações e de uma federação europeia de povos, Bernstein favorecia instituições supranacionais democráticas acima dos egoísmos nacionais.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "DT",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "C",
+      "europa_06": "D",
+      "europa_07": "C",
+      "europa_08": "D",
+      "europa_09": "C",
+      "europa_10": "D",
+      "europa_11": "C",
+      "europa_12": "D",
+      "europa_13": "C",
+      "europa_14": "D",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "C",
+      "europa_20": "DT"
     }
   }
 }

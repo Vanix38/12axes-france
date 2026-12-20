@@ -32,7 +32,7 @@
       "representacao_20": "D",
       "representacao_11": "N",
       "representacao_04": "C",
-      "representacao_03": "C",
+      "representacao_03": "N",
       "representacao_08": "D",
       "representacao_12": "D",
       "representacao_17": "DT",
@@ -40,7 +40,7 @@
       "representacao_13": "DT",
       "representacao_09": "D",
       "representacao_02": "D",
-      "representacao_15": "D",
+      "representacao_15": "C",
       "representacao_19": "C",
       "representacao_06": "N",
       "representacao_16": "C",
@@ -53,7 +53,7 @@
     "personaBrief": "Filósofo moral fundado na simpatia e no 'espectador imparcial', Smith valorizava a justiça imparcial e a segurança da pessoa e da propriedade sob a lei, mas era avesso à crueldade arbitrária do Estado e defendia limites claros ao poder coercitivo.",
     "answers": {
       "poder_03": "D",
-      "poder_15": "D",
+      "poder_15": "C",
       "poder_13": "N",
       "poder_02": "N",
       "poder_12": "N",
@@ -70,7 +70,7 @@
       "poder_10": "C",
       "poder_05": "D",
       "poder_07": "D",
-      "poder_09": "N",
+      "poder_09": "D",
       "poder_08": "D"
     }
   },
@@ -87,22 +87,22 @@
       "imigracao_20": "D",
       "imigracao_17": "D",
       "imigracao_13": "N",
-      "imigracao_11": "C",
+      "imigracao_11": "D",
       "imigracao_08": "C",
       "imigracao_02": "N",
-      "imigracao_18": "D",
+      "imigracao_18": "N",
       "imigracao_05": "D",
       "imigracao_03": "D",
-      "imigracao_01": "C",
+      "imigracao_01": "D",
       "imigracao_14": "C",
       "imigracao_16": "C",
-      "imigracao_12": "C"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
     "personaBrief": "Economista que analisou o custo da guerra e dos exércitos permanentes na Riqueza das Nações, Smith reconhecia a defesa nacional como a primeira função legítima do soberano, mas via a guerra como ruinosa para o comércio e a prosperidade, e preferia a paz comercial ao confronto.",
     "answers": {
-      "diplomacia_02": "C",
+      "diplomacia_02": "D",
       "diplomacia_08": "C",
       "diplomacia_15": "N",
       "diplomacia_19": "D",
@@ -115,7 +115,7 @@
       "diplomacia_07": "D",
       "diplomacia_06": "C",
       "diplomacia_14": "C",
-      "diplomacia_20": "N",
+      "diplomacia_20": "D",
       "diplomacia_16": "C",
       "diplomacia_01": "N",
       "diplomacia_04": "C",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "Autor da 'mão invisível', Smith é um regulador PONTUAL dentro de um sistema de mercado livre, não um planejador: contra tabelamento de preços, monopólios, corporações de ofício e política industrial dirigida pelo Estado, mas a favor de tributação progressiva, limite legal de juros e regulação bancária prudencial.",
     "answers": {
-      "controle_05": "C",
+      "controle_05": "D",
       "controle_20": "C",
       "controle_19": "D",
       "controle_14": "N",
@@ -185,16 +185,16 @@
       "controle_04": "C",
       "controle_02": "C",
       "controle_17": "D",
-      "controle_16": "N",
+      "controle_16": "C",
       "controle_10": "C",
       "controle_06": "D",
       "controle_08": "C",
       "controle_13": "DT",
       "controle_01": "DT",
       "controle_15": "D",
-      "controle_03": "N",
+      "controle_03": "D",
       "controle_12": "N",
-      "controle_18": "D",
+      "controle_18": "CT",
       "controle_09": "D",
       "controle_11": "D"
     }
@@ -231,7 +231,7 @@
       "religiao_11": "N",
       "religiao_19": "C",
       "religiao_03": "C",
-      "religiao_10": "C",
+      "religiao_10": "D",
       "religiao_13": "N",
       "religiao_12": "D",
       "religiao_15": "D",
@@ -242,9 +242,9 @@
       "religiao_06": "C",
       "religiao_16": "D",
       "religiao_08": "D",
-      "religiao_07": "D",
+      "religiao_07": "C",
       "religiao_09": "C",
-      "religiao_17": "N",
+      "religiao_17": "C",
       "religiao_20": "D",
       "religiao_04": "D"
     }
@@ -260,7 +260,7 @@
       "moral_01": "C",
       "moral_09": "N",
       "moral_06": "C",
-      "moral_19": "D",
+      "moral_19": "N",
       "moral_02": "C",
       "moral_05": "D",
       "moral_17": "D",
@@ -268,7 +268,7 @@
       "moral_11": "D",
       "moral_10": "N",
       "moral_18": "D",
-      "moral_16": "D",
+      "moral_16": "N",
       "moral_14": "N",
       "moral_08": "C",
       "moral_20": "C"
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_20": "C",
       "tecnologia_11": "N"
+    }
+  },
+  "europa": {
+    "personaBrief": "Propôs uma união imperial da Grã-Bretanha com a Irlanda e as colônias americanas, com representação parlamentar proporcional aos impostos e mercado comum; transposto, favorece integração com representação e livre comércio, mas com disciplina fiscal e desconfiança da dívida pública.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "D",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "C",
+      "europa_06": "D",
+      "europa_07": "N",
+      "europa_08": "N",
+      "europa_09": "C",
+      "europa_10": "D",
+      "europa_11": "N",
+      "europa_12": "D",
+      "europa_13": "D",
+      "europa_14": "D",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "D",
+      "europa_20": "D"
     }
   }
 }

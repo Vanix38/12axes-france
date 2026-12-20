@@ -32,7 +32,7 @@
       "representacao_20": "C",
       "representacao_11": "D",
       "representacao_04": "C",
-      "representacao_03": "DT",
+      "representacao_03": "D",
       "representacao_08": "C",
       "representacao_12": "C",
       "representacao_17": "DT",
@@ -53,7 +53,7 @@
     "personaBrief": "O Estado-partido de Machel usava vigilância, campos de 'reeducação' e repressão dura contra dissidentes, curandeiros e opositores, ao mesmo tempo em que travava contra-insurgência brutal contra a sabotagem da RENAMO.",
     "answers": {
       "poder_03": "C",
-      "poder_15": "C",
+      "poder_15": "CT",
       "poder_13": "C",
       "poder_02": "DT",
       "poder_12": "D",
@@ -70,14 +70,14 @@
       "poder_10": "D",
       "poder_05": "C",
       "poder_07": "CT",
-      "poder_09": "C",
+      "poder_09": "CT",
       "poder_08": "DT"
     }
   },
   "imigracao": {
     "personaBrief": "O pan-africanismo de Machel promovia solidariedade e acolhimento entre povos africanos irmãos (refugiados do ANC/ZANU) enquanto internamente combatia o 'tribalismo' e costumes étnicos locais em nome de uma identidade nacional moçambicana unificada.",
     "answers": {
-      "imigracao_09": "D",
+      "imigracao_09": "CT",
       "imigracao_10": "C",
       "imigracao_06": "D",
       "imigracao_19": "N",
@@ -85,24 +85,24 @@
       "imigracao_15": "C",
       "imigracao_07": "D",
       "imigracao_20": "D",
-      "imigracao_17": "DT",
+      "imigracao_17": "CT",
       "imigracao_13": "C",
-      "imigracao_11": "C",
+      "imigracao_11": "N",
       "imigracao_08": "C",
       "imigracao_02": "C",
       "imigracao_18": "D",
       "imigracao_05": "D",
-      "imigracao_03": "D",
+      "imigracao_03": "C",
       "imigracao_01": "C",
-      "imigracao_14": "C",
+      "imigracao_14": "D",
       "imigracao_16": "N",
-      "imigracao_12": "N"
+      "imigracao_12": "DT"
     }
   },
   "diplomacia": {
     "personaBrief": "Machel construiu as Forças Armadas de Moçambique numa guerra existencial contra a Rodésia e a África do Sul via RENAMO, mas buscou pragmaticamente a negociação (Acordo de Nkomati, 1984) quando a sobrevivência do Estado exigiu.",
     "answers": {
-      "diplomacia_02": "D",
+      "diplomacia_02": "C",
       "diplomacia_08": "D",
       "diplomacia_15": "N",
       "diplomacia_19": "C",
@@ -163,9 +163,9 @@
       "economia_17": "C",
       "economia_12": "D",
       "economia_04": "DT",
-      "economia_11": "N",
+      "economia_11": "CT",
       "economia_18": "DT",
-      "economia_15": "CT",
+      "economia_15": "C",
       "economia_20": "DT",
       "economia_01": "CT",
       "economia_10": "DT",
@@ -188,7 +188,7 @@
       "controle_16": "DT",
       "controle_10": "D",
       "controle_06": "DT",
-      "controle_08": "D",
+      "controle_08": "DT",
       "controle_13": "CT",
       "controle_01": "CT",
       "controle_11": "C",
@@ -236,7 +236,7 @@
       "religiao_12": "DT",
       "religiao_15": "C",
       "religiao_18": "DT",
-      "religiao_05": "C",
+      "religiao_05": "CT",
       "religiao_01": "C",
       "religiao_14": "D",
       "religiao_06": "D",
@@ -244,7 +244,7 @@
       "religiao_08": "DT",
       "religiao_07": "CT",
       "religiao_09": "CT",
-      "religiao_17": "C",
+      "religiao_17": "CT",
       "religiao_20": "DT",
       "religiao_04": "DT"
     }
@@ -260,7 +260,7 @@
       "moral_01": "N",
       "moral_09": "C",
       "moral_06": "D",
-      "moral_19": "C",
+      "moral_19": "D",
       "moral_02": "DT",
       "moral_05": "C",
       "moral_17": "D",
@@ -268,7 +268,7 @@
       "moral_11": "C",
       "moral_10": "D",
       "moral_18": "DT",
-      "moral_16": "D",
+      "moral_16": "C",
       "moral_14": "N",
       "moral_08": "D",
       "moral_20": "D"
@@ -297,6 +297,31 @@
       "tecnologia_02": "DT",
       "tecnologia_14": "D",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Pan-africanista, cofundador da SADCC (1980) e líder dos Estados da Linha da Frente, com cooperação militar regional, mas zeloso da soberania recém-conquistada e de uma moeda nacional (metical); transposto, integração regional intergovernamental e solidária, não federal.",
+    "answers": {
+      "europa_01": "N",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "D",
+      "europa_06": "C",
+      "europa_07": "C",
+      "europa_08": "N",
+      "europa_09": "D",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "N",
+      "europa_13": "C",
+      "europa_14": "C",
+      "europa_15": "C",
+      "europa_16": "C",
+      "europa_17": "C",
+      "europa_18": "N",
+      "europa_19": "N",
+      "europa_20": "C"
     }
   }
 }

@@ -4863,34 +4863,36 @@
     "countryId": "imperio-gupta",
     "vector": {
       "estrutura": 60.1,
-      "representacao": 19.8,
+      "representacao": 16.2,
       "poder": 65.0,
-      "imigracao": 49.1,
-      "diplomacia": 74.3,
+      "imigracao": 43.2,
+      "diplomacia": 76.7,
       "intervencao": 22.1,
-      "economia": 36.4,
-      "controle": 35.0,
+      "economia": 37.6,
+      "controle": 40.9,
       "comercio": 30.4,
-      "religiao": 12.9,
-      "moral": 22.0,
-      "tecnologia": 59.4
+      "religiao": 10.5,
+      "moral": 17.2,
+      "tecnologia": 59.4,
+      "europa": 17.5
     }
   },
   {
     "countryId": "raj-britanico",
     "vector": {
       "estrutura": 17.3,
-      "representacao": 16.2,
-      "poder": 85.2,
-      "imigracao": 61.2,
-      "diplomacia": 76.7,
+      "representacao": 15.0,
+      "poder": 88.8,
+      "imigracao": 41.0,
+      "diplomacia": 80.2,
       "intervencao": 6.7,
-      "economia": 24.4,
-      "controle": 34.9,
+      "economia": 25.6,
+      "controle": 24.2,
       "comercio": 16.0,
-      "religiao": 33.0,
+      "religiao": 36.5,
       "moral": 8.7,
-      "tecnologia": 77.2
+      "tecnologia": 74.9,
+      "europa": 78.8
     }
   },
   {
@@ -4898,67 +4900,71 @@
     "vector": {
       "estrutura": 19.9,
       "representacao": 22.1,
-      "poder": 79.0,
-      "imigracao": 76.5,
+      "poder": 76.7,
+      "imigracao": 80.1,
       "diplomacia": 45.0,
       "intervencao": 59.8,
       "economia": 50.6,
-      "controle": 64.8,
+      "controle": 62.4,
       "comercio": 75.2,
-      "religiao": 5.7,
-      "moral": 11.3,
-      "tecnologia": 41.7
+      "religiao": 4.5,
+      "moral": 10.1,
+      "tecnologia": 42.9,
+      "europa": 23.8
     }
   },
   {
     "countryId": "tamil-nadu",
     "vector": {
       "estrutura": 77.1,
-      "representacao": 85.9,
-      "poder": 59.1,
-      "imigracao": 45.0,
+      "representacao": 82.3,
+      "poder": 54.4,
+      "imigracao": 30.7,
       "diplomacia": 44.3,
       "intervencao": 56.5,
-      "economia": 67.9,
-      "controle": 72.2,
+      "economia": 66.7,
+      "controle": 74.6,
       "comercio": 55.0,
-      "religiao": 63.1,
-      "moral": 59.8,
-      "tecnologia": 67.7
+      "religiao": 61.9,
+      "moral": 61.0,
+      "tecnologia": 70.1,
+      "europa": 32.5
     }
   },
   {
     "countryId": "kerala",
     "vector": {
       "estrutura": 68.8,
-      "representacao": 91.8,
-      "poder": 52.0,
-      "imigracao": 31.9,
-      "diplomacia": 32.4,
+      "representacao": 89.4,
+      "poder": 49.6,
+      "imigracao": 22.4,
+      "diplomacia": 31.2,
       "intervencao": 63.7,
-      "economia": 72.7,
-      "controle": 73.4,
+      "economia": 75.0,
+      "controle": 77.0,
       "comercio": 63.3,
-      "religiao": 52.4,
-      "moral": 51.4,
-      "tecnologia": 40.5
+      "religiao": 57.1,
+      "moral": 53.8,
+      "tecnologia": 40.5,
+      "europa": 41.2
     }
   },
   {
     "countryId": "punjab",
     "vector": {
       "estrutura": 72.4,
-      "representacao": 87.0,
-      "poder": 63.9,
-      "imigracao": 55.2,
+      "representacao": 82.3,
+      "poder": 67.5,
+      "imigracao": 39.8,
       "diplomacia": 60.5,
       "intervencao": 49.0,
-      "economia": 64.3,
-      "controle": 68.6,
+      "economia": 67.9,
+      "controle": 77.0,
       "comercio": 68.1,
-      "religiao": 22.2,
+      "religiao": 23.4,
       "moral": 27.7,
-      "tecnologia": 52.4
+      "tecnologia": 51.2,
+      "europa": 36.2
     }
   },
   {
@@ -4966,152 +4972,161 @@
     "vector": {
       "estrutura": 23.5,
       "representacao": 30.5,
-      "poder": 93.3,
-      "imigracao": 78.9,
-      "diplomacia": 88.6,
+      "poder": 94.5,
+      "imigracao": 67.0,
+      "diplomacia": 86.2,
       "intervencao": 17.4,
-      "economia": 54.2,
-      "controle": 68.3,
+      "economia": 51.8,
+      "controle": 61.2,
       "comercio": 78.8,
-      "religiao": 15.2,
-      "moral": 7.7,
-      "tecnologia": 55.8
+      "religiao": 24.8,
+      "moral": 8.9,
+      "tecnologia": 55.8,
+      "europa": 81.2
     }
   },
   {
     "countryId": "bengala-ocidental",
     "vector": {
       "estrutura": 65.2,
-      "representacao": 83.5,
+      "representacao": 76.3,
       "poder": 54.4,
-      "imigracao": 41.4,
-      "diplomacia": 45.5,
+      "imigracao": 52.1,
+      "diplomacia": 47.9,
       "intervencao": 55.3,
-      "economia": 69.1,
-      "controle": 69.8,
+      "economia": 63.1,
+      "controle": 56.7,
       "comercio": 58.6,
-      "religiao": 46.4,
-      "moral": 51.4,
-      "tecnologia": 51.2
+      "religiao": 44.0,
+      "moral": 49.0,
+      "tecnologia": 54.8,
+      "europa": 77.5
     }
   },
   {
     "countryId": "gujarat",
     "vector": {
       "estrutura": 33.1,
-      "representacao": 68.0,
-      "poder": 75.8,
-      "imigracao": 64.8,
-      "diplomacia": 66.0,
+      "representacao": 63.2,
+      "poder": 77.0,
+      "imigracao": 67.1,
+      "diplomacia": 69.5,
       "intervencao": 42.4,
       "economia": 19.9,
-      "controle": 35.4,
+      "controle": 33.0,
       "comercio": 35.3,
-      "religiao": 21.0,
-      "moral": 25.3,
-      "tecnologia": 66.5
+      "religiao": 24.6,
+      "moral": 24.1,
+      "tecnologia": 68.9,
+      "europa": 78.8
     }
   },
   {
     "countryId": "venezuela-de-chavez",
     "vector": {
       "estrutura": 22.3,
-      "representacao": 61.4,
+      "representacao": 56.7,
       "poder": 69.5,
-      "imigracao": 38.3,
-      "diplomacia": 51.0,
+      "imigracao": 31.2,
+      "diplomacia": 49.8,
       "intervencao": 52.6,
-      "economia": 91.7,
-      "controle": 92.4,
+      "economia": 89.3,
+      "controle": 91.2,
       "comercio": 84.8,
-      "religiao": 38.1,
-      "moral": 33.2,
-      "tecnologia": 52.2
+      "religiao": 41.7,
+      "moral": 30.8,
+      "tecnologia": 52.2,
+      "europa": 38.8
     }
   },
   {
     "countryId": "terceira-republica-francesa",
     "vector": {
       "estrutura": 17.6,
-      "representacao": 70.4,
-      "poder": 56.8,
-      "imigracao": 76.9,
-      "diplomacia": 55.2,
+      "representacao": 66.8,
+      "poder": 59.1,
+      "imigracao": 79.3,
+      "diplomacia": 57.6,
       "intervencao": 23.3,
-      "economia": 34.1,
-      "controle": 35.4,
+      "economia": 40.1,
+      "controle": 34.2,
       "comercio": 72.2,
-      "religiao": 86.0,
-      "moral": 16.7,
-      "tecnologia": 70.1
+      "religiao": 88.4,
+      "moral": 11.9,
+      "tecnologia": 70.1,
+      "europa": 37.5
     }
   },
   {
     "countryId": "cuba-de-fidel-castro",
     "vector": {
       "estrutura": 21.1,
-      "representacao": 36.4,
-      "poder": 85.0,
-      "imigracao": 48.6,
-      "diplomacia": 58.8,
+      "representacao": 34.0,
+      "poder": 87.4,
+      "imigracao": 55.7,
+      "diplomacia": 60.0,
       "intervencao": 47.1,
       "economia": 93.7,
-      "controle": 93.7,
+      "controle": 96.0,
       "comercio": 74.0,
-      "religiao": 91.7,
-      "moral": 51.4,
-      "tecnologia": 63.0
+      "religiao": 95.2,
+      "moral": 50.2,
+      "tecnologia": 65.3,
+      "europa": 28.7
     }
   },
   {
     "countryId": "burkina-faso",
     "vector": {
       "estrutura": 17.5,
-      "representacao": 25.7,
-      "poder": 88.6,
-      "imigracao": 57.5,
-      "diplomacia": 74.8,
+      "representacao": 23.3,
+      "poder": 91.0,
+      "imigracao": 52.7,
+      "diplomacia": 70.0,
       "intervencao": 47.9,
       "economia": 66.1,
-      "controle": 75.5,
+      "controle": 79.0,
       "comercio": 71.7,
-      "religiao": 33.1,
-      "moral": 14.9,
-      "tecnologia": 49.9
+      "religiao": 34.3,
+      "moral": 12.5,
+      "tecnologia": 52.2,
+      "europa": 38.8
     }
   },
   {
     "countryId": "eua-new-deal",
     "vector": {
       "estrutura": 39.0,
-      "representacao": 71.6,
-      "poder": 63.9,
-      "imigracao": 70.7,
-      "diplomacia": 61.7,
+      "representacao": 68.0,
+      "poder": 67.5,
+      "imigracao": 60.0,
+      "diplomacia": 68.8,
       "intervencao": 40.7,
-      "economia": 56.8,
+      "economia": 58.0,
       "controle": 77.1,
       "comercio": 59.1,
-      "religiao": 29.4,
-      "moral": 12.2,
-      "tecnologia": 64.1
+      "religiao": 36.5,
+      "moral": 11.0,
+      "tecnologia": 66.5,
+      "europa": 33.8
     }
   },
   {
     "countryId": "eua-velho-oeste",
     "vector": {
       "estrutura": 73.6,
-      "representacao": 70.4,
-      "poder": 38.9,
-      "imigracao": 80.2,
-      "diplomacia": 68.3,
+      "representacao": 68.0,
+      "poder": 42.5,
+      "imigracao": 75.5,
+      "diplomacia": 70.7,
       "intervencao": 42.4,
       "economia": 12.5,
       "controle": 20.6,
       "comercio": 66.0,
-      "religiao": 29.4,
-      "moral": 11.0,
-      "tecnologia": 71.3
+      "religiao": 34.1,
+      "moral": 8.7,
+      "tecnologia": 70.1,
+      "europa": 31.2
     }
   },
   {
@@ -5119,33 +5134,35 @@
     "vector": {
       "estrutura": 62.9,
       "representacao": 88.2,
-      "poder": 31.8,
-      "imigracao": 24.8,
-      "diplomacia": 18.1,
+      "poder": 27.0,
+      "imigracao": 18.8,
+      "diplomacia": 20.5,
       "intervencao": 67.2,
-      "economia": 75.0,
-      "controle": 68.6,
+      "economia": 77.4,
+      "controle": 75.8,
       "comercio": 44.3,
-      "religiao": 72.6,
-      "moral": 76.4,
-      "tecnologia": 40.5
+      "religiao": 75.0,
+      "moral": 77.6,
+      "tecnologia": 45.2,
+      "europa": 75.0
     }
   },
   {
     "countryId": "segunda-republica-espanhola",
     "vector": {
       "estrutura": 31.9,
-      "representacao": 79.9,
-      "poder": 58.0,
-      "imigracao": 52.1,
-      "diplomacia": 37.1,
+      "representacao": 76.3,
+      "poder": 60.3,
+      "imigracao": 49.8,
+      "diplomacia": 39.5,
       "intervencao": 62.5,
       "economia": 81.0,
       "controle": 80.5,
       "comercio": 66.9,
-      "religiao": 89.3,
-      "moral": 56.2,
-      "tecnologia": 72.5
+      "religiao": 94.0,
+      "moral": 53.8,
+      "tecnologia": 72.5,
+      "europa": 80.0
     }
   },
   {
@@ -5153,50 +5170,53 @@
     "vector": {
       "estrutura": 74.4,
       "representacao": 21.0,
-      "poder": 74.5,
-      "imigracao": 74.3,
-      "diplomacia": 27.6,
+      "poder": 78.1,
+      "imigracao": 68.3,
+      "diplomacia": 31.2,
       "intervencao": 62.5,
-      "economia": 19.6,
-      "controle": 30.1,
+      "economia": 22.0,
+      "controle": 26.6,
       "comercio": 44.6,
-      "religiao": 54.4,
-      "moral": 6.3,
-      "tecnologia": 50.0
+      "religiao": 55.6,
+      "moral": 5.1,
+      "tecnologia": 48.8,
+      "europa": 26.2
     }
   },
   {
     "countryId": "franca-de-vichy",
     "vector": {
       "estrutura": 8.0,
-      "representacao": 6.7,
-      "poder": 92.1,
-      "imigracao": 93.2,
+      "representacao": 5.5,
+      "poder": 94.5,
+      "imigracao": 90.8,
       "diplomacia": 40.2,
       "intervencao": 70.5,
-      "economia": 54.3,
-      "controle": 83.8,
+      "economia": 55.5,
+      "controle": 81.4,
       "comercio": 92.3,
       "religiao": 6.9,
-      "moral": 6.5,
-      "tecnologia": 27.6
+      "moral": 5.3,
+      "tecnologia": 27.6,
+      "europa": 10.0
     }
   },
   {
     "countryId": "comunidade-da-inglaterra",
     "vector": {
       "estrutura": 8.0,
-      "representacao": 5.5,
-      "poder": 92.1,
-      "imigracao": 88.4,
-      "diplomacia": 89.8,
+      "representacao": 4.3,
+      "poder": 93.3,
+      "imigracao": 84.9,
+      "diplomacia": 93.3,
       "intervencao": 11.4,
-      "economia": 26.8,
-      "controle": 82.6,
+      "economia": 29.2,
+      "controle": 73.1,
       "comercio": 94.3,
-      "religiao": 12.9,
+      "religiao": 17.6,
       "moral": 6.5,
-      "tecnologia": 38.1
+      "tecnologia": 36.9,
+      "europa": 53.8
     }
   },
   {
@@ -5204,50 +5224,53 @@
     "vector": {
       "estrutura": 95.9,
       "representacao": 30.5,
-      "poder": 56.7,
-      "imigracao": 79.0,
-      "diplomacia": 51.4,
+      "poder": 60.2,
+      "imigracao": 75.5,
+      "diplomacia": 55.0,
       "intervencao": 55.3,
-      "economia": 16.0,
-      "controle": 27.8,
+      "economia": 18.4,
+      "controle": 34.9,
       "comercio": 49.4,
-      "religiao": 18.7,
+      "religiao": 16.3,
       "moral": 8.7,
-      "tecnologia": 57.1
+      "tecnologia": 56.0,
+      "europa": 37.5
     }
   },
   {
     "countryId": "eua-alabama",
     "vector": {
       "estrutura": 79.5,
-      "representacao": 70.4,
-      "poder": 68.7,
-      "imigracao": 81.3,
-      "diplomacia": 79.0,
+      "representacao": 69.2,
+      "poder": 71.0,
+      "imigracao": 77.7,
+      "diplomacia": 77.9,
       "intervencao": 25.7,
       "economia": 13.7,
-      "controle": 19.4,
+      "controle": 17.0,
       "comercio": 41.0,
-      "religiao": 16.4,
+      "religiao": 12.9,
       "moral": 14.9,
-      "tecnologia": 63.0
+      "tecnologia": 65.3,
+      "europa": 23.8
     }
   },
   {
     "countryId": "eua-arizona",
     "vector": {
       "estrutura": 73.6,
-      "representacao": 75.1,
-      "poder": 49.6,
-      "imigracao": 74.3,
-      "diplomacia": 52.9,
+      "representacao": 72.8,
+      "poder": 52.0,
+      "imigracao": 62.4,
+      "diplomacia": 55.2,
       "intervencao": 61.4,
-      "economia": 24.4,
-      "controle": 24.2,
+      "economia": 23.2,
+      "controle": 21.8,
       "comercio": 38.7,
-      "religiao": 63.9,
+      "religiao": 66.3,
       "moral": 53.9,
-      "tecnologia": 76.0
+      "tecnologia": 76.0,
+      "europa": 36.2
     }
   },
   {
@@ -5255,33 +5278,35 @@
     "vector": {
       "estrutura": 52.1,
       "representacao": 84.7,
-      "poder": 25.8,
-      "imigracao": 31.9,
-      "diplomacia": 25.2,
+      "poder": 23.4,
+      "imigracao": 22.4,
+      "diplomacia": 28.8,
       "intervencao": 60.1,
       "economia": 65.5,
-      "controle": 55.5,
+      "controle": 59.1,
       "comercio": 62.1,
-      "religiao": 56.0,
-      "moral": 63.3,
-      "tecnologia": 64.3
+      "religiao": 57.1,
+      "moral": 64.5,
+      "tecnologia": 61.9,
+      "europa": 80.0
     }
   },
   {
     "countryId": "eua-oregon",
     "vector": {
       "estrutura": 66.4,
-      "representacao": 88.2,
-      "poder": 21.0,
-      "imigracao": 23.6,
-      "diplomacia": 19.3,
+      "representacao": 89.4,
+      "poder": 18.7,
+      "imigracao": 17.6,
+      "diplomacia": 21.7,
       "intervencao": 74.4,
-      "economia": 53.6,
-      "controle": 43.6,
+      "economia": 56.0,
+      "controle": 52.0,
       "comercio": 50.2,
       "religiao": 94.0,
       "moral": 88.3,
-      "tecnologia": 25.2
+      "tecnologia": 24.0,
+      "europa": 75.0
     }
   },
   {
@@ -5289,16 +5314,17 @@
     "vector": {
       "estrutura": 40.2,
       "representacao": 75.1,
-      "poder": 42.5,
-      "imigracao": 20.5,
-      "diplomacia": 25.2,
+      "poder": 46.0,
+      "imigracao": 16.9,
+      "diplomacia": 22.9,
       "intervencao": 57.7,
-      "economia": 58.4,
-      "controle": 69.8,
+      "economia": 62.0,
+      "controle": 73.4,
       "comercio": 40.7,
-      "religiao": 25.0,
-      "moral": 51.0,
-      "tecnologia": 61.9
+      "religiao": 29.8,
+      "moral": 53.4,
+      "tecnologia": 60.7,
+      "europa": 76.2
     }
   },
   {
@@ -5310,148 +5336,157 @@
       "imigracao": 23.6,
       "diplomacia": 25.2,
       "intervencao": 60.1,
-      "economia": 67.9,
-      "controle": 62.7,
+      "economia": 65.5,
+      "controle": 61.5,
       "comercio": 33.6,
       "religiao": 46.4,
-      "moral": 61.0,
-      "tecnologia": 74.9
+      "moral": 58.6,
+      "tecnologia": 72.5,
+      "europa": 72.5
     }
   },
   {
     "countryId": "ceara",
     "vector": {
       "estrutura": 47.4,
-      "representacao": 79.9,
+      "representacao": 78.7,
       "poder": 66.3,
-      "imigracao": 26.7,
-      "diplomacia": 27.6,
+      "imigracao": 24.3,
+      "diplomacia": 26.4,
       "intervencao": 53.0,
-      "economia": 44.9,
-      "controle": 61.6,
+      "economia": 47.2,
+      "controle": 64.0,
       "comercio": 44.9,
-      "religiao": 25.8,
+      "religiao": 30.6,
       "moral": 37.2,
-      "tecnologia": 70.1
+      "tecnologia": 70.1,
+      "europa": 76.2
     }
   },
   {
     "countryId": "goias",
     "vector": {
       "estrutura": 66.4,
-      "representacao": 75.1,
-      "poder": 66.3,
-      "imigracao": 68.2,
-      "diplomacia": 50.5,
+      "representacao": 72.8,
+      "poder": 71.0,
+      "imigracao": 65.8,
+      "diplomacia": 52.9,
       "intervencao": 40.0,
       "economia": 18.4,
-      "controle": 24.2,
+      "controle": 23.0,
       "comercio": 24.4,
-      "religiao": 24.8,
+      "religiao": 22.4,
       "moral": 24.4,
-      "tecnologia": 65.3
+      "tecnologia": 67.7,
+      "europa": 31.2
     }
   },
   {
     "countryId": "flandres",
     "vector": {
       "estrutura": 70.0,
-      "representacao": 83.5,
-      "poder": 47.2,
-      "imigracao": 74.5,
-      "diplomacia": 39.8,
+      "representacao": 82.3,
+      "poder": 48.4,
+      "imigracao": 81.7,
+      "diplomacia": 46.9,
       "intervencao": 48.3,
-      "economia": 34.1,
-      "controle": 35.4,
+      "economia": 33.0,
+      "controle": 27.1,
       "comercio": 18.7,
-      "religiao": 68.3,
+      "religiao": 67.1,
       "moral": 70.5,
-      "tecnologia": 71.4
+      "tecnologia": 76.2,
+      "europa": 36.2
     }
   },
   {
     "countryId": "veneto",
     "vector": {
       "estrutura": 70.0,
-      "representacao": 83.5,
-      "poder": 46.0,
+      "representacao": 77.5,
+      "poder": 49.6,
       "imigracao": 80.2,
-      "diplomacia": 43.3,
+      "diplomacia": 48.1,
       "intervencao": 48.3,
-      "economia": 35.3,
+      "economia": 37.7,
       "controle": 31.9,
       "comercio": 35.3,
       "religiao": 27.0,
-      "moral": 30.1,
-      "tecnologia": 41.7
+      "moral": 27.7,
+      "tecnologia": 46.4,
+      "europa": 32.5
     }
   },
   {
     "countryId": "dubai",
     "vector": {
       "estrutura": 64.9,
-      "representacao": 23.3,
-      "poder": 90.0,
-      "imigracao": 46.9,
-      "diplomacia": 58.8,
+      "representacao": 19.8,
+      "poder": 88.8,
+      "imigracao": 41.0,
+      "diplomacia": 61.2,
       "intervencao": 35.2,
-      "economia": 33.9,
-      "controle": 43.2,
+      "economia": 31.5,
+      "controle": 32.5,
       "comercio": 7.7,
-      "religiao": 6.8,
-      "moral": 9.9,
-      "tecnologia": 84.4
+      "religiao": 8.0,
+      "moral": 8.7,
+      "tecnologia": 83.2,
+      "europa": 47.5
     }
   },
   {
     "countryId": "brasil-de-juscelino-kubitschek",
     "vector": {
       "estrutura": 27.1,
-      "representacao": 70.4,
-      "poder": 48.4,
+      "representacao": 69.2,
+      "poder": 50.8,
       "imigracao": 54.0,
-      "diplomacia": 34.8,
+      "diplomacia": 39.5,
       "intervencao": 47.0,
-      "economia": 59.0,
-      "controle": 75.5,
+      "economia": 61.3,
+      "controle": 77.9,
       "comercio": 64.5,
-      "religiao": 46.0,
-      "moral": 21.8,
-      "tecnologia": 71.3
+      "religiao": 43.7,
+      "moral": 20.6,
+      "tecnologia": 71.3,
+      "europa": 41.2
     }
   },
   {
     "countryId": "japao-do-alto-crescimento",
     "vector": {
       "estrutura": 22.4,
-      "representacao": 64.4,
-      "poder": 69.9,
-      "imigracao": 79.0,
-      "diplomacia": 27.6,
+      "representacao": 59.7,
+      "poder": 68.7,
+      "imigracao": 76.7,
+      "diplomacia": 31.2,
       "intervencao": 51.8,
-      "economia": 55.4,
-      "controle": 77.9,
+      "economia": 57.8,
+      "controle": 70.7,
       "comercio": 78.8,
-      "religiao": 62.7,
+      "religiao": 60.3,
       "moral": 18.2,
-      "tecnologia": 67.7
+      "tecnologia": 70.1,
+      "europa": 23.8
     }
   },
   {
     "countryId": "indonesia-de-suharto",
     "vector": {
       "estrutura": 8.0,
-      "representacao": 11.4,
+      "representacao": 13.8,
       "poder": 96.9,
-      "imigracao": 88.4,
-      "diplomacia": 64.8,
+      "imigracao": 92.0,
+      "diplomacia": 62.4,
       "intervencao": 43.6,
-      "economia": 42.3,
-      "controle": 69.5,
+      "economia": 45.9,
+      "controle": 66.0,
       "comercio": 63.3,
-      "religiao": 26.0,
-      "moral": 12.5,
-      "tecnologia": 65.3
+      "religiao": 28.3,
+      "moral": 11.3,
+      "tecnologia": 64.1,
+      "europa": 23.8
     }
   },
   {
@@ -5460,253 +5495,268 @@
       "estrutura": 10.4,
       "representacao": 10.2,
       "poder": 95.7,
-      "imigracao": 86.4,
-      "diplomacia": 87.4,
+      "imigracao": 84.0,
+      "diplomacia": 89.8,
       "intervencao": 18.6,
       "economia": 59.0,
-      "controle": 80.2,
+      "controle": 74.3,
       "comercio": 65.7,
       "religiao": 63.4,
       "moral": 11.9,
-      "tecnologia": 67.7
+      "tecnologia": 70.1,
+      "europa": 17.5
     }
   },
   {
     "countryId": "eua-de-reagan",
     "vector": {
       "estrutura": 67.6,
-      "representacao": 72.8,
-      "poder": 61.5,
-      "imigracao": 52.7,
-      "diplomacia": 75.5,
+      "representacao": 66.8,
+      "poder": 65.1,
+      "imigracao": 51.5,
+      "diplomacia": 80.2,
       "intervencao": 11.4,
       "economia": 17.2,
-      "controle": 19.4,
+      "controle": 13.5,
       "comercio": 29.1,
-      "religiao": 21.2,
-      "moral": 11.3,
-      "tecnologia": 70.1
+      "religiao": 22.4,
+      "moral": 12.5,
+      "tecnologia": 71.3,
+      "europa": 10.0
     }
   },
   {
     "countryId": "eua-independencia",
     "vector": {
       "estrutura": 89.0,
-      "representacao": 74.0,
-      "poder": 55.6,
-      "imigracao": 62.4,
-      "diplomacia": 58.1,
+      "representacao": 71.6,
+      "poder": 53.2,
+      "imigracao": 56.4,
+      "diplomacia": 62.9,
       "intervencao": 39.5,
-      "economia": 32.7,
-      "controle": 56.3,
+      "economia": 35.1,
+      "controle": 49.2,
       "comercio": 51.8,
-      "religiao": 19.9,
+      "religiao": 36.5,
       "moral": 13.4,
-      "tecnologia": 50.0
+      "tecnologia": 48.8,
+      "europa": 76.2
     }
   },
   {
     "countryId": "franca-de-gaulle",
     "vector": {
       "estrutura": 16.4,
-      "representacao": 58.5,
+      "representacao": 51.3,
       "poder": 78.2,
-      "imigracao": 77.9,
-      "diplomacia": 74.3,
+      "imigracao": 80.2,
+      "diplomacia": 77.9,
       "intervencao": 26.9,
-      "economia": 64.9,
-      "controle": 83.8,
+      "economia": 62.5,
+      "controle": 77.9,
       "comercio": 76.4,
-      "religiao": 58.0,
-      "moral": 19.4,
-      "tecnologia": 67.7
+      "religiao": 55.6,
+      "moral": 15.8,
+      "tecnologia": 71.3,
+      "europa": 15.0
     }
   },
   {
     "countryId": "africa-do-sul-de-mandela",
     "vector": {
       "estrutura": 28.3,
-      "representacao": 85.9,
-      "poder": 42.5,
-      "imigracao": 23.6,
-      "diplomacia": 22.9,
+      "representacao": 84.7,
+      "poder": 37.7,
+      "imigracao": 18.8,
+      "diplomacia": 24.0,
       "intervencao": 56.5,
-      "economia": 61.5,
-      "controle": 54.5,
+      "economia": 60.3,
+      "controle": 49.7,
       "comercio": 34.1,
-      "religiao": 59.5,
-      "moral": 64.5,
-      "tecnologia": 50.0
+      "religiao": 60.7,
+      "moral": 65.7,
+      "tecnologia": 54.8,
+      "europa": 62.5
     }
   },
   {
     "countryId": "romenia-legionaria",
     "vector": {
       "estrutura": 9.2,
-      "representacao": 13.8,
-      "poder": 92.1,
-      "imigracao": 99.1,
-      "diplomacia": 91.0,
+      "representacao": 12.6,
+      "poder": 93.3,
+      "imigracao": 95.6,
+      "diplomacia": 93.3,
       "intervencao": 18.6,
-      "economia": 63.8,
-      "controle": 81.4,
+      "economia": 65.0,
+      "controle": 82.6,
       "comercio": 82.8,
       "religiao": 2.1,
       "moral": 7.7,
-      "tecnologia": 21.7
+      "tecnologia": 24.0,
+      "europa": 3.8
     }
   },
   {
     "countryId": "austria-corporativista",
     "vector": {
       "estrutura": 21.1,
-      "representacao": 7.9,
-      "poder": 88.6,
-      "imigracao": 77.7,
-      "diplomacia": 50.5,
+      "representacao": 6.7,
+      "poder": 89.8,
+      "imigracao": 78.9,
+      "diplomacia": 56.4,
       "intervencao": 47.1,
       "economia": 57.9,
-      "controle": 69.5,
+      "controle": 60.0,
       "comercio": 74.4,
       "religiao": 2.1,
       "moral": 7.7,
-      "tecnologia": 36.9
+      "tecnologia": 40.5,
+      "europa": 18.8
     }
   },
   {
     "countryId": "espanha-primo-de-rivera",
     "vector": {
       "estrutura": 9.2,
-      "representacao": 10.2,
-      "poder": 85.0,
-      "imigracao": 77.7,
-      "diplomacia": 79.0,
+      "representacao": 9.0,
+      "poder": 87.4,
+      "imigracao": 84.9,
+      "diplomacia": 80.2,
       "intervencao": 29.3,
-      "economia": 63.8,
-      "controle": 86.1,
+      "economia": 67.4,
+      "controle": 85.0,
       "comercio": 91.1,
       "religiao": 2.1,
       "moral": 7.7,
-      "tecnologia": 59.4
+      "tecnologia": 61.8,
+      "europa": 8.8
     }
   },
   {
     "countryId": "argentina-regime-militar",
     "vector": {
       "estrutura": 12.8,
-      "representacao": 7.9,
-      "poder": 93.3,
-      "imigracao": 83.7,
-      "diplomacia": 89.8,
+      "representacao": 6.7,
+      "poder": 95.7,
+      "imigracao": 82.5,
+      "diplomacia": 92.1,
       "intervencao": 12.6,
       "economia": 29.2,
-      "controle": 51.7,
+      "controle": 38.6,
       "comercio": 50.2,
       "religiao": 6.9,
       "moral": 3.0,
-      "tecnologia": 67.7
+      "tecnologia": 68.9,
+      "europa": 7.5
     }
   },
   {
     "countryId": "tanzania-de-nyerere",
     "vector": {
       "estrutura": 12.8,
-      "representacao": 38.8,
+      "representacao": 36.4,
       "poder": 80.2,
-      "imigracao": 51.4,
-      "diplomacia": 38.3,
+      "imigracao": 62.1,
+      "diplomacia": 40.7,
       "intervencao": 44.6,
-      "economia": 85.3,
-      "controle": 88.9,
+      "economia": 86.5,
+      "controle": 93.7,
       "comercio": 81.2,
-      "religiao": 53.6,
+      "religiao": 61.9,
       "moral": 23.7,
-      "tecnologia": 47.6
+      "tecnologia": 47.6,
+      "europa": 76.2
     }
   },
   {
     "countryId": "nova-zelandia-de-roger-douglas",
     "vector": {
       "estrutura": 26.0,
-      "representacao": 82.3,
-      "poder": 36.5,
-      "imigracao": 33.1,
-      "diplomacia": 21.7,
+      "representacao": 76.3,
+      "poder": 34.1,
+      "imigracao": 28.3,
+      "diplomacia": 20.5,
       "intervencao": 50.6,
-      "economia": 29.1,
-      "controle": 15.9,
+      "economia": 28.0,
+      "controle": 11.1,
       "comercio": 7.7,
-      "religiao": 69.0,
+      "religiao": 71.4,
       "moral": 71.7,
-      "tecnologia": 54.8
+      "tecnologia": 53.6,
+      "europa": 37.5
     }
   },
   {
     "countryId": "eua-nevada",
     "vector": {
       "estrutura": 74.8,
-      "representacao": 89.4,
-      "poder": 27.0,
-      "imigracao": 31.7,
-      "diplomacia": 69.5,
+      "representacao": 85.9,
+      "poder": 33.0,
+      "imigracao": 30.5,
+      "diplomacia": 74.3,
       "intervencao": 29.3,
       "economia": 22.0,
-      "controle": 30.1,
+      "controle": 24.2,
       "comercio": 23.2,
       "religiao": 71.9,
-      "moral": 69.3,
-      "tecnologia": 74.9
+      "moral": 70.5,
+      "tecnologia": 70.1,
+      "europa": 45.0
     }
   },
   {
     "countryId": "brasil-de-fernando-henrique-cardoso",
     "vector": {
       "estrutura": 30.7,
-      "representacao": 81.1,
-      "poder": 52.0,
-      "imigracao": 48.6,
+      "representacao": 75.1,
+      "poder": 47.2,
+      "imigracao": 31.9,
       "diplomacia": 33.6,
       "intervencao": 57.7,
-      "economia": 48.4,
-      "controle": 58.0,
+      "economia": 42.5,
+      "controle": 40.2,
       "comercio": 48.4,
-      "religiao": 54.8,
-      "moral": 44.3,
-      "tecnologia": 57.0
+      "religiao": 60.7,
+      "moral": 45.5,
+      "tecnologia": 59.4,
+      "europa": 45.0
     }
   },
   {
     "countryId": "mocambique-de-samora-machel",
     "vector": {
       "estrutura": 4.4,
-      "representacao": 28.1,
+      "representacao": 24.5,
       "poder": 95.7,
-      "imigracao": 74.5,
+      "imigracao": 85.2,
       "diplomacia": 67.1,
       "intervencao": 22.1,
       "economia": 96.0,
-      "controle": 91.3,
+      "controle": 94.9,
       "comercio": 84.8,
       "religiao": 98.0,
       "moral": 35.7,
-      "tecnologia": 83.2
+      "tecnologia": 82.0,
+      "europa": 67.5
     }
   },
   {
     "countryId": "polonia-socialista",
     "vector": {
       "estrutura": 14.0,
-      "representacao": 31.7,
-      "poder": 85.0,
-      "imigracao": 74.5,
+      "representacao": 29.3,
+      "poder": 86.2,
+      "imigracao": 76.9,
       "diplomacia": 57.6,
       "intervencao": 30.5,
-      "economia": 84.1,
-      "controle": 91.3,
+      "economia": 86.5,
+      "controle": 94.9,
       "comercio": 68.1,
-      "religiao": 71.8,
-      "moral": 33.3,
-      "tecnologia": 73.7
+      "religiao": 78.9,
+      "moral": 34.5,
+      "tecnologia": 76.0,
+      "europa": 45.0
     }
   }
 ]
