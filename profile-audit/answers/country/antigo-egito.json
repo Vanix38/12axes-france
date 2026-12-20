@@ -53,7 +53,7 @@
     "personaBrief": "A manutenção de maat, a ordem justa, justificava autoridade judicial e punições estatais; a vida privada também seguia costumes e normas religiosas. Questões de vigilância digital são traduzidas em atitudes diante de fiscalização e coerção, sem atribuir tecnologias inexistentes aos antigos egípcios.",
     "answers": {
       "poder_03": "C",
-      "poder_15": "C",
+      "poder_15": "CT",
       "poder_13": "C",
       "poder_02": "C",
       "poder_12": "D",
@@ -70,7 +70,7 @@
       "poder_10": "D",
       "poder_05": "C",
       "poder_07": "CT",
-      "poder_09": "CT",
+      "poder_09": "C",
       "poder_08": "D"
     }
   },
@@ -87,22 +87,22 @@
       "imigracao_20": "D",
       "imigracao_17": "C",
       "imigracao_13": "CT",
-      "imigracao_11": "C",
+      "imigracao_11": "D",
       "imigracao_08": "D",
       "imigracao_02": "D",
-      "imigracao_18": "DT",
+      "imigracao_18": "N",
       "imigracao_05": "C",
-      "imigracao_03": "C",
+      "imigracao_03": "D",
       "imigracao_01": "C",
-      "imigracao_14": "D",
+      "imigracao_14": "C",
       "imigracao_16": "C",
-      "imigracao_12": "N"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
     "personaBrief": "Faraós mobilizaram exércitos para defesa, conquista e projeção regional, sobretudo no Império Novo. Também recorreram a tratados e alianças, como o acordo egípcio hitita, de modo que força e negociação coexistiam.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "D",
       "diplomacia_08": "C",
       "diplomacia_15": "C",
       "diplomacia_19": "C",
@@ -115,7 +115,7 @@
       "diplomacia_07": "D",
       "diplomacia_06": "C",
       "diplomacia_14": "D",
-      "diplomacia_20": "D",
+      "diplomacia_20": "DT",
       "diplomacia_16": "D",
       "diplomacia_01": "CT",
       "diplomacia_04": "C",
@@ -184,8 +184,8 @@
       "controle_07": "CT",
       "controle_04": "D",
       "controle_02": "D",
-      "controle_17": "C",
-      "controle_16": "D",
+      "controle_17": "CT",
+      "controle_16": "DT",
       "controle_10": "D",
       "controle_06": "D",
       "controle_08": "D",
@@ -195,7 +195,7 @@
       "controle_03": "C",
       "controle_15": "C",
       "controle_12": "D",
-      "controle_18": "D",
+      "controle_18": "DT",
       "controle_09": "C"
     }
   },
@@ -236,7 +236,7 @@
       "religiao_12": "CT",
       "religiao_15": "D",
       "religiao_18": "CT",
-      "religiao_05": "D",
+      "religiao_05": "DT",
       "religiao_01": "DT",
       "religiao_14": "CT",
       "religiao_06": "CT",
@@ -268,7 +268,7 @@
       "moral_11": "D",
       "moral_10": "C",
       "moral_18": "C",
-      "moral_16": "C",
+      "moral_16": "D",
       "moral_14": "D",
       "moral_08": "N",
       "moral_20": "CT"
@@ -280,13 +280,13 @@
       "tecnologia_01": "N",
       "tecnologia_13": "C",
       "tecnologia_19": "D",
-      "tecnologia_12": "C",
+      "tecnologia_12": "D",
       "tecnologia_18": "C",
       "tecnologia_10": "C",
       "tecnologia_05": "N",
       "tecnologia_04": "C",
       "tecnologia_16": "C",
-      "tecnologia_07": "N",
+      "tecnologia_07": "C",
       "tecnologia_08": "C",
       "tecnologia_03": "C",
       "tecnologia_15": "D",
@@ -305,5 +305,30 @@
     "economia": "E",
     "mundo": "A",
     "tecnologia": "C"
+  },
+  "europa": {
+    "personaBrief": "Transposto à integração regional, o Egito faraônico é uma potência soberana que submete vassalos e fortifica suas fronteiras, recusando qualquer autoridade supranacional acima do faraó.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "C",
+      "europa_03": "DT",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "C",
+      "europa_07": "DT",
+      "europa_08": "CT",
+      "europa_09": "DT",
+      "europa_10": "CT",
+      "europa_11": "DT",
+      "europa_12": "CT",
+      "europa_13": "DT",
+      "europa_14": "CT",
+      "europa_15": "D",
+      "europa_16": "CT",
+      "europa_17": "DT",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "CT"
+    }
   }
 }

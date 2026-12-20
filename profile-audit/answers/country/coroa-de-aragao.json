@@ -41,7 +41,7 @@
       "representacao_12": "C",
       "representacao_13": "D",
       "representacao_14": "C",
-      "representacao_15": "DT",
+      "representacao_15": "CT",
       "representacao_16": "CT",
       "representacao_17": "DT",
       "representacao_18": "C",
@@ -60,13 +60,13 @@
       "poder_06": "DT",
       "poder_07": "CT",
       "poder_08": "DT",
-      "poder_09": "C",
+      "poder_09": "D",
       "poder_10": "C",
       "poder_11": "CT",
       "poder_12": "DT",
       "poder_13": "C",
       "poder_14": "D",
-      "poder_15": "C",
+      "poder_15": "CT",
       "poder_16": "DT",
       "poder_17": "C",
       "poder_18": "D",
@@ -79,7 +79,7 @@
     "answers": {
       "imigracao_01": "C",
       "imigracao_02": "C",
-      "imigracao_03": "C",
+      "imigracao_03": "D",
       "imigracao_04": "C",
       "imigracao_05": "C",
       "imigracao_06": "D",
@@ -88,12 +88,12 @@
       "imigracao_09": "C",
       "imigracao_10": "C",
       "imigracao_11": "C",
-      "imigracao_12": "D",
+      "imigracao_12": "C",
       "imigracao_13": "C",
-      "imigracao_14": "D",
+      "imigracao_14": "C",
       "imigracao_15": "C",
       "imigracao_16": "C",
-      "imigracao_17": "D",
+      "imigracao_17": "C",
       "imigracao_18": "D",
       "imigracao_19": "C",
       "imigracao_20": "DT"
@@ -103,7 +103,7 @@
     "personaBrief": "A Coroa expandiu-se pela guerra e pelo poder naval no Mediterrâneo, inclusive Sicília, Sardenha e Nápoles. Negociação e alianças importavam, mas a força armada foi meio central de sua política externa.",
     "answers": {
       "diplomacia_01": "CT",
-      "diplomacia_02": "C",
+      "diplomacia_02": "D",
       "diplomacia_03": "C",
       "diplomacia_04": "DT",
       "diplomacia_05": "C",
@@ -121,7 +121,7 @@
       "diplomacia_17": "C",
       "diplomacia_18": "DT",
       "diplomacia_19": "C",
-      "diplomacia_20": "D"
+      "diplomacia_20": "DT"
     }
   },
   "intervencao": {
@@ -166,7 +166,7 @@
       "economia_12": "D",
       "economia_13": "C",
       "economia_14": "C",
-      "economia_15": "DT",
+      "economia_15": "D",
       "economia_16": "C",
       "economia_17": "C",
       "economia_18": "CT",
@@ -179,12 +179,12 @@
     "answers": {
       "controle_01": "C",
       "controle_02": "D",
-      "controle_03": "C",
+      "controle_03": "N",
       "controle_04": "D",
-      "controle_05": "C",
+      "controle_05": "D",
       "controle_06": "D",
       "controle_07": "C",
-      "controle_08": "C",
+      "controle_08": "D",
       "controle_09": "C",
       "controle_10": "D",
       "controle_11": "C",
@@ -192,9 +192,9 @@
       "controle_13": "DT",
       "controle_14": "D",
       "controle_15": "C",
-      "controle_16": "D",
+      "controle_16": "C",
       "controle_17": "C",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_19": "C",
       "controle_20": "D"
     }
@@ -270,7 +270,7 @@
       "moral_16": "CT",
       "moral_17": "DT",
       "moral_18": "C",
-      "moral_19": "D",
+      "moral_19": "DT",
       "moral_20": "CT"
     }
   },
@@ -305,5 +305,30 @@
     "economia": "C",
     "mundo": "A",
     "tecnologia": "C"
+  },
+  "europa": {
+    "personaBrief": "Transposto à monarquia hispânica composta: a Coroa defendia foros, Corts, moedas e alfândegas próprios de cada reino contra a centralização castelhana (União de Armas, Nova Planta), com unanimidade nas Corts.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "D",
+      "europa_03": "DT",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "C",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "D",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "CT",
+      "europa_13": "D",
+      "europa_14": "CT",
+      "europa_15": "C",
+      "europa_16": "CT",
+      "europa_17": "D",
+      "europa_18": "CT",
+      "europa_19": "DT",
+      "europa_20": "CT"
+    }
   }
 }

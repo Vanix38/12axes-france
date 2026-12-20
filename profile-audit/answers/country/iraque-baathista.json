@@ -29,7 +29,7 @@
     "answers": {
       "representacao_01": "DT",
       "representacao_02": "CT",
-      "representacao_03": "DT",
+      "representacao_03": "D",
       "representacao_04": "C",
       "representacao_05": "DT",
       "representacao_06": "CT",
@@ -41,7 +41,7 @@
       "representacao_12": "CT",
       "representacao_13": "DT",
       "representacao_14": "C",
-      "representacao_15": "D",
+      "representacao_15": "DT",
       "representacao_16": "D",
       "representacao_17": "DT",
       "representacao_18": "CT",
@@ -77,24 +77,24 @@
   "imigracao": {
     "personaBrief": "O nacionalismo pan-árabe aceitava afinidades árabes transfronteiriças, mas buscou assimilar ou arabizar minorias internas, especialmente curdos, e tratou grupos associados a rivais externos como ameaça. Não defendia fronteiras abertas nem pluralismo cultural pleno.",
     "answers": {
-      "imigracao_01": "C",
+      "imigracao_01": "CT",
       "imigracao_02": "D",
-      "imigracao_03": "C",
+      "imigracao_03": "D",
       "imigracao_04": "D",
       "imigracao_05": "C",
       "imigracao_06": "D",
       "imigracao_07": "CT",
       "imigracao_08": "D",
-      "imigracao_09": "C",
+      "imigracao_09": "CT",
       "imigracao_10": "C",
       "imigracao_11": "C",
       "imigracao_12": "D",
       "imigracao_13": "CT",
-      "imigracao_14": "D",
+      "imigracao_14": "C",
       "imigracao_15": "C",
       "imigracao_16": "D",
-      "imigracao_17": "D",
-      "imigracao_18": "DT",
+      "imigracao_17": "CT",
+      "imigracao_18": "D",
       "imigracao_19": "C",
       "imigracao_20": "DT"
     }
@@ -103,7 +103,7 @@
     "personaBrief": "O regime investiu em forças armadas e armamentos e iniciou guerras contra Irã e Kuwait, embora também negociasse conforme seus interesses. A segurança era concebida sobretudo pelo poder militar e pela dissuasão.",
     "answers": {
       "diplomacia_01": "CT",
-      "diplomacia_02": "D",
+      "diplomacia_02": "C",
       "diplomacia_03": "CT",
       "diplomacia_04": "DT",
       "diplomacia_05": "CT",
@@ -121,7 +121,7 @@
       "diplomacia_17": "CT",
       "diplomacia_18": "DT",
       "diplomacia_19": "CT",
-      "diplomacia_20": "CT"
+      "diplomacia_20": "D"
     }
   },
   "intervencao": {
@@ -180,11 +180,11 @@
       "controle_01": "CT",
       "controle_02": "D",
       "controle_03": "CT",
-      "controle_04": "DT",
+      "controle_04": "D",
       "controle_05": "C",
       "controle_06": "D",
       "controle_07": "CT",
-      "controle_08": "DT",
+      "controle_08": "D",
       "controle_09": "CT",
       "controle_10": "D",
       "controle_11": "CT",
@@ -194,7 +194,7 @@
       "controle_15": "CT",
       "controle_16": "DT",
       "controle_17": "CT",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_19": "CT",
       "controle_20": "DT"
     }
@@ -229,21 +229,21 @@
     "answers": {
       "religiao_01": "D",
       "religiao_02": "C",
-      "religiao_03": "C",
+      "religiao_03": "D",
       "religiao_04": "C",
-      "religiao_05": "D",
+      "religiao_05": "C",
       "religiao_06": "C",
       "religiao_07": "D",
       "religiao_08": "C",
       "religiao_09": "C",
-      "religiao_10": "C",
+      "religiao_10": "D",
       "religiao_11": "DT",
       "religiao_12": "C",
       "religiao_13": "D",
       "religiao_14": "C",
       "religiao_15": "D",
       "religiao_16": "C",
-      "religiao_17": "DT",
+      "religiao_17": "D",
       "religiao_18": "D",
       "religiao_19": "C",
       "religiao_20": "C"
@@ -270,7 +270,7 @@
       "moral_16": "CT",
       "moral_17": "DT",
       "moral_18": "C",
-      "moral_19": "D",
+      "moral_19": "DT",
       "moral_20": "CT"
     }
   },
@@ -305,5 +305,30 @@
     "economia": "E",
     "mundo": "A",
     "tecnologia": "D"
+  },
+  "europa": {
+    "personaBrief": "Transposto à integração árabe: doutrina baathista da unidade árabe e do 'Iraque como vanguarda da nação', mas soberania absoluta na prática, rejeição de sanções e tribunais externos e exigência de que os vizinhos do Golfo bancassem sua guerra.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "CT",
+      "europa_05": "D",
+      "europa_06": "N",
+      "europa_07": "C",
+      "europa_08": "CT",
+      "europa_09": "D",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "C",
+      "europa_14": "CT",
+      "europa_15": "C",
+      "europa_16": "C",
+      "europa_17": "CT",
+      "europa_18": "C",
+      "europa_19": "D",
+      "europa_20": "CT"
+    }
   }
 }

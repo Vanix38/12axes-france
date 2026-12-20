@@ -1,6 +1,6 @@
 {
   "estrutura": {
-    "personaBrief": "Como estado de uma federa\u00e7\u00e3o e palco de problemas locais muito espec\u00edficos, o Rio tende a defender capacidade estadual e municipal de a\u00e7\u00e3o. Ao mesmo tempo, a crise de seguran\u00e7a favorece coordena\u00e7\u00e3o federal e padr\u00f5es nacionais em \u00e1reas cr\u00edticas.",
+    "personaBrief": "Como estado de uma federação e palco de problemas locais muito específicos, o Rio tende a defender capacidade estadual e municipal de ação. Ao mesmo tempo, a crise de segurança favorece coordenação federal e padrões nacionais em áreas críticas.",
     "answers": {
       "estrutura_06": "D",
       "estrutura_01": "C",
@@ -25,14 +25,14 @@
     }
   },
   "representacao": {
-    "personaBrief": "A pol\u00edtica fluminense opera por elei\u00e7\u00f5es competitivas, imprensa ativa e altern\u00e2ncia, embora o populismo e a demanda por ordem deem apelo a lideran\u00e7as fortes. Isso produz democracia representativa com alguma toler\u00e2ncia a solu\u00e7\u00f5es executivas em crises, n\u00e3o apoio a ditadura.",
+    "personaBrief": "A política fluminense opera por eleições competitivas, imprensa ativa e alternância, embora o populismo e a demanda por ordem deem apelo a lideranças fortes. Isso produz democracia representativa com alguma tolerância a soluções executivas em crises, não apoio a ditadura.",
     "answers": {
       "representacao_01": "CT",
       "representacao_05": "C",
       "representacao_20": "DT",
       "representacao_11": "C",
       "representacao_04": "C",
-      "representacao_03": "CT",
+      "representacao_03": "D",
       "representacao_08": "C",
       "representacao_12": "N",
       "representacao_17": "D",
@@ -40,7 +40,7 @@
       "representacao_13": "D",
       "representacao_09": "C",
       "representacao_02": "D",
-      "representacao_15": "C",
+      "representacao_15": "D",
       "representacao_19": "CT",
       "representacao_06": "D",
       "representacao_16": "DT",
@@ -50,10 +50,10 @@
     }
   },
   "poder": {
-    "personaBrief": "A viol\u00eancia urbana e o dom\u00ednio territorial por tr\u00e1fico e mil\u00edcias tornam a seguran\u00e7a p\u00fablica uma prioridade excepcionalmente forte no Rio. Seus porta-vozes tenderiam a aceitar opera\u00e7\u00f5es duras, vigil\u00e2ncia e medidas emergenciais, embora dentro de limites legais e sem abandonar todas as liberdades civis.",
+    "personaBrief": "A violência urbana e o domínio territorial por tráfico e milícias tornam a segurança pública uma prioridade excepcionalmente forte no Rio. Seus porta-vozes tenderiam a aceitar operações duras, vigilância e medidas emergenciais, embora dentro de limites legais e sem abandonar todas as liberdades civis.",
     "answers": {
       "poder_03": "C",
-      "poder_15": "N",
+      "poder_15": "C",
       "poder_13": "C",
       "poder_02": "N",
       "poder_12": "N",
@@ -70,14 +70,14 @@
       "poder_10": "C",
       "poder_05": "CT",
       "poder_07": "C",
-      "poder_09": "N",
+      "poder_09": "CT",
       "poder_08": "DT"
     }
   },
   "imigracao": {
-    "personaBrief": "O Rio construiu sua identidade p\u00fablica pela mistura cultural, pelo turismo internacional e pela conviv\u00eancia de tradi\u00e7\u00f5es diversas. Tende, portanto, ao pluralismo e ao acolhimento, embora espere integra\u00e7\u00e3o c\u00edvica e dom\u00ednio do portugu\u00eas.",
+    "personaBrief": "O Rio construiu sua identidade pública pela mistura cultural, pelo turismo internacional e pela convivência de tradições diversas. Tende, portanto, ao pluralismo e ao acolhimento, embora espere integração cívica e domínio do português.",
     "answers": {
-      "imigracao_09": "D",
+      "imigracao_09": "C",
       "imigracao_10": "CT",
       "imigracao_06": "C",
       "imigracao_19": "DT",
@@ -85,24 +85,24 @@
       "imigracao_15": "C",
       "imigracao_07": "D",
       "imigracao_20": "D",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_13": "C",
-      "imigracao_11": "C",
+      "imigracao_11": "DT",
       "imigracao_08": "C",
       "imigracao_02": "C",
-      "imigracao_18": "D",
+      "imigracao_18": "C",
       "imigracao_05": "N",
       "imigracao_03": "D",
-      "imigracao_01": "C",
-      "imigracao_14": "CT",
+      "imigracao_01": "D",
+      "imigracao_14": "C",
       "imigracao_16": "C",
       "imigracao_12": "C"
     }
   },
   "diplomacia": {
-    "personaBrief": "Como estado tur\u00edstico sem agenda externa militar pr\u00f3pria, o Rio tem mais interesse em estabilidade, di\u00e1logo e coopera\u00e7\u00e3o do que em aventuras b\u00e9licas. A presen\u00e7a de instala\u00e7\u00f5es militares e a preocupa\u00e7\u00e3o com seguran\u00e7a, por\u00e9m, sustentam For\u00e7as Armadas e capacidade defensiva convencionais.",
+    "personaBrief": "Como estado turístico sem agenda externa militar própria, o Rio tem mais interesse em estabilidade, diálogo e cooperação do que em aventuras bélicas. A presença de instalações militares e a preocupação com segurança, porém, sustentam Forças Armadas e capacidade defensiva convencionais.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "C",
       "diplomacia_08": "C",
       "diplomacia_15": "N",
       "diplomacia_19": "D",
@@ -115,7 +115,7 @@
       "diplomacia_07": "DT",
       "diplomacia_06": "CT",
       "diplomacia_14": "CT",
-      "diplomacia_20": "C",
+      "diplomacia_20": "D",
       "diplomacia_16": "C",
       "diplomacia_01": "C",
       "diplomacia_04": "C",
@@ -125,7 +125,7 @@
     }
   },
   "intervencao": {
-    "personaBrief": "A voca\u00e7\u00e3o tur\u00edstica e os problemas internos do Rio favorecem prud\u00eancia externa e concentra\u00e7\u00e3o de recursos no territ\u00f3rio nacional. Ainda assim, o pragmatismo econ\u00f4mico aceita press\u00e3o diplom\u00e1tica e defesa firme de brasileiros e empresas, sem expansionismo militar.",
+    "personaBrief": "A vocação turística e os problemas internos do Rio favorecem prudência externa e concentração de recursos no território nacional. Ainda assim, o pragmatismo econômico aceita pressão diplomática e defesa firme de brasileiros e empresas, sem expansionismo militar.",
     "answers": {
       "intervencao_01": "C",
       "intervencao_14": "DT",
@@ -150,7 +150,7 @@
     }
   },
   "economia": {
-    "personaBrief": "O Rio combina petr\u00f3leo, grandes empresas, turismo e servi\u00e7os privados com forte depend\u00eancia de estatais, servidores e pol\u00edticas p\u00fablicas. Sua posi\u00e7\u00e3o mais plaus\u00edvel \u00e9 de economia mista: preserva servi\u00e7os essenciais e ativos estrat\u00e9gicos p\u00fablicos, mas admite concess\u00f5es e iniciativa privada.",
+    "personaBrief": "O Rio combina petróleo, grandes empresas, turismo e serviços privados com forte dependência de estatais, servidores e políticas públicas. Sua posição mais plausível é de economia mista: preserva serviços essenciais e ativos estratégicos públicos, mas admite concessões e iniciativa privada.",
     "answers": {
       "economia_05": "D",
       "economia_06": "DT",
@@ -165,7 +165,7 @@
       "economia_04": "DT",
       "economia_11": "C",
       "economia_18": "C",
-      "economia_15": "C",
+      "economia_15": "D",
       "economia_20": "D",
       "economia_01": "DT",
       "economia_10": "DT",
@@ -175,16 +175,16 @@
     }
   },
   "controle": {
-    "personaBrief": "A tradi\u00e7\u00e3o de obras p\u00fablicas, planejamento urbano e apoio a setores estrat\u00e9gicos favorece interven\u00e7\u00e3o estatal, mas a economia de turismo, servi\u00e7os e concess\u00f5es exige espa\u00e7o empresarial. O resultado \u00e9 regulat\u00f3rio e desenvolvimentista moderado, n\u00e3o planejamento integral.",
+    "personaBrief": "A tradição de obras públicas, planejamento urbano e apoio a setores estratégicos favorece intervenção estatal, mas a economia de turismo, serviços e concessões exige espaço empresarial. O resultado é regulatório e desenvolvimentista moderado, não planejamento integral.",
     "answers": {
-      "controle_05": "C",
+      "controle_05": "D",
       "controle_20": "C",
       "controle_19": "CT",
       "controle_14": "D",
       "controle_07": "C",
-      "controle_04": "D",
+      "controle_04": "C",
       "controle_02": "N",
-      "controle_17": "D",
+      "controle_17": "C",
       "controle_16": "C",
       "controle_10": "CT",
       "controle_06": "C",
@@ -195,12 +195,12 @@
       "controle_03": "D",
       "controle_15": "C",
       "controle_12": "N",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "D"
     }
   },
   "comercio": {
-    "personaBrief": "Turismo internacional, portos, petr\u00f3leo e servi\u00e7os conectam o Rio ao exterior, tornando abertura e investimento estrangeiro desej\u00e1veis. H\u00e1, contudo, defesa de conte\u00fado nacional e de cadeias estrat\u00e9gicas ligadas \u00e0 energia, defesa e ind\u00fastria.",
+    "personaBrief": "Turismo internacional, portos, petróleo e serviços conectam o Rio ao exterior, tornando abertura e investimento estrangeiro desejáveis. Há, contudo, defesa de conteúdo nacional e de cadeias estratégicas ligadas à energia, defesa e indústria.",
     "answers": {
       "comercio_13": "C",
       "comercio_06": "CT",
@@ -225,32 +225,32 @@
     }
   },
   "religiao": {
-    "personaBrief": "O Rio \u00e9 religiosamente plural, com catolicismo, igrejas evang\u00e9licas, tradi\u00e7\u00f5es afro-brasileiras e uma esfera cultural secular muito vis\u00edvel. A pol\u00edtica incorpora valores religiosos, mas a conviv\u00eancia dessa diversidade favorece um Estado formalmente laico.",
+    "personaBrief": "O Rio é religiosamente plural, com catolicismo, igrejas evangélicas, tradições afro-brasileiras e uma esfera cultural secular muito visível. A política incorpora valores religiosos, mas a convivência dessa diversidade favorece um Estado formalmente laico.",
     "answers": {
       "religiao_02": "C",
       "religiao_11": "DT",
       "religiao_19": "CT",
-      "religiao_03": "CT",
-      "religiao_10": "C",
+      "religiao_03": "D",
+      "religiao_10": "CT",
       "religiao_13": "D",
       "religiao_12": "N",
       "religiao_15": "D",
       "religiao_18": "D",
-      "religiao_05": "C",
+      "religiao_05": "D",
       "religiao_01": "C",
       "religiao_14": "C",
       "religiao_06": "C",
       "religiao_16": "N",
       "religiao_08": "DT",
-      "religiao_07": "C",
+      "religiao_07": "DT",
       "religiao_09": "C",
-      "religiao_17": "D",
+      "religiao_17": "DT",
       "religiao_20": "C",
       "religiao_04": "D"
     }
   },
   "moral": {
-    "personaBrief": "A imagem cultural do Rio \u00e9 aberta, festiva e tolerante com diversidade sexual e express\u00e3o art\u00edstica, enquanto amplos setores religiosos e securit\u00e1rios s\u00e3o socialmente conservadores. O perfil resultante \u00e9 progressista em direitos civis, mas dividido em aborto, fam\u00edlia e pautas identit\u00e1rias recentes.",
+    "personaBrief": "A imagem cultural do Rio é aberta, festiva e tolerante com diversidade sexual e expressão artística, enquanto amplos setores religiosos e securitários são socialmente conservadores. O perfil resultante é progressista em direitos civis, mas dividido em aborto, família e pautas identitárias recentes.",
     "answers": {
       "moral_07": "CT",
       "moral_04": "C",
@@ -260,7 +260,7 @@
       "moral_01": "C",
       "moral_09": "N",
       "moral_06": "D",
-      "moral_19": "CT",
+      "moral_19": "D",
       "moral_02": "N",
       "moral_05": "C",
       "moral_17": "C",
@@ -268,25 +268,25 @@
       "moral_11": "C",
       "moral_10": "N",
       "moral_18": "DT",
-      "moral_16": "D",
+      "moral_16": "C",
       "moral_14": "C",
       "moral_08": "D",
       "moral_20": "C"
     }
   },
   "tecnologia": {
-    "personaBrief": "O Rio \u00e9 uma sociedade metropolitana que valoriza inova\u00e7\u00e3o, infraestrutura e tecnologias de seguran\u00e7a, mas depende tamb\u00e9m de praias, florestas e paisagens essenciais ao turismo. Tende ao tecnopragmatismo com prote\u00e7\u00e3o ambiental e cautela maior diante de altera\u00e7\u00f5es humanas irrevers\u00edveis.",
+    "personaBrief": "O Rio é uma sociedade metropolitana que valoriza inovação, infraestrutura e tecnologias de segurança, mas depende também de praias, florestas e paisagens essenciais ao turismo. Tende ao tecnopragmatismo com proteção ambiental e cautela maior diante de alterações humanas irreversíveis.",
     "answers": {
       "tecnologia_01": "C",
       "tecnologia_13": "CT",
       "tecnologia_19": "N",
-      "tecnologia_12": "C",
+      "tecnologia_12": "DT",
       "tecnologia_18": "D",
       "tecnologia_10": "CT",
       "tecnologia_05": "C",
       "tecnologia_04": "C",
       "tecnologia_16": "C",
-      "tecnologia_07": "C",
+      "tecnologia_07": "CT",
       "tecnologia_08": "C",
       "tecnologia_03": "N",
       "tecnologia_15": "N",
@@ -297,6 +297,31 @@
       "tecnologia_02": "DT",
       "tecnologia_14": "CT",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Transposto ao federalismo brasileiro, o Rio depende de socorro federal (Regime de Recuperação Fiscal), contesta as regras de dívida e as restrições do STF às operações nas favelas, mantendo forte identidade brasileira.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "DT",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "D",
+      "europa_06": "DT",
+      "europa_07": "C",
+      "europa_08": "C",
+      "europa_09": "D",
+      "europa_10": "D",
+      "europa_11": "C",
+      "europa_12": "C",
+      "europa_13": "C",
+      "europa_14": "CT",
+      "europa_15": "N",
+      "europa_16": "D",
+      "europa_17": "CT",
+      "europa_18": "D",
+      "europa_19": "D",
+      "europa_20": "C"
     }
   }
 }

@@ -64,7 +64,7 @@
       "poder_16": "D",
       "poder_11": "CT",
       "poder_06": "D",
-      "poder_01": "C",
+      "poder_01": "CT",
       "poder_19": "C",
       "poder_04": "D",
       "poder_10": "C",
@@ -77,7 +77,7 @@
   "imigracao": {
     "personaBrief": "O império era um mosaico multicultural deliberado, tolerando línguas, leis e religiões locais de persas, babilônios, egípcios, judeus, gregos jônios e dezenas de outros povos sob um único trono, sem impor assimilação cultural forçada.",
     "answers": {
-      "imigracao_09": "N",
+      "imigracao_09": "D",
       "imigracao_10": "CT",
       "imigracao_06": "CT",
       "imigracao_19": "D",
@@ -85,18 +85,18 @@
       "imigracao_15": "D",
       "imigracao_07": "D",
       "imigracao_20": "D",
-      "imigracao_17": "D",
+      "imigracao_17": "DT",
       "imigracao_13": "C",
       "imigracao_11": "D",
       "imigracao_08": "C",
       "imigracao_02": "C",
-      "imigracao_18": "N",
+      "imigracao_18": "C",
       "imigracao_05": "D",
       "imigracao_03": "D",
-      "imigracao_01": "D",
+      "imigracao_01": "DT",
       "imigracao_14": "C",
       "imigracao_16": "C",
-      "imigracao_12": "C"
+      "imigracao_12": "CT"
     }
   },
   "diplomacia": {
@@ -115,7 +115,7 @@
       "diplomacia_07": "N",
       "diplomacia_06": "D",
       "diplomacia_14": "D",
-      "diplomacia_20": "D",
+      "diplomacia_20": "DT",
       "diplomacia_16": "D",
       "diplomacia_01": "CT",
       "diplomacia_04": "D",
@@ -163,7 +163,7 @@
       "economia_17": "C",
       "economia_12": "N",
       "economia_04": "D",
-      "economia_11": "N",
+      "economia_11": "D",
       "economia_18": "C",
       "economia_15": "D",
       "economia_20": "D",
@@ -184,19 +184,19 @@
       "controle_07": "CT",
       "controle_04": "D",
       "controle_02": "D",
-      "controle_17": "CT",
+      "controle_17": "C",
       "controle_16": "DT",
       "controle_10": "N",
       "controle_06": "D",
-      "controle_08": "N",
+      "controle_08": "D",
       "controle_13": "D",
       "controle_01": "CT",
       "controle_11": "C",
       "controle_15": "C",
       "controle_12": "DT",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "C",
-      "controle_03": "CT"
+      "controle_03": "C"
     }
   },
   "comercio": {
@@ -236,7 +236,7 @@
       "religiao_12": "C",
       "religiao_15": "D",
       "religiao_18": "CT",
-      "religiao_05": "D",
+      "religiao_05": "DT",
       "religiao_01": "D",
       "religiao_14": "CT",
       "religiao_06": "CT",
@@ -244,7 +244,7 @@
       "religiao_08": "D",
       "religiao_07": "D",
       "religiao_09": "D",
-      "religiao_17": "D",
+      "religiao_17": "DT",
       "religiao_20": "C",
       "religiao_04": "D"
     }
@@ -268,7 +268,7 @@
       "moral_11": "D",
       "moral_10": "C",
       "moral_18": "CT",
-      "moral_16": "C",
+      "moral_16": "D",
       "moral_14": "N",
       "moral_08": "N",
       "moral_20": "CT"
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "N",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Como império universal, a Pérsia não admite nenhuma autoridade acima do Rei dos Reis: recusa assembleias, vetos alheios e tribunais externos, mas acolhe a incorporação de novos povos sob sua coroa.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "D",
+      "europa_03": "DT",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "D",
+      "europa_07": "DT",
+      "europa_08": "CT",
+      "europa_09": "DT",
+      "europa_10": "C",
+      "europa_11": "DT",
+      "europa_12": "C",
+      "europa_13": "DT",
+      "europa_14": "CT",
+      "europa_15": "C",
+      "europa_16": "CT",
+      "europa_17": "D",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "CT"
     }
   }
 }

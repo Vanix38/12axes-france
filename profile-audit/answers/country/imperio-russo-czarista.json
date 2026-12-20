@@ -53,7 +53,7 @@
     "personaBrief": "O regime czarista dependia da Okhrana (polícia secreta), censura, exílio para a Sibéria e repressão dura de dissidência e revolucionários, priorizando ordem e segurança do trono sobre liberdades civis.",
     "answers": {
       "poder_03": "C",
-      "poder_15": "CT",
+      "poder_15": "C",
       "poder_13": "N",
       "poder_02": "DT",
       "poder_12": "DT",
@@ -70,14 +70,14 @@
       "poder_10": "D",
       "poder_05": "C",
       "poder_07": "CT",
-      "poder_09": "C",
+      "poder_09": "CT",
       "poder_08": "DT"
     }
   },
   "imigracao": {
     "personaBrief": "O império promovia russificação forçada de minorias étnicas (poloneses, ucranianos, judeus, finlandeses), impondo a língua, a Ortodoxia e os costumes russos como condição de lealdade ao trono.",
     "answers": {
-      "imigracao_09": "C",
+      "imigracao_09": "CT",
       "imigracao_10": "D",
       "imigracao_06": "DT",
       "imigracao_19": "C",
@@ -87,16 +87,16 @@
       "imigracao_20": "DT",
       "imigracao_17": "C",
       "imigracao_13": "CT",
-      "imigracao_11": "CT",
+      "imigracao_11": "N",
       "imigracao_08": "DT",
       "imigracao_02": "D",
-      "imigracao_18": "DT",
+      "imigracao_18": "C",
       "imigracao_05": "C",
-      "imigracao_03": "C",
+      "imigracao_03": "D",
       "imigracao_01": "CT",
       "imigracao_14": "D",
       "imigracao_16": "D",
-      "imigracao_12": "N"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
@@ -115,7 +115,7 @@
       "diplomacia_07": "N",
       "diplomacia_06": "D",
       "diplomacia_14": "D",
-      "diplomacia_20": "D",
+      "diplomacia_20": "N",
       "diplomacia_16": "D",
       "diplomacia_01": "CT",
       "diplomacia_04": "D",
@@ -163,7 +163,7 @@
       "economia_17": "C",
       "economia_12": "N",
       "economia_04": "D",
-      "economia_11": "DT",
+      "economia_11": "D",
       "economia_18": "CT",
       "economia_15": "D",
       "economia_20": "N",
@@ -182,20 +182,20 @@
       "controle_19": "N",
       "controle_14": "D",
       "controle_07": "CT",
-      "controle_04": "D",
+      "controle_04": "C",
       "controle_02": "D",
-      "controle_17": "CT",
+      "controle_17": "C",
       "controle_16": "DT",
       "controle_10": "N",
       "controle_06": "N",
-      "controle_08": "N",
+      "controle_08": "D",
       "controle_13": "DT",
       "controle_01": "C",
       "controle_11": "C",
-      "controle_03": "CT",
+      "controle_03": "C",
       "controle_15": "N",
       "controle_12": "DT",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "C"
     }
   },
@@ -244,7 +244,7 @@
       "religiao_08": "CT",
       "religiao_07": "DT",
       "religiao_09": "DT",
-      "religiao_17": "D",
+      "religiao_17": "DT",
       "religiao_20": "CT",
       "religiao_04": "CT"
     }
@@ -280,13 +280,13 @@
       "tecnologia_01": "N",
       "tecnologia_13": "N",
       "tecnologia_19": "N",
-      "tecnologia_12": "N",
+      "tecnologia_12": "D",
       "tecnologia_18": "C",
       "tecnologia_10": "N",
       "tecnologia_05": "N",
       "tecnologia_04": "C",
       "tecnologia_16": "N",
-      "tecnologia_07": "N",
+      "tecnologia_07": "C",
       "tecnologia_08": "N",
       "tecnologia_03": "N",
       "tecnologia_15": "DT",
@@ -297,6 +297,31 @@
       "tecnologia_02": "N",
       "tecnologia_14": "C",
       "tecnologia_11": "N"
+    }
+  },
+  "europa": {
+    "personaBrief": "Ciosa da autocracia, a Rússia liderou a Santa Aliança apenas como concerto de soberanos, recusava qualquer autoridade supranacional ou parlamentar e via-se como civilização ortodoxa-eslava distinta, expandindo a sua própria esfera.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "C",
+      "europa_07": "D",
+      "europa_08": "CT",
+      "europa_09": "DT",
+      "europa_10": "CT",
+      "europa_11": "DT",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "C",
+      "europa_16": "CT",
+      "europa_17": "D",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "CT"
     }
   }
 }

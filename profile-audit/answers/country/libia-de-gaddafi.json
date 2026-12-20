@@ -53,7 +53,7 @@
     "personaBrief": "Os comitês revolucionários e os serviços de segurança vigiaram e reprimiram dissidentes, com detenções arbitrárias e severas restrições à expressão. A retórica de poder popular convivia com forte coerção sobre a vida pública.",
     "answers": {
       "poder_03": "CT",
-      "poder_15": "C",
+      "poder_15": "CT",
       "poder_13": "CT",
       "poder_02": "DT",
       "poder_12": "D",
@@ -77,7 +77,7 @@
   "imigracao": {
     "personaBrief": "Gaddafi promoveu sucessivamente o pan-arabismo e o pan-africanismo, inclusive atraindo trabalhadores africanos, mas o regime impôs arabização e não garantiu pluralismo a amazigh e migrantes. A abertura transfronteiriça era instrumental e instável.",
     "answers": {
-      "imigracao_09": "C",
+      "imigracao_09": "CT",
       "imigracao_10": "C",
       "imigracao_06": "D",
       "imigracao_19": "D",
@@ -85,7 +85,7 @@
       "imigracao_15": "C",
       "imigracao_07": "C",
       "imigracao_20": "D",
-      "imigracao_17": "D",
+      "imigracao_17": "CT",
       "imigracao_13": "CT",
       "imigracao_11": "C",
       "imigracao_08": "D",
@@ -94,15 +94,15 @@
       "imigracao_05": "C",
       "imigracao_03": "D",
       "imigracao_01": "C",
-      "imigracao_14": "D",
+      "imigracao_14": "C",
       "imigracao_16": "D",
-      "imigracao_12": "C"
+      "imigracao_12": "DT"
     }
   },
   "diplomacia": {
     "personaBrief": "A Líbia de Gaddafi armou movimentos estrangeiros, lutou no Chade e priorizou autonomia militar frente às potências. Também negociou o abandono de programas de armas de destruição em massa em 2003, o que impede tratar todo o período como belicismo uniforme.",
     "answers": {
-      "diplomacia_02": "D",
+      "diplomacia_02": "C",
       "diplomacia_08": "D",
       "diplomacia_15": "C",
       "diplomacia_19": "CT",
@@ -115,7 +115,7 @@
       "diplomacia_07": "C",
       "diplomacia_06": "D",
       "diplomacia_14": "C",
-      "diplomacia_20": "D",
+      "diplomacia_20": "C",
       "diplomacia_16": "D",
       "diplomacia_01": "C",
       "diplomacia_04": "D",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "Petróleo, crédito, comércio e preços ficaram sob forte direção estatal, ainda que reformas tardias tenham flexibilizado controles e convidado capital estrangeiro. A orientação predominante rejeitava a primazia do mercado e da independência monetária.",
     "answers": {
-      "controle_05": "CT",
+      "controle_05": "C",
       "controle_20": "DT",
       "controle_19": "CT",
       "controle_14": "DT",
@@ -195,7 +195,7 @@
       "controle_03": "CT",
       "controle_15": "C",
       "controle_12": "D",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "CT"
     }
   },
@@ -230,8 +230,8 @@
       "religiao_02": "C",
       "religiao_11": "DT",
       "religiao_19": "C",
-      "religiao_03": "D",
-      "religiao_10": "C",
+      "religiao_03": "DT",
+      "religiao_10": "D",
       "religiao_13": "D",
       "religiao_12": "C",
       "religiao_15": "D",
@@ -244,7 +244,7 @@
       "religiao_08": "C",
       "religiao_07": "D",
       "religiao_09": "D",
-      "religiao_17": "DT",
+      "religiao_17": "D",
       "religiao_20": "C",
       "religiao_04": "C"
     }
@@ -268,7 +268,7 @@
       "moral_11": "D",
       "moral_10": "C",
       "moral_18": "DT",
-      "moral_16": "DT",
+      "moral_16": "CT",
       "moral_14": "C",
       "moral_08": "C",
       "moral_20": "C"
@@ -305,5 +305,30 @@
     "economia": "B",
     "mundo": "A",
     "tecnologia": "D"
+  },
+  "europa": {
+    "personaBrief": "Transposto à integração africana e árabe: Gaddafi foi o maior defensor dos 'Estados Unidos da África', com governo continental, exército comum, moeda única e fronteiras abertas, financiando generosamente a União Africana.",
+    "answers": {
+      "europa_01": "CT",
+      "europa_02": "DT",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "C",
+      "europa_06": "DT",
+      "europa_07": "CT",
+      "europa_08": "D",
+      "europa_09": "C",
+      "europa_10": "D",
+      "europa_11": "C",
+      "europa_12": "D",
+      "europa_13": "C",
+      "europa_14": "N",
+      "europa_15": "CT",
+      "europa_16": "D",
+      "europa_17": "CT",
+      "europa_18": "DT",
+      "europa_19": "C",
+      "europa_20": "C"
+    }
   }
 }
