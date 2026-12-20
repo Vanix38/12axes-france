@@ -52,7 +52,7 @@
   "poder": {
     "personaBrief": "Republicano e laico: contra pena de morte e armas civis, crítico à vigilância de massa, mas aceita ordem pública, vacinação e repressão antiterrorista.",
     "answers": {
-      "poder_01": "C",
+      "poder_01": "D",
       "poder_02": "C",
       "poder_03": "D",
       "poder_04": "C",
@@ -60,7 +60,7 @@
       "poder_06": "C",
       "poder_07": "DT",
       "poder_08": "D",
-      "poder_09": "CT",
+      "poder_09": "D",
       "poder_10": "DT",
       "poder_11": "D",
       "poder_12": "C",
@@ -77,7 +77,7 @@
   "imigracao": {
     "personaBrief": "Internacionalismo operário e laicidade republicana: acolhe imigrantes, exige francês e respeito à laicidade, distanciando-se do multiculturalismo laissez-faire.",
     "answers": {
-      "imigracao_01": "C",
+      "imigracao_01": "D",
       "imigracao_02": "D",
       "imigracao_03": "D",
       "imigracao_04": "C",
@@ -87,7 +87,7 @@
       "imigracao_08": "C",
       "imigracao_09": "D",
       "imigracao_10": "C",
-      "imigracao_11": "C",
+      "imigracao_11": "DT",
       "imigracao_12": "C",
       "imigracao_13": "D",
       "imigracao_14": "C",
@@ -103,7 +103,7 @@
     "personaBrief": "Pacifismo comunista e crítica moderada à OTAN, mantendo dissuasão nuclear francesa, defesa nacional e aposta no nuclear civil.",
     "answers": {
       "diplomacia_01": "C",
-      "diplomacia_02": "CT",
+      "diplomacia_02": "C",
       "diplomacia_03": "DT",
       "diplomacia_04": "C",
       "diplomacia_05": "D",
@@ -121,7 +121,7 @@
       "diplomacia_17": "DT",
       "diplomacia_18": "D",
       "diplomacia_19": "C",
-      "diplomacia_20": "C"
+      "diplomacia_20": "CT"
     }
   },
   "intervencao": {
@@ -166,7 +166,7 @@
       "economia_12": "D",
       "economia_13": "CT",
       "economia_14": "DT",
-      "economia_15": "C",
+      "economia_15": "CT",
       "economia_16": "DT",
       "economia_17": "CT",
       "economia_18": "D",
@@ -179,12 +179,12 @@
     "answers": {
       "controle_01": "CT",
       "controle_02": "DT",
-      "controle_03": "C",
+      "controle_03": "CT",
       "controle_04": "DT",
       "controle_05": "CT",
       "controle_06": "DT",
       "controle_07": "CT",
-      "controle_08": "D",
+      "controle_08": "DT",
       "controle_09": "CT",
       "controle_10": "D",
       "controle_11": "C",
@@ -192,8 +192,8 @@
       "controle_13": "C",
       "controle_14": "DT",
       "controle_15": "CT",
-      "controle_16": "D",
-      "controle_17": "C",
+      "controle_16": "DT",
+      "controle_17": "CT",
       "controle_18": "DT",
       "controle_19": "CT",
       "controle_20": "D"
@@ -233,7 +233,7 @@
       "religiao_04": "DT",
       "religiao_05": "C",
       "religiao_06": "D",
-      "religiao_07": "CT",
+      "religiao_07": "C",
       "religiao_08": "CT",
       "religiao_09": "CT",
       "religiao_10": "D",
@@ -243,7 +243,7 @@
       "religiao_14": "DT",
       "religiao_15": "CT",
       "religiao_16": "DT",
-      "religiao_17": "CT",
+      "religiao_17": "C",
       "religiao_18": "DT",
       "religiao_19": "CT",
       "religiao_20": "DT"
@@ -267,10 +267,10 @@
       "moral_13": "D",
       "moral_14": "D",
       "moral_15": "C",
-      "moral_16": "D",
+      "moral_16": "C",
       "moral_17": "C",
       "moral_18": "DT",
-      "moral_19": "C",
+      "moral_19": "CT",
       "moral_20": "D"
     }
   },
@@ -283,12 +283,12 @@
       "tecnologia_04": "D",
       "tecnologia_05": "C",
       "tecnologia_06": "C",
-      "tecnologia_07": "C",
+      "tecnologia_07": "CT",
       "tecnologia_08": "D",
       "tecnologia_09": "C",
       "tecnologia_10": "D",
       "tecnologia_11": "D",
-      "tecnologia_12": "D",
+      "tecnologia_12": "DT",
       "tecnologia_13": "C",
       "tecnologia_14": "C",
       "tecnologia_15": "C",
@@ -305,5 +305,30 @@
     "economia": "B",
     "mundo": "E",
     "tecnologia": "D"
+  },
+  "europa": {
+    "personaBrief": "Le PCF veut une « Europe des peuples » : il refuse le fédéralisme et l'austérité européenne, sans prôner le Frexit ni la sortie de l'euro.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "D",
+      "europa_06": "D",
+      "europa_07": "DT",
+      "europa_08": "C",
+      "europa_09": "D",
+      "europa_10": "D",
+      "europa_11": "C",
+      "europa_12": "C",
+      "europa_13": "C",
+      "europa_14": "CT",
+      "europa_15": "D",
+      "europa_16": "CT",
+      "europa_17": "D",
+      "europa_18": "D",
+      "europa_19": "D",
+      "europa_20": "DT"
+    }
   }
 }
