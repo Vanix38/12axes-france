@@ -108,7 +108,7 @@ class CompareControllerTest {
         mockMvc.perform(get("/api/compare").param("type", "ideology").param("id", "social-democracia").param("v", CENTER))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.item.type").value("ideology"))
-                .andExpect(jsonPath("$.vector.length()").value(12));
+                .andExpect(jsonPath("$.vector.length()").value(13));
     }
 
     @Test

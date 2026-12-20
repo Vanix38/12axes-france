@@ -130,7 +130,8 @@ class IdeologyMatcherServiceTest {
                 "capitalismo-autoritario",
                 "alt-right",
                 "neorreacionarismo",
-                "tecno-monarquismo"
+                "tecno-monarquismo",
+                "arqueofuturismo"
         );
         assertThat(matches).extracting(IdeologyMatch::ideologyId)
                 .doesNotContain("ambientalismo", "anarco-fascismo");
