@@ -32,7 +32,7 @@
       "representacao_20": "D",
       "representacao_11": "C",
       "representacao_04": "D",
-      "representacao_03": "C",
+      "representacao_03": "D",
       "representacao_08": "D",
       "representacao_12": "D",
       "representacao_17": "DT",
@@ -40,7 +40,7 @@
       "representacao_13": "D",
       "representacao_09": "C",
       "representacao_02": "C",
-      "representacao_15": "C",
+      "representacao_15": "D",
       "representacao_19": "C",
       "representacao_06": "C",
       "representacao_16": "DT",
@@ -70,7 +70,7 @@
       "poder_10": "C",
       "poder_05": "CT",
       "poder_07": "CT",
-      "poder_09": "D",
+      "poder_09": "CT",
       "poder_08": "DT"
     }
   },
@@ -87,22 +87,22 @@
       "imigracao_20": "DT",
       "imigracao_17": "C",
       "imigracao_13": "C",
-      "imigracao_11": "CT",
+      "imigracao_11": "C",
       "imigracao_08": "C",
       "imigracao_02": "D",
       "imigracao_18": "D",
       "imigracao_05": "C",
       "imigracao_03": "D",
-      "imigracao_01": "CT",
+      "imigracao_01": "C",
       "imigracao_14": "C",
       "imigracao_16": "C",
-      "imigracao_12": "CT"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
     "personaBrief": "Alinhado a Forças Armadas fortes, doutrina de dissuasão e combate frontal a ameaças terroristas, não hesitando em autorizar operações transfronteiriças contra líderes guerrilheiros quando a segurança nacional é desafiada.",
     "answers": {
-      "diplomacia_02": "C",
+      "diplomacia_02": "D",
       "diplomacia_08": "DT",
       "diplomacia_15": "C",
       "diplomacia_19": "CT",
@@ -177,25 +177,25 @@
   "controle": {
     "personaBrief": "Promotor da confiança inversionista e desregulamentação para gerar emprego e competitividade privada, rejeitando controle de preços, planejamento central socialista ou inflação expansionista.",
     "answers": {
-      "controle_05": "D",
+      "controle_05": "N",
       "controle_20": "C",
       "controle_19": "C",
       "controle_14": "CT",
       "controle_07": "C",
-      "controle_04": "C",
+      "controle_04": "CT",
       "controle_02": "C",
       "controle_17": "D",
       "controle_16": "C",
       "controle_10": "CT",
       "controle_06": "CT",
-      "controle_08": "CT",
+      "controle_08": "C",
       "controle_13": "DT",
       "controle_01": "D",
       "controle_11": "C",
       "controle_03": "D",
       "controle_15": "D",
       "controle_12": "D",
-      "controle_18": "DT",
+      "controle_18": "C",
       "controle_09": "DT"
     }
   },
@@ -231,7 +231,7 @@
       "religiao_11": "DT",
       "religiao_19": "D",
       "religiao_03": "D",
-      "religiao_10": "CT",
+      "religiao_10": "C",
       "religiao_13": "DT",
       "religiao_12": "CT",
       "religiao_15": "DT",
@@ -242,9 +242,9 @@
       "religiao_06": "CT",
       "religiao_16": "CT",
       "religiao_08": "D",
-      "religiao_07": "DT",
+      "religiao_07": "D",
       "religiao_09": "D",
-      "religiao_17": "DT",
+      "religiao_17": "D",
       "religiao_20": "CT",
       "religiao_04": "C"
     }
@@ -268,7 +268,7 @@
       "moral_11": "D",
       "moral_10": "CT",
       "moral_18": "C",
-      "moral_16": "CT",
+      "moral_16": "C",
       "moral_14": "CT",
       "moral_08": "C",
       "moral_20": "CT"
@@ -305,5 +305,30 @@
     "economia": "F",
     "mundo": "B",
     "tecnologia": "D"
+  },
+  "europa": {
+    "personaBrief": "Transposto à Colômbia: preferiu acordos bilaterais de livre comércio e a aliança com os EUA a uma integração supranacional, defende soberania em segurança e fronteiras e critica a ingerência de cortes internacionais.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "DT",
+      "europa_06": "C",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "D",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "N",
+      "europa_15": "C",
+      "europa_16": "C",
+      "europa_17": "D",
+      "europa_18": "C",
+      "europa_19": "D",
+      "europa_20": "C"
+    }
   }
 }

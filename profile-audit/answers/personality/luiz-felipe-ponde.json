@@ -32,7 +32,7 @@
       "representacao_20": "DT",
       "representacao_11": "C",
       "representacao_04": "DT",
-      "representacao_03": "CT",
+      "representacao_03": "D",
       "representacao_08": "DT",
       "representacao_12": "DT",
       "representacao_17": "D",
@@ -40,7 +40,7 @@
       "representacao_13": "CT",
       "representacao_09": "C",
       "representacao_02": "DT",
-      "representacao_15": "CT",
+      "representacao_15": "C",
       "representacao_19": "CT",
       "representacao_06": "D",
       "representacao_16": "DT",
@@ -77,7 +77,7 @@
   "imigracao": {
     "personaBrief": "Seu conservadorismo valoriza costumes e adaptação social, mas seu liberalismo e cosmopolitismo intelectual não sustentam fechamento étnico ou hostilidade geral ao imigrante.",
     "answers": {
-      "imigracao_09": "D",
+      "imigracao_09": "C",
       "imigracao_10": "C",
       "imigracao_06": "C",
       "imigracao_19": "DT",
@@ -85,24 +85,24 @@
       "imigracao_15": "C",
       "imigracao_07": "C",
       "imigracao_20": "D",
-      "imigracao_17": "D",
+      "imigracao_17": "C",
       "imigracao_13": "C",
-      "imigracao_11": "C",
+      "imigracao_11": "D",
       "imigracao_08": "C",
       "imigracao_02": "C",
       "imigracao_18": "D",
       "imigracao_05": "C",
-      "imigracao_03": "DT",
+      "imigracao_03": "D",
       "imigracao_01": "C",
       "imigracao_14": "C",
       "imigracao_16": "C",
-      "imigracao_12": "C"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
     "personaBrief": "Não há projeto militarista central em sua obra. Prudência conservadora e negociação parecem mais coerentes que aventuras bélicas ou pacifismo absoluto.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "D",
       "diplomacia_08": "D",
       "diplomacia_15": "DT",
       "diplomacia_19": "D",
@@ -115,7 +115,7 @@
       "diplomacia_07": "D",
       "diplomacia_06": "C",
       "diplomacia_14": "C",
-      "diplomacia_20": "C",
+      "diplomacia_20": "D",
       "diplomacia_16": "CT",
       "diplomacia_01": "C",
       "diplomacia_04": "CT",
@@ -163,7 +163,7 @@
       "economia_17": "D",
       "economia_12": "C",
       "economia_04": "D",
-      "economia_11": "C",
+      "economia_11": "D",
       "economia_18": "CT",
       "economia_15": "DT",
       "economia_20": "C",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "A economia de mercado é parte explícita de seu liberal conservadorismo, junto a alguma regulação institucional e rejeição de planejamento estatal abrangente.",
     "answers": {
-      "controle_05": "N",
+      "controle_05": "D",
       "controle_20": "CT",
       "controle_19": "D",
       "controle_14": "C",
@@ -195,7 +195,7 @@
       "controle_03": "D",
       "controle_15": "D",
       "controle_12": "C",
-      "controle_18": "DT",
+      "controle_18": "C",
       "controle_09": "DT"
     }
   },
@@ -230,13 +230,13 @@
       "religiao_02": "D",
       "religiao_11": "DT",
       "religiao_19": "C",
-      "religiao_03": "CT",
+      "religiao_03": "C",
       "religiao_10": "C",
       "religiao_13": "D",
       "religiao_12": "D",
       "religiao_15": "C",
       "religiao_18": "D",
-      "religiao_05": "C",
+      "religiao_05": "D",
       "religiao_01": "C",
       "religiao_14": "D",
       "religiao_06": "C",
@@ -244,7 +244,7 @@
       "religiao_08": "DT",
       "religiao_07": "D",
       "religiao_09": "C",
-      "religiao_17": "DT",
+      "religiao_17": "D",
       "religiao_20": "D",
       "religiao_04": "DT"
     }
@@ -286,7 +286,7 @@
       "tecnologia_05": "C",
       "tecnologia_04": "C",
       "tecnologia_16": "C",
-      "tecnologia_07": "DT",
+      "tecnologia_07": "C",
       "tecnologia_08": "C",
       "tecnologia_03": "D",
       "tecnologia_15": "D",
@@ -305,5 +305,30 @@
     "economia": "C",
     "mundo": "C",
     "tecnologia": "C"
+  },
+  "europa": {
+    "personaBrief": "Transposto ao Brasil e ao Mercosul, defende a soberania nacional diante de projetos supranacionais e burocracias regionais, embora como liberal apoie o livre comércio e regras fiscais rígidas.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "D",
+      "europa_06": "C",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "D",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "D",
+      "europa_15": "N",
+      "europa_16": "D",
+      "europa_17": "D",
+      "europa_18": "C",
+      "europa_19": "D",
+      "europa_20": "N"
+    }
   }
 }
