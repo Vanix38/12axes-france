@@ -28,6 +28,7 @@ import { COMPASS_GRID_CELLS, compassClamp, compassView } from '../results/Politi
 import { commonNote, unusualLead } from '../results/SignatureSection';
 import { ValueCoin } from '../results/ValueCoin';
 import { computeCompass, type CompassPosition } from '../../utils/politicalCompass';
+import { PUBLIC_SITE_LABEL } from '../../utils/shortLinks';
 
 interface PdfReportProps {
   result: QuizResult;
@@ -81,7 +82,7 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
       </div>
       <div className="close-cta">
         <b>{t.report.ctaTitle}</b>
-        <span>12axes.vercel.app</span>
+        <span>{PUBLIC_SITE_LABEL}</span>
       </div>
     </div>
   );
@@ -145,7 +146,7 @@ export function PdfReport({ result, axes, axisResults, answeredCount, religion, 
         </div>
         <footer className="pf cv-f">
           <span>
-            {t.report.generatedOn(today)} · 12axes.vercel.app
+            {t.report.generatedOn(today)} · {PUBLIC_SITE_LABEL}
           </span>
         </footer>
       </section>
