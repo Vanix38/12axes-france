@@ -1,10 +1,10 @@
-Você está reauditando, pergunta a pergunta e de forma totalmente independente, o perfil "Marxismo-Leninismo" (catálogo: ideologia política) do projeto 12axes (versão francesa). Só algumas perguntas mudaram de texto e um eixo novo ("europa") foi criado: responda APENAS às perguntas abaixo. Avalie ESTE perfil sozinho.
+Você está reauditando, pergunta a pergunta e de forma totalmente independente, o perfil "Monarquismo Constitucional" (catálogo: ideologia política) do projeto 12axes (versão francesa). Só algumas perguntas mudaram de texto e um eixo novo ("europa") foi criado: responda APENAS às perguntas abaixo. Avalie ESTE perfil sozinho.
 
 Dados curados deste perfil (não invente informação além disto; use só fatos amplamente documentados sobre esta entidade específica):
-id: marxismo-leninismo
-name: Marxismo-Leninismo
-category: Esquerda Radical
-description: Vertente revolucionária do marxismo que defende a tomada do poder por um partido de vanguarda e a ditadura do proletariado, com economia planificada e coletivização, servindo de base aos regimes comunistas do século XX.
+id: monarquismo-constitucional
+name: Monarquismo Constitucional
+category: Centro
+description: Defesa da monarquia como símbolo de unidade e continuidade, com o rei submetido à constituição e ao parlamento, unindo tradição e estabilidade institucional à democracia representativa e ao Estado de direito.
 
 METODOLOGIA (obrigatória):
 - Para CADA eixo listado: escreva um persona brief de 1-2 frases ligando a description ao tema daquele eixo, depois responda cada pergunta com um código: DT (discordo totalmente), D (discordo), N (neutro), C (concordo), CT (concordo totalmente).
@@ -13,7 +13,7 @@ METODOLOGIA (obrigatória):
 - Para o catálogo país/nação, responda como o REGIME em exercício (ou do período), pela prática real.
 
 SAÍDA (obrigatória): use a ferramenta Write para gravar UM arquivo JSON estrito exatamente neste caminho:
-/home/user/12axes-france/profile-audit/subagent-out/ideology/marxismo-leninismo.partial.json
+/home/user/12axes-france/profile-audit/subagent-out/ideology/monarquismo-constitucional.partial.json
 
 Formato (todas as perguntas abaixo, pelo id):
 {
@@ -29,7 +29,7 @@ Formato (todas as perguntas abaixo, pelo id):
   "europa": { "personaBrief": "...", "answers": { "europa_01": "C", ... } }
 }
 
-Depois de gravar, responda apenas "OK ideology:marxismo-leninismo".
+Depois de gravar, responda apenas "OK ideology:monarquismo-constitucional".
 
 === PERGUNTAS ===
 

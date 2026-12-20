@@ -40,7 +40,7 @@
       "representacao_13": "N",
       "representacao_09": "C",
       "representacao_02": "D",
-      "representacao_15": "C",
+      "representacao_15": "CT",
       "representacao_19": "C",
       "representacao_06": "D",
       "representacao_16": "DT",
@@ -70,7 +70,7 @@
       "poder_10": "D",
       "poder_05": "D",
       "poder_07": "N",
-      "poder_09": "C",
+      "poder_09": "DT",
       "poder_08": "N"
     }
   },
@@ -85,16 +85,16 @@
       "imigracao_15": "D",
       "imigracao_07": "D",
       "imigracao_20": "N",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_13": "N",
       "imigracao_11": "D",
       "imigracao_08": "C",
       "imigracao_02": "C",
-      "imigracao_18": "N",
+      "imigracao_18": "C",
       "imigracao_05": "D",
       "imigracao_03": "D",
-      "imigracao_01": "N",
-      "imigracao_14": "C",
+      "imigracao_01": "D",
+      "imigracao_14": "CT",
       "imigracao_16": "C",
       "imigracao_12": "C"
     }
@@ -102,7 +102,7 @@
   "diplomacia": {
     "personaBrief": "Preocupado com a harmonia entre desenvolvimento e equilíbrio ecológico, o ambientalismo vê o militarismo e a corrida armamentista como desperdício de recursos que poderiam ir para a crise climática, e prefere cooperação internacional a confronto.",
     "answers": {
-      "diplomacia_02": "C",
+      "diplomacia_02": "N",
       "diplomacia_08": "C",
       "diplomacia_15": "D",
       "diplomacia_19": "D",
@@ -115,7 +115,7 @@
       "diplomacia_07": "DT",
       "diplomacia_06": "C",
       "diplomacia_14": "C",
-      "diplomacia_20": "C",
+      "diplomacia_20": "CT",
       "diplomacia_16": "C",
       "diplomacia_01": "D",
       "diplomacia_04": "C",
@@ -177,12 +177,12 @@
   "controle": {
     "personaBrief": "Para conter a poluição e a mudança climática, o ambientalismo defende regulação estatal forte sobre a economia (impostos verdes, subsídios a energias limpas, restrições a atividades poluentes), rejeitando a ideia de que o livre mercado por si resolveria a crise ecológica.",
     "answers": {
-      "controle_05": "C",
+      "controle_05": "CT",
       "controle_20": "D",
       "controle_19": "C",
       "controle_14": "D",
       "controle_07": "C",
-      "controle_04": "D",
+      "controle_04": "DT",
       "controle_02": "D",
       "controle_17": "C",
       "controle_16": "N",
@@ -193,7 +193,7 @@
       "controle_01": "C",
       "controle_15": "C",
       "controle_11": "C",
-      "controle_03": "N",
+      "controle_03": "CT",
       "controle_18": "DT",
       "controle_12": "N",
       "controle_09": "C"
@@ -242,9 +242,9 @@
       "religiao_06": "N",
       "religiao_16": "D",
       "religiao_08": "DT",
-      "religiao_07": "N",
+      "religiao_07": "C",
       "religiao_09": "C",
-      "religiao_17": "N",
+      "religiao_17": "C",
       "religiao_20": "D",
       "religiao_04": "DT"
     }
@@ -268,7 +268,7 @@
       "moral_11": "C",
       "moral_10": "D",
       "moral_18": "DT",
-      "moral_16": "D",
+      "moral_16": "N",
       "moral_14": "D",
       "moral_08": "D",
       "moral_20": "D"
@@ -297,6 +297,31 @@
       "tecnologia_02": "C",
       "tecnologia_14": "C",
       "tecnologia_11": "D"
+    }
+  },
+  "europa": {
+    "personaBrief": "Pró-UE para ação climática, com cooperação e justiça social.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "DT",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "C",
+      "europa_06": "DT",
+      "europa_07": "N",
+      "europa_08": "N",
+      "europa_09": "C",
+      "europa_10": "D",
+      "europa_11": "C",
+      "europa_12": "N",
+      "europa_13": "C",
+      "europa_14": "D",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "C",
+      "europa_20": "DT"
     }
   }
 }

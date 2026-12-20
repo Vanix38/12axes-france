@@ -52,7 +52,7 @@ AXIS_HINTS = {
 
 
 def _load(name):
-    with open(os.path.join(DATA, name), encoding="utf-8") as f:
+    with open(os.path.join(DATA, name), encoding="utf-8-sig") as f:
         return json.load(f)
 
 
@@ -156,7 +156,7 @@ def merge(catalog, ids):
         out = os.path.join(BASE, "subagent-out", catalog, f"{pid}.partial.json")
         ans_path = os.path.join(BASE, "answers", catalog, f"{pid}.json")
         try:
-            with open(out, encoding="utf-8") as f:
+            with open(out, encoding="utf-8-sig") as f:
                 new = json.load(f)
         except (OSError, ValueError) as error:
             failed.append((pid, [f"saida ilegivel: {error}"]))
@@ -165,7 +165,7 @@ def merge(catalog, ids):
         if problems:
             failed.append((pid, problems))
             continue
-        with open(ans_path, encoding="utf-8") as f:
+        with open(ans_path, encoding="utf-8-sig") as f:
             answers = json.load(f)
         for axis, items in by_axis.items():
             if axis == NEW_AXIS or axis not in answers:
@@ -192,6 +192,21 @@ def merge(catalog, ids):
     return failed
 
 
+def vectors(catalog, ids):
+    """Recalcula os vetores a partir dos arquivos de respostas (sem mesclar nada)."""
+    _, profiles_file, key, _ = CATALOGS[catalog]
+    qmap = question_map()
+    profiles = _load(profiles_file)
+    by_id = {p[key]: p for p in profiles}
+    for pid in ids:
+        with open(os.path.join(BASE, "answers", catalog, f"{pid}.json"), encoding="utf-8-sig") as f:
+            by_id[pid]["vector"] = compute_vector(json.load(f), qmap)
+    with open(os.path.join(DATA, profiles_file), "w", encoding="utf-8") as f:
+        json.dump(profiles, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    print(f"vetores recalculados: {len(ids)}")
+
+
 def ids(catalog, france=False):
     meta_file, _, _, _ = CATALOGS[catalog]
     items = _load(meta_file)
@@ -210,6 +225,8 @@ if __name__ == "__main__":
         print(prompt(sys.argv[2], sys.argv[3]))
     elif len(sys.argv) >= 4 and sys.argv[1] == "merge":
         sys.exit(1 if merge(sys.argv[2], sys.argv[3:]) else 0)
+    elif len(sys.argv) >= 4 and sys.argv[1] == "vectors":
+        vectors(sys.argv[2], sys.argv[3:])
     elif len(sys.argv) in (3, 4) and sys.argv[1] == "ids":
         print("\n".join(ids(sys.argv[2], len(sys.argv) == 4 and sys.argv[3] == "france")))
     else:

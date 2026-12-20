@@ -70,7 +70,7 @@
       "poder_10": "C",
       "poder_05": "CT",
       "poder_07": "CT",
-      "poder_09": "D",
+      "poder_09": "CT",
       "poder_08": "DT"
     }
   },
@@ -85,16 +85,16 @@
       "imigracao_15": "C",
       "imigracao_07": "CT",
       "imigracao_20": "DT",
-      "imigracao_17": "C",
+      "imigracao_17": "CT",
       "imigracao_13": "CT",
-      "imigracao_11": "CT",
+      "imigracao_11": "C",
       "imigracao_08": "DT",
       "imigracao_02": "DT",
       "imigracao_18": "DT",
       "imigracao_05": "CT",
       "imigracao_03": "CT",
       "imigracao_01": "CT",
-      "imigracao_14": "D",
+      "imigracao_14": "DT",
       "imigracao_16": "D",
       "imigracao_12": "D"
     }
@@ -102,7 +102,7 @@
   "diplomacia": {
     "personaBrief": "Este perfil nao e pacifista por principio: ve a forca como instrumento legitimo para defender ordem, civilizacao e soberania. Ainda assim, tende a tratar guerra como meio duro, preferindo capacidade de dissuasao permanente.",
     "answers": {
-      "diplomacia_02": "N",
+      "diplomacia_02": "D",
       "diplomacia_08": "D",
       "diplomacia_15": "C",
       "diplomacia_19": "CT",
@@ -165,7 +165,7 @@
       "economia_04": "D",
       "economia_11": "N",
       "economia_18": "CT",
-      "economia_15": "N",
+      "economia_15": "C",
       "economia_20": "C",
       "economia_01": "DT",
       "economia_10": "DT",
@@ -177,25 +177,25 @@
   "controle": {
     "personaBrief": "Como nao confia que o mercado sozinho preserve coesao social, setores estrategicos e prioridades morais, este perfil aceita direcao estatal relevante da economia. Ainda assim, nao precisa defender planejamento total nem hostilidade completa a propriedade privada.",
     "answers": {
-      "controle_05": "CT",
+      "controle_05": "N",
       "controle_20": "DT",
       "controle_19": "C",
       "controle_14": "D",
       "controle_07": "CT",
-      "controle_04": "D",
+      "controle_04": "N",
       "controle_02": "D",
       "controle_17": "C",
-      "controle_16": "D",
+      "controle_16": "N",
       "controle_10": "N",
       "controle_06": "D",
       "controle_08": "D",
       "controle_13": "D",
       "controle_01": "CT",
       "controle_11": "C",
-      "controle_03": "C",
+      "controle_03": "D",
       "controle_15": "C",
       "controle_12": "DT",
-      "controle_18": "DT",
+      "controle_18": "N",
       "controle_09": "C"
     }
   },
@@ -280,13 +280,13 @@
       "tecnologia_01": "D",
       "tecnologia_13": "C",
       "tecnologia_19": "C",
-      "tecnologia_12": "D",
+      "tecnologia_12": "N",
       "tecnologia_18": "D",
       "tecnologia_10": "D",
       "tecnologia_05": "C",
       "tecnologia_04": "CT",
       "tecnologia_16": "C",
-      "tecnologia_07": "C",
+      "tecnologia_07": "N",
       "tecnologia_08": "D",
       "tecnologia_03": "C",
       "tecnologia_15": "DT",
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "CT",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Rejeita autoridades seculares supranacionais e defende soberania sob a lei divina.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "C",
+      "europa_03": "DT",
+      "europa_04": "C",
+      "europa_05": "DT",
+      "europa_06": "C",
+      "europa_07": "DT",
+      "europa_08": "C",
+      "europa_09": "DT",
+      "europa_10": "CT",
+      "europa_11": "DT",
+      "europa_12": "C",
+      "europa_13": "DT",
+      "europa_14": "C",
+      "europa_15": "DT",
+      "europa_16": "C",
+      "europa_17": "DT",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "C"
     }
   }
 }

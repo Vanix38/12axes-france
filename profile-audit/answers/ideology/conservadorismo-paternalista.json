@@ -32,7 +32,7 @@
       "representacao_20": "D",
       "representacao_11": "C",
       "representacao_04": "C",
-      "representacao_03": "C",
+      "representacao_03": "D",
       "representacao_08": "D",
       "representacao_12": "C",
       "representacao_17": "DT",
@@ -40,7 +40,7 @@
       "representacao_13": "DT",
       "representacao_09": "N",
       "representacao_02": "N",
-      "representacao_15": "C",
+      "representacao_15": "D",
       "representacao_19": "CT",
       "representacao_06": "D",
       "representacao_16": "DT",
@@ -53,7 +53,7 @@
     "personaBrief": "Este perfil aceita um Estado firme para conter desordem, crime e degradacao social, especialmente quando isso protege familias e comunidades. Ao mesmo tempo, tende a manter alguns limites juridicos e morais ao uso da coercao.",
     "answers": {
       "poder_03": "C",
-      "poder_15": "N",
+      "poder_15": "D",
       "poder_13": "C",
       "poder_02": "D",
       "poder_12": "D",
@@ -70,7 +70,7 @@
       "poder_10": "C",
       "poder_05": "C",
       "poder_07": "C",
-      "poder_09": "N",
+      "poder_09": "C",
       "poder_08": "DT"
     }
   },
@@ -85,24 +85,24 @@
       "imigracao_15": "C",
       "imigracao_07": "C",
       "imigracao_20": "DT",
-      "imigracao_17": "D",
+      "imigracao_17": "C",
       "imigracao_13": "C",
       "imigracao_11": "C",
       "imigracao_08": "N",
       "imigracao_02": "D",
-      "imigracao_18": "DT",
+      "imigracao_18": "D",
       "imigracao_05": "C",
       "imigracao_03": "C",
-      "imigracao_01": "CT",
-      "imigracao_14": "C",
+      "imigracao_01": "C",
+      "imigracao_14": "D",
       "imigracao_16": "C",
-      "imigracao_12": "C"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
     "personaBrief": "Este perfil tende a defender ordem internacional com prudencia: prefere diplomacia e dissuasao a aventuras belicas, mas nao trata defesa como algo irrelevante. Forcas Armadas e industria militar podem ser vistas como instrumentos de soberania, nao de expansionismo.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "D",
       "diplomacia_08": "C",
       "diplomacia_15": "C",
       "diplomacia_19": "C",
@@ -115,7 +115,7 @@
       "diplomacia_07": "D",
       "diplomacia_06": "CT",
       "diplomacia_14": "C",
-      "diplomacia_20": "C",
+      "diplomacia_20": "D",
       "diplomacia_16": "C",
       "diplomacia_01": "C",
       "diplomacia_04": "C",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "Como nao confia que o mercado sozinho preserve emprego, dignidade e coesao social, este perfil aceita coordenacao economica relevante do Estado. Mas continua desconfiando de dirigismo total e de rupturas radicais com propriedade e moeda estavel.",
     "answers": {
-      "controle_05": "CT",
+      "controle_05": "C",
       "controle_20": "D",
       "controle_19": "C",
       "controle_14": "D",
@@ -188,14 +188,14 @@
       "controle_16": "C",
       "controle_10": "C",
       "controle_06": "N",
-      "controle_08": "N",
+      "controle_08": "D",
       "controle_13": "D",
       "controle_01": "C",
       "controle_11": "C",
-      "controle_03": "N",
+      "controle_03": "D",
       "controle_15": "C",
       "controle_12": "D",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "N"
     }
   },
@@ -230,8 +230,8 @@
       "religiao_02": "C",
       "religiao_11": "DT",
       "religiao_19": "C",
-      "religiao_03": "N",
-      "religiao_10": "CT",
+      "religiao_03": "D",
+      "religiao_10": "C",
       "religiao_13": "D",
       "religiao_12": "C",
       "religiao_15": "D",
@@ -268,7 +268,7 @@
       "moral_11": "D",
       "moral_10": "CT",
       "moral_18": "N",
-      "moral_16": "CT",
+      "moral_16": "C",
       "moral_14": "CT",
       "moral_08": "C",
       "moral_20": "CT"
@@ -280,7 +280,7 @@
       "tecnologia_01": "C",
       "tecnologia_13": "C",
       "tecnologia_19": "C",
-      "tecnologia_12": "C",
+      "tecnologia_12": "D",
       "tecnologia_18": "D",
       "tecnologia_10": "C",
       "tecnologia_05": "C",
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "C",
       "tecnologia_11": "N"
+    }
+  },
+  "europa": {
+    "personaBrief": "Apego à nação e à sua tradição, com cooperação europeia prudente, sem federalismo.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "D",
+      "europa_06": "D",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "D",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "D",
+      "europa_15": "D",
+      "europa_16": "C",
+      "europa_17": "D",
+      "europa_18": "C",
+      "europa_19": "D",
+      "europa_20": "D"
     }
   }
 }

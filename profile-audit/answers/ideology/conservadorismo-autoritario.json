@@ -32,7 +32,7 @@
       "representacao_20": "CT",
       "representacao_11": "D",
       "representacao_04": "CT",
-      "representacao_03": "D",
+      "representacao_03": "DT",
       "representacao_08": "CT",
       "representacao_12": "CT",
       "representacao_17": "DT",
@@ -70,7 +70,7 @@
       "poder_10": "C",
       "poder_05": "CT",
       "poder_07": "CT",
-      "poder_09": "D",
+      "poder_09": "CT",
       "poder_08": "DT"
     }
   },
@@ -85,7 +85,7 @@
       "imigracao_15": "CT",
       "imigracao_07": "CT",
       "imigracao_20": "DT",
-      "imigracao_17": "C",
+      "imigracao_17": "CT",
       "imigracao_13": "CT",
       "imigracao_11": "CT",
       "imigracao_08": "D",
@@ -94,15 +94,15 @@
       "imigracao_05": "C",
       "imigracao_03": "CT",
       "imigracao_01": "CT",
-      "imigracao_14": "D",
+      "imigracao_14": "DT",
       "imigracao_16": "D",
-      "imigracao_12": "D"
+      "imigracao_12": "DT"
     }
   },
   "diplomacia": {
     "personaBrief": "A defesa da ordem e da soberania leva esse perfil a valorizar Forcas Armadas fortes, dissuasao e capacidade belica propria. Diplomacia importa, mas apoiada por forca e por disposicao para usar meios duros quando necessario.",
     "answers": {
-      "diplomacia_02": "C",
+      "diplomacia_02": "D",
       "diplomacia_08": "D",
       "diplomacia_15": "CT",
       "diplomacia_19": "CT",
@@ -115,7 +115,7 @@
       "diplomacia_07": "C",
       "diplomacia_06": "D",
       "diplomacia_14": "D",
-      "diplomacia_20": "D",
+      "diplomacia_20": "DT",
       "diplomacia_16": "D",
       "diplomacia_01": "CT",
       "diplomacia_04": "D",
@@ -163,7 +163,7 @@
       "economia_17": "CT",
       "economia_12": "C",
       "economia_04": "D",
-      "economia_11": "D",
+      "economia_11": "DT",
       "economia_18": "CT",
       "economia_15": "D",
       "economia_20": "D",
@@ -177,14 +177,14 @@
   "controle": {
     "personaBrief": "Por confiar em um Estado forte para preservar ordem e soberania, esse perfil aceita planejamento, regulacao e coordenacao economica nos setores decisivos. Ainda assim, nao costuma defender abolir mercado, mas disciplina-lo segundo prioridades nacionais.",
     "answers": {
-      "controle_05": "C",
+      "controle_05": "DT",
       "controle_20": "DT",
       "controle_19": "CT",
       "controle_14": "D",
       "controle_07": "CT",
-      "controle_04": "D",
+      "controle_04": "C",
       "controle_02": "D",
-      "controle_17": "CT",
+      "controle_17": "C",
       "controle_16": "D",
       "controle_10": "C",
       "controle_06": "D",
@@ -192,10 +192,10 @@
       "controle_13": "D",
       "controle_01": "CT",
       "controle_11": "CT",
-      "controle_03": "CT",
+      "controle_03": "DT",
       "controle_15": "C",
       "controle_12": "DT",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "C"
     }
   },
@@ -236,7 +236,7 @@
       "religiao_12": "CT",
       "religiao_15": "DT",
       "religiao_18": "CT",
-      "religiao_05": "D",
+      "religiao_05": "DT",
       "religiao_01": "DT",
       "religiao_14": "CT",
       "religiao_06": "CT",
@@ -260,7 +260,7 @@
       "moral_01": "DT",
       "moral_09": "DT",
       "moral_06": "CT",
-      "moral_19": "D",
+      "moral_19": "DT",
       "moral_02": "CT",
       "moral_05": "D",
       "moral_17": "DT",
@@ -280,7 +280,7 @@
       "tecnologia_01": "C",
       "tecnologia_13": "C",
       "tecnologia_19": "C",
-      "tecnologia_12": "D",
+      "tecnologia_12": "DT",
       "tecnologia_18": "D",
       "tecnologia_10": "D",
       "tecnologia_05": "C",
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "CT",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Soberanista: nenhuma autoridade supranacional acima do Estado nacional e de seu chefe.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "C",
+      "europa_03": "DT",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "C",
+      "europa_07": "DT",
+      "europa_08": "CT",
+      "europa_09": "DT",
+      "europa_10": "CT",
+      "europa_11": "DT",
+      "europa_12": "CT",
+      "europa_13": "DT",
+      "europa_14": "C",
+      "europa_15": "DT",
+      "europa_16": "C",
+      "europa_17": "DT",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "C"
     }
   }
 }

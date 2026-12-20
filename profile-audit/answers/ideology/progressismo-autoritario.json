@@ -53,7 +53,7 @@
     "personaBrief": "Esse perfil aceita ampliar vigilancia, censura e coercao quando isso ajuda a proteger a ordem publica e a agenda progressista contra crime, desinformacao e resistencia social. Ao mesmo tempo, e mais liberal em costumes do que a direita autoritaria, desde que o Estado mantenha o comando.",
     "answers": {
       "poder_03": "CT",
-      "poder_15": "D",
+      "poder_15": "DT",
       "poder_13": "CT",
       "poder_02": "C",
       "poder_12": "C",
@@ -70,14 +70,14 @@
       "poder_10": "DT",
       "poder_05": "CT",
       "poder_07": "CT",
-      "poder_09": "CT",
+      "poder_09": "C",
       "poder_08": "DT"
     }
   },
   "imigracao": {
     "personaBrief": "Como progressista, esse projeto tende a celebrar diversidade e rejeitar chauvinismo etnico, mas sua face autoritaria ainda pode exigir integracao a normas civicas e igualitarias definidas pelo Estado. O multiculturalismo e aceito melhor quando nao cria enclaves fechados nem desafia a agenda oficial.",
     "answers": {
-      "imigracao_09": "DT",
+      "imigracao_09": "C",
       "imigracao_10": "CT",
       "imigracao_06": "C",
       "imigracao_19": "DT",
@@ -85,24 +85,24 @@
       "imigracao_15": "C",
       "imigracao_07": "D",
       "imigracao_20": "D",
-      "imigracao_17": "DT",
+      "imigracao_17": "C",
       "imigracao_13": "C",
-      "imigracao_11": "C",
+      "imigracao_11": "DT",
       "imigracao_08": "C",
       "imigracao_02": "C",
-      "imigracao_18": "N",
+      "imigracao_18": "CT",
       "imigracao_05": "C",
-      "imigracao_03": "DT",
-      "imigracao_01": "C",
+      "imigracao_03": "C",
+      "imigracao_01": "D",
       "imigracao_14": "C",
       "imigracao_16": "C",
-      "imigracao_12": "CT"
+      "imigracao_12": "C"
     }
   },
   "diplomacia": {
     "personaBrief": "O progressismo autoritario nao costuma ser belicista por romantismo militar, mas ve capacidade coercitiva, industria de defesa e instrumentos secretos como partes normais de um Estado forte. Ainda assim, tende a preferir diplomacia, multilateralismo e justificativas humanitarias a aventuras de guerra aberta.",
     "answers": {
-      "diplomacia_02": "C",
+      "diplomacia_02": "D",
       "diplomacia_08": "C",
       "diplomacia_15": "C",
       "diplomacia_19": "C",
@@ -163,9 +163,9 @@
       "economia_17": "C",
       "economia_12": "C",
       "economia_04": "DT",
-      "economia_11": "C",
+      "economia_11": "CT",
       "economia_18": "D",
-      "economia_15": "C",
+      "economia_15": "CT",
       "economia_20": "D",
       "economia_01": "D",
       "economia_10": "DT",
@@ -184,11 +184,11 @@
       "controle_07": "CT",
       "controle_04": "DT",
       "controle_02": "D",
-      "controle_17": "C",
+      "controle_17": "CT",
       "controle_16": "DT",
       "controle_10": "C",
       "controle_06": "D",
-      "controle_08": "D",
+      "controle_08": "DT",
       "controle_13": "D",
       "controle_01": "CT",
       "controle_11": "C",
@@ -231,7 +231,7 @@
       "religiao_11": "C",
       "religiao_19": "CT",
       "religiao_03": "CT",
-      "religiao_10": "D",
+      "religiao_10": "DT",
       "religiao_13": "C",
       "religiao_12": "DT",
       "religiao_15": "CT",
@@ -244,7 +244,7 @@
       "religiao_08": "DT",
       "religiao_07": "CT",
       "religiao_09": "CT",
-      "religiao_17": "C",
+      "religiao_17": "CT",
       "religiao_20": "D",
       "religiao_04": "DT"
     }
@@ -260,7 +260,7 @@
       "moral_01": "CT",
       "moral_09": "CT",
       "moral_06": "DT",
-      "moral_19": "C",
+      "moral_19": "CT",
       "moral_02": "DT",
       "moral_05": "CT",
       "moral_17": "C",
@@ -297,6 +297,31 @@
       "tecnologia_02": "DT",
       "tecnologia_14": "C",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Mudancas progressistas impostas de cima pelo Estado, com igualdade e laicidade fortes.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "DT",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "C",
+      "europa_06": "DT",
+      "europa_07": "C",
+      "europa_08": "D",
+      "europa_09": "C",
+      "europa_10": "DT",
+      "europa_11": "C",
+      "europa_12": "D",
+      "europa_13": "C",
+      "europa_14": "D",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "DT",
+      "europa_19": "C",
+      "europa_20": "DT"
     }
   }
 }
