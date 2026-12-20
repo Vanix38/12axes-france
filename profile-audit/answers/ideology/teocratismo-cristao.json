@@ -41,7 +41,7 @@
       "representacao_12": "C",
       "representacao_13": "DT",
       "representacao_14": "C",
-      "representacao_15": "DT",
+      "representacao_15": "D",
       "representacao_16": "C",
       "representacao_17": "DT",
       "representacao_18": "CT",
@@ -60,13 +60,13 @@
       "poder_06": "DT",
       "poder_07": "CT",
       "poder_08": "DT",
-      "poder_09": "D",
+      "poder_09": "C",
       "poder_10": "C",
       "poder_11": "CT",
       "poder_12": "DT",
       "poder_13": "C",
       "poder_14": "D",
-      "poder_15": "C",
+      "poder_15": "CT",
       "poder_16": "DT",
       "poder_17": "CT",
       "poder_18": "D",
@@ -85,16 +85,16 @@
       "imigracao_06": "D",
       "imigracao_07": "CT",
       "imigracao_08": "D",
-      "imigracao_09": "C",
+      "imigracao_09": "CT",
       "imigracao_10": "C",
-      "imigracao_11": "CT",
-      "imigracao_12": "N",
+      "imigracao_11": "C",
+      "imigracao_12": "DT",
       "imigracao_13": "C",
-      "imigracao_14": "D",
+      "imigracao_14": "DT",
       "imigracao_15": "CT",
       "imigracao_16": "N",
-      "imigracao_17": "N",
-      "imigracao_18": "DT",
+      "imigracao_17": "C",
+      "imigracao_18": "D",
       "imigracao_19": "C",
       "imigracao_20": "DT"
     }
@@ -121,7 +121,7 @@
       "diplomacia_17": "C",
       "diplomacia_18": "DT",
       "diplomacia_19": "C",
-      "diplomacia_20": "D"
+      "diplomacia_20": "C"
     }
   },
   "intervencao": {
@@ -166,7 +166,7 @@
       "economia_12": "N",
       "economia_13": "C",
       "economia_14": "C",
-      "economia_15": "C",
+      "economia_15": "D",
       "economia_16": "D",
       "economia_17": "C",
       "economia_18": "C",
@@ -179,12 +179,12 @@
     "answers": {
       "controle_01": "C",
       "controle_02": "D",
-      "controle_03": "C",
+      "controle_03": "D",
       "controle_04": "D",
-      "controle_05": "C",
+      "controle_05": "D",
       "controle_06": "C",
       "controle_07": "C",
-      "controle_08": "N",
+      "controle_08": "C",
       "controle_09": "C",
       "controle_10": "C",
       "controle_11": "C",
@@ -192,9 +192,9 @@
       "controle_13": "DT",
       "controle_14": "D",
       "controle_15": "C",
-      "controle_16": "D",
+      "controle_16": "C",
       "controle_17": "C",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_19": "C",
       "controle_20": "D"
     }
@@ -231,7 +231,7 @@
       "religiao_02": "CT",
       "religiao_03": "DT",
       "religiao_04": "CT",
-      "religiao_05": "D",
+      "religiao_05": "DT",
       "religiao_06": "CT",
       "religiao_07": "DT",
       "religiao_08": "CT",
@@ -270,7 +270,7 @@
       "moral_16": "CT",
       "moral_17": "DT",
       "moral_18": "C",
-      "moral_19": "D",
+      "moral_19": "DT",
       "moral_20": "CT"
     }
   },
@@ -297,6 +297,31 @@
       "tecnologia_18": "C",
       "tecnologia_19": "C",
       "tecnologia_20": "CT"
+    }
+  },
+  "europa": {
+    "personaBrief": "Embora o ideal medieval fosse a Cristandade sob o papa, rejeita a UE secular e liberal e seus tribunais de direitos, preferindo Estados cristãos soberanos.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "C",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "D",
+      "europa_06": "N",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "DT",
+      "europa_10": "CT",
+      "europa_11": "DT",
+      "europa_12": "CT",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "D",
+      "europa_16": "C",
+      "europa_17": "N",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "CT"
     }
   }
 }

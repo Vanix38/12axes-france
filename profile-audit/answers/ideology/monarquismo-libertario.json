@@ -32,7 +32,7 @@
       "representacao_20": "D",
       "representacao_11": "C",
       "representacao_04": "C",
-      "representacao_03": "CT",
+      "representacao_03": "D",
       "representacao_08": "C",
       "representacao_12": "C",
       "representacao_17": "D",
@@ -40,7 +40,7 @@
       "representacao_13": "D",
       "representacao_09": "C",
       "representacao_02": "C",
-      "representacao_15": "DT",
+      "representacao_15": "D",
       "representacao_19": "CT",
       "representacao_06": "C",
       "representacao_16": "C",
@@ -53,7 +53,7 @@
     "personaBrief": "Aqui o perfil é nitidamente libertário: o Estado deve ser pequeno, previsível e incapaz de invadir a vida privada de cidadãos pacíficos. A função legítima da autoridade é proteger direitos, não vigiar, censurar ou tutelar adultos.",
     "answers": {
       "poder_03": "DT",
-      "poder_15": "D",
+      "poder_15": "C",
       "poder_13": "DT",
       "poder_02": "CT",
       "poder_12": "CT",
@@ -70,7 +70,7 @@
       "poder_10": "CT",
       "poder_05": "DT",
       "poder_07": "D",
-      "poder_09": "DT",
+      "poder_09": "D",
       "poder_08": "C"
     }
   },
@@ -85,24 +85,24 @@
       "imigracao_15": "C",
       "imigracao_07": "C",
       "imigracao_20": "DT",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_13": "C",
-      "imigracao_11": "CT",
+      "imigracao_11": "C",
       "imigracao_08": "N",
       "imigracao_02": "D",
-      "imigracao_18": "D",
+      "imigracao_18": "DT",
       "imigracao_05": "C",
-      "imigracao_03": "C",
-      "imigracao_01": "CT",
+      "imigracao_03": "D",
+      "imigracao_01": "C",
       "imigracao_14": "C",
       "imigracao_16": "C",
-      "imigracao_12": "C"
+      "imigracao_12": "DT"
     }
   },
   "diplomacia": {
     "personaBrief": "A prioridade é paz com capacidade real de dissuasão: diplomacia primeiro, fraqueza nunca. O monarca limitado protege estabilidade e soberania sem transformar o país em cruzado ideológico ou potência belicista.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "C",
       "diplomacia_08": "C",
       "diplomacia_15": "C",
       "diplomacia_19": "C",
@@ -163,7 +163,7 @@
       "economia_17": "DT",
       "economia_12": "CT",
       "economia_04": "CT",
-      "economia_11": "D",
+      "economia_11": "DT",
       "economia_18": "CT",
       "economia_15": "DT",
       "economia_20": "CT",
@@ -195,7 +195,7 @@
       "controle_03": "DT",
       "controle_15": "D",
       "controle_12": "CT",
-      "controle_18": "C",
+      "controle_18": "CT",
       "controle_09": "DT"
     }
   },
@@ -230,13 +230,13 @@
       "religiao_02": "C",
       "religiao_11": "DT",
       "religiao_19": "C",
-      "religiao_03": "C",
-      "religiao_10": "CT",
+      "religiao_03": "D",
+      "religiao_10": "C",
       "religiao_13": "D",
       "religiao_12": "C",
       "religiao_15": "D",
       "religiao_18": "C",
-      "religiao_05": "C",
+      "religiao_05": "D",
       "religiao_01": "D",
       "religiao_14": "C",
       "religiao_06": "C",
@@ -244,7 +244,7 @@
       "religiao_08": "D",
       "religiao_07": "D",
       "religiao_09": "N",
-      "religiao_17": "DT",
+      "religiao_17": "D",
       "religiao_20": "C",
       "religiao_04": "D"
     }
@@ -268,7 +268,7 @@
       "moral_11": "D",
       "moral_10": "C",
       "moral_18": "D",
-      "moral_16": "C",
+      "moral_16": "D",
       "moral_14": "C",
       "moral_08": "CT",
       "moral_20": "CT"
@@ -297,6 +297,31 @@
       "tecnologia_02": "DT",
       "tecnologia_14": "N",
       "tecnologia_11": "CT"
+    }
+  },
+  "europa": {
+    "personaBrief": "A soberania deve ficar com o monarca nacional limitado, não com uma burocracia supranacional que tributa, endivida e regula; prudente quanto à disciplina fiscal.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "C",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "DT",
+      "europa_06": "N",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "DT",
+      "europa_10": "C",
+      "europa_11": "DT",
+      "europa_12": "CT",
+      "europa_13": "DT",
+      "europa_14": "D",
+      "europa_15": "D",
+      "europa_16": "C",
+      "europa_17": "D",
+      "europa_18": "CT",
+      "europa_19": "DT",
+      "europa_20": "C"
     }
   }
 }

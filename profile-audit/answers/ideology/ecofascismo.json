@@ -40,7 +40,7 @@
       "representacao_13": "DT",
       "representacao_09": "D",
       "representacao_02": "CT",
-      "representacao_15": "D",
+      "representacao_15": "DT",
       "representacao_19": "DT",
       "representacao_06": "CT",
       "representacao_16": "C",
@@ -53,7 +53,7 @@
     "personaBrief": "Controle populacional e preservação ambiental coercitiva exigem um Estado com amplos poderes de vigilância, disciplina e coerção sobre corpos e comportamentos individuais em nome da comunidade e da terra.",
     "answers": {
       "poder_03": "C",
-      "poder_15": "CT",
+      "poder_15": "C",
       "poder_13": "C",
       "poder_02": "D",
       "poder_12": "N",
@@ -90,19 +90,19 @@
       "imigracao_11": "CT",
       "imigracao_08": "DT",
       "imigracao_02": "DT",
-      "imigracao_18": "DT",
+      "imigracao_18": "D",
       "imigracao_05": "C",
       "imigracao_03": "CT",
       "imigracao_01": "CT",
-      "imigracao_14": "D",
+      "imigracao_14": "DT",
       "imigracao_16": "D",
-      "imigracao_12": "D"
+      "imigracao_12": "DT"
     }
   },
   "diplomacia": {
     "personaBrief": "A prioridade é a autarquia e a defesa do território e dos recursos da nação, não a projeção militar constante: as forças armadas existem para proteger a terra e o povo, não para guerras de conquista frequentes.",
     "answers": {
-      "diplomacia_02": "N",
+      "diplomacia_02": "C",
       "diplomacia_08": "N",
       "diplomacia_15": "N",
       "diplomacia_19": "C",
@@ -115,7 +115,7 @@
       "diplomacia_07": "N",
       "diplomacia_06": "N",
       "diplomacia_14": "D",
-      "diplomacia_20": "DT",
+      "diplomacia_20": "D",
       "diplomacia_16": "N",
       "diplomacia_01": "CT",
       "diplomacia_04": "N",
@@ -163,9 +163,9 @@
       "economia_17": "N",
       "economia_12": "C",
       "economia_04": "D",
-      "economia_11": "D",
+      "economia_11": "C",
       "economia_18": "C",
-      "economia_15": "N",
+      "economia_15": "D",
       "economia_20": "D",
       "economia_01": "D",
       "economia_10": "D",
@@ -188,14 +188,14 @@
       "controle_16": "D",
       "controle_10": "N",
       "controle_06": "D",
-      "controle_08": "N",
+      "controle_08": "D",
       "controle_13": "C",
       "controle_01": "CT",
       "controle_11": "C",
       "controle_15": "C",
       "controle_03": "C",
       "controle_12": "D",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "C"
     }
   },
@@ -231,12 +231,12 @@
       "religiao_11": "D",
       "religiao_19": "C",
       "religiao_03": "D",
-      "religiao_10": "C",
+      "religiao_10": "D",
       "religiao_13": "D",
       "religiao_12": "N",
       "religiao_15": "D",
       "religiao_18": "N",
-      "religiao_05": "N",
+      "religiao_05": "D",
       "religiao_01": "D",
       "religiao_14": "C",
       "religiao_06": "C",
@@ -244,7 +244,7 @@
       "religiao_08": "D",
       "religiao_07": "D",
       "religiao_09": "N",
-      "religiao_17": "N",
+      "religiao_17": "D",
       "religiao_20": "C",
       "religiao_04": "D"
     }
@@ -268,7 +268,7 @@
       "moral_11": "D",
       "moral_10": "C",
       "moral_18": "C",
-      "moral_16": "C",
+      "moral_16": "CT",
       "moral_14": "CT",
       "moral_08": "C",
       "moral_20": "C"
@@ -297,6 +297,31 @@
       "tecnologia_02": "CT",
       "tecnologia_14": "CT",
       "tecnologia_11": "DT"
+    }
+  },
+  "europa": {
+    "personaBrief": "Nacionalismo orgânico: soberania total da comunidade nacional sobre seu território, contra instituições e fronteiras abertas europeias.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "C",
+      "europa_03": "DT",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "C",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "DT",
+      "europa_10": "CT",
+      "europa_11": "DT",
+      "europa_12": "CT",
+      "europa_13": "DT",
+      "europa_14": "C",
+      "europa_15": "DT",
+      "europa_16": "CT",
+      "europa_17": "DT",
+      "europa_18": "CT",
+      "europa_19": "DT",
+      "europa_20": "CT"
     }
   }
 }

@@ -32,7 +32,7 @@
       "representacao_20": "DT",
       "representacao_11": "C",
       "representacao_04": "C",
-      "representacao_03": "CT",
+      "representacao_03": "C",
       "representacao_08": "DT",
       "representacao_12": "C",
       "representacao_17": "N",
@@ -64,13 +64,13 @@
       "poder_16": "CT",
       "poder_11": "D",
       "poder_06": "CT",
-      "poder_01": "DT",
+      "poder_01": "D",
       "poder_19": "DT",
       "poder_04": "CT",
       "poder_10": "CT",
       "poder_05": "DT",
       "poder_07": "D",
-      "poder_09": "DT",
+      "poder_09": "D",
       "poder_08": "C"
     }
   },
@@ -85,24 +85,24 @@
       "imigracao_15": "N",
       "imigracao_07": "D",
       "imigracao_20": "N",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_13": "C",
       "imigracao_11": "D",
       "imigracao_08": "C",
       "imigracao_02": "C",
-      "imigracao_18": "C",
+      "imigracao_18": "D",
       "imigracao_05": "C",
-      "imigracao_03": "DT",
+      "imigracao_03": "D",
       "imigracao_01": "D",
       "imigracao_14": "C",
       "imigracao_16": "C",
-      "imigracao_12": "C"
+      "imigracao_12": "DT"
     }
   },
   "diplomacia": {
     "personaBrief": "O minarquismo admite defesa nacional como função legítima do Estado, mas não vê guerra ou militarização permanente como fins em si. A preferência costuma ser por dissuasão defensiva, diplomacia e forças armadas profissionais, sem conscrição nem aventuras bélicas ideológicas.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "C",
       "diplomacia_08": "C",
       "diplomacia_15": "C",
       "diplomacia_19": "C",
@@ -163,7 +163,7 @@
       "economia_17": "DT",
       "economia_12": "CT",
       "economia_04": "CT",
-      "economia_11": "D",
+      "economia_11": "DT",
       "economia_18": "CT",
       "economia_15": "DT",
       "economia_20": "CT",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "O minarquismo rejeita que governo ou Banco Central dirijam a economia além do estritamente necessário para garantir contratos e ordem jurídica. A tendência é defender livre mercado, moeda concorrencial, baixa tributação e mínima regulação.",
     "answers": {
-      "controle_05": "D",
+      "controle_05": "DT",
       "controle_20": "CT",
       "controle_19": "DT",
       "controle_14": "C",
@@ -195,7 +195,7 @@
       "controle_03": "DT",
       "controle_15": "DT",
       "controle_12": "CT",
-      "controle_18": "C",
+      "controle_18": "CT",
       "controle_09": "DT"
     }
   },
@@ -231,7 +231,7 @@
       "religiao_11": "D",
       "religiao_19": "CT",
       "religiao_03": "CT",
-      "religiao_10": "C",
+      "religiao_10": "D",
       "religiao_13": "C",
       "religiao_12": "N",
       "religiao_15": "C",
@@ -244,7 +244,7 @@
       "religiao_08": "DT",
       "religiao_07": "C",
       "religiao_09": "C",
-      "religiao_17": "D",
+      "religiao_17": "C",
       "religiao_20": "N",
       "religiao_04": "DT"
     }
@@ -280,7 +280,7 @@
       "tecnologia_01": "CT",
       "tecnologia_13": "C",
       "tecnologia_19": "CT",
-      "tecnologia_12": "D",
+      "tecnologia_12": "DT",
       "tecnologia_18": "N",
       "tecnologia_10": "D",
       "tecnologia_05": "CT",
@@ -297,6 +297,31 @@
       "tecnologia_02": "DT",
       "tecnologia_14": "N",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Gosta do mercado único e da livre circulação, mas rejeita uma superestrutura europeia com impostos, dívida e burocracia próprias.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "DT",
+      "europa_06": "D",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "D",
+      "europa_10": "D",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "DT",
+      "europa_14": "DT",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "CT",
+      "europa_19": "D",
+      "europa_20": "D"
     }
   }
 }
