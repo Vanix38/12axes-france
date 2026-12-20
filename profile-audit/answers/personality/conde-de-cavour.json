@@ -32,7 +32,7 @@
       "representacao_20": "D",
       "representacao_11": "D",
       "representacao_04": "D",
-      "representacao_03": "CT",
+      "representacao_03": "D",
       "representacao_08": "D",
       "representacao_12": "D",
       "representacao_17": "DT",
@@ -53,7 +53,7 @@
     "personaBrief": "Cavour defendia as liberdades civis individuais e o império da lei contra o absolutismo, mantendo a firmeza da autoridade pública e dos meios policiais para garantir a ordem civil contra convulsões insurrecionais.",
     "answers": {
       "poder_03": "D",
-      "poder_15": "D",
+      "poder_15": "C",
       "poder_13": "C",
       "poder_02": "D",
       "poder_12": "D",
@@ -70,7 +70,7 @@
       "poder_10": "D",
       "poder_05": "C",
       "poder_07": "C",
-      "poder_09": "C",
+      "poder_09": "D",
       "poder_08": "DT"
     }
   },
@@ -93,16 +93,16 @@
       "imigracao_18": "D",
       "imigracao_05": "C",
       "imigracao_03": "D",
-      "imigracao_01": "CT",
+      "imigracao_01": "C",
       "imigracao_14": "C",
       "imigracao_16": "D",
-      "imigracao_12": "N"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
     "personaBrief": "Com exímio talento em Realpolitik, Cavour utilizava a diplomacia refinada e alianças estratégicas como primeira linha, apoiando-se em forças armadas modernas e eficazes sempre que a guerra fosse necessária para os interesses do Estado.",
     "answers": {
-      "diplomacia_02": "C",
+      "diplomacia_02": "DT",
       "diplomacia_08": "D",
       "diplomacia_15": "D",
       "diplomacia_19": "C",
@@ -165,7 +165,7 @@
       "economia_04": "C",
       "economia_11": "D",
       "economia_18": "CT",
-      "economia_15": "DT",
+      "economia_15": "D",
       "economia_20": "C",
       "economia_01": "DT",
       "economia_10": "DT",
@@ -195,7 +195,7 @@
       "controle_03": "D",
       "controle_15": "D",
       "controle_12": "D",
-      "controle_18": "D",
+      "controle_18": "CT",
       "controle_09": "DT"
     }
   },
@@ -231,7 +231,7 @@
       "religiao_11": "D",
       "religiao_19": "CT",
       "religiao_03": "CT",
-      "religiao_10": "C",
+      "religiao_10": "D",
       "religiao_13": "D",
       "religiao_12": "D",
       "religiao_15": "D",
@@ -244,7 +244,7 @@
       "religiao_08": "DT",
       "religiao_07": "C",
       "religiao_09": "CT",
-      "religiao_17": "D",
+      "religiao_17": "C",
       "religiao_20": "D",
       "religiao_04": "DT"
     }
@@ -286,7 +286,7 @@
       "tecnologia_05": "C",
       "tecnologia_04": "D",
       "tecnologia_16": "D",
-      "tecnologia_07": "C",
+      "tecnologia_07": "CT",
       "tecnologia_08": "D",
       "tecnologia_03": "C",
       "tecnologia_15": "C",
@@ -305,5 +305,30 @@
     "economia": "F",
     "mundo": "B",
     "tecnologia": "D"
+  },
+  "europa": {
+    "personaBrief": "Estadista cosmopolita e livre-cambista ligado à França, mas construtor de um Estado-nação unitário que recusou o modelo federal e guardou a soberania piemontesa-italiana.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "D",
+      "europa_06": "D",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "D",
+      "europa_10": "D",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "D",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "D",
+      "europa_20": "D"
+    }
   }
 }

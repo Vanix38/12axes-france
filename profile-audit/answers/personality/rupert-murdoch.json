@@ -29,7 +29,7 @@
     "answers": {
       "representacao_01": "CT",
       "representacao_02": "C",
-      "representacao_03": "CT",
+      "representacao_03": "D",
       "representacao_04": "D",
       "representacao_05": "CT",
       "representacao_06": "D",
@@ -41,7 +41,7 @@
       "representacao_12": "D",
       "representacao_13": "D",
       "representacao_14": "D",
-      "representacao_15": "CT",
+      "representacao_15": "D",
       "representacao_16": "DT",
       "representacao_17": "D",
       "representacao_18": "D",
@@ -52,7 +52,7 @@
   "poder": {
     "personaBrief": "Sua retórica de liberdade de expressão convive com apoio à repressão da pirataria e proteção policial durante Wapping; em 2012 defendeu licenciamento e restrições a armas. Outras respostas são inferências institucionais: a admissão de invasões de privacidade pela NGN em 2025 não prova que Murdoch ordenou espionagem nem defende vigilância estatal ilimitada.",
     "answers": {
-      "poder_01": "CT",
+      "poder_01": "C",
       "poder_02": "D",
       "poder_03": "C",
       "poder_04": "CT",
@@ -79,21 +79,21 @@
     "answers": {
       "imigracao_01": "C",
       "imigracao_02": "C",
-      "imigracao_03": "DT",
+      "imigracao_03": "C",
       "imigracao_04": "CT",
       "imigracao_05": "C",
       "imigracao_06": "C",
       "imigracao_07": "C",
       "imigracao_08": "C",
-      "imigracao_09": "D",
+      "imigracao_09": "C",
       "imigracao_10": "C",
-      "imigracao_11": "C",
-      "imigracao_12": "C",
+      "imigracao_11": "D",
+      "imigracao_12": "D",
       "imigracao_13": "CT",
-      "imigracao_14": "CT",
+      "imigracao_14": "D",
       "imigracao_15": "C",
       "imigracao_16": "C",
-      "imigracao_17": "D",
+      "imigracao_17": "C",
       "imigracao_18": "D",
       "imigracao_19": "D",
       "imigracao_20": "D"
@@ -121,7 +121,7 @@
       "diplomacia_17": "C",
       "diplomacia_18": "DT",
       "diplomacia_19": "D",
-      "diplomacia_20": "C"
+      "diplomacia_20": "DT"
     }
   },
   "intervencao": {
@@ -162,11 +162,11 @@
       "economia_08": "CT",
       "economia_09": "D",
       "economia_10": "D",
-      "economia_11": "D",
+      "economia_11": "DT",
       "economia_12": "CT",
       "economia_13": "DT",
       "economia_14": "C",
-      "economia_15": "D",
+      "economia_15": "DT",
       "economia_16": "CT",
       "economia_17": "D",
       "economia_18": "CT",
@@ -181,7 +181,7 @@
       "controle_02": "CT",
       "controle_03": "D",
       "controle_04": "CT",
-      "controle_05": "D",
+      "controle_05": "DT",
       "controle_06": "CT",
       "controle_07": "D",
       "controle_08": "CT",
@@ -192,9 +192,9 @@
       "controle_13": "DT",
       "controle_14": "CT",
       "controle_15": "D",
-      "controle_16": "CT",
-      "controle_17": "DT",
-      "controle_18": "D",
+      "controle_16": "C",
+      "controle_17": "D",
+      "controle_18": "CT",
       "controle_19": "D",
       "controle_20": "CT"
     }
@@ -229,9 +229,9 @@
     "answers": {
       "religiao_01": "D",
       "religiao_02": "D",
-      "religiao_03": "C",
+      "religiao_03": "D",
       "religiao_04": "D",
-      "religiao_05": "C",
+      "religiao_05": "D",
       "religiao_06": "C",
       "religiao_07": "D",
       "religiao_08": "DT",
@@ -267,10 +267,10 @@
       "moral_13": "D",
       "moral_14": "C",
       "moral_15": "D",
-      "moral_16": "N",
+      "moral_16": "C",
       "moral_17": "D",
       "moral_18": "D",
-      "moral_19": "C",
+      "moral_19": "D",
       "moral_20": "CT"
     }
   },
@@ -288,7 +288,7 @@
       "tecnologia_09": "C",
       "tecnologia_10": "D",
       "tecnologia_11": "C",
-      "tecnologia_12": "D",
+      "tecnologia_12": "DT",
       "tecnologia_13": "C",
       "tecnologia_14": "C",
       "tecnologia_15": "C",
@@ -305,5 +305,30 @@
     "economia": "F",
     "mundo": "B",
     "tecnologia": "D"
+  },
+  "europa": {
+    "personaBrief": "Eurocético histórico ('em Bruxelas não me ouvem'), seu Sun combateu o euro e apoiou o Brexit, a soberania do parlamento britânico e a saída da CEDH.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "CT",
+      "europa_03": "DT",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "CT",
+      "europa_07": "DT",
+      "europa_08": "CT",
+      "europa_09": "DT",
+      "europa_10": "C",
+      "europa_11": "DT",
+      "europa_12": "CT",
+      "europa_13": "DT",
+      "europa_14": "C",
+      "europa_15": "D",
+      "europa_16": "CT",
+      "europa_17": "DT",
+      "europa_18": "CT",
+      "europa_19": "DT",
+      "europa_20": "C"
+    }
   }
 }

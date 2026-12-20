@@ -32,7 +32,7 @@
       "representacao_20": "D",
       "representacao_11": "C",
       "representacao_04": "D",
-      "representacao_03": "CT",
+      "representacao_03": "D",
       "representacao_08": "DT",
       "representacao_12": "D",
       "representacao_17": "DT",
@@ -70,14 +70,14 @@
       "poder_10": "C",
       "poder_05": "C",
       "poder_07": "C",
-      "poder_09": "D",
+      "poder_09": "C",
       "poder_08": "DT"
     }
   },
   "imigracao": {
     "personaBrief": "O governo Duque do CD criou o Estatuto Temporal de Proteção (10 anos para 1,7 milhão de venezuelanos) e deu nacionalidade a mais de 100 mil filhos de venezuelanos; o partido é patriota e tradicionalista, mas a imigração que conhece é de cultura e língua próximas e não faz dela uma bandeira identitária, sem posição sobre as deportações de De la Espriella.",
     "answers": {
-      "imigracao_09": "N",
+      "imigracao_09": "C",
       "imigracao_10": "C",
       "imigracao_06": "C",
       "imigracao_19": "D",
@@ -85,18 +85,18 @@
       "imigracao_15": "C",
       "imigracao_07": "C",
       "imigracao_20": "DT",
-      "imigracao_17": "D",
+      "imigracao_17": "C",
       "imigracao_13": "C",
-      "imigracao_11": "C",
+      "imigracao_11": "D",
       "imigracao_08": "N",
       "imigracao_02": "D",
-      "imigracao_18": "D",
+      "imigracao_18": "C",
       "imigracao_05": "C",
       "imigracao_03": "D",
       "imigracao_01": "C",
       "imigracao_14": "C",
       "imigracao_16": "N",
-      "imigracao_12": "C"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
@@ -163,7 +163,7 @@
       "economia_17": "C",
       "economia_12": "C",
       "economia_04": "C",
-      "economia_11": "C",
+      "economia_11": "D",
       "economia_18": "CT",
       "economia_15": "D",
       "economia_20": "C",
@@ -184,8 +184,8 @@
       "controle_07": "C",
       "controle_04": "C",
       "controle_02": "C",
-      "controle_17": "D",
-      "controle_16": "C",
+      "controle_17": "C",
+      "controle_16": "CT",
       "controle_10": "C",
       "controle_06": "CT",
       "controle_08": "CT",
@@ -195,7 +195,7 @@
       "controle_03": "D",
       "controle_15": "C",
       "controle_12": "N",
-      "controle_18": "DT",
+      "controle_18": "C",
       "controle_09": "D"
     }
   },
@@ -230,7 +230,7 @@
       "religiao_02": "C",
       "religiao_11": "DT",
       "religiao_19": "N",
-      "religiao_03": "N",
+      "religiao_03": "D",
       "religiao_10": "C",
       "religiao_13": "D",
       "religiao_12": "C",
@@ -260,7 +260,7 @@
       "moral_01": "D",
       "moral_09": "D",
       "moral_06": "C",
-      "moral_19": "N",
+      "moral_19": "D",
       "moral_02": "C",
       "moral_05": "D",
       "moral_17": "D",
@@ -286,7 +286,7 @@
       "tecnologia_05": "C",
       "tecnologia_04": "C",
       "tecnologia_16": "C",
-      "tecnologia_07": "D",
+      "tecnologia_07": "C",
       "tecnologia_08": "D",
       "tecnologia_03": "C",
       "tecnologia_15": "D",
@@ -305,5 +305,30 @@
     "economia": "C",
     "mundo": "B",
     "tecnologia": "D"
+  },
+  "europa": {
+    "personaBrief": "Transposto à América Latina: Duque tirou a Colômbia da UNASUR e criou o Prosur intergovernamental; integração comercial sim, supranacionalidade e tribunais interamericanos intrusivos não.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "C",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "D",
+      "europa_06": "D",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "D",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "N",
+      "europa_16": "C",
+      "europa_17": "D",
+      "europa_18": "C",
+      "europa_19": "D",
+      "europa_20": "C"
+    }
   }
 }

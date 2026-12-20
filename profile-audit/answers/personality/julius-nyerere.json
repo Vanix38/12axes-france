@@ -70,14 +70,14 @@
       "poder_10": "DT",
       "poder_05": "C",
       "poder_07": "CT",
-      "poder_09": "CT",
+      "poder_09": "C",
       "poder_08": "DT"
     }
   },
   "imigracao": {
     "personaBrief": "Nyerere combateu o tribalismo e construiu uma identidade nacional acima das etnias, valorizando convivencia plural sob um idioma e projeto civico comuns. Sua abertura pan-africana nao eliminava a expectativa de integracao a uma cultura nacional compartilhada.",
     "answers": {
-      "imigracao_09": "D",
+      "imigracao_09": "C",
       "imigracao_10": "C",
       "imigracao_06": "C",
       "imigracao_19": "DT",
@@ -85,24 +85,24 @@
       "imigracao_15": "C",
       "imigracao_07": "C",
       "imigracao_20": "D",
-      "imigracao_17": "DT",
+      "imigracao_17": "C",
       "imigracao_13": "C",
-      "imigracao_11": "C",
+      "imigracao_11": "D",
       "imigracao_08": "N",
       "imigracao_02": "D",
-      "imigracao_18": "D",
+      "imigracao_18": "DT",
       "imigracao_05": "D",
       "imigracao_03": "D",
       "imigracao_01": "C",
-      "imigracao_14": "CT",
+      "imigracao_14": "C",
       "imigracao_16": "C",
-      "imigracao_12": "CT"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
     "personaBrief": "Nyerere foi um dos principais diplomatas africanos do nao alinhamento e preferia legitimidade internacional, negociacao e solidariedade anticolonial a aventuras militares. Ainda assim, aceitava a guerra como ultimo recurso contra agressao ou tirania regional.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "D",
       "diplomacia_08": "C",
       "diplomacia_15": "D",
       "diplomacia_19": "N",
@@ -115,7 +115,7 @@
       "diplomacia_07": "DT",
       "diplomacia_06": "CT",
       "diplomacia_14": "C",
-      "diplomacia_20": "C",
+      "diplomacia_20": "CT",
       "diplomacia_16": "C",
       "diplomacia_01": "N",
       "diplomacia_04": "C",
@@ -163,9 +163,9 @@
       "economia_17": "CT",
       "economia_12": "D",
       "economia_04": "DT",
-      "economia_11": "C",
+      "economia_11": "CT",
       "economia_18": "DT",
-      "economia_15": "CT",
+      "economia_15": "C",
       "economia_20": "DT",
       "economia_01": "N",
       "economia_10": "DT",
@@ -185,7 +185,7 @@
       "controle_04": "DT",
       "controle_02": "DT",
       "controle_17": "CT",
-      "controle_16": "DT",
+      "controle_16": "D",
       "controle_10": "N",
       "controle_06": "DT",
       "controle_08": "D",
@@ -195,7 +195,7 @@
       "controle_03": "CT",
       "controle_15": "C",
       "controle_12": "DT",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "CT"
     }
   },
@@ -230,21 +230,21 @@
       "religiao_02": "CT",
       "religiao_11": "DT",
       "religiao_19": "C",
-      "religiao_03": "C",
-      "religiao_10": "CT",
+      "religiao_03": "CT",
+      "religiao_10": "C",
       "religiao_13": "D",
       "religiao_12": "C",
       "religiao_15": "D",
       "religiao_18": "C",
-      "religiao_05": "N",
+      "religiao_05": "C",
       "religiao_01": "D",
       "religiao_14": "CT",
       "religiao_06": "CT",
       "religiao_16": "C",
       "religiao_08": "DT",
-      "religiao_07": "N",
+      "religiao_07": "C",
       "religiao_09": "D",
-      "religiao_17": "DT",
+      "religiao_17": "C",
       "religiao_20": "N",
       "religiao_04": "DT"
     }
@@ -268,7 +268,7 @@
       "moral_11": "D",
       "moral_10": "CT",
       "moral_18": "C",
-      "moral_16": "CT",
+      "moral_16": "C",
       "moral_14": "C",
       "moral_08": "D",
       "moral_20": "C"
@@ -286,7 +286,7 @@
       "tecnologia_05": "N",
       "tecnologia_04": "C",
       "tecnologia_16": "CT",
-      "tecnologia_07": "D",
+      "tecnologia_07": "N",
       "tecnologia_08": "C",
       "tecnologia_03": "D",
       "tecnologia_15": "D",
@@ -297,6 +297,31 @@
       "tecnologia_02": "C",
       "tecnologia_14": "CT",
       "tecnologia_11": "DT"
+    }
+  },
+  "europa": {
+    "personaBrief": "Pan-africanista que propôs adiar a independência pela Federação da África Oriental e cofundou a OUA, Nyerere apoiava a integração regional, mas defendia a soberania tanzaniana frente ao FMI e ao Quênia.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "DT",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "C",
+      "europa_06": "D",
+      "europa_07": "C",
+      "europa_08": "D",
+      "europa_09": "C",
+      "europa_10": "D",
+      "europa_11": "C",
+      "europa_12": "D",
+      "europa_13": "C",
+      "europa_14": "C",
+      "europa_15": "CT",
+      "europa_16": "C",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "C",
+      "europa_20": "D"
     }
   }
 }

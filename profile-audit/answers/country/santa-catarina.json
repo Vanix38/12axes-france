@@ -32,7 +32,7 @@
       "representacao_20": "D",
       "representacao_11": "C",
       "representacao_04": "C",
-      "representacao_03": "C",
+      "representacao_03": "D",
       "representacao_08": "D",
       "representacao_12": "D",
       "representacao_17": "DT",
@@ -40,7 +40,7 @@
       "representacao_13": "D",
       "representacao_09": "N",
       "representacao_02": "D",
-      "representacao_15": "CT",
+      "representacao_15": "D",
       "representacao_19": "C",
       "representacao_06": "D",
       "representacao_16": "D",
@@ -70,14 +70,14 @@
       "poder_10": "CT",
       "poder_05": "C",
       "poder_07": "C",
-      "poder_09": "D",
+      "poder_09": "C",
       "poder_08": "DT"
     }
   },
   "imigracao": {
     "personaBrief": "Formada pela colonização açoriana, alemã e italiana, Santa Catarina valoriza a preservação das tradições europeias herdadas e tende a esperar assimilação cultural de novos imigrantes, mais do que celebrar um multiculturalismo aberto.",
     "answers": {
-      "imigracao_09": "C",
+      "imigracao_09": "CT",
       "imigracao_10": "C",
       "imigracao_06": "D",
       "imigracao_19": "D",
@@ -85,18 +85,18 @@
       "imigracao_15": "C",
       "imigracao_07": "C",
       "imigracao_20": "DT",
-      "imigracao_17": "D",
+      "imigracao_17": "C",
       "imigracao_13": "C",
-      "imigracao_11": "C",
+      "imigracao_11": "D",
       "imigracao_08": "N",
       "imigracao_02": "D",
-      "imigracao_18": "DT",
+      "imigracao_18": "D",
       "imigracao_05": "C",
-      "imigracao_03": "C",
-      "imigracao_01": "CT",
-      "imigracao_14": "D",
+      "imigracao_03": "D",
+      "imigracao_01": "C",
+      "imigracao_14": "C",
       "imigracao_16": "N",
-      "imigracao_12": "D"
+      "imigracao_12": "C"
     }
   },
   "diplomacia": {
@@ -115,7 +115,7 @@
       "diplomacia_07": "D",
       "diplomacia_06": "C",
       "diplomacia_14": "C",
-      "diplomacia_20": "N",
+      "diplomacia_20": "D",
       "diplomacia_16": "C",
       "diplomacia_01": "C",
       "diplomacia_04": "C",
@@ -163,7 +163,7 @@
       "economia_17": "N",
       "economia_12": "C",
       "economia_04": "C",
-      "economia_11": "D",
+      "economia_11": "DT",
       "economia_18": "C",
       "economia_15": "D",
       "economia_20": "C",
@@ -177,12 +177,12 @@
   "controle": {
     "personaBrief": "Cultura empresarial de base familiar e pequenas empresas, Santa Catarina prefere que o mercado e a livre negociação, não o planejamento estatal, definam preços e salários, mantendo o Estado num papel mínimo na condução da economia.",
     "answers": {
-      "controle_05": "D",
+      "controle_05": "DT",
       "controle_20": "N",
       "controle_19": "N",
       "controle_14": "C",
       "controle_07": "D",
-      "controle_04": "C",
+      "controle_04": "CT",
       "controle_02": "C",
       "controle_17": "D",
       "controle_16": "C",
@@ -195,7 +195,7 @@
       "controle_03": "D",
       "controle_11": "D",
       "controle_12": "C",
-      "controle_18": "D",
+      "controle_18": "C",
       "controle_09": "D"
     }
   },
@@ -230,8 +230,8 @@
       "religiao_02": "C",
       "religiao_11": "DT",
       "religiao_19": "C",
-      "religiao_03": "N",
-      "religiao_10": "CT",
+      "religiao_03": "D",
+      "religiao_10": "C",
       "religiao_13": "D",
       "religiao_12": "C",
       "religiao_15": "D",
@@ -242,7 +242,7 @@
       "religiao_06": "C",
       "religiao_16": "C",
       "religiao_08": "D",
-      "religiao_07": "D",
+      "religiao_07": "DT",
       "religiao_09": "N",
       "religiao_17": "D",
       "religiao_20": "C",
@@ -280,7 +280,7 @@
       "tecnologia_01": "C",
       "tecnologia_13": "C",
       "tecnologia_19": "C",
-      "tecnologia_12": "N",
+      "tecnologia_12": "D",
       "tecnologia_18": "D",
       "tecnologia_10": "N",
       "tecnologia_05": "C",
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "C",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Transposto ao federalismo brasileiro, Santa Catarina, contribuinte líquido, reivindica mais autonomia e menos transferências para Brasília, criticando o STF e o poder federal, sem aderir ao separatismo sulista.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "DT",
+      "europa_07": "C",
+      "europa_08": "C",
+      "europa_09": "DT",
+      "europa_10": "D",
+      "europa_11": "D",
+      "europa_12": "CT",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "N",
+      "europa_16": "C",
+      "europa_17": "C",
+      "europa_18": "CT",
+      "europa_19": "DT",
+      "europa_20": "C"
     }
   }
 }

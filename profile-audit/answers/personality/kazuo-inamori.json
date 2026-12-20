@@ -29,7 +29,7 @@
     "answers": {
       "representacao_01": "CT",
       "representacao_02": "D",
-      "representacao_03": "CT",
+      "representacao_03": "D",
       "representacao_04": "D",
       "representacao_05": "CT",
       "representacao_06": "D",
@@ -41,7 +41,7 @@
       "representacao_12": "DT",
       "representacao_13": "C",
       "representacao_14": "D",
-      "representacao_15": "CT",
+      "representacao_15": "C",
       "representacao_16": "DT",
       "representacao_17": "D",
       "representacao_18": "DT",
@@ -52,7 +52,7 @@
   "poder": {
     "personaBrief": "Defendia a disciplina moral, o respeito às normas e a segurança pública coletiva, valorizando a integridade e o cumprimento das leis em detrimento do permissivismo individual.",
     "answers": {
-      "poder_01": "CT",
+      "poder_01": "C",
       "poder_02": "D",
       "poder_03": "C",
       "poder_04": "D",
@@ -60,13 +60,13 @@
       "poder_06": "DT",
       "poder_07": "C",
       "poder_08": "DT",
-      "poder_09": "CT",
+      "poder_09": "C",
       "poder_10": "DT",
       "poder_11": "C",
       "poder_12": "D",
       "poder_13": "C",
       "poder_14": "C",
-      "poder_15": "C",
+      "poder_15": "N",
       "poder_16": "D",
       "poder_17": "C",
       "poder_18": "D",
@@ -77,7 +77,7 @@
   "imigracao": {
     "personaBrief": "Com raízes profundas na ética e harmonia social japonesa, valorizava o acolhimento respeitoso e a integração, mas com forte expectativa de assimilação aos costumes, coesão cultural e disciplina cívica.",
     "answers": {
-      "imigracao_01": "CT",
+      "imigracao_01": "C",
       "imigracao_02": "D",
       "imigracao_03": "D",
       "imigracao_04": "C",
@@ -87,14 +87,14 @@
       "imigracao_08": "C",
       "imigracao_09": "C",
       "imigracao_10": "C",
-      "imigracao_11": "CT",
-      "imigracao_12": "C",
+      "imigracao_11": "C",
+      "imigracao_12": "D",
       "imigracao_13": "CT",
-      "imigracao_14": "C",
+      "imigracao_14": "N",
       "imigracao_15": "CT",
       "imigracao_16": "D",
       "imigracao_17": "C",
-      "imigracao_18": "DT",
+      "imigracao_18": "D",
       "imigracao_19": "C",
       "imigracao_20": "D"
     }
@@ -103,7 +103,7 @@
     "personaBrief": "Formado no Japão pós-guerra e budista ordenado, Inamori colocava o altruísmo e a paz no centro das relações humanas, advogando por cooperação internacional, diálogo e resolução pacífica de disputas.",
     "answers": {
       "diplomacia_01": "C",
-      "diplomacia_02": "CT",
+      "diplomacia_02": "D",
       "diplomacia_03": "DT",
       "diplomacia_04": "CT",
       "diplomacia_05": "DT",
@@ -121,7 +121,7 @@
       "diplomacia_17": "DT",
       "diplomacia_18": "DT",
       "diplomacia_19": "D",
-      "diplomacia_20": "CT"
+      "diplomacia_20": "C"
     }
   },
   "intervencao": {
@@ -179,9 +179,9 @@
     "answers": {
       "controle_01": "D",
       "controle_02": "CT",
-      "controle_03": "DT",
+      "controle_03": "D",
       "controle_04": "C",
-      "controle_05": "C",
+      "controle_05": "D",
       "controle_06": "CT",
       "controle_07": "D",
       "controle_08": "C",
@@ -192,9 +192,9 @@
       "controle_13": "DT",
       "controle_14": "CT",
       "controle_15": "D",
-      "controle_16": "CT",
+      "controle_16": "C",
       "controle_17": "D",
-      "controle_18": "DT",
+      "controle_18": "CT",
       "controle_19": "C",
       "controle_20": "C"
     }
@@ -231,9 +231,9 @@
       "religiao_02": "CT",
       "religiao_03": "C",
       "religiao_04": "D",
-      "religiao_05": "C",
+      "religiao_05": "D",
       "religiao_06": "CT",
-      "religiao_07": "D",
+      "religiao_07": "C",
       "religiao_08": "DT",
       "religiao_09": "D",
       "religiao_10": "CT",
@@ -243,7 +243,7 @@
       "religiao_14": "C",
       "religiao_15": "D",
       "religiao_16": "CT",
-      "religiao_17": "DT",
+      "religiao_17": "D",
       "religiao_18": "C",
       "religiao_19": "D",
       "religiao_20": "C"
@@ -267,7 +267,7 @@
       "moral_13": "D",
       "moral_14": "CT",
       "moral_15": "C",
-      "moral_16": "CT",
+      "moral_16": "C",
       "moral_17": "DT",
       "moral_18": "C",
       "moral_19": "D",
@@ -283,12 +283,12 @@
       "tecnologia_04": "C",
       "tecnologia_05": "CT",
       "tecnologia_06": "C",
-      "tecnologia_07": "D",
+      "tecnologia_07": "C",
       "tecnologia_08": "C",
       "tecnologia_09": "CT",
       "tecnologia_10": "C",
       "tecnologia_11": "CT",
-      "tecnologia_12": "C",
+      "tecnologia_12": "D",
       "tecnologia_13": "C",
       "tecnologia_14": "C",
       "tecnologia_15": "D",
@@ -305,5 +305,30 @@
     "economia": "C",
     "mundo": "C",
     "tecnologia": "D"
+  },
+  "europa": {
+    "personaBrief": "Transposé au Japon, il soutenait un PDJ ouvert à une communauté est-asiatique de coopération, mais sans abandon de souveraineté japonaise ni pouvoir supranational fort.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "D",
+      "europa_06": "D",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "D",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "N",
+      "europa_14": "N",
+      "europa_15": "C",
+      "europa_16": "C",
+      "europa_17": "D",
+      "europa_18": "N",
+      "europa_19": "D",
+      "europa_20": "N"
+    }
   }
 }

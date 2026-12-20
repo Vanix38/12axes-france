@@ -32,7 +32,7 @@
       "representacao_20": "DT",
       "representacao_11": "C",
       "representacao_04": "D",
-      "representacao_03": "CT",
+      "representacao_03": "D",
       "representacao_08": "DT",
       "representacao_12": "DT",
       "representacao_17": "CT",
@@ -70,7 +70,7 @@
       "poder_10": "N",
       "poder_05": "DT",
       "poder_07": "DT",
-      "poder_09": "D",
+      "poder_09": "DT",
       "poder_08": "CT"
     }
   },
@@ -85,24 +85,24 @@
       "imigracao_15": "D",
       "imigracao_07": "DT",
       "imigracao_20": "C",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_13": "D",
       "imigracao_11": "DT",
       "imigracao_08": "C",
       "imigracao_02": "C",
-      "imigracao_18": "CT",
+      "imigracao_18": "D",
       "imigracao_05": "D",
-      "imigracao_03": "DT",
-      "imigracao_01": "D",
-      "imigracao_14": "CT",
+      "imigracao_03": "D",
+      "imigracao_01": "DT",
+      "imigracao_14": "C",
       "imigracao_16": "C",
-      "imigracao_12": "C"
+      "imigracao_12": "N"
     }
   },
   "diplomacia": {
     "personaBrief": "Antimilitarista ferrenho, Malatesta combateu o militarismo e o nacionalismo bélico de seu tempo (opondo-se inclusive à Primeira Guerra Mundial), vendo exércitos permanentes e corridas armamentistas como instrumentos de dominação, não de proteção do povo.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "C",
       "diplomacia_08": "CT",
       "diplomacia_15": "DT",
       "diplomacia_19": "DT",
@@ -115,7 +115,7 @@
       "diplomacia_07": "DT",
       "diplomacia_06": "C",
       "diplomacia_14": "C",
-      "diplomacia_20": "N",
+      "diplomacia_20": "CT",
       "diplomacia_16": "C",
       "diplomacia_01": "DT",
       "diplomacia_04": "CT",
@@ -177,25 +177,25 @@
   "controle": {
     "personaBrief": "Malatesta rejeitava tanto o mercado capitalista quanto o planejamento centralizado por um Estado (incluindo o bolchevique), defendendo coordenação econômica coletiva construída de baixo para cima por associações livres de produtores e consumidores.",
     "answers": {
-      "controle_05": "N",
+      "controle_05": "C",
       "controle_20": "N",
       "controle_19": "N",
       "controle_14": "DT",
       "controle_07": "D",
       "controle_04": "DT",
       "controle_02": "DT",
-      "controle_17": "D",
+      "controle_17": "C",
       "controle_16": "D",
       "controle_10": "N",
       "controle_06": "DT",
-      "controle_08": "D",
+      "controle_08": "DT",
       "controle_13": "D",
       "controle_01": "D",
       "controle_11": "DT",
-      "controle_03": "N",
+      "controle_03": "C",
       "controle_15": "N",
       "controle_12": "N",
-      "controle_18": "N",
+      "controle_18": "D",
       "controle_09": "N"
     }
   },
@@ -215,7 +215,6 @@
       "comercio_03": "N",
       "comercio_10": "N",
       "comercio_16": "N",
-      "comercio_09": "D",
       "comercio_07": "D",
       "comercio_05": "DT",
       "comercio_11": "N",
@@ -243,9 +242,9 @@
       "religiao_06": "DT",
       "religiao_16": "DT",
       "religiao_08": "DT",
-      "religiao_07": "C",
+      "religiao_07": "CT",
       "religiao_09": "C",
-      "religiao_17": "C",
+      "religiao_17": "CT",
       "religiao_20": "DT",
       "religiao_04": "DT"
     }
@@ -261,7 +260,7 @@
       "moral_01": "C",
       "moral_09": "CT",
       "moral_06": "DT",
-      "moral_19": "CT",
+      "moral_19": "C",
       "moral_02": "DT",
       "moral_05": "C",
       "moral_17": "C",
@@ -269,7 +268,7 @@
       "moral_11": "C",
       "moral_10": "DT",
       "moral_18": "DT",
-      "moral_16": "DT",
+      "moral_16": "N",
       "moral_14": "D",
       "moral_08": "D",
       "moral_20": "DT"
@@ -287,7 +286,7 @@
       "tecnologia_05": "N",
       "tecnologia_04": "N",
       "tecnologia_16": "C",
-      "tecnologia_07": "N",
+      "tecnologia_07": "D",
       "tecnologia_08": "C",
       "tecnologia_03": "D",
       "tecnologia_15": "N",
@@ -298,6 +297,31 @@
       "tecnologia_02": "N",
       "tecnologia_14": "N",
       "tecnologia_11": "N"
+    }
+  },
+  "europa": {
+    "personaBrief": "Internacionalista sem pátria, Malatesta rejeitava tanto o soberanismo nacional e as fronteiras quanto qualquer governo, parlamento ou exército supranacional, por serem também Estados.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "N",
+      "europa_04": "D",
+      "europa_05": "D",
+      "europa_06": "N",
+      "europa_07": "DT",
+      "europa_08": "D",
+      "europa_09": "D",
+      "europa_10": "DT",
+      "europa_11": "N",
+      "europa_12": "N",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "N",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "D",
+      "europa_20": "DT"
     }
   }
 }

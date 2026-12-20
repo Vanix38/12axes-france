@@ -40,7 +40,7 @@
       "representacao_13": "DT",
       "representacao_09": "D",
       "representacao_02": "CT",
-      "representacao_15": "D",
+      "representacao_15": "DT",
       "representacao_19": "D",
       "representacao_06": "CT",
       "representacao_16": "C",
@@ -70,14 +70,14 @@
       "poder_10": "C",
       "poder_05": "CT",
       "poder_07": "CT",
-      "poder_09": "C",
+      "poder_09": "CT",
       "poder_08": "DT"
     }
   },
   "imigracao": {
     "personaBrief": "Nacionalista conservador chileno, Pinochet valorizava a identidade católica e hispânica tradicional do Chile, com desconfiança de elementos estrangeiros vistos como veículos de ideologias marxistas ou dissolução cultural.",
     "answers": {
-      "imigracao_09": "C",
+      "imigracao_09": "CT",
       "imigracao_10": "N",
       "imigracao_06": "D",
       "imigracao_19": "C",
@@ -85,9 +85,9 @@
       "imigracao_15": "C",
       "imigracao_07": "CT",
       "imigracao_20": "DT",
-      "imigracao_17": "C",
+      "imigracao_17": "CT",
       "imigracao_13": "C",
-      "imigracao_11": "CT",
+      "imigracao_11": "D",
       "imigracao_08": "D",
       "imigracao_02": "D",
       "imigracao_18": "DT",
@@ -96,7 +96,7 @@
       "imigracao_01": "CT",
       "imigracao_14": "D",
       "imigracao_16": "D",
-      "imigracao_12": "N"
+      "imigracao_12": "DT"
     }
   },
   "diplomacia": {
@@ -162,7 +162,7 @@
       "economia_16": "C",
       "economia_17": "D",
       "economia_12": "CT",
-      "economia_11": "D",
+      "economia_11": "DT",
       "economia_04": "CT",
       "economia_18": "CT",
       "economia_15": "DT",
@@ -177,25 +177,25 @@
   "controle": {
     "personaBrief": "Sob orientação dos Chicago Boys, o regime de Pinochet liberalizou preços, reduziu tarifas e criou um Banco Central independente, apostando no livre mercado como motor econômico do Chile pós-Allende.",
     "answers": {
-      "controle_05": "D",
+      "controle_05": "DT",
       "controle_20": "C",
       "controle_19": "D",
       "controle_14": "C",
       "controle_07": "D",
       "controle_04": "CT",
       "controle_02": "CT",
-      "controle_17": "D",
-      "controle_16": "C",
+      "controle_17": "DT",
+      "controle_16": "CT",
       "controle_10": "CT",
       "controle_06": "CT",
-      "controle_08": "C",
+      "controle_08": "CT",
       "controle_13": "DT",
       "controle_01": "D",
       "controle_11": "D",
-      "controle_03": "D",
+      "controle_03": "DT",
       "controle_15": "D",
       "controle_12": "N",
-      "controle_18": "D",
+      "controle_18": "CT",
       "controle_09": "D"
     }
   },
@@ -231,12 +231,12 @@
       "religiao_11": "DT",
       "religiao_19": "D",
       "religiao_03": "D",
-      "religiao_10": "CT",
+      "religiao_10": "C",
       "religiao_13": "DT",
       "religiao_12": "C",
       "religiao_15": "DT",
       "religiao_18": "N",
-      "religiao_05": "D",
+      "religiao_05": "DT",
       "religiao_01": "D",
       "religiao_14": "CT",
       "religiao_06": "CT",
@@ -260,7 +260,7 @@
       "moral_01": "D",
       "moral_09": "DT",
       "moral_06": "CT",
-      "moral_19": "D",
+      "moral_19": "DT",
       "moral_02": "CT",
       "moral_05": "DT",
       "moral_17": "DT",
@@ -268,7 +268,7 @@
       "moral_11": "DT",
       "moral_10": "CT",
       "moral_18": "C",
-      "moral_16": "C",
+      "moral_16": "CT",
       "moral_14": "C",
       "moral_08": "C",
       "moral_20": "CT"
@@ -280,7 +280,7 @@
       "tecnologia_01": "C",
       "tecnologia_13": "C",
       "tecnologia_19": "C",
-      "tecnologia_12": "D",
+      "tecnologia_12": "DT",
       "tecnologia_18": "D",
       "tecnologia_10": "D",
       "tecnologia_05": "C",
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "D",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Pinochet retirou o Chile do Pacto Andino em 1976 para seguir abertura comercial unilateral, rejeitando integração regional e supervisão interamericana de direitos humanos.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "C",
+      "europa_03": "DT",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "CT",
+      "europa_07": "DT",
+      "europa_08": "CT",
+      "europa_09": "DT",
+      "europa_10": "C",
+      "europa_11": "DT",
+      "europa_12": "CT",
+      "europa_13": "DT",
+      "europa_14": "CT",
+      "europa_15": "D",
+      "europa_16": "CT",
+      "europa_17": "DT",
+      "europa_18": "CT",
+      "europa_19": "DT",
+      "europa_20": "CT"
     }
   }
 }

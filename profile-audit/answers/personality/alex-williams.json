@@ -32,7 +32,7 @@
       "representacao_20": "DT",
       "representacao_11": "C",
       "representacao_04": "D",
-      "representacao_03": "CT",
+      "representacao_03": "C",
       "representacao_08": "DT",
       "representacao_12": "DT",
       "representacao_17": "D",
@@ -40,7 +40,7 @@
       "representacao_13": "C",
       "representacao_09": "C",
       "representacao_02": "D",
-      "representacao_15": "CT",
+      "representacao_15": "C",
       "representacao_19": "CT",
       "representacao_06": "D",
       "representacao_16": "DT",
@@ -70,14 +70,14 @@
       "poder_10": "D",
       "poder_05": "DT",
       "poder_07": "D",
-      "poder_09": "C",
+      "poder_09": "DT",
       "poder_08": "C"
     }
   },
   "imigracao": {
     "personaBrief": "O universalismo pós-capitalista rejeita nacionalismo cultural e a restrição da solidariedade às fronteiras nacionais. Williams não desenvolveu um programa migratório específico; as respostas sobre detalhes institucionais são mais moderadas.",
     "answers": {
-      "imigracao_09": "DT",
+      "imigracao_09": "D",
       "imigracao_10": "CT",
       "imigracao_06": "CT",
       "imigracao_19": "DT",
@@ -85,15 +85,15 @@
       "imigracao_15": "D",
       "imigracao_07": "DT",
       "imigracao_20": "C",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_13": "C",
-      "imigracao_11": "D",
+      "imigracao_11": "DT",
       "imigracao_08": "CT",
       "imigracao_02": "C",
       "imigracao_18": "C",
       "imigracao_05": "DT",
       "imigracao_03": "DT",
-      "imigracao_01": "D",
+      "imigracao_01": "DT",
       "imigracao_14": "CT",
       "imigracao_16": "C",
       "imigracao_12": "C"
@@ -102,7 +102,7 @@
   "diplomacia": {
     "personaBrief": "A transformação pós-capitalista é internacionalista e prioriza cooperação sobre competição militar entre Estados. Williams não formula uma doutrina militar própria, por isso medidas concretas de defesa recebem respostas prudentes.",
     "answers": {
-      "diplomacia_02": "C",
+      "diplomacia_02": "N",
       "diplomacia_08": "C",
       "diplomacia_15": "DT",
       "diplomacia_19": "D",
@@ -165,7 +165,7 @@
       "economia_04": "DT",
       "economia_11": "CT",
       "economia_18": "DT",
-      "economia_15": "C",
+      "economia_15": "CT",
       "economia_20": "DT",
       "economia_01": "C",
       "economia_10": "DT",
@@ -192,10 +192,10 @@
       "controle_13": "C",
       "controle_01": "CT",
       "controle_11": "D",
-      "controle_03": "C",
+      "controle_03": "CT",
       "controle_15": "CT",
       "controle_12": "DT",
-      "controle_18": "DT",
+      "controle_18": "N",
       "controle_09": "C"
     }
   },
@@ -244,7 +244,7 @@
       "religiao_08": "DT",
       "religiao_07": "C",
       "religiao_09": "CT",
-      "religiao_17": "D",
+      "religiao_17": "C",
       "religiao_20": "DT",
       "religiao_04": "DT"
     }
@@ -260,7 +260,7 @@
       "moral_01": "C",
       "moral_09": "N",
       "moral_06": "DT",
-      "moral_19": "C",
+      "moral_19": "CT",
       "moral_02": "D",
       "moral_05": "C",
       "moral_17": "N",
@@ -268,7 +268,7 @@
       "moral_11": "C",
       "moral_10": "D",
       "moral_18": "D",
-      "moral_16": "N",
+      "moral_16": "D",
       "moral_14": "D",
       "moral_08": "D",
       "moral_20": "N"
@@ -280,13 +280,13 @@
       "tecnologia_01": "CT",
       "tecnologia_13": "C",
       "tecnologia_19": "CT",
-      "tecnologia_12": "D",
+      "tecnologia_12": "DT",
       "tecnologia_18": "DT",
       "tecnologia_10": "D",
       "tecnologia_05": "CT",
       "tecnologia_04": "D",
       "tecnologia_16": "D",
-      "tecnologia_07": "DT",
+      "tecnologia_07": "C",
       "tecnologia_08": "D",
       "tecnologia_03": "CT",
       "tecnologia_15": "C",
@@ -305,5 +305,30 @@
     "economia": "B",
     "mundo": "C",
     "tecnologia": "D"
+  },
+  "europa": {
+    "personaBrief": "Transposto ao Reino Unido, defende uma política de esquerda em escala supranacional e global, pró-integração democrática, mas contra austeridade e militarização.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "D",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "C",
+      "europa_06": "D",
+      "europa_07": "D",
+      "europa_08": "D",
+      "europa_09": "C",
+      "europa_10": "DT",
+      "europa_11": "C",
+      "europa_12": "D",
+      "europa_13": "C",
+      "europa_14": "C",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "C",
+      "europa_20": "DT"
+    }
   }
 }

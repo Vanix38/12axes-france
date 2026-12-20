@@ -145,6 +145,24 @@ def check(data, by_axis):
     return problems
 
 
+def shifted_vector(stored, before, after):
+    """Aplica ao vetor salvo so a variacao causada pelas respostas novas.
+
+    Varios vetores salvos foram calibrados a mao depois da auditoria e ja nao
+    batem com o recalculo das respostas; recalcular do zero apagaria essa
+    calibracao. Eixos ausentes do vetor salvo (ex.: europa) vem do recalculo.
+    """
+    out = {}
+    for axis, value in after.items():
+        if axis in stored and axis in before:
+            out[axis] = round(min(100.0, max(0.0, stored[axis] + value - before[axis])), 1)
+        else:
+            out[axis] = value
+    for axis, value in stored.items():
+        out.setdefault(axis, value)
+    return out
+
+
 def merge(catalog, ids):
     _, profiles_file, key, _ = CATALOGS[catalog]
     by_axis = target_questions()
@@ -167,6 +185,7 @@ def merge(catalog, ids):
             continue
         with open(ans_path, encoding="utf-8-sig") as f:
             answers = json.load(f)
+        before = compute_vector(answers, qmap)
         for axis, items in by_axis.items():
             if axis == NEW_AXIS or axis not in answers:
                 answers[axis] = {"personaBrief": new[axis]["personaBrief"],
@@ -178,7 +197,7 @@ def merge(catalog, ids):
             json.dump(answers, f, ensure_ascii=False, indent=2)
             f.write("\n")
         if pid in by_id:
-            by_id[pid]["vector"] = compute_vector(answers, qmap)
+            by_id[pid]["vector"] = shifted_vector(by_id[pid]["vector"], before, compute_vector(answers, qmap))
         os.remove(out)
         prompt_path = os.path.join(BASE, "prompts", catalog, f"{pid}.partial.txt")
         if os.path.exists(prompt_path):

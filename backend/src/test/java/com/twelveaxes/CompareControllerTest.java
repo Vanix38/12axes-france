@@ -96,7 +96,7 @@ class CompareControllerTest {
                 .andExpect(jsonPath("$.item.type").value("personality"))
                 .andExpect(jsonPath("$.compatibility", greaterThan(0.0)))
                 .andExpect(jsonPath("$.vector.economia").isNumber())
-                .andExpect(jsonPath("$.vector.length()").value(12));
+                .andExpect(jsonPath("$.vector.length()").value(13));
     }
 
     @Test
@@ -104,7 +104,7 @@ class CompareControllerTest {
         mockMvc.perform(get("/api/compare").param("type", "country").param("id", "brasil").param("v", CENTER))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.item.type").value("country"))
-                .andExpect(jsonPath("$.vector.length()").value(12));
+                .andExpect(jsonPath("$.vector.length()").value(13));
         mockMvc.perform(get("/api/compare").param("type", "ideology").param("id", "social-democracia").param("v", CENTER))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.item.type").value("ideology"))
@@ -119,7 +119,7 @@ class CompareControllerTest {
                 .andExpect(jsonPath("$.item.name").value("Vox"))
                 .andExpect(jsonPath("$.item.caption").value("Espagne"))
                 .andExpect(jsonPath("$.item.imagePath").value("/parties/logos/vox.png"))
-                .andExpect(jsonPath("$.vector.length()").value(12));
+                .andExpect(jsonPath("$.vector.length()").value(13));
         mockMvc.perform(get("/api/compare").param("type", "party").param("id", "nobody").param("v", CENTER))
                 .andExpect(status().isNotFound());
     }
@@ -142,8 +142,8 @@ class CompareControllerTest {
                 .andExpect(jsonPath("$.profiles[0].item.id").value("alvaro-uribe"))
                 .andExpect(jsonPath("$.profiles[1].item.id").value("gustavo-petro"))
                 .andExpect(jsonPath("$.profiles[2].item.type").value("country"))
-                .andExpect(jsonPath("$.profiles[0].vector.length()").value(12))
-                .andExpect(jsonPath("$.profiles[2].vector.length()").value(12))
+                .andExpect(jsonPath("$.profiles[0].vector.length()").value(13))
+                .andExpect(jsonPath("$.profiles[2].vector.length()").value(13))
                 .andExpect(jsonPath("$.pairs.length()").value(3))
                 .andExpect(jsonPath("$.pairs[0].first").value(0))
                 .andExpect(jsonPath("$.pairs[0].second").value(1))
@@ -160,7 +160,7 @@ class CompareControllerTest {
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.profiles[0].item.type").value("party"))
                 .andExpect(jsonPath("$.profiles[0].item.id").value("vox"))
-                .andExpect(jsonPath("$.profiles[0].vector.length()").value(12))
+                .andExpect(jsonPath("$.profiles[0].vector.length()").value(13))
                 .andExpect(jsonPath("$.pairs.length()").value(1));
         expectProfilesStatus("party:partido-inexistente,country:colombia", 404);
     }
@@ -213,7 +213,7 @@ class CompareControllerTest {
         mockMvc.perform(get("/api/compare/profiles").param("items", "personality:alvaro-uribe"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.profiles.length()").value(1))
-                .andExpect(jsonPath("$.profiles[0].vector.length()").value(12))
+                .andExpect(jsonPath("$.profiles[0].vector.length()").value(13))
                 .andExpect(jsonPath("$.profiles[0].nearest.ideology.ideologyId").isNotEmpty())
                 .andExpect(jsonPath("$.pairs.length()").value(0));
     }

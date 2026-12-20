@@ -1,5 +1,11 @@
 {
-  "archetype": {"sociedade":"B","poder":"A","economia":"C","mundo":"B","tecnologia":"D"},
+  "archetype": {
+    "sociedade": "B",
+    "poder": "A",
+    "economia": "C",
+    "mundo": "B",
+    "tecnologia": "D"
+  },
   "estrutura": {
     "personaBrief": "Ahmed al-Sharaa concentra poder em Damasco para reconstruir um Estado central após anos de fragmentação territorial entre milícias, curdos e remanescentes do regime, mas enfrenta pressão de facto de regiões autônomas (curdas, drusas, alauitas) que resistem à recentralização total.",
     "answers": {
@@ -54,7 +60,7 @@
     "personaBrief": "Enfrentando insurgência residual, células do Estado Islâmico e milícias rivais, sua administração prioriza segurança e controle sobre liberdades civis, com vigilância, prisões extrajudiciais e mão dura contra dissidência sendo normalizadas no período de transição.",
     "answers": {
       "poder_03": "C",
-      "poder_15": "CT",
+      "poder_15": "C",
       "poder_13": "N",
       "poder_02": "DT",
       "poder_12": "DT",
@@ -65,7 +71,7 @@
       "poder_16": "DT",
       "poder_11": "CT",
       "poder_06": "DT",
-      "poder_01": "C",
+      "poder_01": "CT",
       "poder_19": "C",
       "poder_04": "DT",
       "poder_10": "N",
@@ -86,24 +92,24 @@
       "imigracao_15": "C",
       "imigracao_07": "C",
       "imigracao_20": "DT",
-      "imigracao_17": "D",
+      "imigracao_17": "C",
       "imigracao_13": "C",
-      "imigracao_11": "C",
+      "imigracao_11": "N",
       "imigracao_08": "D",
       "imigracao_02": "D",
-      "imigracao_18": "DT",
+      "imigracao_18": "D",
       "imigracao_05": "C",
-      "imigracao_03": "C",
+      "imigracao_03": "DT",
       "imigracao_01": "C",
-      "imigracao_14": "N",
+      "imigracao_14": "CT",
       "imigracao_16": "N",
-      "imigracao_12": "N"
+      "imigracao_12": "C"
     }
   },
   "diplomacia": {
     "personaBrief": "Após a queda do exército de Assad e o colapso das milícias apoiadas pelo Irã, al-Sharaa busca reconstruir forças armadas próprias e depende de negociações com potências regionais (Turquia, Golfo, Israel, EUA) para segurança e legitimidade, evitando confrontos abertos enquanto reconstrói capacidade militar.",
     "answers": {
-      "diplomacia_02": "C",
+      "diplomacia_02": "D",
       "diplomacia_08": "C",
       "diplomacia_15": "C",
       "diplomacia_19": "C",
@@ -166,7 +172,7 @@
       "economia_04": "C",
       "economia_11": "D",
       "economia_18": "C",
-      "economia_15": "C",
+      "economia_15": "D",
       "economia_20": "C",
       "economia_01": "DT",
       "economia_10": "C",
@@ -178,24 +184,24 @@
   "controle": {
     "personaBrief": "Rompendo com o modelo estatal-socialista baathista, al-Sharaa busca liberalizar a economia devastada para atrair investimento estrangeiro e reconstrução, mantendo controles emergenciais mínimos dado o colapso institucional e a fragilidade do Banco Central sírio.",
     "answers": {
-      "controle_05": "C",
+      "controle_05": "D",
       "controle_20": "C",
       "controle_19": "C",
       "controle_14": "C",
       "controle_07": "C",
       "controle_04": "C",
       "controle_02": "C",
-      "controle_17": "C",
-      "controle_16": "C",
+      "controle_17": "D",
+      "controle_16": "N",
       "controle_10": "C",
       "controle_06": "C",
-      "controle_08": "C",
+      "controle_08": "N",
       "controle_13": "DT",
       "controle_01": "D",
       "controle_15": "C",
-      "controle_03": "C",
+      "controle_03": "D",
       "controle_12": "C",
-      "controle_18": "D",
+      "controle_18": "C",
       "controle_09": "C",
       "controle_11": "C"
     }
@@ -231,21 +237,21 @@
       "religiao_02": "C",
       "religiao_11": "DT",
       "religiao_19": "D",
-      "religiao_03": "D",
+      "religiao_03": "DT",
       "religiao_10": "CT",
       "religiao_13": "DT",
       "religiao_12": "C",
       "religiao_15": "DT",
       "religiao_18": "C",
-      "religiao_05": "D",
+      "religiao_05": "DT",
       "religiao_01": "DT",
       "religiao_14": "CT",
       "religiao_06": "CT",
       "religiao_08": "C",
       "religiao_16": "D",
-      "religiao_07": "D",
+      "religiao_07": "DT",
       "religiao_09": "D",
-      "religiao_17": "D",
+      "religiao_17": "DT",
       "religiao_20": "CT",
       "religiao_04": "C"
     }
@@ -281,7 +287,7 @@
       "tecnologia_01": "C",
       "tecnologia_13": "C",
       "tecnologia_19": "C",
-      "tecnologia_12": "C",
+      "tecnologia_12": "D",
       "tecnologia_18": "C",
       "tecnologia_10": "C",
       "tecnologia_05": "C",
@@ -299,8 +305,30 @@
       "tecnologia_14": "C",
       "tecnologia_11": "D"
     }
+  },
+  "europa": {
+    "personaBrief": "Transposé à la Ligue arabe et au monde régional, il réintègre la Syrie dans le concert arabe mais défend une souveraineté nationale stricte, sans institutions supranationales.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "D",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "DT",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "C",
+      "europa_16": "C",
+      "europa_17": "D",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "C"
+    }
   }
 }
-
-
-

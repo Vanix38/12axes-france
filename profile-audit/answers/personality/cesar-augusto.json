@@ -32,7 +32,7 @@
       "representacao_20": "CT",
       "representacao_11": "DT",
       "representacao_04": "C",
-      "representacao_03": "DT",
+      "representacao_03": "D",
       "representacao_08": "CT",
       "representacao_12": "CT",
       "representacao_17": "DT",
@@ -70,14 +70,14 @@
       "poder_10": "C",
       "poder_05": "CT",
       "poder_07": "CT",
-      "poder_09": "C",
+      "poder_09": "CT",
       "poder_08": "DT"
     }
   },
   "imigracao": {
     "personaBrief": "Sob Augusto, a romanização estendeu cidadania e direito romano a povos conquistados e veteranos auxiliares, integrando populações diversas dentro de uma hierarquia cívica romana, não de uma identidade étnico-nacional fechada.",
     "answers": {
-      "imigracao_09": "D",
+      "imigracao_09": "CT",
       "imigracao_10": "C",
       "imigracao_06": "C",
       "imigracao_19": "DT",
@@ -85,24 +85,24 @@
       "imigracao_15": "D",
       "imigracao_07": "D",
       "imigracao_20": "D",
-      "imigracao_17": "DT",
+      "imigracao_17": "C",
       "imigracao_13": "D",
-      "imigracao_11": "N",
+      "imigracao_11": "C",
       "imigracao_08": "C",
       "imigracao_02": "C",
-      "imigracao_18": "D",
+      "imigracao_18": "CT",
       "imigracao_05": "D",
-      "imigracao_03": "DT",
-      "imigracao_01": "D",
-      "imigracao_14": "C",
+      "imigracao_03": "C",
+      "imigracao_01": "CT",
+      "imigracao_14": "D",
       "imigracao_16": "C",
-      "imigracao_12": "C"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
     "personaBrief": "Depois de décadas de guerra civil, Augusto fechou por três vezes as portas do Templo de Jano e priorizou consolidação, contenção de fronteiras e diplomacia com reinos clientes sobre novas conquistas, ainda que mantendo um exército profissional permanente como garantia de ordem.",
     "answers": {
-      "diplomacia_02": "C",
+      "diplomacia_02": "D",
       "diplomacia_08": "C",
       "diplomacia_15": "N",
       "diplomacia_19": "C",
@@ -115,7 +115,7 @@
       "diplomacia_07": "D",
       "diplomacia_06": "C",
       "diplomacia_14": "N",
-      "diplomacia_20": "D",
+      "diplomacia_20": "DT",
       "diplomacia_16": "C",
       "diplomacia_01": "CT",
       "diplomacia_04": "C",
@@ -163,7 +163,7 @@
       "economia_17": "N",
       "economia_12": "D",
       "economia_04": "D",
-      "economia_11": "N",
+      "economia_11": "C",
       "economia_18": "C",
       "economia_15": "C",
       "economia_20": "D",
@@ -177,25 +177,25 @@
   "controle": {
     "personaBrief": "O controle econômico de Augusto foi administração fiscal e de abastecimento de um Estado agrário pré-industrial — reforma tributária, obras públicas e a annona de grãos, e domínio pessoal do Egito como celeiro e fonte de receita — não planejamento central da produção nem coordenação industrial, categorias que não existem no seu governo.",
     "answers": {
-      "controle_05": "C",
+      "controle_05": "D",
       "controle_20": "D",
       "controle_19": "C",
       "controle_14": "D",
       "controle_07": "D",
-      "controle_04": "D",
+      "controle_04": "C",
       "controle_02": "D",
       "controle_17": "C",
-      "controle_16": "D",
+      "controle_16": "DT",
       "controle_10": "C",
       "controle_06": "D",
-      "controle_08": "N",
+      "controle_08": "D",
       "controle_13": "DT",
       "controle_01": "D",
       "controle_11": "D",
       "controle_03": "C",
       "controle_15": "N",
       "controle_12": "D",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "C"
     }
   },
@@ -260,7 +260,7 @@
       "moral_01": "DT",
       "moral_09": "DT",
       "moral_06": "CT",
-      "moral_19": "D",
+      "moral_19": "DT",
       "moral_02": "CT",
       "moral_05": "DT",
       "moral_17": "DT",
@@ -268,7 +268,7 @@
       "moral_11": "DT",
       "moral_10": "C",
       "moral_18": "CT",
-      "moral_16": "CT",
+      "moral_16": "C",
       "moral_14": "N",
       "moral_08": "N",
       "moral_20": "CT"
@@ -297,6 +297,31 @@
       "tecnologia_02": "DT",
       "tecnologia_14": "D",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Augusto organizou o império como um todo integrado (moeda, tributação, exército permanente, colônias), centralizado no princeps e não em assembleias, e aconselhou a não expandir além das fronteiras existentes.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "DT",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "CT",
+      "europa_06": "DT",
+      "europa_07": "CT",
+      "europa_08": "D",
+      "europa_09": "DT",
+      "europa_10": "D",
+      "europa_11": "C",
+      "europa_12": "DT",
+      "europa_13": "C",
+      "europa_14": "DT",
+      "europa_15": "D",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "DT",
+      "europa_19": "D",
+      "europa_20": "C"
     }
   }
 }

@@ -32,7 +32,7 @@
       "representacao_20": "DT",
       "representacao_11": "C",
       "representacao_04": "N",
-      "representacao_03": "CT",
+      "representacao_03": "C",
       "representacao_08": "DT",
       "representacao_12": "DT",
       "representacao_17": "D",
@@ -40,7 +40,7 @@
       "representacao_13": "D",
       "representacao_09": "N",
       "representacao_02": "D",
-      "representacao_15": "CT",
+      "representacao_15": "C",
       "representacao_19": "C",
       "representacao_06": "D",
       "representacao_16": "D",
@@ -77,7 +77,7 @@
   "imigracao": {
     "personaBrief": "Cosmopolita do livre-cambismo antinacionalista: as vantagens comparativas pressupoem trocas livres entre povos, sem hostilidade a estrangeiros, mas sem categoria moderna de multiculturalismo identitario.",
     "answers": {
-      "imigracao_09": "D",
+      "imigracao_09": "N",
       "imigracao_10": "C",
       "imigracao_06": "C",
       "imigracao_19": "DT",
@@ -85,24 +85,24 @@
       "imigracao_15": "D",
       "imigracao_07": "D",
       "imigracao_20": "D",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_13": "D",
       "imigracao_11": "D",
       "imigracao_08": "C",
       "imigracao_02": "C",
-      "imigracao_18": "C",
+      "imigracao_18": "N",
       "imigracao_05": "D",
-      "imigracao_03": "DT",
+      "imigracao_03": "D",
       "imigracao_01": "D",
       "imigracao_14": "C",
       "imigracao_16": "C",
-      "imigracao_12": "C"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
     "personaBrief": "Radical ingles de tradicao pacifista-comercial (Cobdenita avant la lettre): o comercio livre substitui a guerra como meio de prosperidade, e gastos militares desviam capital da producao.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "N",
       "diplomacia_08": "C",
       "diplomacia_15": "D",
       "diplomacia_19": "D",
@@ -165,7 +165,7 @@
       "economia_04": "C",
       "economia_11": "D",
       "economia_18": "C",
-      "economia_15": "C",
+      "economia_15": "DT",
       "economia_20": "C",
       "economia_01": "D",
       "economia_10": "D",
@@ -177,15 +177,15 @@
   "controle": {
     "personaBrief": "Classico anti-intervencionista em precos e salarios, mas aceita as funcoes normais do Estado (moeda, tributacao, defesa) e defendeu explicitamente um imposto sobre o capital para quitar a divida nacional, alem de hostilidade a renda da terra improdutiva.",
     "answers": {
-      "controle_05": "C",
+      "controle_05": "D",
       "controle_20": "D",
       "controle_19": "D",
       "controle_14": "C",
       "controle_07": "D",
-      "controle_04": "C",
+      "controle_04": "CT",
       "controle_02": "CT",
-      "controle_17": "D",
-      "controle_16": "N",
+      "controle_17": "DT",
+      "controle_16": "CT",
       "controle_10": "CT",
       "controle_06": "C",
       "controle_11": "D",
@@ -193,9 +193,9 @@
       "controle_13": "DT",
       "controle_01": "D",
       "controle_15": "D",
-      "controle_03": "N",
+      "controle_03": "DT",
       "controle_12": "N",
-      "controle_18": "N",
+      "controle_18": "CT",
       "controle_09": "D"
     }
   },
@@ -230,8 +230,8 @@
       "religiao_02": "D",
       "religiao_11": "N",
       "religiao_19": "CT",
-      "religiao_03": "CT",
-      "religiao_10": "N",
+      "religiao_03": "C",
+      "religiao_10": "D",
       "religiao_13": "C",
       "religiao_12": "D",
       "religiao_15": "C",
@@ -244,7 +244,7 @@
       "religiao_08": "DT",
       "religiao_07": "C",
       "religiao_09": "C",
-      "religiao_17": "D",
+      "religiao_17": "C",
       "religiao_20": "D",
       "religiao_04": "DT"
     }
@@ -260,7 +260,7 @@
       "moral_01": "D",
       "moral_09": "D",
       "moral_06": "C",
-      "moral_19": "D",
+      "moral_19": "C",
       "moral_02": "C",
       "moral_05": "D",
       "moral_17": "D",
@@ -268,7 +268,7 @@
       "moral_11": "D",
       "moral_10": "N",
       "moral_18": "C",
-      "moral_16": "C",
+      "moral_16": "N",
       "moral_14": "C",
       "moral_08": "N",
       "moral_20": "C"
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "C",
       "tecnologia_11": "D"
+    }
+  },
+  "europa": {
+    "personaBrief": "Transposto à Grã-Bretanha, Ricardo apoia um amplo espaço de livre comércio e de livre circulação, mas defende a soberania do Parlamento, a disciplina fiscal e a recusa de dívida pública comum ou impostos supranacionais.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "N",
+      "europa_04": "C",
+      "europa_05": "D",
+      "europa_06": "D",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "N",
+      "europa_10": "D",
+      "europa_11": "N",
+      "europa_12": "N",
+      "europa_13": "DT",
+      "europa_14": "DT",
+      "europa_15": "C",
+      "europa_16": "DT",
+      "europa_17": "D",
+      "europa_18": "C",
+      "europa_19": "D",
+      "europa_20": "D"
     }
   }
 }

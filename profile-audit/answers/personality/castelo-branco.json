@@ -32,7 +32,7 @@
       "representacao_20": "C",
       "representacao_11": "D",
       "representacao_04": "C",
-      "representacao_03": "D",
+      "representacao_03": "DT",
       "representacao_08": "C",
       "representacao_12": "C",
       "representacao_17": "DT",
@@ -40,7 +40,7 @@
       "representacao_13": "DT",
       "representacao_09": "D",
       "representacao_02": "CT",
-      "representacao_15": "D",
+      "representacao_15": "DT",
       "representacao_19": "D",
       "representacao_06": "C",
       "representacao_16": "C",
@@ -53,7 +53,7 @@
     "personaBrief": "Castelo Branco instituiu os Atos Institucionais, cassou mandatos, suspendeu habeas corpus para crimes políticos e criou o SNI, priorizando a segurança nacional e o combate à subversão sobre liberdades civis, embora fosse considerado moderado frente às linhas duras do regime.",
     "answers": {
       "poder_03": "C",
-      "poder_15": "N",
+      "poder_15": "D",
       "poder_13": "C",
       "poder_02": "DT",
       "poder_12": "DT",
@@ -70,7 +70,7 @@
       "poder_10": "C",
       "poder_05": "C",
       "poder_07": "CT",
-      "poder_09": "D",
+      "poder_09": "CT",
       "poder_08": "DT"
     }
   },
@@ -85,24 +85,24 @@
       "imigracao_15": "C",
       "imigracao_07": "C",
       "imigracao_20": "DT",
-      "imigracao_17": "D",
+      "imigracao_17": "C",
       "imigracao_13": "C",
-      "imigracao_11": "C",
+      "imigracao_11": "D",
       "imigracao_08": "D",
       "imigracao_02": "D",
-      "imigracao_18": "DT",
+      "imigracao_18": "D",
       "imigracao_05": "C",
       "imigracao_03": "C",
       "imigracao_01": "C",
       "imigracao_14": "D",
       "imigracao_16": "N",
-      "imigracao_12": "N"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
     "personaBrief": "Militar de carreira e ex-adido em operações internacionais, Castelo Branco alinhou o Brasil aos EUA na Guerra Fria e valorizava as Forças Armadas como pilar da soberania e da ordem, sem buscar conflitos abertos.",
     "answers": {
-      "diplomacia_02": "C",
+      "diplomacia_02": "D",
       "diplomacia_08": "D",
       "diplomacia_15": "N",
       "diplomacia_19": "C",
@@ -115,7 +115,7 @@
       "diplomacia_07": "D",
       "diplomacia_06": "N",
       "diplomacia_14": "N",
-      "diplomacia_20": "N",
+      "diplomacia_20": "C",
       "diplomacia_16": "N",
       "diplomacia_01": "CT",
       "diplomacia_04": "D",
@@ -163,9 +163,9 @@
       "economia_17": "N",
       "economia_12": "C",
       "economia_04": "C",
-      "economia_11": "DT",
+      "economia_11": "D",
       "economia_18": "C",
-      "economia_15": "N",
+      "economia_15": "D",
       "economia_20": "C",
       "economia_01": "DT",
       "economia_10": "D",
@@ -184,7 +184,7 @@
       "controle_07": "C",
       "controle_04": "C",
       "controle_02": "C",
-      "controle_17": "C",
+      "controle_17": "D",
       "controle_16": "C",
       "controle_10": "C",
       "controle_06": "C",
@@ -195,7 +195,7 @@
       "controle_03": "D",
       "controle_15": "D",
       "controle_12": "N",
-      "controle_18": "DT",
+      "controle_18": "C",
       "controle_09": "D"
     }
   },
@@ -231,7 +231,7 @@
       "religiao_11": "DT",
       "religiao_19": "N",
       "religiao_03": "D",
-      "religiao_10": "CT",
+      "religiao_10": "C",
       "religiao_13": "DT",
       "religiao_12": "C",
       "religiao_15": "D",
@@ -268,7 +268,7 @@
       "moral_11": "DT",
       "moral_10": "CT",
       "moral_18": "C",
-      "moral_16": "C",
+      "moral_16": "CT",
       "moral_14": "C",
       "moral_08": "N",
       "moral_20": "CT"
@@ -280,7 +280,7 @@
       "tecnologia_01": "C",
       "tecnologia_13": "C",
       "tecnologia_19": "N",
-      "tecnologia_12": "D",
+      "tecnologia_12": "DT",
       "tecnologia_18": "N",
       "tecnologia_10": "N",
       "tecnologia_05": "N",
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "N",
       "tecnologia_11": "N"
+    }
+  },
+  "europa": {
+    "personaBrief": "Sua doutrina de 'interdependência' hemisférica o levou a apoiar a Força Interamericana de Paz da OEA, mas sempre como cooperação entre Estados soberanos.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "D",
+      "europa_06": "D",
+      "europa_07": "C",
+      "europa_08": "C",
+      "europa_09": "DT",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "C",
+      "europa_16": "C",
+      "europa_17": "D",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "C"
     }
   }
 }

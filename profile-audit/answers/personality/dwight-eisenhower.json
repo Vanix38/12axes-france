@@ -29,7 +29,7 @@
     "answers": {
       "representacao_01": "C",
       "representacao_02": "D",
-      "representacao_03": "C",
+      "representacao_03": "D",
       "representacao_04": "N",
       "representacao_05": "C",
       "representacao_06": "N",
@@ -41,7 +41,7 @@
       "representacao_12": "DT",
       "representacao_13": "DT",
       "representacao_14": "N",
-      "representacao_15": "C",
+      "representacao_15": "D",
       "representacao_16": "DT",
       "representacao_17": "DT",
       "representacao_18": "D",
@@ -60,7 +60,7 @@
       "poder_06": "D",
       "poder_07": "N",
       "poder_08": "DT",
-      "poder_09": "D",
+      "poder_09": "C",
       "poder_10": "C",
       "poder_11": "C",
       "poder_12": "D",
@@ -79,7 +79,7 @@
     "answers": {
       "imigracao_01": "C",
       "imigracao_02": "D",
-      "imigracao_03": "N",
+      "imigracao_03": "D",
       "imigracao_04": "N",
       "imigracao_05": "N",
       "imigracao_06": "D",
@@ -87,14 +87,14 @@
       "imigracao_08": "D",
       "imigracao_09": "C",
       "imigracao_10": "N",
-      "imigracao_11": "C",
-      "imigracao_12": "N",
+      "imigracao_11": "N",
+      "imigracao_12": "D",
       "imigracao_13": "N",
-      "imigracao_14": "N",
+      "imigracao_14": "C",
       "imigracao_15": "C",
       "imigracao_16": "D",
-      "imigracao_17": "DT",
-      "imigracao_18": "DT",
+      "imigracao_17": "C",
+      "imigracao_18": "D",
       "imigracao_19": "D",
       "imigracao_20": "DT"
     }
@@ -103,7 +103,7 @@
     "personaBrief": "Comandante supremo aliado na Segunda Guerra Mundial que, como presidente, priorizou conter o comunismo por meios diplomáticos e de inteligência em vez de guerra direta, e alertou explicitamente contra o poder crescente do 'complexo industrial-militar' em seu discurso de despedida.",
     "answers": {
       "diplomacia_01": "C",
-      "diplomacia_02": "C",
+      "diplomacia_02": "DT",
       "diplomacia_03": "N",
       "diplomacia_04": "N",
       "diplomacia_05": "C",
@@ -121,7 +121,7 @@
       "diplomacia_17": "D",
       "diplomacia_18": "DT",
       "diplomacia_19": "C",
-      "diplomacia_20": "N"
+      "diplomacia_20": "D"
     }
   },
   "intervencao": {
@@ -166,7 +166,7 @@
       "economia_12": "N",
       "economia_13": "N",
       "economia_14": "N",
-      "economia_15": "N",
+      "economia_15": "D",
       "economia_16": "N",
       "economia_17": "N",
       "economia_18": "C",
@@ -194,7 +194,7 @@
       "controle_15": "N",
       "controle_16": "C",
       "controle_17": "D",
-      "controle_18": "D",
+      "controle_18": "C",
       "controle_19": "N",
       "controle_20": "D"
     }
@@ -229,9 +229,9 @@
     "answers": {
       "religiao_01": "C",
       "religiao_02": "C",
-      "religiao_03": "D",
+      "religiao_03": "C",
       "religiao_04": "N",
-      "religiao_05": "D",
+      "religiao_05": "N",
       "religiao_06": "C",
       "religiao_07": "D",
       "religiao_08": "D",
@@ -283,12 +283,12 @@
       "tecnologia_04": "N",
       "tecnologia_05": "N",
       "tecnologia_06": "N",
-      "tecnologia_07": "N",
+      "tecnologia_07": "CT",
       "tecnologia_08": "N",
       "tecnologia_09": "D",
       "tecnologia_10": "N",
       "tecnologia_11": "C",
-      "tecnologia_12": "N",
+      "tecnologia_12": "DT",
       "tecnologia_13": "N",
       "tecnologia_14": "N",
       "tecnologia_15": "N",
@@ -297,6 +297,31 @@
       "tecnologia_18": "D",
       "tecnologia_19": "C",
       "tecnologia_20": "N"
+    }
+  },
+  "europa": {
+    "personaBrief": "Ex-SACEUR defensor da unidade europeia e da Comunidade Europeia de Defesa, favorável à partilha nuclear entre aliados, mas conservador fiscal quanto a dívidas comuns.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "D",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "D",
+      "europa_06": "D",
+      "europa_07": "CT",
+      "europa_08": "D",
+      "europa_09": "N",
+      "europa_10": "D",
+      "europa_11": "N",
+      "europa_12": "D",
+      "europa_13": "D",
+      "europa_14": "D",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "N",
+      "europa_20": "D"
     }
   }
 }

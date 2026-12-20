@@ -894,7 +894,7 @@
     "countryId": "reino-unido",
     "historical": false,
     "period": "",
-    "religions": []
+    "religions": ["protestant"]
   },
   {
     "id": "liberais-democratas-reino-unido",
@@ -3745,7 +3745,7 @@
     "countryId": "franca",
     "historical": true,
     "period": "1965–1965",
-    "religions": []
+    "religions": ["catholic"]
   },
   {
     "id": "parti-republicain-radical-socialiste-1965",

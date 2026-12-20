@@ -32,7 +32,7 @@
       "representacao_20": "DT",
       "representacao_11": "C",
       "representacao_04": "D",
-      "representacao_03": "CT",
+      "representacao_03": "C",
       "representacao_08": "D",
       "representacao_12": "DT",
       "representacao_17": "C",
@@ -40,7 +40,7 @@
       "representacao_13": "C",
       "representacao_09": "C",
       "representacao_02": "D",
-      "representacao_15": "CT",
+      "representacao_15": "C",
       "representacao_19": "CT",
       "representacao_06": "D",
       "representacao_16": "DT",
@@ -70,7 +70,7 @@
       "poder_10": "N",
       "poder_05": "D",
       "poder_07": "D",
-      "poder_09": "C",
+      "poder_09": "D",
       "poder_08": "C"
     }
   },
@@ -85,15 +85,15 @@
       "imigracao_15": "N",
       "imigracao_07": "D",
       "imigracao_20": "N",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_13": "N",
-      "imigracao_11": "N",
+      "imigracao_11": "DT",
       "imigracao_08": "C",
       "imigracao_02": "C",
       "imigracao_18": "C",
       "imigracao_05": "D",
       "imigracao_03": "D",
-      "imigracao_01": "N",
+      "imigracao_01": "D",
       "imigracao_14": "C",
       "imigracao_16": "C",
       "imigracao_12": "C"
@@ -102,7 +102,7 @@
   "diplomacia": {
     "personaBrief": "Ex-guerrilheiro que viveu a violência política de perto, Mujica tornou-se um defensor fervoroso da paz e da diplomacia, crítico do militarismo e dos gastos com armamento em detrimento das necessidades sociais.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "C",
       "diplomacia_08": "C",
       "diplomacia_15": "D",
       "diplomacia_19": "D",
@@ -115,7 +115,7 @@
       "diplomacia_07": "DT",
       "diplomacia_06": "CT",
       "diplomacia_14": "C",
-      "diplomacia_20": "C",
+      "diplomacia_20": "CT",
       "diplomacia_16": "C",
       "diplomacia_01": "D",
       "diplomacia_04": "C",
@@ -177,12 +177,12 @@
   "controle": {
     "personaBrief": "Como presidente pragmático de esquerda, Mujica combinou responsabilidade fiscal e respeito ao mercado com forte defesa de tributação progressiva e papel ativo do Estado em áreas estratégicas e sociais.",
     "answers": {
-      "controle_05": "CT",
+      "controle_05": "C",
       "controle_20": "D",
       "controle_19": "C",
       "controle_14": "D",
       "controle_07": "C",
-      "controle_04": "D",
+      "controle_04": "DT",
       "controle_02": "D",
       "controle_17": "C",
       "controle_16": "D",
@@ -195,7 +195,7 @@
       "controle_03": "C",
       "controle_15": "C",
       "controle_12": "N",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "C"
     }
   },
@@ -231,12 +231,12 @@
       "religiao_11": "N",
       "religiao_19": "CT",
       "religiao_03": "CT",
-      "religiao_10": "N",
+      "religiao_10": "D",
       "religiao_13": "C",
       "religiao_12": "D",
       "religiao_15": "C",
       "religiao_18": "DT",
-      "religiao_05": "C",
+      "religiao_05": "D",
       "religiao_01": "CT",
       "religiao_14": "D",
       "religiao_06": "N",
@@ -244,7 +244,7 @@
       "religiao_08": "DT",
       "religiao_07": "C",
       "religiao_09": "C",
-      "religiao_17": "N",
+      "religiao_17": "C",
       "religiao_20": "D",
       "religiao_04": "DT"
     }
@@ -260,7 +260,7 @@
       "moral_01": "CT",
       "moral_09": "CT",
       "moral_06": "DT",
-      "moral_19": "C",
+      "moral_19": "CT",
       "moral_02": "D",
       "moral_05": "C",
       "moral_17": "N",
@@ -297,6 +297,31 @@
       "tecnologia_02": "CT",
       "tecnologia_14": "CT",
       "tecnologia_11": "D"
+    }
+  },
+  "europa": {
+    "personaBrief": "Transposto ao Mercosul/Unasul, Mujica era integracionista da Pátria Grande latino-americana, favorável a instituições regionais mais fortes, à livre circulação e ao sistema interamericano de direitos humanos.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "D",
+      "europa_03": "N",
+      "europa_04": "D",
+      "europa_05": "C",
+      "europa_06": "D",
+      "europa_07": "N",
+      "europa_08": "D",
+      "europa_09": "C",
+      "europa_10": "DT",
+      "europa_11": "C",
+      "europa_12": "D",
+      "europa_13": "C",
+      "europa_14": "C",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "CT",
+      "europa_18": "D",
+      "europa_19": "C",
+      "europa_20": "DT"
     }
   }
 }

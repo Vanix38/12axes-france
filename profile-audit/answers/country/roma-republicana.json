@@ -32,7 +32,7 @@
       "representacao_20": "D",
       "representacao_11": "C",
       "representacao_04": "C",
-      "representacao_03": "N",
+      "representacao_03": "DT",
       "representacao_08": "D",
       "representacao_12": "N",
       "representacao_17": "D",
@@ -70,7 +70,7 @@
       "poder_10": "C",
       "poder_05": "N",
       "poder_07": "CT",
-      "poder_09": "N",
+      "poder_09": "C",
       "poder_08": "DT"
     }
   },
@@ -85,24 +85,24 @@
       "imigracao_15": "C",
       "imigracao_07": "CT",
       "imigracao_20": "DT",
-      "imigracao_17": "D",
+      "imigracao_17": "C",
       "imigracao_13": "C",
-      "imigracao_11": "CT",
+      "imigracao_11": "C",
       "imigracao_08": "D",
       "imigracao_02": "D",
-      "imigracao_18": "DT",
+      "imigracao_18": "C",
       "imigracao_05": "C",
-      "imigracao_03": "C",
-      "imigracao_01": "CT",
-      "imigracao_14": "D",
+      "imigracao_03": "D",
+      "imigracao_01": "C",
+      "imigracao_14": "C",
       "imigracao_16": "D",
-      "imigracao_12": "N"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
     "personaBrief": "Roma Republicana era fundamentalmente militarista: sua expansão pelo Mediterrâneo se deu por meio de legiões cidadãs quase permanentemente em campanha, com forte cultura de honra militar e disciplina como base da virtude cívica.",
     "answers": {
-      "diplomacia_02": "D",
+      "diplomacia_02": "DT",
       "diplomacia_08": "D",
       "diplomacia_15": "N",
       "diplomacia_19": "CT",
@@ -163,9 +163,9 @@
       "economia_17": "N",
       "economia_12": "N",
       "economia_04": "N",
-      "economia_11": "DT",
+      "economia_11": "D",
       "economia_18": "CT",
-      "economia_15": "C",
+      "economia_15": "D",
       "economia_20": "N",
       "economia_01": "D",
       "economia_10": "D",
@@ -177,27 +177,26 @@
   "controle": {
     "personaBrief": "Sem instituições de banco central ou planejamento econômico moderno, o Estado romano intervinha pragmaticamente (distribuições de grão, obras públicas, tarifas) quando a estabilidade social e o abastecimento de Roma exigiam, mas sem ideologia de mercado livre nem de economia planejada.",
     "answers": {
-      "controle_05": "N",
+      "controle_05": "D",
       "controle_20": "N",
       "controle_19": "N",
       "controle_14": "N",
       "controle_07": "C",
-      "controle_04": "N",
+      "controle_04": "C",
       "controle_02": "N",
       "controle_17": "C",
-      "controle_16": "N",
+      "controle_16": "D",
       "controle_10": "C",
       "controle_06": "N",
       "controle_11": "N",
-      "controle_08": "N",
+      "controle_08": "C",
       "controle_13": "D",
       "controle_01": "N",
       "controle_15": "N",
-      "controle_03": "N",
+      "controle_03": "D",
       "controle_12": "N",
-      "controle_18": "N",
-      "controle_09": "N",
-      "controle_20": "N"
+      "controle_18": "C",
+      "controle_09": "N"
     }
   },
   "comercio": {
@@ -261,7 +260,7 @@
       "moral_01": "D",
       "moral_09": "D",
       "moral_06": "C",
-      "moral_19": "N",
+      "moral_19": "DT",
       "moral_02": "CT",
       "moral_05": "D",
       "moral_17": "D",
@@ -269,7 +268,7 @@
       "moral_11": "D",
       "moral_10": "N",
       "moral_18": "CT",
-      "moral_16": "C",
+      "moral_16": "D",
       "moral_14": "CT",
       "moral_08": "N",
       "moral_20": "CT"
@@ -287,7 +286,7 @@
       "tecnologia_05": "N",
       "tecnologia_04": "N",
       "tecnologia_16": "N",
-      "tecnologia_07": "N",
+      "tecnologia_07": "C",
       "tecnologia_08": "N",
       "tecnologia_03": "N",
       "tecnologia_15": "N",
@@ -298,6 +297,31 @@
       "tecnologia_02": "N",
       "tecnologia_14": "N",
       "tecnologia_11": "N"
+    }
+  },
+  "europa": {
+    "personaBrief": "Transposta à confederação itálica de socii, Roma é a potência hegemônica que expande e incorpora aliados, mas recusa qualquer autoridade, assembleia comum ou tribunal acima do Senado e do povo romano.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "CT",
+      "europa_05": "D",
+      "europa_06": "D",
+      "europa_07": "D",
+      "europa_08": "CT",
+      "europa_09": "DT",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "CT",
+      "europa_16": "CT",
+      "europa_17": "D",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "CT"
     }
   }
 }

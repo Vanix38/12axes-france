@@ -32,7 +32,7 @@
       "representacao_20": "DT",
       "representacao_11": "N",
       "representacao_04": "N",
-      "representacao_03": "CT",
+      "representacao_03": "N",
       "representacao_08": "D",
       "representacao_12": "D",
       "representacao_17": "DT",
@@ -70,7 +70,7 @@
       "poder_10": "D",
       "poder_05": "C",
       "poder_07": "D",
-      "poder_09": "D",
+      "poder_09": "N",
       "poder_08": "N"
     }
   },
@@ -85,7 +85,7 @@
       "imigracao_15": "N",
       "imigracao_07": "D",
       "imigracao_20": "N",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_13": "N",
       "imigracao_11": "D",
       "imigracao_08": "C",
@@ -93,16 +93,16 @@
       "imigracao_18": "N",
       "imigracao_05": "D",
       "imigracao_03": "D",
-      "imigracao_01": "N",
+      "imigracao_01": "D",
       "imigracao_14": "C",
       "imigracao_16": "C",
-      "imigracao_12": "C"
+      "imigracao_12": "N"
     }
   },
   "diplomacia": {
     "personaBrief": "A Blue Origin e contratos da AWS com o Pentágono mostram que Bezos vê tecnologia militar e de defesa como área legítima de negócio e interesse nacional, sem ser um militarista ideológico nem um pacifista militante.",
     "answers": {
-      "diplomacia_02": "C",
+      "diplomacia_02": "D",
       "diplomacia_08": "N",
       "diplomacia_15": "C",
       "diplomacia_19": "C",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "A Amazon opera com mínima interferência regulatória possível em preços e contratação, mas Bezos também aceita Banco Central independente e infraestrutura de defesa apoiada pelo Estado como parte do sistema em que compete.",
     "answers": {
-      "controle_05": "N",
+      "controle_05": "DT",
       "controle_20": "C",
       "controle_19": "D",
       "controle_14": "C",
@@ -188,14 +188,14 @@
       "controle_16": "C",
       "controle_10": "C",
       "controle_06": "C",
-      "controle_08": "C",
+      "controle_08": "CT",
       "controle_13": "DT",
       "controle_01": "D",
       "controle_11": "N",
       "controle_03": "D",
       "controle_15": "N",
       "controle_12": "C",
-      "controle_18": "D",
+      "controle_18": "CT",
       "controle_09": "D"
     }
   },
@@ -230,13 +230,13 @@
       "religiao_02": "DT",
       "religiao_11": "D",
       "religiao_19": "CT",
-      "religiao_03": "CT",
-      "religiao_10": "N",
+      "religiao_03": "C",
+      "religiao_10": "D",
       "religiao_13": "C",
       "religiao_12": "DT",
       "religiao_15": "C",
       "religiao_18": "DT",
-      "religiao_05": "C",
+      "religiao_05": "D",
       "religiao_01": "CT",
       "religiao_14": "N",
       "religiao_06": "N",
@@ -244,7 +244,7 @@
       "religiao_08": "DT",
       "religiao_07": "C",
       "religiao_09": "CT",
-      "religiao_17": "D",
+      "religiao_17": "C",
       "religiao_20": "D",
       "religiao_04": "DT"
     }
@@ -280,13 +280,13 @@
       "tecnologia_01": "CT",
       "tecnologia_13": "C",
       "tecnologia_19": "CT",
-      "tecnologia_12": "D",
+      "tecnologia_12": "DT",
       "tecnologia_18": "D",
       "tecnologia_10": "D",
       "tecnologia_05": "C",
       "tecnologia_04": "DT",
       "tecnologia_16": "D",
-      "tecnologia_07": "C",
+      "tecnologia_07": "CT",
       "tecnologia_08": "D",
       "tecnologia_03": "C",
       "tecnologia_15": "C",
@@ -297,6 +297,31 @@
       "tecnologia_02": "DT",
       "tecnologia_14": "N",
       "tecnologia_11": "CT"
+    }
+  },
+  "europa": {
+    "personaBrief": "Transposto aos Estados Unidos, Bezos quer mercados abertos e livre circulação, mas rejeita impostos, dívidas e reguladores supranacionais que limitem as empresas e a soberania fiscal.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "N",
+      "europa_04": "C",
+      "europa_05": "DT",
+      "europa_06": "D",
+      "europa_07": "C",
+      "europa_08": "C",
+      "europa_09": "D",
+      "europa_10": "D",
+      "europa_11": "N",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "D",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "D",
+      "europa_18": "C",
+      "europa_19": "D",
+      "europa_20": "D"
     }
   }
 }
