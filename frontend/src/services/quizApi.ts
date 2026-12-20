@@ -23,27 +23,63 @@ export class ApiError extends Error {
   }
 }
 
-export async function request<T>(path: string, options?: RequestInit, retries = 1): Promise<T> {
+// Le backend tourne sur l'offre gratuite de Render : après ~15 min sans visite il s'endort, et le réveil prend
+// jusqu'à une minute. Pendant ce temps (et pendant un redéploiement), Render répond 502/503/504 ou coupe la
+// connexion ; le navigateur, faute d'en-têtes CORS sur ces réponses, n'y voit qu'un « Failed to fetch ». Avec un
+// seul essai, le quiz échouait et l'écran retombait sur l'accueil. On réessaie donc pendant ~45 s au total.
+export const RETRY_DELAYS_MS = [1500, 3000, 5000, 8000, 12000, 15000];
+const RETRYABLE_STATUS = new Set([502, 503, 504]);
+
+function isSafeToRetry(options?: RequestInit): boolean {
+  return !options?.method || options.method.toUpperCase() === 'GET';
+}
+
+/**
+ * `safeToRetry` : vrai par défaut pour les GET. Un POST sans effet de bord (calcul du résultat) peut le passer
+ * explicitement ; un paiement, jamais.
+ */
+export async function request<T>(path: string, options?: RequestInit, safeToRetry = isSafeToRetry(options)): Promise<T> {
   // Content-Type só quando há corpo: num GET ele transforma a chamada entre origens em uma
   // requisição "não simples", e o navegador gasta uma ida e volta extra (preflight OPTIONS).
   const headers = options?.body ? { 'Content-Type': 'application/json', ...options.headers } : options?.headers;
-  try {
-    const response = await fetch(`${API_URL}${path}`, { ...options, headers });
+  const delays = safeToRetry ? RETRY_DELAYS_MS : [];
 
-    if (!response.ok) {
-      const message = await response.text();
-      throw new ApiError(formatApiError(message, response.status), response.status);
-    }
+  for (let attempt = 0; ; attempt += 1) {
+    try {
+      const response = await fetch(`${API_URL}${path}`, { ...options, headers });
 
-    return response.json() as Promise<T>;
-  } catch (err) {
-    const isGet = !options?.method || options.method.toUpperCase() === 'GET';
-    if (isGet && retries > 0 && err instanceof TypeError) {
-      await new Promise((resolve) => setTimeout(resolve, 1500));
-      return request<T>(path, options, retries - 1);
+      if (!response.ok) {
+        const message = await response.text();
+        throw new ApiError(formatApiError(message, response.status), response.status);
+      }
+
+      return (await response.json()) as T;
+    } catch (err) {
+      const transient = err instanceof TypeError || (err instanceof ApiError && RETRYABLE_STATUS.has(err.status));
+      if (!transient || attempt >= delays.length) {
+        throw err;
+      }
+      await new Promise((resolve) => setTimeout(resolve, delays[attempt]));
     }
-    throw err;
   }
+}
+
+/**
+ * Message à montrer pour une erreur d'appel : celui du backend quand il en renvoie un, sinon `fallback`.
+ * Une coupure réseau est un TypeError dont le texte dépend du navigateur (« Failed to fetch », « Load failed »,
+ * « NetworkError when attempting to fetch resource. ») et ne dit rien à la personne.
+ */
+export function apiErrorMessage(err: unknown, fallback: string): string {
+  if (err instanceof ApiError && err.message) return err.message;
+  return fallback;
+}
+
+/** Réveille le backend dès l'arrivée sur le site, pour qu'il soit prêt quand la personne lance le quiz. */
+export function wakeBackend(): void {
+  if (typeof fetch !== 'function') return;
+  fetch(`${API_URL}/api/health`).catch(() => {
+    // Rien à faire : c'est seulement un réveil, la vraie requête réessaiera.
+  });
 }
 
 function formatApiError(message: string, status: number): string {
@@ -80,7 +116,7 @@ export function submitResults(
   return request<QuizResult>(`/api/results?lang=${apiLang()}${religionParam}`, {
     method: 'POST',
     body: JSON.stringify({ variant, answers, archetype })
-  });
+  }, true);
 }
 
 // O endpoint é cacheado pelo navegador por uma hora; `rv` acompanha o formato da resposta para quem já abriu
