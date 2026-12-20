@@ -32,7 +32,7 @@
       "representacao_20": "DT",
       "representacao_11": "C",
       "representacao_04": "N",
-      "representacao_03": "CT",
+      "representacao_03": "N",
       "representacao_08": "DT",
       "representacao_12": "N",
       "representacao_17": "C",
@@ -53,7 +53,7 @@
     "personaBrief": "Como corrente centrada na liberdade individual contra coercao estatal, o liberalismo classico tende a rejeitar vigilancia, censura e punicoes excessivas. O uso da forca do Estado deve ser estritamente limitado a proteger direitos, nao a tutelar a vida privada.",
     "answers": {
       "poder_03": "DT",
-      "poder_15": "D",
+      "poder_15": "DT",
       "poder_13": "D",
       "poder_02": "CT",
       "poder_12": "CT",
@@ -64,7 +64,7 @@
       "poder_16": "C",
       "poder_11": "D",
       "poder_06": "CT",
-      "poder_01": "DT",
+      "poder_01": "D",
       "poder_19": "DT",
       "poder_04": "CT",
       "poder_10": "CT",
@@ -77,7 +77,7 @@
   "imigracao": {
     "personaBrief": "Como filosofia universalista dos direitos individuais e da livre circulacao, o liberalismo classico tende a ver a migracao pacifica com simpatia. Ao mesmo tempo, espera adesao basica a normas de convivencia e a instituicoes de uma sociedade livre.",
     "answers": {
-      "imigracao_09": "DT",
+      "imigracao_09": "D",
       "imigracao_10": "CT",
       "imigracao_06": "C",
       "imigracao_19": "DT",
@@ -85,24 +85,24 @@
       "imigracao_15": "N",
       "imigracao_07": "D",
       "imigracao_20": "N",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_13": "C",
-      "imigracao_11": "C",
+      "imigracao_11": "D",
       "imigracao_08": "CT",
       "imigracao_02": "C",
-      "imigracao_18": "C",
+      "imigracao_18": "N",
       "imigracao_05": "C",
-      "imigracao_03": "DT",
-      "imigracao_01": "C",
-      "imigracao_14": "CT",
+      "imigracao_03": "D",
+      "imigracao_01": "D",
+      "imigracao_14": "C",
       "imigracao_16": "C",
-      "imigracao_12": "C"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
     "personaBrief": "Como corrente que prefere comercio, direito e limitacao do poder a aventuras estatais, o liberalismo classico tende a privilegiar diplomacia sobre militarismo. Ainda assim, aceita defesa nacional suficiente para desestimular agressao e proteger uma ordem de paz entre Estados.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "D",
       "diplomacia_08": "C",
       "diplomacia_15": "D",
       "diplomacia_19": "D",
@@ -115,7 +115,7 @@
       "diplomacia_07": "D",
       "diplomacia_06": "CT",
       "diplomacia_14": "CT",
-      "diplomacia_20": "C",
+      "diplomacia_20": "D",
       "diplomacia_16": "CT",
       "diplomacia_01": "C",
       "diplomacia_04": "CT",
@@ -163,9 +163,9 @@
       "economia_17": "DT",
       "economia_12": "C",
       "economia_04": "C",
-      "economia_11": "N",
+      "economia_11": "DT",
       "economia_18": "CT",
-      "economia_15": "D",
+      "economia_15": "DT",
       "economia_20": "CT",
       "economia_01": "DT",
       "economia_10": "C",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "Como defensora de livre mercado e forte limitacao do poder, essa corrente tende a ver planejamento estatal, subsidios e controles como distorcoes. A coordenacao economica deve emergir de precos, contratos e competencia, nao de comandos governamentais.",
     "answers": {
-      "controle_05": "D",
+      "controle_05": "DT",
       "controle_20": "CT",
       "controle_19": "D",
       "controle_14": "C",
@@ -185,17 +185,17 @@
       "controle_04": "CT",
       "controle_02": "CT",
       "controle_17": "DT",
-      "controle_16": "C",
+      "controle_16": "CT",
       "controle_10": "CT",
       "controle_06": "CT",
       "controle_08": "CT",
       "controle_13": "DT",
       "controle_01": "D",
       "controle_11": "D",
-      "controle_03": "D",
+      "controle_03": "DT",
       "controle_15": "D",
       "controle_12": "CT",
-      "controle_18": "C",
+      "controle_18": "CT",
       "controle_09": "DT"
     }
   },
@@ -231,7 +231,7 @@
       "religiao_11": "N",
       "religiao_19": "CT",
       "religiao_03": "CT",
-      "religiao_10": "C",
+      "religiao_10": "D",
       "religiao_13": "C",
       "religiao_12": "D",
       "religiao_15": "C",
@@ -244,7 +244,7 @@
       "religiao_08": "DT",
       "religiao_07": "C",
       "religiao_09": "C",
-      "religiao_17": "D",
+      "religiao_17": "C",
       "religiao_20": "D",
       "religiao_04": "DT"
     }
@@ -260,7 +260,7 @@
       "moral_01": "CT",
       "moral_09": "C",
       "moral_06": "DT",
-      "moral_19": "CT",
+      "moral_19": "C",
       "moral_02": "D",
       "moral_05": "D",
       "moral_17": "C",
@@ -297,6 +297,31 @@
       "tecnologia_02": "DT",
       "tecnologia_14": "C",
       "tecnologia_11": "CT"
+    }
+  },
+  "europa": {
+    "personaBrief": "Favorece livre comércio e mercado único, mas rejeita super-Estado, impostos e dívida comuns.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "N",
+      "europa_03": "D",
+      "europa_04": "N",
+      "europa_05": "DT",
+      "europa_06": "D",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "D",
+      "europa_10": "N",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "DT",
+      "europa_14": "N",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "N",
+      "europa_18": "C",
+      "europa_19": "D",
+      "europa_20": "D"
     }
   }
 }

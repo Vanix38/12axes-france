@@ -60,7 +60,7 @@
       "poder_06": "D",
       "poder_07": "D",
       "poder_08": "D",
-      "poder_09": "C",
+      "poder_09": "D",
       "poder_10": "C",
       "poder_11": "C",
       "poder_12": "D",
@@ -79,7 +79,7 @@
     "answers": {
       "imigracao_01": "C",
       "imigracao_02": "D",
-      "imigracao_03": "D",
+      "imigracao_03": "C",
       "imigracao_04": "D",
       "imigracao_05": "C",
       "imigracao_06": "C",
@@ -87,10 +87,10 @@
       "imigracao_08": "D",
       "imigracao_09": "C",
       "imigracao_10": "D",
-      "imigracao_11": "C",
-      "imigracao_12": "N",
+      "imigracao_11": "D",
+      "imigracao_12": "D",
       "imigracao_13": "C",
-      "imigracao_14": "N",
+      "imigracao_14": "D",
       "imigracao_15": "D",
       "imigracao_16": "D",
       "imigracao_17": "C",
@@ -103,7 +103,7 @@
     "personaBrief": "A república precisa de armas próprias e preparação militar para defender sua liberdade; os Discursos admitem expansão quando a constituição e a virtù cívica a sustentam. Isso não implica defender guerra ou armamento tecnológico em qualquer situação moderna.",
     "answers": {
       "diplomacia_01": "C",
-      "diplomacia_02": "C",
+      "diplomacia_02": "D",
       "diplomacia_03": "C",
       "diplomacia_04": "D",
       "diplomacia_05": "C",
@@ -121,7 +121,7 @@
       "diplomacia_17": "C",
       "diplomacia_18": "D",
       "diplomacia_19": "C",
-      "diplomacia_20": "D"
+      "diplomacia_20": "DT"
     }
   },
   "intervencao": {
@@ -179,7 +179,7 @@
     "answers": {
       "controle_01": "C",
       "controle_02": "D",
-      "controle_03": "D",
+      "controle_03": "N",
       "controle_04": "D",
       "controle_05": "C",
       "controle_06": "D",
@@ -194,7 +194,7 @@
       "controle_15": "N",
       "controle_16": "D",
       "controle_17": "C",
-      "controle_18": "D",
+      "controle_18": "C",
       "controle_19": "C",
       "controle_20": "D"
     }
@@ -229,21 +229,21 @@
     "answers": {
       "religiao_01": "C",
       "religiao_02": "D",
-      "religiao_03": "C",
+      "religiao_03": "D",
       "religiao_04": "D",
-      "religiao_05": "N",
+      "religiao_05": "C",
       "religiao_06": "D",
-      "religiao_07": "C",
+      "religiao_07": "D",
       "religiao_08": "D",
       "religiao_09": "C",
-      "religiao_10": "C",
+      "religiao_10": "D",
       "religiao_11": "D",
       "religiao_12": "D",
       "religiao_13": "N",
       "religiao_14": "N",
       "religiao_15": "D",
       "religiao_16": "D",
-      "religiao_17": "C",
+      "religiao_17": "D",
       "religiao_18": "C",
       "religiao_19": "C",
       "religiao_20": "D"
@@ -305,5 +305,30 @@
     "economia": "C",
     "mundo": "A",
     "tecnologia": "C"
+  },
+  "europa": {
+    "personaBrief": "A república deve contar com suas próprias armas e leis; Maquiavel julga as armas auxiliares inúteis e as ligas confederadas inferiores à liberdade soberana, embora admire a expansão por alianças.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "C",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "D",
+      "europa_06": "C",
+      "europa_07": "DT",
+      "europa_08": "C",
+      "europa_09": "D",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "C",
+      "europa_16": "C",
+      "europa_17": "D",
+      "europa_18": "C",
+      "europa_19": "D",
+      "europa_20": "C"
+    }
   }
 }

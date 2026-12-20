@@ -32,7 +32,7 @@
       "representacao_20": "DT",
       "representacao_11": "CT",
       "representacao_04": "D",
-      "representacao_03": "CT",
+      "representacao_03": "C",
       "representacao_08": "DT",
       "representacao_12": "N",
       "representacao_17": "CT",
@@ -40,7 +40,7 @@
       "representacao_13": "C",
       "representacao_09": "CT",
       "representacao_02": "DT",
-      "representacao_15": "C",
+      "representacao_15": "CT",
       "representacao_19": "CT",
       "representacao_06": "DT",
       "representacao_16": "DT",
@@ -70,14 +70,14 @@
       "poder_10": "D",
       "poder_05": "DT",
       "poder_07": "DT",
-      "poder_09": "C",
+      "poder_09": "DT",
       "poder_08": "C"
     }
   },
   "imigracao": {
     "personaBrief": "Como internacionalismo igualitario com enfase na liberdade de circulacao, o socialismo libertario tende a rejeitar chauvinismo e assimilacao forcada. Ele costuma ver a convivencia multicultural como compativel com comunidades livres e solidarias.",
     "answers": {
-      "imigracao_09": "DT",
+      "imigracao_09": "D",
       "imigracao_10": "CT",
       "imigracao_06": "CT",
       "imigracao_19": "DT",
@@ -85,24 +85,24 @@
       "imigracao_15": "D",
       "imigracao_07": "DT",
       "imigracao_20": "C",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_13": "D",
-      "imigracao_11": "D",
+      "imigracao_11": "DT",
       "imigracao_08": "CT",
       "imigracao_02": "C",
-      "imigracao_18": "CT",
+      "imigracao_18": "C",
       "imigracao_05": "D",
       "imigracao_03": "DT",
-      "imigracao_01": "D",
+      "imigracao_01": "DT",
       "imigracao_14": "CT",
       "imigracao_16": "C",
-      "imigracao_12": "CT"
+      "imigracao_12": "C"
     }
   },
   "diplomacia": {
     "personaBrief": "Por rejeitar o Estado autoritario e o militarismo como instrumentos de emancipacao, o socialismo libertario se inclina fortemente ao pacifismo e ao desarmamento. Ele tende a ver guerras, arsenais e segredos militares como formas de dominacao entre povos e sobre os proprios trabalhadores.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "C",
       "diplomacia_08": "CT",
       "diplomacia_15": "DT",
       "diplomacia_19": "DT",
@@ -115,7 +115,7 @@
       "diplomacia_07": "DT",
       "diplomacia_06": "CT",
       "diplomacia_14": "CT",
-      "diplomacia_20": "C",
+      "diplomacia_20": "CT",
       "diplomacia_16": "CT",
       "diplomacia_01": "DT",
       "diplomacia_04": "CT",
@@ -163,7 +163,7 @@
       "economia_17": "D",
       "economia_12": "N",
       "economia_04": "DT",
-      "economia_11": "C",
+      "economia_11": "CT",
       "economia_18": "DT",
       "economia_15": "CT",
       "economia_20": "DT",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "Embora rejeite burocracias autoritarias, o socialismo libertario nao confia no mercado para organizar sozinho moradia, energia, trabalho e credito. Neste eixo, ele tende a apoiar coordenacao coletiva, regulacao forte do capital e subordinacao das financas ao bem comum, mesmo sem fetiche pelo aparelho estatal classico.",
     "answers": {
-      "controle_05": "CT",
+      "controle_05": "C",
       "controle_20": "D",
       "controle_19": "CT",
       "controle_14": "DT",
@@ -185,17 +185,17 @@
       "controle_04": "DT",
       "controle_02": "DT",
       "controle_17": "C",
-      "controle_16": "DT",
+      "controle_16": "D",
       "controle_10": "N",
       "controle_06": "DT",
       "controle_08": "DT",
       "controle_13": "C",
       "controle_01": "CT",
       "controle_11": "D",
-      "controle_03": "D",
+      "controle_03": "C",
       "controle_15": "C",
       "controle_12": "N",
-      "controle_18": "CT",
+      "controle_18": "D",
       "controle_09": "C"
     }
   },
@@ -231,7 +231,7 @@
       "religiao_11": "C",
       "religiao_19": "CT",
       "religiao_03": "CT",
-      "religiao_10": "D",
+      "religiao_10": "DT",
       "religiao_13": "CT",
       "religiao_12": "DT",
       "religiao_15": "CT",
@@ -244,7 +244,7 @@
       "religiao_08": "DT",
       "religiao_07": "CT",
       "religiao_09": "CT",
-      "religiao_17": "C",
+      "religiao_17": "CT",
       "religiao_20": "DT",
       "religiao_04": "DT"
     }
@@ -268,7 +268,7 @@
       "moral_11": "CT",
       "moral_10": "D",
       "moral_18": "DT",
-      "moral_16": "DT",
+      "moral_16": "D",
       "moral_14": "D",
       "moral_08": "DT",
       "moral_20": "D"
@@ -286,7 +286,7 @@
       "tecnologia_05": "C",
       "tecnologia_04": "D",
       "tecnologia_16": "CT",
-      "tecnologia_07": "DT",
+      "tecnologia_07": "D",
       "tecnologia_08": "CT",
       "tecnologia_03": "D",
       "tecnologia_15": "C",
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "CT",
       "tecnologia_11": "D"
+    }
+  },
+  "europa": {
+    "personaBrief": "Cosmopolita e antinacionalista, mas hostil à construção de um novo super-Estado europeu; quer fronteiras abertas e federação livre dos povos.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "D",
+      "europa_05": "D",
+      "europa_06": "D",
+      "europa_07": "DT",
+      "europa_08": "D",
+      "europa_09": "N",
+      "europa_10": "DT",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "N",
+      "europa_14": "C",
+      "europa_15": "N",
+      "europa_16": "C",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "C",
+      "europa_20": "DT"
     }
   }
 }

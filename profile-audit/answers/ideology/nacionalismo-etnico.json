@@ -1,4 +1,4 @@
-﻿{
+{
   "estrutura": {
     "personaBrief": "Como define a nação por origem comum e unidade orgânica, este perfil tende a ver a fragmentação federativa como ameaça à coesão nacional. Prefere um centro político forte capaz de impor identidade, leis e prioridades uniformes ao país inteiro.",
     "answers": {
@@ -53,7 +53,7 @@
     "personaBrief": "Como enxerga ameaças internas e externas à integridade étnica e nacional, este perfil favorece vigilância, repressão e punição dura. Liberdades civis tendem a ceder quando entram em choque com segurança, disciplina e ordem pública.",
     "answers": {
       "poder_03": "CT",
-      "poder_15": "CT",
+      "poder_15": "C",
       "poder_13": "C",
       "poder_02": "DT",
       "poder_12": "DT",
@@ -70,7 +70,7 @@
       "poder_10": "C",
       "poder_05": "CT",
       "poder_07": "CT",
-      "poder_09": "DT",
+      "poder_09": "C",
       "poder_08": "DT"
     }
   },
@@ -85,14 +85,14 @@
       "imigracao_15": "CT",
       "imigracao_07": "CT",
       "imigracao_20": "DT",
-      "imigracao_17": "C",
+      "imigracao_17": "CT",
       "imigracao_13": "CT",
       "imigracao_11": "CT",
       "imigracao_08": "DT",
       "imigracao_02": "DT",
-      "imigracao_18": "DT",
+      "imigracao_18": "D",
       "imigracao_05": "C",
-      "imigracao_03": "CT",
+      "imigracao_03": "C",
       "imigracao_01": "CT",
       "imigracao_14": "DT",
       "imigracao_16": "D",
@@ -115,7 +115,7 @@
       "diplomacia_07": "C",
       "diplomacia_06": "D",
       "diplomacia_14": "D",
-      "diplomacia_20": "D",
+      "diplomacia_20": "DT",
       "diplomacia_16": "D",
       "diplomacia_01": "CT",
       "diplomacia_04": "D",
@@ -165,7 +165,7 @@
       "economia_04": "DT",
       "economia_11": "D",
       "economia_18": "CT",
-      "economia_15": "D",
+      "economia_15": "C",
       "economia_20": "C",
       "economia_01": "DT",
       "economia_10": "DT",
@@ -184,18 +184,18 @@
       "controle_07": "CT",
       "controle_04": "D",
       "controle_02": "D",
-      "controle_17": "CT",
+      "controle_17": "C",
       "controle_16": "D",
       "controle_10": "C",
       "controle_06": "D",
-      "controle_08": "N",
+      "controle_08": "D",
       "controle_13": "D",
       "controle_01": "CT",
       "controle_11": "CT",
-      "controle_03": "C",
+      "controle_03": "DT",
       "controle_15": "C",
       "controle_12": "D",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "C"
     }
   },
@@ -231,7 +231,7 @@
       "religiao_11": "DT",
       "religiao_19": "D",
       "religiao_03": "D",
-      "religiao_10": "CT",
+      "religiao_10": "N",
       "religiao_13": "D",
       "religiao_12": "CT",
       "religiao_15": "D",
@@ -242,9 +242,9 @@
       "religiao_06": "CT",
       "religiao_16": "C",
       "religiao_08": "C",
-      "religiao_07": "DT",
+      "religiao_07": "D",
       "religiao_09": "D",
-      "religiao_17": "DT",
+      "religiao_17": "D",
       "religiao_20": "CT",
       "religiao_04": "C"
     }
@@ -268,7 +268,7 @@
       "moral_11": "DT",
       "moral_10": "CT",
       "moral_18": "C",
-      "moral_16": "CT",
+      "moral_16": "C",
       "moral_14": "CT",
       "moral_08": "CT",
       "moral_20": "CT"
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "C",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Soberania do povo contra qualquer instância supranacional.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "CT",
+      "europa_03": "DT",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "C",
+      "europa_07": "DT",
+      "europa_08": "CT",
+      "europa_09": "DT",
+      "europa_10": "CT",
+      "europa_11": "DT",
+      "europa_12": "CT",
+      "europa_13": "DT",
+      "europa_14": "C",
+      "europa_15": "DT",
+      "europa_16": "C",
+      "europa_17": "DT",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "CT"
     }
   }
 }

@@ -70,14 +70,14 @@
       "poder_10": "D",
       "poder_05": "N",
       "poder_07": "CT",
-      "poder_09": "N",
+      "poder_09": "CT",
       "poder_08": "DT"
     }
   },
   "imigracao": {
     "personaBrief": "Maistre é ultramontano e cosmopolita de Ancien Régime: savoiardo a serviço do rei da Sardenha, escreveu em francês e viveu anos em São Petersburgo; sua comunidade de referência é a cristandade católica universal sob o Papa, não a nação étnica, então ele não tem posição nacionalista-assimilacionista moderna.",
     "answers": {
-      "imigracao_09": "C",
+      "imigracao_09": "CT",
       "imigracao_10": "D",
       "imigracao_06": "D",
       "imigracao_19": "N",
@@ -85,18 +85,18 @@
       "imigracao_15": "D",
       "imigracao_07": "C",
       "imigracao_20": "D",
-      "imigracao_17": "D",
+      "imigracao_17": "C",
       "imigracao_13": "C",
       "imigracao_11": "C",
       "imigracao_08": "D",
       "imigracao_02": "D",
-      "imigracao_18": "D",
+      "imigracao_18": "DT",
       "imigracao_05": "C",
-      "imigracao_03": "D",
-      "imigracao_01": "C",
+      "imigracao_03": "C",
+      "imigracao_01": "CT",
       "imigracao_14": "D",
       "imigracao_16": "N",
-      "imigracao_12": "N"
+      "imigracao_12": "DT"
     }
   },
   "diplomacia": {
@@ -165,7 +165,7 @@
       "economia_04": "D",
       "economia_11": "DT",
       "economia_18": "CT",
-      "economia_15": "DT",
+      "economia_15": "D",
       "economia_20": "D",
       "economia_01": "DT",
       "economia_10": "D",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "Maistre não escreveu sobre planejamento econômico moderno; sua obra é sobre soberania, providência e autoridade, não sobre Banco Central ou política industrial, então aqui ele reflete apenas o princípio geral de ordem hierárquica e desconfiança do individualismo, sem dirigismo econômico inventado.",
     "answers": {
-      "controle_05": "N",
+      "controle_05": "DT",
       "controle_20": "D",
       "controle_19": "C",
       "controle_14": "N",
@@ -188,11 +188,11 @@
       "controle_16": "D",
       "controle_10": "N",
       "controle_06": "N",
-      "controle_08": "D",
+      "controle_08": "N",
       "controle_13": "DT",
       "controle_01": "D",
       "controle_15": "N",
-      "controle_03": "C",
+      "controle_03": "N",
       "controle_18": "D",
       "controle_12": "D",
       "controle_09": "C",
@@ -280,13 +280,13 @@
       "tecnologia_01": "D",
       "tecnologia_13": "D",
       "tecnologia_19": "D",
-      "tecnologia_12": "N",
+      "tecnologia_12": "C",
       "tecnologia_18": "C",
       "tecnologia_10": "N",
       "tecnologia_05": "N",
       "tecnologia_04": "C",
       "tecnologia_16": "D",
-      "tecnologia_07": "N",
+      "tecnologia_07": "D",
       "tecnologia_08": "C",
       "tecnologia_03": "D",
       "tecnologia_15": "D",
@@ -297,6 +297,31 @@
       "tecnologia_02": "C",
       "tecnologia_14": "D",
       "tecnologia_11": "D"
+    }
+  },
+  "europa": {
+    "personaBrief": "Savoiardo cosmopolita que pensava a Europa como Cristandade sob a autoridade espiritual do papa, rejeita porém qualquer parlamento eleito, soberania popular ou direitos do homem abstratos acima dos soberanos.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "DT",
+      "europa_06": "C",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "DT",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "D",
+      "europa_16": "C",
+      "europa_17": "C",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "CT"
     }
   }
 }

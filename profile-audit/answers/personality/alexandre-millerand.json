@@ -41,7 +41,7 @@
       "representacao_12": "CT",
       "representacao_13": "CT",
       "representacao_14": "DT",
-      "representacao_15": "C",
+      "representacao_15": "D",
       "representacao_16": "CT",
       "representacao_17": "DT",
       "representacao_18": "D",
@@ -52,7 +52,7 @@
   "poder": {
     "personaBrief": "Millerand président conservateur 1920 — eixo poder (GPRF / IIIe République).",
     "answers": {
-      "poder_01": "CT",
+      "poder_01": "C",
       "poder_02": "D",
       "poder_03": "C",
       "poder_04": "C",
@@ -66,7 +66,7 @@
       "poder_12": "C",
       "poder_13": "CT",
       "poder_14": "C",
-      "poder_15": "DT",
+      "poder_15": "C",
       "poder_16": "D",
       "poder_17": "C",
       "poder_18": "D",
@@ -77,7 +77,7 @@
   "imigracao": {
     "personaBrief": "Millerand président conservateur 1920 — eixo imigracao (GPRF / IIIe République).",
     "answers": {
-      "imigracao_01": "DT",
+      "imigracao_01": "C",
       "imigracao_02": "CT",
       "imigracao_03": "C",
       "imigracao_04": "CT",
@@ -87,13 +87,13 @@
       "imigracao_08": "DT",
       "imigracao_09": "C",
       "imigracao_10": "C",
-      "imigracao_11": "DT",
-      "imigracao_12": "C",
+      "imigracao_11": "D",
+      "imigracao_12": "D",
       "imigracao_13": "CT",
-      "imigracao_14": "C",
+      "imigracao_14": "D",
       "imigracao_15": "CT",
       "imigracao_16": "N",
-      "imigracao_17": "CT",
+      "imigracao_17": "C",
       "imigracao_18": "D",
       "imigracao_19": "D",
       "imigracao_20": "DT"
@@ -121,7 +121,7 @@
       "diplomacia_17": "D",
       "diplomacia_18": "C",
       "diplomacia_19": "CT",
-      "diplomacia_20": "C"
+      "diplomacia_20": "D"
     }
   },
   "intervencao": {
@@ -166,7 +166,7 @@
       "economia_12": "CT",
       "economia_13": "N",
       "economia_14": "CT",
-      "economia_15": "CT",
+      "economia_15": "D",
       "economia_16": "C",
       "economia_17": "C",
       "economia_18": "C",
@@ -179,12 +179,12 @@
     "answers": {
       "controle_01": "CT",
       "controle_02": "C",
-      "controle_03": "DT",
+      "controle_03": "D",
       "controle_04": "D",
-      "controle_05": "C",
+      "controle_05": "D",
       "controle_06": "D",
       "controle_07": "C",
-      "controle_08": "DT",
+      "controle_08": "C",
       "controle_09": "DT",
       "controle_10": "C",
       "controle_11": "C",
@@ -192,9 +192,9 @@
       "controle_13": "DT",
       "controle_14": "CT",
       "controle_15": "CT",
-      "controle_16": "CT",
-      "controle_17": "DT",
-      "controle_18": "DT",
+      "controle_16": "C",
+      "controle_17": "D",
+      "controle_18": "D",
       "controle_19": "D",
       "controle_20": "D"
     }
@@ -229,14 +229,14 @@
     "answers": {
       "religiao_01": "D",
       "religiao_02": "C",
-      "religiao_03": "CT",
+      "religiao_03": "C",
       "religiao_04": "DT",
       "religiao_05": "D",
       "religiao_06": "C",
-      "religiao_07": "DT",
+      "religiao_07": "D",
       "religiao_08": "DT",
       "religiao_09": "D",
-      "religiao_10": "D",
+      "religiao_10": "C",
       "religiao_11": "DT",
       "religiao_12": "DT",
       "religiao_13": "D",
@@ -267,7 +267,7 @@
       "moral_13": "DT",
       "moral_14": "CT",
       "moral_15": "D",
-      "moral_16": "CT",
+      "moral_16": "C",
       "moral_17": "DT",
       "moral_18": "CT",
       "moral_19": "D",
@@ -283,7 +283,7 @@
       "tecnologia_04": "C",
       "tecnologia_05": "DT",
       "tecnologia_06": "C",
-      "tecnologia_07": "D",
+      "tecnologia_07": "C",
       "tecnologia_08": "D",
       "tecnologia_09": "C",
       "tecnologia_10": "CT",
@@ -305,5 +305,30 @@
     "economia": "F",
     "mundo": "B",
     "tecnologia": "D"
+  },
+  "europa": {
+    "personaBrief": "Executor intransigente do Tratado de Versalhes e da ocupação do Ruhr, nacionalista que só concebe a Europa como alianças sob soberania francesa.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "CT",
+      "europa_05": "D",
+      "europa_06": "D",
+      "europa_07": "D",
+      "europa_08": "CT",
+      "europa_09": "D",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "D",
+      "europa_15": "C",
+      "europa_16": "C",
+      "europa_17": "D",
+      "europa_18": "C",
+      "europa_19": "D",
+      "europa_20": "C"
+    }
   }
 }

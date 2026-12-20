@@ -32,7 +32,7 @@
       "representacao_20": "DT",
       "representacao_11": "CT",
       "representacao_04": "D",
-      "representacao_03": "CT",
+      "representacao_03": "C",
       "representacao_08": "DT",
       "representacao_12": "C",
       "representacao_17": "CT",
@@ -40,7 +40,7 @@
       "representacao_13": "C",
       "representacao_09": "CT",
       "representacao_02": "DT",
-      "representacao_15": "C",
+      "representacao_15": "CT",
       "representacao_19": "CT",
       "representacao_06": "DT",
       "representacao_16": "DT",
@@ -70,14 +70,14 @@
       "poder_10": "C",
       "poder_05": "DT",
       "poder_07": "DT",
-      "poder_09": "D",
+      "poder_09": "DT",
       "poder_08": "C"
     }
   },
   "imigracao": {
     "personaBrief": "O anarco-naturalismo nao ve culturas como blocos a serem policiados por fronteiras rigidas e tende a valorizar convivencia voluntaria, mistura e hospitalidade. Ao mesmo tempo, sua defesa de comunidades organicas nao implica nacionalismo coercitivo nem assimilacao forcada.",
     "answers": {
-      "imigracao_09": "DT",
+      "imigracao_09": "D",
       "imigracao_10": "CT",
       "imigracao_06": "CT",
       "imigracao_19": "DT",
@@ -85,24 +85,24 @@
       "imigracao_15": "D",
       "imigracao_07": "DT",
       "imigracao_20": "C",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_13": "D",
-      "imigracao_11": "D",
+      "imigracao_11": "DT",
       "imigracao_08": "CT",
       "imigracao_02": "C",
-      "imigracao_18": "CT",
+      "imigracao_18": "C",
       "imigracao_05": "DT",
       "imigracao_03": "DT",
-      "imigracao_01": "D",
+      "imigracao_01": "DT",
       "imigracao_14": "CT",
       "imigracao_16": "C",
-      "imigracao_12": "CT"
+      "imigracao_12": "C"
     }
   },
   "diplomacia": {
     "personaBrief": "Essa corrente costuma associar militarismo, industria armamentista e logica de guerra a formas extremas de dominacao artificial sobre a vida. Por isso, privilegia pacifismo, desarmamento e solucao negociada de conflitos acima da forca estatal.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "C",
       "diplomacia_08": "CT",
       "diplomacia_15": "DT",
       "diplomacia_19": "DT",
@@ -115,7 +115,7 @@
       "diplomacia_07": "DT",
       "diplomacia_06": "CT",
       "diplomacia_14": "CT",
-      "diplomacia_20": "C",
+      "diplomacia_20": "CT",
       "diplomacia_16": "CT",
       "diplomacia_01": "DT",
       "diplomacia_04": "CT",
@@ -163,9 +163,9 @@
       "economia_17": "D",
       "economia_12": "C",
       "economia_04": "DT",
-      "economia_11": "CT",
+      "economia_11": "C",
       "economia_18": "DT",
-      "economia_15": "CT",
+      "economia_15": "C",
       "economia_20": "D",
       "economia_01": "C",
       "economia_10": "C",
@@ -177,14 +177,14 @@
   "controle": {
     "personaBrief": "Embora rejeite o livre mercado e a dominacao do capital, essa corrente tambem rejeita a maquina estatal centralizada que costuma executar o planejamento economico moderno. Seu impulso e por coordenacao comunitaria, desfinanceirizacao e reducao do poder de bancos e grandes empresas.",
     "answers": {
-      "controle_05": "D",
+      "controle_05": "C",
       "controle_20": "DT",
       "controle_19": "C",
       "controle_14": "D",
       "controle_07": "DT",
       "controle_04": "DT",
       "controle_02": "DT",
-      "controle_17": "DT",
+      "controle_17": "C",
       "controle_16": "D",
       "controle_10": "C",
       "controle_06": "D",
@@ -192,10 +192,10 @@
       "controle_13": "DT",
       "controle_01": "D",
       "controle_11": "DT",
-      "controle_03": "DT",
+      "controle_03": "C",
       "controle_15": "D",
       "controle_12": "CT",
-      "controle_18": "CT",
+      "controle_18": "D",
       "controle_09": "DT"
     }
   },
@@ -231,7 +231,7 @@
       "religiao_11": "C",
       "religiao_19": "CT",
       "religiao_03": "CT",
-      "religiao_10": "D",
+      "religiao_10": "DT",
       "religiao_13": "CT",
       "religiao_12": "DT",
       "religiao_15": "CT",
@@ -244,7 +244,7 @@
       "religiao_08": "DT",
       "religiao_07": "CT",
       "religiao_09": "CT",
-      "religiao_17": "C",
+      "religiao_17": "CT",
       "religiao_20": "DT",
       "religiao_04": "DT"
     }
@@ -260,7 +260,7 @@
       "moral_01": "CT",
       "moral_09": "C",
       "moral_06": "DT",
-      "moral_19": "CT",
+      "moral_19": "C",
       "moral_02": "DT",
       "moral_05": "C",
       "moral_17": "CT",
@@ -268,7 +268,7 @@
       "moral_11": "CT",
       "moral_10": "D",
       "moral_18": "DT",
-      "moral_16": "DT",
+      "moral_16": "N",
       "moral_14": "D",
       "moral_08": "D",
       "moral_20": "D"
@@ -297,6 +297,31 @@
       "tecnologia_02": "CT",
       "tecnologia_14": "CT",
       "tecnologia_11": "DT"
+    }
+  },
+  "europa": {
+    "personaBrief": "Hostil a grandes estruturas burocráticas e a nacionalismos, prefere pequenas comunidades livres sem fronteiras.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "D",
+      "europa_05": "D",
+      "europa_06": "D",
+      "europa_07": "DT",
+      "europa_08": "DT",
+      "europa_09": "C",
+      "europa_10": "DT",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "D",
+      "europa_16": "C",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "C",
+      "europa_20": "DT"
     }
   }
 }

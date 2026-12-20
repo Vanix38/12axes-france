@@ -32,7 +32,7 @@
       "representacao_20": "DT",
       "representacao_11": "C",
       "representacao_04": "C",
-      "representacao_03": "CT",
+      "representacao_03": "C",
       "representacao_08": "DT",
       "representacao_12": "N",
       "representacao_17": "C",
@@ -70,7 +70,7 @@
       "poder_10": "D",
       "poder_05": "DT",
       "poder_07": "DT",
-      "poder_09": "C",
+      "poder_09": "DT",
       "poder_08": "C"
     }
   },
@@ -87,13 +87,13 @@
       "imigracao_20": "C",
       "imigracao_17": "DT",
       "imigracao_13": "D",
-      "imigracao_11": "D",
+      "imigracao_11": "DT",
       "imigracao_08": "CT",
       "imigracao_02": "C",
-      "imigracao_18": "C",
+      "imigracao_18": "D",
       "imigracao_05": "D",
       "imigracao_03": "DT",
-      "imigracao_01": "D",
+      "imigracao_01": "DT",
       "imigracao_14": "CT",
       "imigracao_16": "C",
       "imigracao_12": "C"
@@ -102,7 +102,7 @@
   "diplomacia": {
     "personaBrief": "Seu pensamento é pouco compatível com militarismo, patriotismo disciplinador e legitimação da violência estatal. Isso o aproxima de respostas pacifistas, pró-diplomacia e desconfiadas de arsenais e segredos militares.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "D",
       "diplomacia_08": "C",
       "diplomacia_15": "D",
       "diplomacia_19": "DT",
@@ -177,14 +177,14 @@
   "controle": {
     "personaBrief": "Foucault criticava tanto o mercado como produtor de desigualdades quanto as técnicas de governo que administram populações. Aqui isso sugere apoio a coordenação econômica e proteção social, mas cautela com instrumentos tecnocráticos e disciplinadores excessivos.",
     "answers": {
-      "controle_05": "CT",
+      "controle_05": "C",
       "controle_20": "D",
       "controle_19": "CT",
       "controle_14": "DT",
       "controle_07": "C",
-      "controle_04": "DT",
+      "controle_04": "D",
       "controle_02": "DT",
-      "controle_17": "D",
+      "controle_17": "C",
       "controle_16": "D",
       "controle_10": "C",
       "controle_06": "DT",
@@ -192,10 +192,10 @@
       "controle_13": "D",
       "controle_01": "C",
       "controle_11": "D",
-      "controle_03": "N",
+      "controle_03": "C",
       "controle_15": "C",
       "controle_12": "C",
-      "controle_18": "DT",
+      "controle_18": "C",
       "controle_09": "D"
     }
   },
@@ -231,7 +231,7 @@
       "religiao_11": "C",
       "religiao_19": "CT",
       "religiao_03": "CT",
-      "religiao_10": "D",
+      "religiao_10": "DT",
       "religiao_13": "C",
       "religiao_12": "DT",
       "religiao_15": "C",
@@ -242,7 +242,7 @@
       "religiao_06": "D",
       "religiao_16": "DT",
       "religiao_08": "DT",
-      "religiao_07": "CT",
+      "religiao_07": "C",
       "religiao_09": "C",
       "religiao_17": "C",
       "religiao_20": "DT",
@@ -268,7 +268,7 @@
       "moral_11": "CT",
       "moral_10": "DT",
       "moral_18": "DT",
-      "moral_16": "DT",
+      "moral_16": "D",
       "moral_14": "D",
       "moral_08": "DT",
       "moral_20": "D"
@@ -286,7 +286,7 @@
       "tecnologia_05": "N",
       "tecnologia_04": "D",
       "tecnologia_16": "C",
-      "tecnologia_07": "DT",
+      "tecnologia_07": "D",
       "tecnologia_08": "CT",
       "tecnologia_03": "D",
       "tecnologia_15": "N",
@@ -297,6 +297,31 @@
       "tecnologia_02": "D",
       "tecnologia_14": "CT",
       "tecnologia_11": "D"
+    }
+  },
+  "europa": {
+    "personaBrief": "Crítico da soberania estatal e defensor de uma 'cidadania internacional' dos governados, Foucault inclinaria a uma Europa pós-nacional, sem deixar de denunciar o poder tecnocrático.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "D",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "C",
+      "europa_06": "D",
+      "europa_07": "D",
+      "europa_08": "D",
+      "europa_09": "C",
+      "europa_10": "DT",
+      "europa_11": "C",
+      "europa_12": "C",
+      "europa_13": "C",
+      "europa_14": "C",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "C",
+      "europa_20": "DT"
     }
   }
 }

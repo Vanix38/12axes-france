@@ -53,7 +53,7 @@
     "personaBrief": "A descricao do perfil supoe um Estado capaz de vigiar, corrigir e punir para manter igualdade imposta e disciplina social, especialmente contra desvios vistos como dissolventes da comunidade. Liberdades civis e esferas privadas independentes tenderiam a ceder diante de ordem coletiva, censura e coercao politica.",
     "answers": {
       "poder_03": "C",
-      "poder_15": "C",
+      "poder_15": "CT",
       "poder_13": "CT",
       "poder_02": "DT",
       "poder_12": "D",
@@ -64,7 +64,7 @@
       "poder_16": "DT",
       "poder_11": "CT",
       "poder_06": "D",
-      "poder_01": "C",
+      "poder_01": "CT",
       "poder_19": "CT",
       "poder_04": "DT",
       "poder_10": "DT",
@@ -77,7 +77,7 @@
   "imigracao": {
     "personaBrief": "O comunismo agrario nao precisa de xenofobia biologica, mas tende a desconfiar de cosmopolitismo urbano, fronteiras abertas e pluralismos culturais que enfraquecam a integracao a uma vida comunal disciplinada. Isso puxa o perfil para assimilacao forte e ceticismo com multiculturalismo expansivo.",
     "answers": {
-      "imigracao_09": "N",
+      "imigracao_09": "CT",
       "imigracao_10": "C",
       "imigracao_06": "D",
       "imigracao_19": "C",
@@ -85,18 +85,18 @@
       "imigracao_15": "C",
       "imigracao_07": "C",
       "imigracao_20": "DT",
-      "imigracao_17": "D",
+      "imigracao_17": "CT",
       "imigracao_13": "C",
       "imigracao_11": "C",
       "imigracao_08": "D",
       "imigracao_02": "D",
-      "imigracao_18": "DT",
+      "imigracao_18": "D",
       "imigracao_05": "D",
-      "imigracao_03": "C",
+      "imigracao_03": "CT",
       "imigracao_01": "CT",
-      "imigracao_14": "CT",
+      "imigracao_14": "DT",
       "imigracao_16": "D",
-      "imigracao_12": "N"
+      "imigracao_12": "DT"
     }
   },
   "diplomacia": {
@@ -163,9 +163,9 @@
       "economia_17": "C",
       "economia_12": "D",
       "economia_04": "DT",
-      "economia_11": "D",
+      "economia_11": "CT",
       "economia_18": "DT",
-      "economia_15": "CT",
+      "economia_15": "N",
       "economia_20": "DT",
       "economia_01": "CT",
       "economia_10": "DT",
@@ -192,7 +192,7 @@
       "controle_13": "CT",
       "controle_01": "CT",
       "controle_11": "D",
-      "controle_03": "CT",
+      "controle_03": "C",
       "controle_15": "C",
       "controle_12": "DT",
       "controle_18": "DT",
@@ -231,7 +231,7 @@
       "religiao_11": "C",
       "religiao_19": "CT",
       "religiao_03": "CT",
-      "religiao_10": "D",
+      "religiao_10": "DT",
       "religiao_13": "C",
       "religiao_12": "DT",
       "religiao_15": "C",
@@ -244,7 +244,7 @@
       "religiao_08": "DT",
       "religiao_07": "CT",
       "religiao_09": "CT",
-      "religiao_17": "C",
+      "religiao_17": "CT",
       "religiao_20": "D",
       "religiao_04": "DT"
     }
@@ -297,6 +297,31 @@
       "tecnologia_02": "CT",
       "tecnologia_14": "CT",
       "tecnologia_11": "DT"
+    }
+  },
+  "europa": {
+    "personaBrief": "Autárquico e ultrassoberanista, rejeita qualquer integração supranacional, moeda comum ou tribunal externo que limite a revolução nacional.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "CT",
+      "europa_03": "DT",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "CT",
+      "europa_07": "DT",
+      "europa_08": "C",
+      "europa_09": "DT",
+      "europa_10": "CT",
+      "europa_11": "DT",
+      "europa_12": "CT",
+      "europa_13": "DT",
+      "europa_14": "CT",
+      "europa_15": "D",
+      "europa_16": "CT",
+      "europa_17": "DT",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "CT"
     }
   }
 }

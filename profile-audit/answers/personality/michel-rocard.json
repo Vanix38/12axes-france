@@ -53,7 +53,7 @@
     "personaBrief": "Socialiste autogestionnaire Rocard PSU 1969 — eixo poder (1969).",
     "answers": {
       "poder_03": "DT",
-      "poder_15": "D",
+      "poder_15": "DT",
       "poder_13": "D",
       "poder_02": "C",
       "poder_12": "C",
@@ -64,7 +64,7 @@
       "poder_16": "C",
       "poder_11": "D",
       "poder_06": "CT",
-      "poder_01": "D",
+      "poder_01": "DT",
       "poder_19": "DT",
       "poder_04": "CT",
       "poder_10": "CT",
@@ -77,7 +77,7 @@
   "imigracao": {
     "personaBrief": "Socialiste autogestionnaire Rocard PSU 1969 — eixo imigracao (1969).",
     "answers": {
-      "imigracao_09": "DT",
+      "imigracao_09": "D",
       "imigracao_10": "CT",
       "imigracao_06": "CT",
       "imigracao_19": "CT",
@@ -85,16 +85,16 @@
       "imigracao_15": "C",
       "imigracao_07": "CT",
       "imigracao_20": "C",
-      "imigracao_17": "C",
+      "imigracao_17": "D",
       "imigracao_13": "C",
-      "imigracao_11": "CT",
+      "imigracao_11": "DT",
       "imigracao_08": "CT",
       "imigracao_02": "CT",
-      "imigracao_18": "CT",
+      "imigracao_18": "C",
       "imigracao_05": "C",
-      "imigracao_03": "DT",
-      "imigracao_01": "C",
-      "imigracao_14": "DT",
+      "imigracao_03": "D",
+      "imigracao_01": "D",
+      "imigracao_14": "C",
       "imigracao_16": "CT",
       "imigracao_12": "C"
     }
@@ -102,7 +102,7 @@
   "diplomacia": {
     "personaBrief": "Socialiste autogestionnaire Rocard PSU 1969 — eixo diplomacia (1969).",
     "answers": {
-      "diplomacia_02": "DT",
+      "diplomacia_02": "D",
       "diplomacia_08": "D",
       "diplomacia_15": "DT",
       "diplomacia_19": "D",
@@ -163,9 +163,9 @@
       "economia_17": "C",
       "economia_12": "D",
       "economia_04": "D",
-      "economia_11": "N",
+      "economia_11": "CT",
       "economia_18": "N",
-      "economia_15": "C",
+      "economia_15": "CT",
       "economia_20": "D",
       "economia_01": "CT",
       "economia_10": "DT",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "Socialiste autogestionnaire Rocard PSU 1969 — eixo controle (1969).",
     "answers": {
-      "controle_05": "D",
+      "controle_05": "CT",
       "controle_20": "D",
       "controle_19": "DT",
       "controle_14": "DT",
@@ -188,14 +188,14 @@
       "controle_16": "D",
       "controle_10": "D",
       "controle_06": "CT",
-      "controle_08": "CT",
+      "controle_08": "DT",
       "controle_13": "N",
       "controle_01": "DT",
       "controle_11": "C",
       "controle_03": "CT",
       "controle_15": "CT",
       "controle_12": "D",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "CT"
     }
   },
@@ -231,20 +231,20 @@
       "religiao_11": "CT",
       "religiao_19": "DT",
       "religiao_03": "CT",
-      "religiao_10": "CT",
+      "religiao_10": "D",
       "religiao_13": "C",
       "religiao_12": "D",
       "religiao_15": "C",
       "religiao_18": "DT",
-      "religiao_05": "CT",
+      "religiao_05": "C",
       "religiao_01": "DT",
       "religiao_14": "D",
       "religiao_06": "DT",
       "religiao_16": "DT",
       "religiao_08": "DT",
-      "religiao_07": "DT",
+      "religiao_07": "C",
       "religiao_09": "CT",
-      "religiao_17": "DT",
+      "religiao_17": "C",
       "religiao_20": "DT",
       "religiao_04": "DT"
     }
@@ -268,7 +268,7 @@
       "moral_11": "D",
       "moral_10": "CT",
       "moral_18": "C",
-      "moral_16": "D",
+      "moral_16": "C",
       "moral_14": "N",
       "moral_08": "CT",
       "moral_20": "D"
@@ -305,5 +305,30 @@
     "economia": "B",
     "mundo": "E",
     "tecnologia": "A"
+  },
+  "europa": {
+    "personaBrief": "Internacionalista, o PSU criticava a 'Europa dos trustes e dos tecnocratas' mas preferia uma Europa socialista e democrática ao soberanismo nacional, recusando a força de dissuasão.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "D",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "C",
+      "europa_06": "D",
+      "europa_07": "D",
+      "europa_08": "DT",
+      "europa_09": "C",
+      "europa_10": "D",
+      "europa_11": "C",
+      "europa_12": "C",
+      "europa_13": "C",
+      "europa_14": "C",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "C",
+      "europa_20": "DT"
+    }
   }
 }

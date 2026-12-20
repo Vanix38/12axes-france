@@ -32,7 +32,7 @@
       "representacao_20": "DT",
       "representacao_11": "CT",
       "representacao_04": "D",
-      "representacao_03": "CT",
+      "representacao_03": "C",
       "representacao_08": "DT",
       "representacao_12": "C",
       "representacao_17": "CT",
@@ -70,7 +70,7 @@
       "poder_10": "C",
       "poder_05": "DT",
       "poder_07": "DT",
-      "poder_09": "D",
+      "poder_09": "DT",
       "poder_08": "C"
     }
   },
@@ -90,19 +90,19 @@
       "imigracao_11": "DT",
       "imigracao_08": "CT",
       "imigracao_02": "C",
-      "imigracao_18": "CT",
+      "imigracao_18": "D",
       "imigracao_05": "D",
       "imigracao_03": "DT",
-      "imigracao_01": "D",
+      "imigracao_01": "DT",
       "imigracao_14": "CT",
       "imigracao_16": "CT",
-      "imigracao_12": "CT"
+      "imigracao_12": "C"
     }
   },
   "diplomacia": {
     "personaBrief": "Por desconfiar de militarismo, hierarquia armada e lógica de inimigo permanente, essa tradição tende a preferir resolução diplomática e desarmamento. A defesa é de cooperação e freios à guerra, não de projeção militar de poder.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "C",
       "diplomacia_08": "CT",
       "diplomacia_15": "DT",
       "diplomacia_19": "DT",
@@ -115,7 +115,7 @@
       "diplomacia_07": "DT",
       "diplomacia_06": "CT",
       "diplomacia_14": "CT",
-      "diplomacia_20": "C",
+      "diplomacia_20": "CT",
       "diplomacia_16": "CT",
       "diplomacia_01": "D",
       "diplomacia_04": "CT",
@@ -163,7 +163,7 @@
       "economia_17": "C",
       "economia_12": "C",
       "economia_04": "DT",
-      "economia_11": "CT",
+      "economia_11": "C",
       "economia_18": "DT",
       "economia_15": "CT",
       "economia_20": "DT",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "Neste eixo, a tradição social-libertária costuma preferir coordenação econômica coletiva, limites ao poder do capital e garantias sociais, ainda que nem sempre confie no Estado central como agente ideal. O critério decisivo é maior direção social da economia do que submissão ao mercado.",
     "answers": {
-      "controle_05": "CT",
+      "controle_05": "C",
       "controle_20": "D",
       "controle_19": "CT",
       "controle_14": "DT",
@@ -185,17 +185,17 @@
       "controle_04": "DT",
       "controle_02": "DT",
       "controle_17": "C",
-      "controle_16": "D",
+      "controle_16": "DT",
       "controle_10": "C",
       "controle_06": "D",
-      "controle_08": "D",
+      "controle_08": "DT",
       "controle_13": "C",
       "controle_01": "CT",
       "controle_11": "D",
       "controle_03": "C",
       "controle_15": "CT",
       "controle_12": "C",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "C"
     }
   },
@@ -231,7 +231,7 @@
       "religiao_11": "C",
       "religiao_19": "CT",
       "religiao_03": "CT",
-      "religiao_10": "D",
+      "religiao_10": "DT",
       "religiao_13": "C",
       "religiao_12": "DT",
       "religiao_15": "CT",
@@ -244,7 +244,7 @@
       "religiao_08": "DT",
       "religiao_07": "CT",
       "religiao_09": "C",
-      "religiao_17": "C",
+      "religiao_17": "CT",
       "religiao_20": "DT",
       "religiao_04": "DT"
     }
@@ -268,7 +268,7 @@
       "moral_11": "CT",
       "moral_10": "D",
       "moral_18": "DT",
-      "moral_16": "DT",
+      "moral_16": "D",
       "moral_14": "D",
       "moral_08": "D",
       "moral_20": "D"
@@ -297,6 +297,31 @@
       "tecnologia_02": "DT",
       "tecnologia_14": "CT",
       "tecnologia_11": "C"
+    }
+  },
+  "europa": {
+    "personaBrief": "Rejeita tanto o super-Estado europeu quanto o nacionalismo: cosmopolita e a favor da livre circulação, mas hostil a exércitos, tecnocracias e fronteiras.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "D",
+      "europa_05": "D",
+      "europa_06": "D",
+      "europa_07": "DT",
+      "europa_08": "D",
+      "europa_09": "C",
+      "europa_10": "DT",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "C",
+      "europa_20": "DT"
     }
   }
 }

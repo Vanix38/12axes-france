@@ -330,7 +330,7 @@
     "vector": null,
     "countryId": "eua-washington-dc",
     "personalityId": "irving-kristol",
-    "religions": []
+    "religions": ["protestant", "catholic", "judaism"]
   },
   {
     "id": "monarquismo-absoluto",
@@ -480,7 +480,7 @@
     "vector": null,
     "countryId": "prussia",
     "personalityId": "frederico-ii-da-prussia",
-    "religions": []
+    "religions": ["protestant", "catholic"]
   },
   {
     "id": "corporativismo",
@@ -543,7 +543,7 @@
     "vector": null,
     "countryId": "polonia",
     "personalityId": "roman-dmowski",
-    "religions": []
+    "religions": ["catholic", "protestant", "orthodox"]
   },
   {
     "id": "bioconservadorismo",
@@ -554,7 +554,7 @@
     "vector": null,
     "countryId": "japao",
     "personalityId": "leon-kass",
-    "religions": []
+    "religions": ["catholic", "protestant", "orthodox"]
   },
   {
     "id": "tecnocracia-de-direita",
@@ -641,7 +641,7 @@
     "vector": null,
     "countryId": "alemanha",
     "personalityId": "ludwig-erhard",
-    "religions": []
+    "religions": ["protestant"]
   },
   {
     "id": "distributismo",
@@ -679,7 +679,7 @@
     "vector": null,
     "countryId": "japao",
     "personalityId": "michael-sandel",
-    "religions": []
+    "religions": ["catholic", "protestant", "judaism"]
   },
   {
     "id": "liberalismo",
@@ -1330,7 +1330,7 @@
     "vector": null,
     "countryId": "liechtenstein",
     "personalityId": "hoppe",
-    "religions": []
+    "religions": ["catholic"]
   },
   {
     "id": "monarquismo-federalista",
@@ -1779,7 +1779,7 @@
     "vector": null,
     "countryId": "austria",
     "personalityId": "benjamin-disraeli",
-    "religions": []
+    "religions": ["catholic", "protestant"]
   },
   {
     "id": "nacional-liberalismo",
@@ -2470,7 +2470,7 @@
     "phrase": "Quero uma nação mobilizada por um líder plebiscitário acima dos partidos, modernizando o Estado e dirigindo setores estratégicos com autoridade.",
     "countryId": "imperio-napoleonico",
     "personalityId": "napoleao-bonaparte",
-    "religions": []
+    "religions": ["catholic"]
   },
   {
     "id": "quilombismo",

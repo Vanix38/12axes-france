@@ -6,7 +6,7 @@ name: Luta Operária (LO)
 category: Partido
 país associado (contexto): França
 historical: false
-description: Trotquismo ortodoxo francês fundado por Pierre Lambert, defende revolução operária, partido de vanguarda, oposição a reformismos sindicais e eleitorais, internacionalismo revolucionário e laicidade combativa.
+description: Organização trotskista francesa nascida do grupo de David Korner (Barta) e reconstituída em 1956 por Robert Barcia (Hardy), defende revolução operária, partido de vanguarda, oposição a reformismos sindicais e eleitorais, internacionalismo revolucionário e laicidade combativa.
 
 FATO PÚBLICO E CALIBRAÇÃO (contexto, nunca alvo numérico):
 Pratique : candidaturas presidenciais regulares, jornal Lutte ouvrière, combate ao imperialismo francês e à UE capitalista, recusa de ministérios, apoio a greves e autodefesa operária; ideias : marxismo-leninista trotskista, estatização revolucionária, oposição ao stalinismo. Vizinhos : NPA, LFI, PCF ; diferencia-se pelo trotskismo lambertista e pelo boicote à esquerda governamental.

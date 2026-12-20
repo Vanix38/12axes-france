@@ -64,20 +64,20 @@
       "poder_16": "C",
       "poder_11": "D",
       "poder_06": "C",
-      "poder_01": "D",
+      "poder_01": "DT",
       "poder_19": "DT",
       "poder_04": "CT",
       "poder_10": "DT",
       "poder_05": "D",
       "poder_07": "D",
-      "poder_09": "CT",
+      "poder_09": "DT",
       "poder_08": "D"
     }
   },
   "imigracao": {
     "personaBrief": "Hospitalité républicaine et laïque : accueil des étrangers, diversité respectée, intégration par la langue et les droits communs, loin de l’identité fermée ou de l’assimilation forcée.",
     "answers": {
-      "imigracao_09": "DT",
+      "imigracao_09": "D",
       "imigracao_10": "CT",
       "imigracao_06": "CT",
       "imigracao_19": "D",
@@ -87,13 +87,13 @@
       "imigracao_20": "C",
       "imigracao_17": "D",
       "imigracao_13": "C",
-      "imigracao_11": "C",
+      "imigracao_11": "DT",
       "imigracao_08": "CT",
       "imigracao_02": "C",
       "imigracao_18": "C",
       "imigracao_05": "D",
       "imigracao_03": "DT",
-      "imigracao_01": "C",
+      "imigracao_01": "DT",
       "imigracao_14": "CT",
       "imigracao_16": "C",
       "imigracao_12": "C"
@@ -102,7 +102,7 @@
   "diplomacia": {
     "personaBrief": "Candidature pacifiste de 1995 : priorité à la négociation, baisse des dépenses militaires, justice internationale et désarmement ; opposition aux guerres préventives et à la course aux armements.",
     "answers": {
-      "diplomacia_02": "CT",
+      "diplomacia_02": "D",
       "diplomacia_08": "CT",
       "diplomacia_15": "DT",
       "diplomacia_19": "DT",
@@ -163,9 +163,9 @@
       "economia_17": "C",
       "economia_12": "D",
       "economia_04": "DT",
-      "economia_11": "N",
+      "economia_11": "CT",
       "economia_18": "D",
-      "economia_15": "C",
+      "economia_15": "CT",
       "economia_20": "DT",
       "economia_01": "DT",
       "economia_10": "DT",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "État régulateur pour la transition écologique : impôts progressifs, salaire minimum légal, planification énergétique et climatique, sans libéralisme dérégulé ni économie entièrement planifiée.",
     "answers": {
-      "controle_05": "C",
+      "controle_05": "CT",
       "controle_20": "DT",
       "controle_19": "CT",
       "controle_14": "DT",
@@ -188,14 +188,14 @@
       "controle_16": "D",
       "controle_10": "D",
       "controle_06": "DT",
-      "controle_08": "C",
+      "controle_08": "DT",
       "controle_13": "D",
       "controle_01": "CT",
       "controle_11": "C",
-      "controle_03": "C",
+      "controle_03": "CT",
       "controle_15": "C",
       "controle_12": "D",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "CT"
     }
   },
@@ -242,9 +242,9 @@
       "religiao_06": "DT",
       "religiao_16": "DT",
       "religiao_08": "CT",
-      "religiao_07": "CT",
+      "religiao_07": "C",
       "religiao_09": "CT",
-      "religiao_17": "CT",
+      "religiao_17": "C",
       "religiao_20": "DT",
       "religiao_04": "DT"
     }
@@ -260,7 +260,7 @@
       "moral_01": "C",
       "moral_09": "C",
       "moral_06": "DT",
-      "moral_19": "C",
+      "moral_19": "CT",
       "moral_02": "DT",
       "moral_05": "D",
       "moral_17": "D",
@@ -268,7 +268,7 @@
       "moral_11": "D",
       "moral_10": "DT",
       "moral_18": "DT",
-      "moral_16": "DT",
+      "moral_16": "D",
       "moral_14": "D",
       "moral_08": "C",
       "moral_20": "D"
@@ -305,5 +305,30 @@
     "economia": "B",
     "mundo": "E",
     "tecnologia": "B"
+  },
+  "europa": {
+    "personaBrief": "Federalista europeia (votou sim ao TCE), quer uma Europa parlamentar, solidária e com recursos próprios.",
+    "answers": {
+      "europa_01": "CT",
+      "europa_02": "DT",
+      "europa_03": "CT",
+      "europa_04": "DT",
+      "europa_05": "CT",
+      "europa_06": "DT",
+      "europa_07": "C",
+      "europa_08": "D",
+      "europa_09": "CT",
+      "europa_10": "DT",
+      "europa_11": "C",
+      "europa_12": "D",
+      "europa_13": "CT",
+      "europa_14": "D",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "CT",
+      "europa_18": "DT",
+      "europa_19": "CT",
+      "europa_20": "DT"
+    }
   }
 }

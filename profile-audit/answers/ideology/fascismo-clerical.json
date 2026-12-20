@@ -40,7 +40,7 @@
       "representacao_13": "DT",
       "representacao_09": "D",
       "representacao_02": "CT",
-      "representacao_15": "D",
+      "representacao_15": "DT",
       "representacao_19": "DT",
       "representacao_06": "CT",
       "representacao_16": "D",
@@ -70,7 +70,7 @@
       "poder_10": "D",
       "poder_05": "C",
       "poder_07": "CT",
-      "poder_09": "C",
+      "poder_09": "CT",
       "poder_08": "DT"
     }
   },
@@ -90,7 +90,7 @@
       "imigracao_11": "CT",
       "imigracao_08": "DT",
       "imigracao_02": "DT",
-      "imigracao_18": "DT",
+      "imigracao_18": "D",
       "imigracao_05": "CT",
       "imigracao_03": "CT",
       "imigracao_01": "CT",
@@ -102,7 +102,7 @@
   "diplomacia": {
     "personaBrief": "Movimentos militarizados aliados do Eixo que participaram da guerra contra a URSS e cultuavam o martírio e a milícia; desprezam pacifismo e tribunais internacionais.",
     "answers": {
-      "diplomacia_02": "DT",
+      "diplomacia_02": "D",
       "diplomacia_08": "DT",
       "diplomacia_15": "C",
       "diplomacia_19": "CT",
@@ -163,9 +163,9 @@
       "economia_17": "C",
       "economia_12": "N",
       "economia_04": "D",
-      "economia_11": "C",
+      "economia_11": "D",
       "economia_18": "D",
-      "economia_15": "C",
+      "economia_15": "D",
       "economia_20": "D",
       "economia_01": "C",
       "economia_10": "DT",
@@ -177,12 +177,12 @@
   "controle": {
     "personaBrief": "Estado corporativo que coordena patrões e trabalhadores, dirige setores estratégicos e controla câmbio e capitais, sem abolir o mercado.",
     "answers": {
-      "controle_05": "C",
+      "controle_05": "D",
       "controle_20": "DT",
       "controle_19": "C",
       "controle_14": "DT",
       "controle_07": "CT",
-      "controle_04": "DT",
+      "controle_04": "D",
       "controle_02": "DT",
       "controle_17": "CT",
       "controle_16": "DT",
@@ -192,10 +192,10 @@
       "controle_13": "D",
       "controle_01": "CT",
       "controle_11": "C",
-      "controle_03": "CT",
+      "controle_03": "C",
       "controle_15": "C",
       "controle_12": "DT",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "C"
     }
   },
@@ -280,13 +280,13 @@
       "tecnologia_01": "N",
       "tecnologia_13": "D",
       "tecnologia_19": "N",
-      "tecnologia_12": "N",
+      "tecnologia_12": "DT",
       "tecnologia_18": "C",
       "tecnologia_10": "D",
       "tecnologia_05": "D",
       "tecnologia_04": "CT",
       "tecnologia_16": "N",
-      "tecnologia_07": "D",
+      "tecnologia_07": "CT",
       "tecnologia_08": "C",
       "tecnologia_03": "D",
       "tecnologia_15": "DT",
@@ -305,5 +305,30 @@
     "economia": "D",
     "mundo": "A",
     "tecnologia": "C"
+  },
+  "europa": {
+    "personaBrief": "Ultranacionalismo que recusa qualquer autoridade supranacional, parlamentar ou judicial acima da nação e de seu chefe.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "C",
+      "europa_03": "DT",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "C",
+      "europa_07": "D",
+      "europa_08": "CT",
+      "europa_09": "DT",
+      "europa_10": "CT",
+      "europa_11": "DT",
+      "europa_12": "CT",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "D",
+      "europa_16": "CT",
+      "europa_17": "DT",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "CT"
+    }
   }
 }

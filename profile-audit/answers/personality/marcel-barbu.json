@@ -70,14 +70,14 @@
       "poder_10": "D",
       "poder_05": "CT",
       "poder_07": "DT",
-      "poder_09": "DT",
+      "poder_09": "D",
       "poder_08": "DT"
     }
   },
   "imigracao": {
     "personaBrief": "Autogestionnaire pacifiste Barbu 1965, troisième force ouvrière — eixo imigracao (1965).",
     "answers": {
-      "imigracao_09": "C",
+      "imigracao_09": "D",
       "imigracao_10": "N",
       "imigracao_06": "D",
       "imigracao_19": "DT",
@@ -85,18 +85,18 @@
       "imigracao_15": "DT",
       "imigracao_07": "C",
       "imigracao_20": "DT",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_13": "CT",
-      "imigracao_11": "CT",
+      "imigracao_11": "D",
       "imigracao_08": "D",
       "imigracao_02": "D",
-      "imigracao_18": "DT",
+      "imigracao_18": "N",
       "imigracao_05": "DT",
-      "imigracao_03": "CT",
-      "imigracao_01": "C",
+      "imigracao_03": "D",
+      "imigracao_01": "D",
       "imigracao_14": "C",
       "imigracao_16": "DT",
-      "imigracao_12": "N"
+      "imigracao_12": "C"
     }
   },
   "diplomacia": {
@@ -177,12 +177,12 @@
   "controle": {
     "personaBrief": "Autogestionnaire pacifiste Barbu 1965, troisième force ouvrière — eixo controle (1965).",
     "answers": {
-      "controle_05": "D",
+      "controle_05": "C",
       "controle_20": "D",
       "controle_19": "CT",
       "controle_14": "CT",
       "controle_07": "DT",
-      "controle_04": "C",
+      "controle_04": "DT",
       "controle_02": "N",
       "controle_17": "C",
       "controle_16": "D",
@@ -230,13 +230,13 @@
       "religiao_02": "D",
       "religiao_11": "D",
       "religiao_19": "C",
-      "religiao_03": "CT",
-      "religiao_10": "CT",
+      "religiao_03": "C",
+      "religiao_10": "D",
       "religiao_13": "N",
       "religiao_12": "N",
       "religiao_15": "CT",
       "religiao_18": "D",
-      "religiao_05": "D",
+      "religiao_05": "C",
       "religiao_01": "CT",
       "religiao_14": "D",
       "religiao_06": "N",
@@ -260,7 +260,7 @@
       "moral_01": "N",
       "moral_09": "N",
       "moral_06": "C",
-      "moral_19": "C",
+      "moral_19": "D",
       "moral_02": "C",
       "moral_05": "D",
       "moral_17": "N",
@@ -286,7 +286,7 @@
       "tecnologia_05": "D",
       "tecnologia_04": "CT",
       "tecnologia_16": "N",
-      "tecnologia_07": "D",
+      "tecnologia_07": "C",
       "tecnologia_08": "C",
       "tecnologia_03": "D",
       "tecnologia_15": "D",
@@ -305,5 +305,30 @@
     "economia": "E",
     "mundo": "D",
     "tecnologia": "D"
+  },
+  "europa": {
+    "personaBrief": "Humanista e antimilitarista, Barbu tenderia a uma fraternidade europeia dos povos e trabalhadores, hostil à força de dissuasão gaullista.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "D",
+      "europa_03": "N",
+      "europa_04": "D",
+      "europa_05": "N",
+      "europa_06": "D",
+      "europa_07": "D",
+      "europa_08": "DT",
+      "europa_09": "C",
+      "europa_10": "D",
+      "europa_11": "C",
+      "europa_12": "C",
+      "europa_13": "C",
+      "europa_14": "C",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "C",
+      "europa_20": "D"
+    }
   }
 }

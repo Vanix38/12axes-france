@@ -77,7 +77,7 @@
   "imigracao": {
     "personaBrief": "O regime de Pol Pot combinou comunismo agrario com nacionalismo khmer xenofobo, desconfiando de influencias externas e de misturas culturais vistas como ameaca a identidade nacional. A assimilacao forcada e o fechamento tendem a pesar mais do que qualquer ideal multicultural.",
     "answers": {
-      "imigracao_09": "C",
+      "imigracao_09": "CT",
       "imigracao_10": "D",
       "imigracao_06": "DT",
       "imigracao_19": "CT",
@@ -94,7 +94,7 @@
       "imigracao_05": "C",
       "imigracao_03": "CT",
       "imigracao_01": "CT",
-      "imigracao_14": "D",
+      "imigracao_14": "DT",
       "imigracao_16": "D",
       "imigracao_12": "DT"
     }
@@ -102,7 +102,7 @@
   "diplomacia": {
     "personaBrief": "O pol-potismo tratou o conflito armado e a paranoia de cerco como extensoes normais da politica, especialmente contra inimigos externos como o Vietna. Ainda que idealize uma sociedade camponesa simples, nao e pacifista: valoriza coercao, espionagem e forca militar para defender o regime.",
     "answers": {
-      "diplomacia_02": "D",
+      "diplomacia_02": "C",
       "diplomacia_08": "D",
       "diplomacia_15": "D",
       "diplomacia_19": "CT",
@@ -115,7 +115,7 @@
       "diplomacia_07": "D",
       "diplomacia_06": "D",
       "diplomacia_14": "DT",
-      "diplomacia_20": "DT",
+      "diplomacia_20": "D",
       "diplomacia_16": "D",
       "diplomacia_01": "CT",
       "diplomacia_04": "DT",
@@ -163,9 +163,9 @@
       "economia_17": "D",
       "economia_12": "D",
       "economia_04": "DT",
-      "economia_11": "DT",
+      "economia_11": "CT",
       "economia_18": "DT",
-      "economia_15": "CT",
+      "economia_15": "C",
       "economia_20": "DT",
       "economia_01": "CT",
       "economia_10": "DT",
@@ -177,14 +177,14 @@
   "controle": {
     "personaBrief": "Como o regime aboliu mercado e dinheiro e tentou dirigir ate a vida cotidiana a partir do centro politico, o pol-potismo ocupa o extremo do planejamento coercitivo. Livre precificacao, capitais soltos e autoridades economicas independentes seriam vistos como restauracao do inimigo de classe.",
     "answers": {
-      "controle_05": "CT",
+      "controle_05": "D",
       "controle_20": "DT",
       "controle_19": "CT",
       "controle_14": "DT",
       "controle_07": "D",
       "controle_04": "DT",
       "controle_02": "DT",
-      "controle_17": "CT",
+      "controle_17": "D",
       "controle_16": "DT",
       "controle_10": "DT",
       "controle_06": "DT",
@@ -192,7 +192,7 @@
       "controle_13": "CT",
       "controle_01": "CT",
       "controle_11": "D",
-      "controle_03": "CT",
+      "controle_03": "D",
       "controle_15": "D",
       "controle_12": "DT",
       "controle_18": "DT",
@@ -260,7 +260,7 @@
       "moral_01": "D",
       "moral_09": "N",
       "moral_06": "C",
-      "moral_19": "D",
+      "moral_19": "DT",
       "moral_02": "DT",
       "moral_05": "D",
       "moral_17": "DT",
@@ -268,7 +268,7 @@
       "moral_11": "DT",
       "moral_10": "D",
       "moral_18": "DT",
-      "moral_16": "CT",
+      "moral_16": "C",
       "moral_14": "C",
       "moral_08": "C",
       "moral_20": "DT"
@@ -286,7 +286,7 @@
       "tecnologia_05": "D",
       "tecnologia_04": "CT",
       "tecnologia_16": "CT",
-      "tecnologia_07": "D",
+      "tecnologia_07": "DT",
       "tecnologia_08": "C",
       "tecnologia_03": "DT",
       "tecnologia_15": "DT",
@@ -297,6 +297,31 @@
       "tecnologia_02": "CT",
       "tecnologia_14": "CT",
       "tecnologia_11": "DT"
+    }
+  },
+  "europa": {
+    "personaBrief": "Comunismo agrario radical, abolicao do mercado e das cidades pela forca.",
+    "answers": {
+      "europa_01": "DT",
+      "europa_02": "CT",
+      "europa_03": "DT",
+      "europa_04": "CT",
+      "europa_05": "DT",
+      "europa_06": "CT",
+      "europa_07": "DT",
+      "europa_08": "CT",
+      "europa_09": "DT",
+      "europa_10": "CT",
+      "europa_11": "DT",
+      "europa_12": "CT",
+      "europa_13": "DT",
+      "europa_14": "CT",
+      "europa_15": "DT",
+      "europa_16": "CT",
+      "europa_17": "DT",
+      "europa_18": "CT",
+      "europa_19": "DT",
+      "europa_20": "CT"
     }
   }
 }

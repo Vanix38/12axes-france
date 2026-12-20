@@ -36,7 +36,7 @@
     "answers": {
       "representacao_01": "CT",
       "representacao_02": "DT",
-      "representacao_03": "CT",
+      "representacao_03": "C",
       "representacao_04": "DT",
       "representacao_05": "CT",
       "representacao_06": "DT",
@@ -48,7 +48,7 @@
       "representacao_12": "DT",
       "representacao_13": "CT",
       "representacao_14": "DT",
-      "representacao_15": "CT",
+      "representacao_15": "D",
       "representacao_16": "DT",
       "representacao_17": "D",
       "representacao_18": "D",
@@ -59,7 +59,7 @@
   "poder": {
     "personaBrief": "Ordem republicana pós-atentados: vigilância antiterror, toque de recolher e reforço policial; pena de morte abolida, vacinas e laicidade.",
     "answers": {
-      "poder_01": "CT",
+      "poder_01": "C",
       "poder_02": "D",
       "poder_03": "CT",
       "poder_04": "D",
@@ -67,7 +67,7 @@
       "poder_06": "D",
       "poder_07": "D",
       "poder_08": "DT",
-      "poder_09": "CT",
+      "poder_09": "D",
       "poder_10": "DT",
       "poder_11": "CT",
       "poder_12": "D",
@@ -84,9 +84,9 @@
   "imigracao": {
     "personaBrief": "Integração republicana (idioma, laicidade); linha Valls: expulsões e controle, contra fechamento identitário e contra multiculturalismo laissez-faire.",
     "answers": {
-      "imigracao_01": "CT",
+      "imigracao_01": "D",
       "imigracao_02": "DT",
-      "imigracao_03": "DT",
+      "imigracao_03": "D",
       "imigracao_04": "C",
       "imigracao_05": "C",
       "imigracao_06": "D",
@@ -94,14 +94,14 @@
       "imigracao_08": "C",
       "imigracao_09": "D",
       "imigracao_10": "C",
-      "imigracao_11": "CT",
+      "imigracao_11": "DT",
       "imigracao_12": "C",
       "imigracao_13": "D",
-      "imigracao_14": "D",
+      "imigracao_14": "C",
       "imigracao_15": "C",
       "imigracao_16": "D",
-      "imigracao_17": "C",
-      "imigracao_18": "C",
+      "imigracao_17": "N",
+      "imigracao_18": "D",
       "imigracao_19": "D",
       "imigracao_20": "C"
     }
@@ -110,7 +110,7 @@
     "personaBrief": "Europeísmo atlântico, dissuasão nuclear, operações Sahel/Mali e diálogo multilateral antes da força.",
     "answers": {
       "diplomacia_01": "C",
-      "diplomacia_02": "C",
+      "diplomacia_02": "D",
       "diplomacia_03": "D",
       "diplomacia_04": "C",
       "diplomacia_05": "D",
@@ -128,7 +128,7 @@
       "diplomacia_17": "D",
       "diplomacia_18": "DT",
       "diplomacia_19": "C",
-      "diplomacia_20": "C"
+      "diplomacia_20": "DT"
     }
   },
   "intervencao": {
@@ -186,9 +186,9 @@
     "answers": {
       "controle_01": "CT",
       "controle_02": "DT",
-      "controle_03": "D",
+      "controle_03": "C",
       "controle_04": "D",
-      "controle_05": "CT",
+      "controle_05": "C",
       "controle_06": "D",
       "controle_07": "C",
       "controle_08": "D",
@@ -199,9 +199,9 @@
       "controle_13": "D",
       "controle_14": "D",
       "controle_15": "C",
-      "controle_16": "CT",
+      "controle_16": "C",
       "controle_17": "C",
-      "controle_18": "DT",
+      "controle_18": "C",
       "controle_19": "CT",
       "controle_20": "D"
     }
@@ -236,9 +236,9 @@
     "answers": {
       "religiao_01": "C",
       "religiao_02": "DT",
-      "religiao_03": "C",
+      "religiao_03": "CT",
       "religiao_04": "DT",
-      "religiao_05": "C",
+      "religiao_05": "D",
       "religiao_06": "D",
       "religiao_07": "C",
       "religiao_08": "DT",
@@ -250,7 +250,7 @@
       "religiao_14": "DT",
       "religiao_15": "C",
       "religiao_16": "DT",
-      "religiao_17": "C",
+      "religiao_17": "D",
       "religiao_18": "D",
       "religiao_19": "C",
       "religiao_20": "DT"
@@ -274,7 +274,7 @@
       "moral_13": "C",
       "moral_14": "D",
       "moral_15": "D",
-      "moral_16": "D",
+      "moral_16": "C",
       "moral_17": "D",
       "moral_18": "DT",
       "moral_19": "C",
@@ -290,12 +290,12 @@
       "tecnologia_04": "D",
       "tecnologia_05": "C",
       "tecnologia_06": "C",
-      "tecnologia_07": "D",
+      "tecnologia_07": "N",
       "tecnologia_08": "D",
       "tecnologia_09": "D",
       "tecnologia_10": "C",
       "tecnologia_11": "D",
-      "tecnologia_12": "C",
+      "tecnologia_12": "D",
       "tecnologia_13": "D",
       "tecnologia_14": "CT",
       "tecnologia_15": "D",
@@ -304,6 +304,31 @@
       "tecnologia_18": "D",
       "tecnologia_19": "C",
       "tecnologia_20": "D"
+    }
+  },
+  "europa": {
+    "personaBrief": "Europeísmo de governo: ratificação do TSCG, mais integração e solidariedade financeira, mas prudência sobre novos alargamentos.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "DT",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "C",
+      "europa_06": "DT",
+      "europa_07": "C",
+      "europa_08": "C",
+      "europa_09": "C",
+      "europa_10": "D",
+      "europa_11": "C",
+      "europa_12": "D",
+      "europa_13": "C",
+      "europa_14": "D",
+      "europa_15": "N",
+      "europa_16": "D",
+      "europa_17": "C",
+      "europa_18": "D",
+      "europa_19": "C",
+      "europa_20": "DT"
     }
   }
 }

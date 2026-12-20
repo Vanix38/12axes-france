@@ -53,7 +53,7 @@
     "personaBrief": "Sua visao de colapso civilizacional e conflito interno favorece instrumentos duros de ordem, vigilancia e repressao. Ao mesmo tempo, ele defenderia alguma liberdade de expressao para discursos radicais na disputa metapolitica.",
     "answers": {
       "poder_03": "CT",
-      "poder_15": "C",
+      "poder_15": "CT",
       "poder_13": "C",
       "poder_02": "D",
       "poder_12": "C",
@@ -70,7 +70,7 @@
       "poder_10": "C",
       "poder_05": "CT",
       "poder_07": "CT",
-      "poder_09": "D",
+      "poder_09": "CT",
       "poder_08": "DT"
     }
   },
@@ -90,19 +90,19 @@
       "imigracao_11": "CT",
       "imigracao_08": "DT",
       "imigracao_02": "D",
-      "imigracao_18": "DT",
+      "imigracao_18": "D",
       "imigracao_05": "C",
       "imigracao_03": "CT",
-      "imigracao_01": "CT",
-      "imigracao_14": "D",
+      "imigracao_01": "C",
+      "imigracao_14": "DT",
       "imigracao_16": "D",
-      "imigracao_12": "D"
+      "imigracao_12": "DT"
     }
   },
   "diplomacia": {
     "personaBrief": "Arqueofuturismo combina imaginario de conflito historico com aposta em poder tecnologico. Faye tenderia a ver forca militar, deterrencia e autonomia estrategica como condicoes de sobrevivencia.",
     "answers": {
-      "diplomacia_02": "N",
+      "diplomacia_02": "C",
       "diplomacia_08": "D",
       "diplomacia_15": "CT",
       "diplomacia_19": "CT",
@@ -177,12 +177,12 @@
   "controle": {
     "personaBrief": "Sua visao economica esta mais perto de dirigismo estrategico do que de laissez-faire. Ele tenderia a defender planejamento nacional, politica industrial e controles excepcionais para preservar autonomia coletiva.",
     "answers": {
-      "controle_05": "C",
+      "controle_05": "D",
       "controle_20": "D",
       "controle_19": "C",
       "controle_14": "D",
       "controle_07": "CT",
-      "controle_04": "D",
+      "controle_04": "C",
       "controle_02": "D",
       "controle_17": "C",
       "controle_16": "D",
@@ -195,7 +195,7 @@
       "controle_03": "C",
       "controle_15": "C",
       "controle_12": "DT",
-      "controle_18": "DT",
+      "controle_18": "D",
       "controle_09": "N"
     }
   },
@@ -230,8 +230,8 @@
       "religiao_02": "D",
       "religiao_11": "DT",
       "religiao_19": "C",
-      "religiao_03": "D",
-      "religiao_10": "C",
+      "religiao_03": "C",
+      "religiao_10": "D",
       "religiao_13": "D",
       "religiao_12": "C",
       "religiao_15": "D",
@@ -244,7 +244,7 @@
       "religiao_08": "D",
       "religiao_07": "D",
       "religiao_09": "N",
-      "religiao_17": "D",
+      "religiao_17": "C",
       "religiao_20": "C",
       "religiao_04": "D"
     }
@@ -260,7 +260,7 @@
       "moral_01": "DT",
       "moral_09": "D",
       "moral_06": "CT",
-      "moral_19": "N",
+      "moral_19": "D",
       "moral_02": "CT",
       "moral_05": "DT",
       "moral_17": "DT",
@@ -268,7 +268,7 @@
       "moral_11": "DT",
       "moral_10": "C",
       "moral_18": "C",
-      "moral_16": "CT",
+      "moral_16": "C",
       "moral_14": "CT",
       "moral_08": "CT",
       "moral_20": "CT"
@@ -286,7 +286,7 @@
       "tecnologia_05": "CT",
       "tecnologia_04": "DT",
       "tecnologia_16": "D",
-      "tecnologia_07": "C",
+      "tecnologia_07": "CT",
       "tecnologia_08": "D",
       "tecnologia_03": "CT",
       "tecnologia_15": "CT",
@@ -297,6 +297,31 @@
       "tecnologia_02": "DT",
       "tecnologia_14": "D",
       "tecnologia_11": "CT"
+    }
+  },
+  "europa": {
+    "personaBrief": "Faye pregava um império europeu federal e étnico, Eurosibéria, com exército comum e fronteiras externas fechadas, contra a UE burocrática e imigracionista.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "D",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "C",
+      "europa_06": "D",
+      "europa_07": "CT",
+      "europa_08": "D",
+      "europa_09": "D",
+      "europa_10": "C",
+      "europa_11": "DT",
+      "europa_12": "C",
+      "europa_13": "C",
+      "europa_14": "C",
+      "europa_15": "D",
+      "europa_16": "C",
+      "europa_17": "CT",
+      "europa_18": "C",
+      "europa_19": "D",
+      "europa_20": "CT"
     }
   }
 }
