@@ -41,7 +41,7 @@
       "representacao_12": "DT",
       "representacao_13": "D",
       "representacao_14": "D",
-      "representacao_15": "CT",
+      "representacao_15": "C",
       "representacao_16": "DT",
       "representacao_17": "D",
       "representacao_18": "D",
@@ -52,7 +52,7 @@
   "poder": {
     "personaBrief": "Fiel à moral progressista e secularismo do modelo nórdico, defende amplas liberdades civis e individuais, com intervenção estatal apenas pontual em nome de segurança pública ou saúde coletiva.",
     "answers": {
-      "poder_01": "N",
+      "poder_01": "D",
       "poder_02": "C",
       "poder_03": "N",
       "poder_04": "C",
@@ -60,7 +60,7 @@
       "poder_06": "C",
       "poder_07": "D",
       "poder_08": "N",
-      "poder_09": "C",
+      "poder_09": "DT",
       "poder_10": "D",
       "poder_11": "D",
       "poder_12": "C",
@@ -79,7 +79,7 @@
     "answers": {
       "imigracao_01": "D",
       "imigracao_02": "C",
-      "imigracao_03": "D",
+      "imigracao_03": "DT",
       "imigracao_04": "CT",
       "imigracao_05": "D",
       "imigracao_06": "C",
@@ -87,13 +87,13 @@
       "imigracao_08": "C",
       "imigracao_09": "D",
       "imigracao_10": "CT",
-      "imigracao_11": "D",
+      "imigracao_11": "DT",
       "imigracao_12": "C",
       "imigracao_13": "D",
-      "imigracao_14": "C",
+      "imigracao_14": "CT",
       "imigracao_15": "N",
       "imigracao_16": "C",
-      "imigracao_17": "DT",
+      "imigracao_17": "D",
       "imigracao_18": "C",
       "imigracao_19": "DT",
       "imigracao_20": "C"
@@ -103,7 +103,7 @@
     "personaBrief": "O comércio globalizado e as instituições democráticas valorizadas por esta corrente se estendem à política externa: multilateralismo, diplomacia e desarmamento são preferidos ao militarismo.",
     "answers": {
       "diplomacia_01": "D",
-      "diplomacia_02": "CT",
+      "diplomacia_02": "DT",
       "diplomacia_03": "D",
       "diplomacia_04": "C",
       "diplomacia_05": "D",
@@ -121,7 +121,7 @@
       "diplomacia_17": "D",
       "diplomacia_18": "N",
       "diplomacia_19": "D",
-      "diplomacia_20": "CT"
+      "diplomacia_20": "D"
     }
   },
   "intervencao": {
@@ -166,7 +166,7 @@
       "economia_12": "C",
       "economia_13": "C",
       "economia_14": "N",
-      "economia_15": "N",
+      "economia_15": "D",
       "economia_16": "D",
       "economia_17": "C",
       "economia_18": "C",
@@ -179,12 +179,12 @@
     "answers": {
       "controle_01": "D",
       "controle_02": "C",
-      "controle_03": "D",
+      "controle_03": "C",
       "controle_04": "D",
-      "controle_05": "CT",
+      "controle_05": "C",
       "controle_06": "D",
       "controle_07": "N",
-      "controle_08": "D",
+      "controle_08": "C",
       "controle_09": "D",
       "controle_10": "C",
       "controle_11": "D",
@@ -194,7 +194,7 @@
       "controle_15": "C",
       "controle_16": "C",
       "controle_17": "D",
-      "controle_18": "DT",
+      "controle_18": "C",
       "controle_19": "C",
       "controle_20": "N"
     }
@@ -231,19 +231,19 @@
       "religiao_02": "DT",
       "religiao_03": "CT",
       "religiao_04": "DT",
-      "religiao_05": "C",
+      "religiao_05": "D",
       "religiao_06": "D",
-      "religiao_07": "C",
+      "religiao_07": "CT",
       "religiao_08": "DT",
       "religiao_09": "C",
-      "religiao_10": "N",
+      "religiao_10": "D",
       "religiao_11": "N",
       "religiao_12": "DT",
       "religiao_13": "C",
       "religiao_14": "D",
       "religiao_15": "C",
       "religiao_16": "D",
-      "religiao_17": "N",
+      "religiao_17": "C",
       "religiao_18": "DT",
       "religiao_19": "CT",
       "religiao_20": "D"
@@ -270,7 +270,7 @@
       "moral_16": "D",
       "moral_17": "C",
       "moral_18": "DT",
-      "moral_19": "C",
+      "moral_19": "CT",
       "moral_20": "D"
     }
   },
@@ -283,12 +283,12 @@
       "tecnologia_04": "D",
       "tecnologia_05": "C",
       "tecnologia_06": "N",
-      "tecnologia_07": "N",
+      "tecnologia_07": "C",
       "tecnologia_08": "C",
       "tecnologia_09": "D",
       "tecnologia_10": "CT",
       "tecnologia_11": "N",
-      "tecnologia_12": "C",
+      "tecnologia_12": "D",
       "tecnologia_13": "C",
       "tecnologia_14": "C",
       "tecnologia_15": "N",
@@ -297,6 +297,31 @@
       "tecnologia_18": "D",
       "tecnologia_19": "N",
       "tecnologia_20": "D"
+    }
+  },
+  "europa": {
+    "personaBrief": "Europeísta convicto: integração aprofundada, orçamento e dívida comuns, alargamento e identidade europeia, contra soberanismos e saída da CEDH.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "DT",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "C",
+      "europa_06": "DT",
+      "europa_07": "C",
+      "europa_08": "D",
+      "europa_09": "C",
+      "europa_10": "DT",
+      "europa_11": "C",
+      "europa_12": "D",
+      "europa_13": "C",
+      "europa_14": "D",
+      "europa_15": "CT",
+      "europa_16": "D",
+      "europa_17": "CT",
+      "europa_18": "D",
+      "europa_19": "C",
+      "europa_20": "DT"
     }
   }
 }
