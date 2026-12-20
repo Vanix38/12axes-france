@@ -3791,17 +3791,18 @@
     "ideologyId": "anarcoprimitivismo",
     "vector": {
       "estrutura": 92.5,
-      "representacao": 73.8,
-      "poder": 8.8,
-      "imigracao": 27.5,
-      "diplomacia": 21.2,
+      "representacao": 71.2,
+      "poder": 6.2,
+      "imigracao": 31.2,
+      "diplomacia": 18.8,
       "intervencao": 86.2,
-      "economia": 63.7,
-      "controle": 46.2,
+      "economia": 66.2,
+      "controle": 51.2,
       "comercio": 77.5,
       "religiao": 76.2,
-      "moral": 53.8,
-      "tecnologia": 2.5
+      "moral": 48.8,
+      "tecnologia": 2.5,
+      "europa": 37.5
     }
   },
   {
@@ -3826,17 +3827,18 @@
     "ideologyId": "catolicismo-universalista",
     "vector": {
       "estrutura": 62.5,
-      "representacao": 56.2,
-      "poder": 48.8,
-      "imigracao": 22.5,
+      "representacao": 57.5,
+      "poder": 45.0,
+      "imigracao": 26.2,
       "diplomacia": 25.0,
       "intervencao": 70.0,
       "economia": 61.3,
-      "controle": 62.5,
+      "controle": 65.0,
       "comercio": 32.5,
-      "religiao": 5.0,
-      "moral": 17.5,
-      "tecnologia": 28.7
+      "religiao": 8.8,
+      "moral": 16.2,
+      "tecnologia": 28.7,
+      "europa": 72.5
     }
   },
   {
@@ -3862,84 +3864,89 @@
     "vector": {
       "estrutura": 28.7,
       "representacao": 7.5,
-      "poder": 90.0,
+      "poder": 91.2,
       "imigracao": 73.8,
       "diplomacia": 85.0,
       "intervencao": 26.2,
       "economia": 8.8,
-      "controle": 13.8,
+      "controle": 8.8,
       "comercio": 8.8,
-      "religiao": 20.0,
-      "moral": 6.2,
-      "tecnologia": 68.8
+      "religiao": 21.2,
+      "moral": 7.5,
+      "tecnologia": 67.5,
+      "europa": 17.5
     }
   },
   {
     "ideologyId": "republicanismo-confederal",
     "vector": {
       "estrutura": 85.0,
-      "representacao": 57.5,
-      "poder": 42.5,
-      "imigracao": 48.8,
-      "diplomacia": 55.0,
+      "representacao": 61.3,
+      "poder": 43.8,
+      "imigracao": 41.2,
+      "diplomacia": 56.2,
       "intervencao": 58.8,
       "economia": 25.0,
       "controle": 26.2,
       "comercio": 21.2,
-      "religiao": 16.2,
-      "moral": 15.0,
-      "tecnologia": 62.5
+      "religiao": 23.8,
+      "moral": 16.2,
+      "tecnologia": 60.0,
+      "europa": 28.7
     }
   },
   {
     "ideologyId": "socialismo-federalista",
     "vector": {
-      "estrutura": 70.0,
+      "estrutura": 60.0,
       "representacao": 36.2,
       "poder": 85.0,
-      "imigracao": 20.0,
-      "diplomacia": 62.5,
+      "imigracao": 22.5,
+      "diplomacia": 60.0,
       "intervencao": 38.8,
-      "economia": 97.5,
+      "economia": 98.8,
       "controle": 96.2,
       "comercio": 83.8,
-      "religiao": 92.5,
+      "religiao": 95.0,
       "moral": 71.2,
-      "tecnologia": 83.8
+      "tecnologia": 83.8,
+      "europa": 71.2
     }
   },
   {
     "ideologyId": "socialismo-patriotico",
     "vector": {
       "estrutura": 17.5,
-      "representacao": 51.2,
+      "representacao": 53.8,
       "poder": 77.5,
-      "imigracao": 62.5,
+      "imigracao": 70.0,
       "diplomacia": 67.5,
       "intervencao": 38.8,
-      "economia": 91.2,
-      "controle": 96.2,
+      "economia": 95.0,
+      "controle": 93.8,
       "comercio": 88.8,
-      "religiao": 42.5,
-      "moral": 18.8,
-      "tecnologia": 70.0
+      "religiao": 38.8,
+      "moral": 17.5,
+      "tecnologia": 72.5,
+      "europa": 6.2
     }
   },
   {
     "ideologyId": "socialismo-vietnamita",
     "vector": {
       "estrutura": 17.5,
-      "representacao": 27.5,
+      "representacao": 28.7,
       "poder": 91.2,
-      "imigracao": 62.5,
-      "diplomacia": 48.8,
+      "imigracao": 55.0,
+      "diplomacia": 47.5,
       "intervencao": 57.5,
-      "economia": 75.0,
-      "controle": 83.8,
+      "economia": 76.2,
+      "controle": 78.8,
       "comercio": 37.5,
-      "religiao": 73.8,
-      "moral": 52.5,
-      "tecnologia": 70.0
+      "religiao": 80.0,
+      "moral": 58.8,
+      "tecnologia": 72.5,
+      "europa": 26.2
     }
   },
   {
@@ -3947,16 +3954,17 @@
     "vector": {
       "estrutura": 0.9,
       "representacao": 24.5,
-      "poder": 75.5,
-      "imigracao": 74.5,
-      "diplomacia": 75.5,
+      "poder": 79.0,
+      "imigracao": 79.3,
+      "diplomacia": 71.9,
       "intervencao": 24.5,
       "economia": 74.5,
-      "controle": 75.4,
+      "controle": 76.6,
       "comercio": 75.6,
       "religiao": 75.3,
       "moral": 25.0,
-      "tecnologia": 74.9
+      "tecnologia": 74.9,
+      "europa": 71.2
     }
   },
   {
@@ -3964,220 +3972,233 @@
     "vector": {
       "estrutura": 24.8,
       "representacao": 63.2,
-      "poder": 66.3,
-      "imigracao": 59.9,
+      "poder": 68.7,
+      "imigracao": 43.2,
       "diplomacia": 72.4,
       "intervencao": 46.7,
-      "economia": 59.1,
-      "controle": 61.6,
+      "economia": 58.0,
+      "controle": 58.0,
       "comercio": 56.8,
-      "religiao": 2.1,
+      "religiao": 1.0,
       "moral": 10.1,
-      "tecnologia": 50.0
+      "tecnologia": 50.0,
+      "europa": 51.2
     }
   },
   {
     "ideologyId": "democracia-islamica",
     "vector": {
       "estrutura": 31.9,
-      "representacao": 77.5,
-      "poder": 66.3,
-      "imigracao": 46.9,
-      "diplomacia": 45.5,
+      "representacao": 76.3,
+      "poder": 62.7,
+      "imigracao": 38.6,
+      "diplomacia": 50.2,
       "intervencao": 51.8,
-      "economia": 40.1,
-      "controle": 40.2,
+      "economia": 37.7,
+      "controle": 37.8,
       "comercio": 31.8,
-      "religiao": 16.3,
-      "moral": 25.3,
-      "tecnologia": 61.8
+      "religiao": 19.9,
+      "moral": 23.0,
+      "tecnologia": 61.8,
+      "europa": 56.2
     }
   },
   {
     "ideologyId": "socialismo-islamico",
     "vector": {
       "estrutura": 25.9,
-      "representacao": 51.9,
+      "representacao": 50.7,
       "poder": 76.7,
-      "imigracao": 55.0,
-      "diplomacia": 64.0,
+      "imigracao": 52.6,
+      "diplomacia": 62.9,
       "intervencao": 58.6,
-      "economia": 90.1,
-      "controle": 85.3,
+      "economia": 88.9,
+      "controle": 88.9,
       "comercio": 80.0,
-      "religiao": 4.8,
-      "moral": 17.7,
-      "tecnologia": 46.4
+      "religiao": 13.1,
+      "moral": 20.1,
+      "tecnologia": 46.4,
+      "europa": 68.8
     }
   },
   {
     "ideologyId": "pan-islamismo",
     "vector": {
       "estrutura": 30.6,
-      "representacao": 28.1,
+      "representacao": 25.7,
       "poder": 79.0,
-      "imigracao": 53.9,
-      "diplomacia": 73.1,
+      "imigracao": 39.6,
+      "diplomacia": 75.5,
       "intervencao": 25.7,
-      "economia": 55.4,
+      "economia": 54.2,
       "controle": 64.8,
       "comercio": 74.0,
       "religiao": 2.1,
       "moral": 10.1,
-      "tecnologia": 60.6
+      "tecnologia": 60.6,
+      "europa": 72.5
     }
   },
   {
     "ideologyId": "nacionalismo-kemalista",
     "vector": {
       "estrutura": 10.4,
-      "representacao": 44.8,
+      "representacao": 42.4,
       "poder": 76.7,
-      "imigracao": 81.7,
-      "diplomacia": 55.7,
+      "imigracao": 88.8,
+      "diplomacia": 59.3,
       "intervencao": 53.8,
-      "economia": 61.3,
+      "economia": 62.5,
       "controle": 75.5,
       "comercio": 74.0,
       "religiao": 78.9,
-      "moral": 38.1,
-      "tecnologia": 68.9
+      "moral": 35.7,
+      "tecnologia": 68.9,
+      "europa": 13.8
     }
   },
   {
     "ideologyId": "liberalismo-islamico",
     "vector": {
       "estrutura": 46.2,
-      "representacao": 84.7,
-      "poder": 37.7,
-      "imigracao": 30.7,
-      "diplomacia": 27.6,
+      "representacao": 82.3,
+      "poder": 36.5,
+      "imigracao": 26.0,
+      "diplomacia": 31.2,
       "intervencao": 58.9,
       "economia": 56.8,
-      "controle": 47.3,
+      "controle": 48.5,
       "comercio": 31.8,
-      "religiao": 51.2,
-      "moral": 61.0,
-      "tecnologia": 58.3
+      "religiao": 52.4,
+      "moral": 56.2,
+      "tecnologia": 63.1,
+      "europa": 76.2
     }
   },
   {
     "ideologyId": "nacionalismo-budista",
     "vector": {
       "estrutura": 21.1,
-      "representacao": 54.3,
+      "representacao": 50.7,
       "poder": 77.9,
-      "imigracao": 86.0,
-      "diplomacia": 74.3,
+      "imigracao": 89.6,
+      "diplomacia": 70.7,
       "intervencao": 47.1,
-      "economia": 56.6,
-      "controle": 66.0,
+      "economia": 59.0,
+      "controle": 69.5,
       "comercio": 72.9,
       "religiao": 6.9,
       "moral": 20.8,
-      "tecnologia": 31.0
+      "tecnologia": 34.5,
+      "europa": 17.5
     }
   },
   {
     "ideologyId": "sionismo",
     "vector": {
       "estrutura": 22.4,
-      "representacao": 74.0,
-      "poder": 60.3,
-      "imigracao": 69.5,
-      "diplomacia": 82.6,
+      "representacao": 72.8,
+      "poder": 62.7,
+      "imigracao": 60.0,
+      "diplomacia": 83.8,
       "intervencao": 18.6,
-      "economia": 49.6,
-      "controle": 58.0,
+      "economia": 47.2,
+      "controle": 47.3,
       "comercio": 36.5,
-      "religiao": 35.3,
+      "religiao": 36.5,
       "moral": 50.3,
-      "tecnologia": 74.9
+      "tecnologia": 74.9,
+      "europa": 23.8
     }
   },
   {
     "ideologyId": "sionismo-trabalhista",
     "vector": {
       "estrutura": 22.4,
-      "representacao": 77.5,
+      "representacao": 76.3,
       "poder": 66.3,
-      "imigracao": 71.2,
-      "diplomacia": 71.9,
+      "imigracao": 67.6,
+      "diplomacia": 76.7,
       "intervencao": 40.0,
       "economia": 79.8,
-      "controle": 77.0,
+      "controle": 78.1,
       "comercio": 65.7,
-      "religiao": 69.0,
-      "moral": 68.1,
-      "tecnologia": 65.3
+      "religiao": 63.1,
+      "moral": 70.5,
+      "tecnologia": 65.3,
+      "europa": 33.8
     }
   },
   {
     "ideologyId": "feudalismo",
     "vector": {
       "estrutura": 89.9,
-      "representacao": 17.4,
+      "representacao": 16.2,
       "poder": 76.9,
-      "imigracao": 82.5,
-      "diplomacia": 80.2,
+      "imigracao": 71.8,
+      "diplomacia": 79.0,
       "intervencao": 23.3,
       "economia": 28.1,
-      "controle": 31.4,
+      "controle": 38.5,
       "comercio": 82.8,
       "religiao": 1.0,
       "moral": 4.1,
-      "tecnologia": 18.2
+      "tecnologia": 15.9,
+      "europa": 35.0
     }
   },
   {
     "ideologyId": "tradicionalismo-carlista",
     "vector": {
       "estrutura": 72.0,
-      "representacao": 31.7,
-      "poder": 61.4,
-      "imigracao": 78.9,
-      "diplomacia": 69.5,
+      "representacao": 28.1,
+      "poder": 66.2,
+      "imigracao": 80.1,
+      "diplomacia": 71.9,
       "intervencao": 31.7,
-      "economia": 55.5,
-      "controle": 68.3,
+      "economia": 57.9,
+      "controle": 67.1,
       "comercio": 80.4,
       "religiao": 1.0,
       "moral": 7.7,
-      "tecnologia": 16.9
+      "tecnologia": 16.9,
+      "europa": 12.5
     }
   },
   {
     "ideologyId": "fascismo-clerical",
     "vector": {
       "estrutura": 17.5,
-      "representacao": 15.0,
-      "poder": 93.3,
-      "imigracao": 99.1,
-      "diplomacia": 95.7,
+      "representacao": 13.8,
+      "poder": 94.5,
+      "imigracao": 98.0,
+      "diplomacia": 94.5,
       "intervencao": 12.6,
-      "economia": 75.7,
-      "controle": 85.0,
+      "economia": 71.0,
+      "controle": 79.0,
       "comercio": 88.7,
       "religiao": 1.0,
       "moral": 5.3,
-      "tecnologia": 28.6
+      "tecnologia": 34.5,
+      "europa": 8.8
     }
   },
   {
     "ideologyId": "teocratismo-islamico",
     "vector": {
       "estrutura": 12.8,
-      "representacao": 13.8,
-      "poder": 92.1,
-      "imigracao": 57.5,
-      "diplomacia": 86.2,
+      "representacao": 15.0,
+      "poder": 93.3,
+      "imigracao": 62.2,
+      "diplomacia": 80.2,
       "intervencao": 24.5,
-      "economia": 70.9,
-      "controle": 79.0,
+      "economia": 67.3,
+      "controle": 77.9,
       "comercio": 81.2,
       "religiao": 1.0,
-      "moral": 7.7,
-      "tecnologia": 48.8
+      "moral": 10.1,
+      "tecnologia": 51.2,
+      "europa": 21.2
     }
   },
   {
@@ -4185,67 +4206,71 @@
     "vector": {
       "estrutura": 14.0,
       "representacao": 23.3,
-      "poder": 69.5,
-      "imigracao": 52.1,
+      "poder": 66.0,
+      "imigracao": 62.9,
       "diplomacia": 80.2,
       "intervencao": 38.8,
-      "economia": 92.5,
-      "controle": 86.5,
+      "economia": 93.7,
+      "controle": 84.1,
       "comercio": 71.7,
       "religiao": 98.8,
-      "moral": 56.2,
-      "tecnologia": 80.8
+      "moral": 57.4,
+      "tecnologia": 80.8,
+      "europa": 26.2
     }
   },
   {
     "ideologyId": "socialismo-budista",
     "vector": {
       "estrutura": 29.5,
-      "representacao": 81.1,
-      "poder": 49.6,
+      "representacao": 78.7,
+      "poder": 47.2,
       "imigracao": 28.8,
-      "diplomacia": 19.4,
+      "diplomacia": 20.6,
       "intervencao": 78.1,
-      "economia": 87.0,
-      "controle": 79.3,
+      "economia": 85.8,
+      "controle": 81.7,
       "comercio": 74.0,
-      "religiao": 47.6,
-      "moral": 60.6,
-      "tecnologia": 27.4
+      "religiao": 52.4,
+      "moral": 63.0,
+      "tecnologia": 28.6,
+      "europa": 70.0
     }
   },
   {
     "ideologyId": "teocracia-budista",
     "vector": {
       "estrutura": 37.8,
-      "representacao": 10.2,
+      "representacao": 9.0,
       "poder": 74.3,
-      "imigracao": 81.3,
-      "diplomacia": 25.4,
+      "imigracao": 70.6,
+      "diplomacia": 26.6,
       "intervencao": 76.9,
-      "economia": 35.1,
-      "controle": 44.5,
+      "economia": 36.3,
+      "controle": 43.3,
       "comercio": 84.8,
       "religiao": 5.7,
-      "moral": 22.0,
-      "tecnologia": 11.0
+      "moral": 23.2,
+      "tecnologia": 11.0,
+      "europa": 16.2
     }
   },
   {
     "ideologyId": "monarquismo-iluminista",
     "vector": {
       "estrutura": 10.4,
-      "representacao": 7.9,
+      "representacao": 5.5,
       "poder": 73.1,
-      "imigracao": 30.5,
-      "diplomacia": 89.8,
+      "imigracao": 40.0,
+      "diplomacia": 91.0,
       "intervencao": 9.0,
-      "economia": 59.0,
-      "controle": 71.9,
+      "economia": 54.2,
+      "controle": 68.3,
       "comercio": 62.1,
-      "religiao": 69.4,
-      "moral": 35.7,
-      "tecnologia": 77.2
+      "religiao": 70.6,
+      "moral": 33.3,
+      "tecnologia": 79.6,
+      "europa": 17.5
     }
   },
   {
@@ -4253,237 +4278,251 @@
     "vector": {
       "estrutura": 34.0,
       "representacao": 26.9,
-      "poder": 62.6,
-      "imigracao": 80.1,
-      "diplomacia": 70.0,
+      "poder": 65.0,
+      "imigracao": 70.6,
+      "diplomacia": 71.2,
       "intervencao": 55.0,
-      "economia": 60.3,
-      "controle": 58.0,
+      "economia": 58.0,
+      "controle": 61.6,
       "comercio": 72.2,
       "religiao": 1.0,
-      "moral": 11.3,
-      "tecnologia": 36.9
+      "moral": 12.5,
+      "tecnologia": 40.5,
+      "europa": 10.0
     }
   },
   {
     "ideologyId": "municipalismo",
     "vector": {
       "estrutura": 97.0,
-      "representacao": 40.2,
-      "poder": 29.1,
-      "imigracao": 36.4,
+      "representacao": 35.5,
+      "poder": 25.6,
+      "imigracao": 35.2,
       "diplomacia": 35.5,
       "intervencao": 72.9,
-      "economia": 25.6,
-      "controle": 21.8,
+      "economia": 24.4,
+      "controle": 15.9,
       "comercio": 20.8,
-      "religiao": 54.0,
-      "moral": 59.8,
-      "tecnologia": 80.6
+      "religiao": 58.8,
+      "moral": 61.0,
+      "tecnologia": 80.6,
+      "europa": 18.8
     }
   },
   {
     "ideologyId": "comunismo-de-conselhos",
     "vector": {
       "estrutura": 72.4,
-      "representacao": 90.0,
-      "poder": 18.2,
-      "imigracao": 12.9,
-      "diplomacia": 14.7,
+      "representacao": 85.2,
+      "poder": 17.0,
+      "imigracao": 21.2,
+      "diplomacia": 12.3,
       "intervencao": 84.0,
-      "economia": 85.3,
-      "controle": 75.8,
+      "economia": 84.1,
+      "controle": 79.4,
       "comercio": 38.3,
-      "religiao": 91.7,
-      "moral": 72.9,
-      "tecnologia": 66.5
+      "religiao": 95.2,
+      "moral": 71.7,
+      "tecnologia": 68.9,
+      "europa": 52.5
     }
   },
   {
     "ideologyId": "aceleracionismo-efetivo",
     "vector": {
       "estrutura": 74.4,
-      "representacao": 73.6,
-      "poder": 22.0,
-      "imigracao": 28.1,
-      "diplomacia": 56.4,
+      "representacao": 67.6,
+      "poder": 20.8,
+      "imigracao": 30.5,
+      "diplomacia": 60.0,
       "intervencao": 36.4,
-      "economia": 25.6,
-      "controle": 21.8,
+      "economia": 22.0,
+      "controle": 14.7,
       "comercio": 23.2,
-      "religiao": 69.5,
-      "moral": 57.4,
-      "tecnologia": 91.3
+      "religiao": 70.7,
+      "moral": 59.8,
+      "tecnologia": 93.7,
+      "europa": 35.0
     }
   },
   {
     "ideologyId": "democracia-direta",
     "vector": {
       "estrutura": 78.3,
-      "representacao": 90.6,
-      "poder": 33.0,
-      "imigracao": 54.3,
-      "diplomacia": 39.0,
+      "representacao": 89.4,
+      "poder": 30.6,
+      "imigracao": 56.7,
+      "diplomacia": 42.6,
       "intervencao": 70.5,
-      "economia": 54.4,
-      "controle": 29.5,
+      "economia": 56.8,
+      "controle": 36.6,
       "comercio": 43.7,
-      "religiao": 57.6,
-      "moral": 57.4,
-      "tecnologia": 44.0
+      "religiao": 58.8,
+      "moral": 55.0,
+      "tecnologia": 44.0,
+      "europa": 32.5
     }
   },
   {
     "ideologyId": "confederalismo-democratico",
     "vector": {
       "estrutura": 68.8,
-      "representacao": 82.9,
-      "poder": 38.5,
-      "imigracao": 15.2,
-      "diplomacia": 40.2,
+      "representacao": 84.0,
+      "poder": 34.9,
+      "imigracao": 14.0,
+      "diplomacia": 39.0,
       "intervencao": 69.3,
-      "economia": 78.6,
-      "controle": 73.4,
+      "economia": 79.8,
+      "controle": 78.1,
       "comercio": 64.5,
-      "religiao": 82.1,
-      "moral": 71.7,
-      "tecnologia": 34.5
+      "religiao": 83.3,
+      "moral": 72.9,
+      "tecnologia": 32.1,
+      "europa": 57.5
     }
   },
   {
     "ideologyId": "tradicionalismo",
     "vector": {
       "estrutura": 70.9,
-      "representacao": 17.4,
-      "poder": 56.7,
-      "imigracao": 52.9,
-      "diplomacia": 67.6,
+      "representacao": 16.2,
+      "poder": 60.2,
+      "imigracao": 54.0,
+      "diplomacia": 65.2,
       "intervencao": 59.8,
       "economia": 53.1,
-      "controle": 55.2,
+      "controle": 57.6,
       "comercio": 81.6,
-      "religiao": 22.2,
-      "moral": 28.9,
-      "tecnologia": 7.5
+      "religiao": 19.9,
+      "moral": 26.5,
+      "tecnologia": 7.5,
+      "europa": 17.5
     }
   },
   {
     "ideologyId": "iluminismo-sombrio",
     "vector": {
       "estrutura": 76.8,
-      "representacao": 7.9,
-      "poder": 54.3,
-      "imigracao": 88.8,
-      "diplomacia": 77.1,
+      "representacao": 6.7,
+      "poder": 57.9,
+      "imigracao": 81.7,
+      "diplomacia": 74.8,
       "intervencao": 44.3,
-      "economia": 11.3,
-      "controle": 12.3,
+      "economia": 10.1,
+      "controle": 11.1,
       "comercio": 23.2,
-      "religiao": 71.8,
-      "moral": 32.1,
-      "tecnologia": 94.9
+      "religiao": 65.8,
+      "moral": 29.8,
+      "tecnologia": 96.0,
+      "europa": 12.5
     }
   },
   {
     "ideologyId": "neocameralismo",
     "vector": {
       "estrutura": 42.5,
-      "representacao": 5.5,
+      "representacao": 4.3,
       "poder": 66.0,
-      "imigracao": 49.5,
+      "imigracao": 59.0,
       "diplomacia": 61.7,
       "intervencao": 50.2,
-      "economia": 16.0,
-      "controle": 27.8,
+      "economia": 14.9,
+      "controle": 19.4,
       "comercio": 20.8,
       "religiao": 74.3,
-      "moral": 51.4,
-      "tecnologia": 74.9
+      "moral": 52.6,
+      "tecnologia": 77.2,
+      "europa": 12.5
     }
   },
   {
     "ideologyId": "tridemismo",
     "vector": {
       "estrutura": 48.6,
-      "representacao": 65.6,
-      "poder": 73.4,
-      "imigracao": 61.4,
-      "diplomacia": 56.4,
+      "representacao": 62.0,
+      "poder": 72.2,
+      "imigracao": 67.4,
+      "diplomacia": 61.2,
       "intervencao": 43.6,
-      "economia": 78.0,
+      "economia": 76.8,
       "controle": 79.0,
       "comercio": 65.7,
-      "religiao": 71.8,
+      "religiao": 73.0,
       "moral": 29.8,
-      "tecnologia": 68.9
+      "tecnologia": 71.3,
+      "europa": 27.5
     }
   },
   {
     "ideologyId": "posmodernismo",
     "vector": {
       "estrutura": 80.7,
-      "representacao": 91.8,
-      "poder": 9.1,
-      "imigracao": 13.8,
-      "diplomacia": 20.5,
+      "representacao": 89.4,
+      "poder": 5.6,
+      "imigracao": 15.0,
+      "diplomacia": 22.9,
       "intervencao": 63.7,
       "economia": 61.5,
-      "controle": 50.9,
+      "controle": 56.9,
       "comercio": 43.7,
-      "religiao": 82.6,
-      "moral": 88.3,
-      "tecnologia": 51.2
+      "religiao": 85.0,
+      "moral": 87.1,
+      "tecnologia": 50.0,
+      "europa": 71.2
     }
   },
   {
     "ideologyId": "socialismo-chines",
     "vector": {
       "estrutura": 14.0,
-      "representacao": 18.6,
-      "poder": 87.4,
-      "imigracao": 72.1,
-      "diplomacia": 56.4,
+      "representacao": 16.2,
+      "poder": 88.6,
+      "imigracao": 76.9,
+      "diplomacia": 57.6,
       "intervencao": 36.4,
-      "economia": 77.4,
-      "controle": 86.5,
+      "economia": 75.0,
+      "controle": 81.7,
       "comercio": 58.6,
-      "religiao": 84.9,
-      "moral": 27.4,
-      "tecnologia": 64.1
+      "religiao": 90.8,
+      "moral": 26.2,
+      "tecnologia": 72.5,
+      "europa": 11.2
     }
   },
   {
     "ideologyId": "nacionalismo-de-direita",
     "vector": {
       "estrutura": 26.0,
-      "representacao": 76.3,
-      "poder": 68.7,
-      "imigracao": 82.6,
-      "diplomacia": 73.1,
+      "representacao": 72.8,
+      "poder": 73.4,
+      "imigracao": 86.2,
+      "diplomacia": 71.9,
       "intervencao": 25.7,
-      "economia": 29.2,
-      "controle": 58.8,
+      "economia": 30.4,
+      "controle": 48.1,
       "comercio": 77.6,
       "religiao": 31.8,
-      "moral": 18.2,
-      "tecnologia": 68.9
+      "moral": 15.8,
+      "tecnologia": 73.7,
+      "europa": 5.0
     }
   },
   {
     "ideologyId": "nacionalismo-de-esquerda",
     "vector": {
       "estrutura": 62.9,
-      "representacao": 89.4,
-      "poder": 30.6,
-      "imigracao": 31.9,
-      "diplomacia": 30.0,
+      "representacao": 87.0,
+      "poder": 28.2,
+      "imigracao": 46.2,
+      "diplomacia": 32.4,
       "intervencao": 48.2,
-      "economia": 67.9,
-      "controle": 72.2,
+      "economia": 70.3,
+      "controle": 81.7,
       "comercio": 71.7,
       "religiao": 70.2,
-      "moral": 68.1,
-      "tecnologia": 73.7
+      "moral": 65.7,
+      "tecnologia": 73.7,
+      "europa": 21.2
     }
   },
   {
@@ -4491,101 +4530,107 @@
     "vector": {
       "estrutura": 53.3,
       "representacao": 72.8,
-      "poder": 55.6,
-      "imigracao": 62.6,
-      "diplomacia": 69.5,
+      "poder": 53.2,
+      "imigracao": 65.0,
+      "diplomacia": 73.1,
       "intervencao": 24.5,
       "economia": 67.5,
-      "controle": 68.8,
+      "controle": 67.6,
       "comercio": 66.3,
-      "religiao": 61.2,
+      "religiao": 57.6,
       "moral": 33.6,
-      "tecnologia": 67.9
+      "tecnologia": 67.9,
+      "europa": 26.2
     }
   },
   {
     "ideologyId": "eurocomunismo",
     "vector": {
       "estrutura": 37.9,
-      "representacao": 87.0,
-      "poder": 37.7,
-      "imigracao": 33.1,
-      "diplomacia": 31.2,
+      "representacao": 88.2,
+      "poder": 34.1,
+      "imigracao": 28.3,
+      "diplomacia": 30.0,
       "intervencao": 57.7,
-      "economia": 77.4,
-      "controle": 77.0,
+      "economia": 79.8,
+      "controle": 84.1,
       "comercio": 59.8,
-      "religiao": 67.9,
-      "moral": 68.1,
-      "tecnologia": 57.1
+      "religiao": 70.2,
+      "moral": 65.7,
+      "tecnologia": 59.5,
+      "europa": 72.5
     }
   },
   {
     "ideologyId": "internacionalismo",
     "vector": {
       "estrutura": 67.6,
-      "representacao": 91.8,
-      "poder": 29.4,
-      "imigracao": 3.3,
-      "diplomacia": 8.6,
+      "representacao": 89.4,
+      "poder": 27.0,
+      "imigracao": 11.7,
+      "diplomacia": 12.1,
       "intervencao": 55.3,
-      "economia": 61.5,
-      "controle": 55.7,
+      "economia": 60.3,
+      "controle": 60.4,
       "comercio": 21.0,
-      "religiao": 79.8,
-      "moral": 80.0,
-      "tecnologia": 56.0
+      "religiao": 78.6,
+      "moral": 77.6,
+      "tecnologia": 57.1,
+      "europa": 92.5
     }
   },
   {
     "ideologyId": "socialismo-internacionalista",
     "vector": {
       "estrutura": 60.5,
-      "representacao": 88.8,
-      "poder": 24.2,
-      "imigracao": 10.5,
-      "diplomacia": 15.9,
+      "representacao": 87.6,
+      "poder": 21.8,
+      "imigracao": 12.9,
+      "diplomacia": 13.5,
       "intervencao": 81.7,
-      "economia": 92.5,
-      "controle": 83.0,
+      "economia": 93.7,
+      "controle": 86.5,
       "comercio": 28.8,
-      "religiao": 90.5,
-      "moral": 87.1,
-      "tecnologia": 68.9
+      "religiao": 94.0,
+      "moral": 86.0,
+      "tecnologia": 66.5,
+      "europa": 61.3
     }
   },
   {
     "ideologyId": "democracia-internacionalista",
     "vector": {
       "estrutura": 58.1,
-      "representacao": 88.2,
-      "poder": 35.3,
-      "imigracao": 22.4,
-      "diplomacia": 21.7,
+      "representacao": 87.0,
+      "poder": 33.0,
+      "imigracao": 27.1,
+      "diplomacia": 26.4,
       "intervencao": 57.7,
-      "economia": 56.8,
-      "controle": 52.1,
+      "economia": 58.0,
+      "controle": 54.5,
       "comercio": 28.2,
-      "religiao": 77.4,
+      "religiao": 79.8,
       "moral": 76.4,
-      "tecnologia": 64.3
+      "tecnologia": 66.7,
+      "europa": 98.8
     }
   },
   {
     "ideologyId": "georgismo",
     "vector": {
       "estrutura": 67.6,
-      "representacao": 90.6,
+      "representacao": 88.2,
       "poder": 25.8,
-      "imigracao": 26.0,
-      "diplomacia": 27.6,
+      "imigracao": 31.9,
+      "diplomacia": 30.0,
       "intervencao": 66.0,
-      "economia": 55.6,
-      "controle": 30.7,
+      "economia": 50.8,
+      "controle": 24.7,
       "comercio": 17.5,
-      "religiao": 65.5,
+      "religiao": 66.7,
       "moral": 63.3,
-      "tecnologia": 71.3
+      "tecnologia": 71.3,
+      "europa": 56.2
     }
   },
   {
@@ -4593,203 +4638,215 @@
     "vector": {
       "estrutura": 51.0,
       "representacao": 88.2,
-      "poder": 31.8,
-      "imigracao": 14.0,
-      "diplomacia": 21.7,
+      "poder": 29.4,
+      "imigracao": 21.2,
+      "diplomacia": 22.9,
       "intervencao": 66.0,
-      "economia": 72.7,
-      "controle": 59.1,
+      "economia": 75.0,
+      "controle": 60.3,
       "comercio": 18.1,
       "religiao": 77.4,
-      "moral": 78.8,
-      "tecnologia": 53.6
+      "moral": 76.4,
+      "tecnologia": 58.3,
+      "europa": 70.0
     }
   },
   {
     "ideologyId": "distributismo-georgista",
     "vector": {
       "estrutura": 87.9,
-      "representacao": 94.2,
+      "representacao": 91.8,
       "poder": 35.3,
-      "imigracao": 57.4,
-      "diplomacia": 22.9,
+      "imigracao": 52.6,
+      "diplomacia": 26.4,
       "intervencao": 66.0,
-      "economia": 81.0,
-      "controle": 61.5,
+      "economia": 77.4,
+      "controle": 55.5,
       "comercio": 69.3,
-      "religiao": 9.5,
-      "moral": 15.3,
-      "tecnologia": 11.0
+      "religiao": 13.1,
+      "moral": 16.5,
+      "tecnologia": 16.9,
+      "europa": 33.8
     }
   },
   {
     "ideologyId": "malthusianismo",
     "vector": {
       "estrutura": 29.5,
-      "representacao": 63.2,
-      "poder": 54.4,
-      "imigracao": 77.9,
-      "diplomacia": 44.5,
+      "representacao": 57.3,
+      "poder": 56.8,
+      "imigracao": 75.5,
+      "diplomacia": 48.1,
       "intervencao": 47.1,
-      "economia": 20.9,
-      "controle": 23.1,
+      "economia": 22.0,
+      "controle": 21.9,
       "comercio": 71.7,
-      "religiao": 17.5,
+      "religiao": 22.2,
       "moral": 11.0,
-      "tecnologia": 48.8
+      "tecnologia": 48.8,
+      "europa": 30.0
     }
   },
   {
     "ideologyId": "neomalthusianismo",
     "vector": {
       "estrutura": 43.8,
-      "representacao": 88.2,
-      "poder": 31.8,
-      "imigracao": 28.3,
-      "diplomacia": 22.9,
+      "representacao": 85.9,
+      "poder": 30.6,
+      "imigracao": 29.5,
+      "diplomacia": 26.4,
       "intervencao": 61.3,
       "economia": 67.5,
-      "controle": 56.9,
+      "controle": 58.0,
       "comercio": 31.8,
-      "religiao": 82.1,
-      "moral": 80.0,
-      "tecnologia": 54.8
+      "religiao": 84.5,
+      "moral": 81.2,
+      "tecnologia": 56.0,
+      "europa": 75.0
     }
   },
   {
     "ideologyId": "anarco-monarquismo",
     "vector": {
       "estrutura": 95.9,
-      "representacao": 47.4,
-      "poder": 12.5,
-      "imigracao": 66.0,
-      "diplomacia": 11.1,
+      "representacao": 42.6,
+      "poder": 10.1,
+      "imigracao": 55.2,
+      "diplomacia": 9.9,
       "intervencao": 85.2,
       "economia": 12.5,
-      "controle": 2.8,
+      "controle": 7.5,
       "comercio": 23.2,
-      "religiao": 36.5,
-      "moral": 13.4,
-      "tecnologia": 27.6
+      "religiao": 40.1,
+      "moral": 19.4,
+      "tecnologia": 28.8,
+      "europa": 17.5
     }
   },
   {
     "ideologyId": "tecnoprogressismo",
     "vector": {
       "estrutura": 45.0,
-      "representacao": 88.2,
-      "poder": 22.2,
-      "imigracao": 11.7,
-      "diplomacia": 19.3,
+      "representacao": 85.9,
+      "poder": 18.7,
+      "imigracao": 17.6,
+      "diplomacia": 24.0,
       "intervencao": 61.3,
-      "economia": 72.7,
-      "controle": 67.4,
+      "economia": 73.9,
+      "controle": 73.4,
       "comercio": 27.6,
-      "religiao": 88.1,
-      "moral": 93.1,
-      "tecnologia": 83.2
+      "religiao": 89.3,
+      "moral": 91.9,
+      "tecnologia": 88.0,
+      "europa": 78.8
     }
   },
   {
     "ideologyId": "federalismo-rioplatense",
     "vector": {
       "estrutura": 90.2,
-      "representacao": 70.4,
-      "poder": 61.5,
-      "imigracao": 16.9,
+      "representacao": 69.2,
+      "poder": 56.8,
+      "imigracao": 20.5,
       "diplomacia": 69.5,
       "intervencao": 61.4,
-      "economia": 78.6,
-      "controle": 77.0,
+      "economia": 76.2,
+      "controle": 73.4,
       "comercio": 88.3,
-      "religiao": 35.7,
-      "moral": 35.6,
-      "tecnologia": 31.0
+      "religiao": 41.7,
+      "moral": 39.1,
+      "tecnologia": 36.9,
+      "europa": 32.5
     }
   },
   {
     "ideologyId": "vitalismo",
     "vector": {
       "estrutura": 73.2,
-      "representacao": 36.4,
-      "poder": 34.0,
-      "imigracao": 68.6,
-      "diplomacia": 79.0,
+      "representacao": 34.0,
+      "poder": 36.4,
+      "imigracao": 74.5,
+      "diplomacia": 80.2,
       "intervencao": 26.9,
-      "economia": 20.8,
-      "controle": 23.0,
+      "economia": 22.0,
+      "controle": 25.4,
       "comercio": 25.6,
-      "religiao": 67.0,
-      "moral": 42.9,
-      "tecnologia": 61.9
+      "religiao": 71.8,
+      "moral": 40.5,
+      "tecnologia": 63.1,
+      "europa": 31.2
     }
   },
   {
     "ideologyId": "fascismo-britanico",
     "vector": {
       "estrutura": 6.8,
-      "representacao": 12.6,
-      "poder": 88.6,
-      "imigracao": 96.0,
+      "representacao": 10.2,
+      "poder": 91.0,
+      "imigracao": 97.1,
       "diplomacia": 76.0,
       "intervencao": 37.1,
       "economia": 68.6,
       "controle": 89.7,
       "comercio": 95.9,
       "religiao": 55.1,
-      "moral": 19.0,
-      "tecnologia": 80.8
+      "moral": 16.7,
+      "tecnologia": 83.2,
+      "europa": 0.0
     }
   },
   {
     "ideologyId": "tecno-feudalismo",
     "vector": {
       "estrutura": 95.9,
-      "representacao": 5.5,
-      "poder": 60.2,
-      "imigracao": 76.7,
+      "representacao": 6.7,
+      "poder": 61.4,
+      "imigracao": 74.3,
       "diplomacia": 58.1,
       "intervencao": 80.0,
-      "economia": 4.1,
-      "controle": 8.7,
+      "economia": 3.0,
+      "controle": 9.9,
       "comercio": 11.3,
-      "religiao": 55.6,
-      "moral": 34.9,
-      "tecnologia": 97.2
+      "religiao": 62.7,
+      "moral": 36.0,
+      "tecnologia": 97.2,
+      "europa": 18.8
     }
   },
   {
     "ideologyId": "liberalismo-pragmatico",
     "vector": {
       "estrutura": 47.4,
-      "representacao": 83.5,
-      "poder": 37.7,
-      "imigracao": 40.0,
-      "diplomacia": 43.1,
+      "representacao": 77.5,
+      "poder": 36.5,
+      "imigracao": 38.8,
+      "diplomacia": 49.0,
       "intervencao": 39.9,
       "economia": 41.3,
-      "controle": 46.1,
+      "controle": 37.8,
       "comercio": 25.8,
-      "religiao": 57.6,
-      "moral": 70.5,
-      "tecnologia": 64.3
+      "religiao": 60.0,
+      "moral": 71.7,
+      "tecnologia": 66.7,
+      "europa": 76.2
     }
   },
   {
     "ideologyId": "conservadorismo-pragmatico",
     "vector": {
       "estrutura": 36.7,
-      "representacao": 71.6,
+      "representacao": 65.6,
       "poder": 58.0,
-      "imigracao": 57.6,
-      "diplomacia": 52.9,
+      "imigracao": 68.3,
+      "diplomacia": 58.8,
       "intervencao": 41.2,
-      "economia": 41.3,
-      "controle": 45.0,
+      "economia": 38.9,
+      "controle": 40.2,
       "comercio": 46.0,
       "religiao": 31.8,
-      "moral": 31.3,
-      "tecnologia": 54.8
+      "moral": 32.5,
+      "tecnologia": 57.1,
+      "europa": 38.8
     }
   },
   {
@@ -4797,101 +4854,107 @@
     "vector": {
       "estrutura": 9.0,
       "representacao": 16.2,
-      "poder": 84.0,
-      "imigracao": 87.2,
+      "poder": 86.4,
+      "imigracao": 89.6,
       "diplomacia": 88.6,
       "intervencao": 11.4,
-      "economia": 24.4,
-      "controle": 67.1,
+      "economia": 25.6,
+      "controle": 61.2,
       "comercio": 83.6,
-      "religiao": 1.0,
-      "moral": 6.5,
-      "tecnologia": 80.8
+      "religiao": 6.9,
+      "moral": 7.7,
+      "tecnologia": 78.4,
+      "europa": 10.0
     }
   },
   {
     "ideologyId": "desenvolvimentismo",
     "vector": {
       "estrutura": 26.0,
-      "representacao": 72.8,
+      "representacao": 69.2,
       "poder": 50.8,
-      "imigracao": 46.9,
-      "diplomacia": 39.5,
+      "imigracao": 51.7,
+      "diplomacia": 40.7,
       "intervencao": 49.4,
-      "economia": 66.1,
-      "controle": 80.2,
+      "economia": 62.5,
+      "controle": 82.6,
       "comercio": 66.9,
-      "religiao": 53.2,
+      "religiao": 59.1,
       "moral": 28.9,
-      "tecnologia": 83.2
+      "tecnologia": 84.4,
+      "europa": 35.0
     }
   },
   {
     "ideologyId": "social-democracia-conservadora",
     "vector": {
       "estrutura": 27.1,
-      "representacao": 81.1,
-      "poder": 60.3,
-      "imigracao": 76.7,
-      "diplomacia": 39.8,
+      "representacao": 79.9,
+      "poder": 58.0,
+      "imigracao": 77.9,
+      "diplomacia": 44.5,
       "intervencao": 40.0,
-      "economia": 69.1,
-      "controle": 60.3,
+      "economia": 67.9,
+      "controle": 62.7,
       "comercio": 56.2,
-      "religiao": 54.4,
+      "religiao": 50.8,
       "moral": 49.1,
-      "tecnologia": 47.6
+      "tecnologia": 47.6,
+      "europa": 36.2
     }
   },
   {
     "ideologyId": "austrofascismo",
     "vector": {
       "estrutura": 23.5,
-      "representacao": 17.4,
-      "poder": 83.8,
-      "imigracao": 80.1,
-      "diplomacia": 56.4,
+      "representacao": 13.8,
+      "poder": 86.2,
+      "imigracao": 78.9,
+      "diplomacia": 62.4,
       "intervencao": 50.7,
-      "economia": 56.7,
-      "controle": 71.9,
+      "economia": 55.5,
+      "controle": 63.5,
       "comercio": 73.2,
       "religiao": 4.5,
-      "moral": 7.7,
-      "tecnologia": 41.7
+      "moral": 6.5,
+      "tecnologia": 41.7,
+      "europa": 17.5
     }
   },
   {
     "ideologyId": "gaullisme",
     "vector": {
       "estrutura": 17.3,
-      "representacao": 54.3,
+      "representacao": 46.0,
       "poder": 69.8,
-      "imigracao": 67.4,
-      "diplomacia": 64.8,
+      "imigracao": 74.5,
+      "diplomacia": 67.1,
       "intervencao": 50.7,
-      "economia": 56.8,
-      "controle": 68.8,
+      "economia": 54.4,
+      "controle": 67.6,
       "comercio": 73.4,
-      "religiao": 52.7,
+      "religiao": 43.2,
       "moral": 23.8,
-      "tecnologia": 58.2
+      "tecnologia": 63.0,
+      "europa": 18.8
     }
   },
   {
     "ideologyId": "radicalisme-republicain",
     "vector": {
       "estrutura": 23.6,
-      "representacao": 70.4,
-      "poder": 28.2,
-      "imigracao": 74.8,
-      "diplomacia": 27.9,
+      "representacao": 66.8,
+      "poder": 29.4,
+      "imigracao": 77.1,
+      "diplomacia": 32.6,
       "intervencao": 71.0,
-      "economia": 30.6,
-      "controle": 30.7,
+      "economia": 34.1,
+      "controle": 37.8,
       "comercio": 25.8,
-      "religiao": 66.7,
-      "moral": 63.3,
-      "tecnologia": 67.7
+      "religiao": 71.4,
+      "moral": 59.8,
+      "tecnologia": 67.7,
+      "europa": 65.0
     }
   },
   {
@@ -4899,84 +4962,89 @@
     "vector": {
       "estrutura": 56.6,
       "representacao": 9.0,
-      "poder": 75.7,
+      "poder": 79.3,
       "imigracao": 98.0,
-      "diplomacia": 89.8,
+      "diplomacia": 87.4,
       "intervencao": 19.8,
-      "economia": 38.8,
-      "controle": 57.6,
+      "economia": 37.6,
+      "controle": 52.8,
       "comercio": 81.6,
       "religiao": 1.0,
       "moral": 6.5,
-      "tecnologia": 34.5
+      "tecnologia": 38.1,
+      "europa": 2.5
     }
   },
   {
     "ideologyId": "solidarisme",
     "vector": {
       "estrutura": 24.8,
-      "representacao": 70.4,
-      "poder": 58.0,
-      "imigracao": 60.2,
-      "diplomacia": 42.1,
+      "representacao": 66.8,
+      "poder": 54.4,
+      "imigracao": 66.2,
+      "diplomacia": 44.5,
       "intervencao": 47.1,
-      "economia": 41.7,
-      "controle": 43.6,
+      "economia": 48.9,
+      "controle": 50.8,
       "comercio": 53.8,
-      "religiao": 63.6,
-      "moral": 41.9,
-      "tecnologia": 53.4
+      "religiao": 71.9,
+      "moral": 40.7,
+      "tecnologia": 58.2,
+      "europa": 73.8
     }
   },
   {
     "ideologyId": "dirigisme-republicain",
     "vector": {
       "estrutura": 36.3,
-      "representacao": 76.9,
-      "poder": 46.0,
-      "imigracao": 51.9,
-      "diplomacia": 56.4,
+      "representacao": 71.0,
+      "poder": 47.1,
+      "imigracao": 57.9,
+      "diplomacia": 62.4,
       "intervencao": 36.4,
-      "economia": 70.3,
-      "controle": 73.4,
+      "economia": 72.7,
+      "controle": 74.6,
       "comercio": 49.0,
-      "religiao": 63.4,
-      "moral": 47.6,
-      "tecnologia": 65.3
+      "religiao": 65.8,
+      "moral": 44.0,
+      "tecnologia": 67.7,
+      "europa": 35.0
     }
   },
   {
     "ideologyId": "macronisme",
     "vector": {
       "estrutura": 47.0,
-      "representacao": 55.5,
+      "representacao": 48.3,
       "poder": 59.0,
       "imigracao": 55.5,
-      "diplomacia": 51.4,
+      "diplomacia": 58.6,
       "intervencao": 48.2,
-      "economia": 40.0,
-      "controle": 51.6,
+      "economia": 37.6,
+      "controle": 40.9,
       "comercio": 51.8,
-      "religiao": 75.3,
-      "moral": 50.0,
-      "tecnologia": 67.7
+      "religiao": 69.4,
+      "moral": 51.2,
+      "tecnologia": 72.5,
+      "europa": 80.0
     }
   },
   {
     "ideologyId": "souveranisme-de-gauche-francais",
     "vector": {
       "estrutura": 23.6,
-      "representacao": 56.1,
-      "poder": 31.8,
+      "representacao": 57.3,
+      "poder": 27.0,
       "imigracao": 30.7,
-      "diplomacia": 50.5,
+      "diplomacia": 45.7,
       "intervencao": 54.3,
-      "economia": 85.8,
-      "controle": 57.9,
+      "economia": 88.1,
+      "controle": 72.2,
       "comercio": 52.6,
-      "religiao": 89.3,
+      "religiao": 92.9,
       "moral": 81.2,
-      "tecnologia": 38.1
+      "tecnologia": 35.7,
+      "europa": 35.0
     }
   },
   {
@@ -4984,50 +5052,53 @@
     "vector": {
       "estrutura": 17.3,
       "representacao": 76.9,
-      "poder": 65.0,
-      "imigracao": 50.2,
-      "diplomacia": 63.6,
+      "poder": 66.2,
+      "imigracao": 63.3,
+      "diplomacia": 67.1,
       "intervencao": 35.2,
-      "economia": 61.5,
-      "controle": 78.3,
+      "economia": 62.7,
+      "controle": 72.3,
       "comercio": 58.0,
-      "religiao": 66.7,
-      "moral": 38.0,
-      "tecnologia": 57.0
+      "religiao": 56.0,
+      "moral": 34.4,
+      "tecnologia": 61.8,
+      "europa": 12.5
     }
   },
   {
     "ideologyId": "social-liberalisme-francais",
     "vector": {
       "estrutura": 31.9,
-      "representacao": 70.4,
-      "poder": 54.4,
-      "imigracao": 64.0,
-      "diplomacia": 52.9,
+      "representacao": 69.2,
+      "poder": 52.0,
+      "imigracao": 61.7,
+      "diplomacia": 60.0,
       "intervencao": 34.0,
-      "economia": 43.7,
-      "controle": 35.4,
+      "economia": 44.9,
+      "controle": 40.2,
       "comercio": 40.1,
-      "religiao": 66.7,
-      "moral": 52.6,
-      "tecnologia": 59.4
+      "religiao": 57.1,
+      "moral": 51.4,
+      "tecnologia": 61.8,
+      "europa": 82.5
     }
   },
   {
     "ideologyId": "communisme-francais",
     "vector": {
       "estrutura": 22.4,
-      "representacao": 56.1,
-      "poder": 41.3,
-      "imigracao": 60.5,
-      "diplomacia": 49.3,
+      "representacao": 57.3,
+      "poder": 36.5,
+      "imigracao": 49.8,
+      "diplomacia": 43.3,
       "intervencao": 54.3,
-      "economia": 75.0,
-      "controle": 82.9,
+      "economia": 77.4,
+      "controle": 86.5,
       "comercio": 80.0,
-      "religiao": 86.9,
-      "moral": 65.7,
-      "tecnologia": 54.6
+      "religiao": 89.3,
+      "moral": 64.5,
+      "tecnologia": 61.8,
+      "europa": 36.2
     }
   }
 ]

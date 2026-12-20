@@ -60,7 +60,7 @@
     "personaBrief": "Para defender a revolução árabe contra colonialismo, golpes e reacionários, admite aparato estatal forte; isso não equivale automaticamente a uma teoria de vigilância total sem limites.",
     "answers": {
       "poder_03": "C",
-      "poder_15": "C",
+      "poder_15": "CT",
       "poder_13": "C",
       "poder_02": "D",
       "poder_12": "D",
@@ -71,20 +71,20 @@
       "poder_16": "D",
       "poder_11": "C",
       "poder_06": "D",
-      "poder_01": "C",
+      "poder_01": "CT",
       "poder_19": "C",
       "poder_04": "D",
       "poder_10": "D",
       "poder_05": "C",
       "poder_07": "C",
-      "poder_09": "C",
+      "poder_09": "CT",
       "poder_08": "D"
     }
   },
   "imigracao": {
     "personaBrief": "Define a comunidade política pela cultura e língua árabes, com secularismo que inclui confissões diversas; tende a assimilar minorias à unidade árabe em vez de fazer do pluralismo étnico um fim.",
     "answers": {
-      "imigracao_09": "C",
+      "imigracao_09": "CT",
       "imigracao_10": "D",
       "imigracao_06": "D",
       "imigracao_19": "C",
@@ -92,7 +92,7 @@
       "imigracao_15": "C",
       "imigracao_07": "C",
       "imigracao_20": "D",
-      "imigracao_17": "C",
+      "imigracao_17": "CT",
       "imigracao_13": "C",
       "imigracao_11": "C",
       "imigracao_08": "D",
@@ -100,16 +100,16 @@
       "imigracao_18": "D",
       "imigracao_05": "C",
       "imigracao_03": "C",
-      "imigracao_01": "C",
+      "imigracao_01": "CT",
       "imigracao_14": "D",
       "imigracao_16": "D",
-      "imigracao_12": "D"
+      "imigracao_12": "DT"
     }
   },
   "diplomacia": {
     "personaBrief": "Anticolonialismo, conflito com Israel e libertação árabe dão à corrente uma visão de defesa forte e capacidade militar nacional, embora não uma celebração da guerra por si mesma.",
     "answers": {
-      "diplomacia_02": "D",
+      "diplomacia_02": "CT",
       "diplomacia_08": "D",
       "diplomacia_15": "C",
       "diplomacia_19": "C",
@@ -191,7 +191,7 @@
       "controle_07": "C",
       "controle_04": "D",
       "controle_02": "D",
-      "controle_17": "C",
+      "controle_17": "CT",
       "controle_16": "D",
       "controle_10": "D",
       "controle_06": "D",
@@ -305,7 +305,30 @@
       "tecnologia_14": "D",
       "tecnologia_11": "C"
     }
+  },
+  "europa": {
+    "personaBrief": "Unidade árabe acima dos Estados regionais (a RAU de 1958): favorável a uma união supranacional com exército, orçamento e identidade comuns e sem fronteiras internas, mas hostil aos tribunais ocidentais.",
+    "answers": {
+      "europa_01": "C",
+      "europa_02": "D",
+      "europa_03": "C",
+      "europa_04": "D",
+      "europa_05": "C",
+      "europa_06": "D",
+      "europa_07": "CT",
+      "europa_08": "N",
+      "europa_09": "N",
+      "europa_10": "D",
+      "europa_11": "C",
+      "europa_12": "D",
+      "europa_13": "C",
+      "europa_14": "N",
+      "europa_15": "C",
+      "europa_16": "D",
+      "europa_17": "CT",
+      "europa_18": "D",
+      "europa_19": "C",
+      "europa_20": "C"
+    }
   }
 }
-
-
