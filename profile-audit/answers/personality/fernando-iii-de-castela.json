@@ -29,7 +29,7 @@
     "answers": {
       "representacao_01": "D",
       "representacao_02": "C",
-      "representacao_03": "D",
+      "representacao_03": "DT",
       "representacao_04": "C",
       "representacao_05": "D",
       "representacao_06": "C",
@@ -52,7 +52,7 @@
   "poder": {
     "personaBrief": "A autoridade do rei protegia a ordem cristã, punia delitos e conduzia guerras de conquista. Ao mesmo tempo, fueros e costumes limitavam arbitrariedades de uma forma medieval, sem implicar liberdades civis contemporâneas.",
     "answers": {
-      "poder_01": "C",
+      "poder_01": "CT",
       "poder_02": "D",
       "poder_03": "N",
       "poder_04": "D",
@@ -60,7 +60,7 @@
       "poder_06": "D",
       "poder_07": "C",
       "poder_08": "DT",
-      "poder_09": "D",
+      "poder_09": "CT",
       "poder_10": "C",
       "poder_11": "C",
       "poder_12": "DT",
@@ -85,16 +85,16 @@
       "imigracao_06": "C",
       "imigracao_07": "C",
       "imigracao_08": "C",
-      "imigracao_09": "N",
+      "imigracao_09": "C",
       "imigracao_10": "N",
-      "imigracao_11": "D",
+      "imigracao_11": "N",
       "imigracao_12": "N",
       "imigracao_13": "C",
-      "imigracao_14": "C",
+      "imigracao_14": "D",
       "imigracao_15": "N",
       "imigracao_16": "C",
-      "imigracao_17": "D",
-      "imigracao_18": "DT",
+      "imigracao_17": "C",
+      "imigracao_18": "D",
       "imigracao_19": "D",
       "imigracao_20": "DT"
     }
@@ -121,7 +121,7 @@
       "diplomacia_17": "CT",
       "diplomacia_18": "DT",
       "diplomacia_19": "C",
-      "diplomacia_20": "D"
+      "diplomacia_20": "DT"
     }
   },
   "intervencao": {
@@ -162,11 +162,11 @@
       "economia_08": "CT",
       "economia_09": "C",
       "economia_10": "DT",
-      "economia_11": "N",
+      "economia_11": "D",
       "economia_12": "D",
       "economia_13": "N",
       "economia_14": "C",
-      "economia_15": "D",
+      "economia_15": "N",
       "economia_16": "D",
       "economia_17": "N",
       "economia_18": "CT",
@@ -180,7 +180,7 @@
       "controle_01": "D",
       "controle_02": "D",
       "controle_03": "C",
-      "controle_04": "D",
+      "controle_04": "N",
       "controle_05": "D",
       "controle_06": "N",
       "controle_07": "C",
@@ -192,9 +192,9 @@
       "controle_13": "DT",
       "controle_14": "D",
       "controle_15": "N",
-      "controle_16": "D",
-      "controle_17": "N",
-      "controle_18": "DT",
+      "controle_16": "DT",
+      "controle_17": "C",
+      "controle_18": "D",
       "controle_19": "D",
       "controle_20": "D"
     }
@@ -231,7 +231,7 @@
       "religiao_02": "CT",
       "religiao_03": "DT",
       "religiao_04": "CT",
-      "religiao_05": "D",
+      "religiao_05": "DT",
       "religiao_06": "CT",
       "religiao_07": "DT",
       "religiao_08": "CT",
@@ -283,12 +283,12 @@
       "tecnologia_04": "C",
       "tecnologia_05": "N",
       "tecnologia_06": "N",
-      "tecnologia_07": "C",
+      "tecnologia_07": "N",
       "tecnologia_08": "C",
       "tecnologia_09": "D",
       "tecnologia_10": "N",
       "tecnologia_11": "D",
-      "tecnologia_12": "N",
+      "tecnologia_12": "D",
       "tecnologia_13": "D",
       "tecnologia_14": "C",
       "tecnologia_15": "D",
@@ -305,5 +305,30 @@
     "economia": "C",
     "mundo": "A",
     "tecnologia": "C"
+  },
+  "europa": {
+    "personaBrief": "Integrou as coroas de Castela e Leão e participou da Cristandade e das cruzadas, mas reinava como 'imperador em seu reino', sem se submeter ao Império.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "CT",
+      "europa_05": "D",
+      "europa_06": "N",
+      "europa_07": "C",
+      "europa_08": "CT",
+      "europa_09": "DT",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "C",
+      "europa_16": "CT",
+      "europa_17": "N",
+      "europa_18": "C",
+      "europa_19": "DT",
+      "europa_20": "CT"
+    }
   }
 }
