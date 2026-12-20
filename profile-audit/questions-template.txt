@@ -275,3 +275,26 @@ Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précis�
 18. [id=tecnologia_02] Je préfère un mode de vie simple et naturel à une vie pleine de technologie.
 19. [id=tecnologia_14] L'édition génique des embryons pour augmenter l'intelligence devrait être interdite.
 20. [id=tecnologia_11] L'humanité devrait investir dans l'exploration d'autres planètes.
+
+### Axe "europa" — fédéralisme européen vs. souverainisme national
+Persona brief (1-2 phrases) reliant la description ci-dessus à CET axe précisément, puis répondre aux 20 questions.
+1. [id=europa_20] La France devrait pouvoir quitter la Cour européenne des droits de l'homme si ses décisions bloquent la politique nationale.
+2. [id=europa_07] L'Europe devrait se doter d'une armée commune sous commandement européen.
+3. [id=europa_16] La France devrait pouvoir bloquer seule un accord commercial européen qu'elle juge contraire à ses intérêts.
+4. [id=europa_17] Je me sens autant européen que français.
+5. [id=europa_01] L'Union européenne devrait évoluer vers une fédération, avec un gouvernement européen élu.
+6. [id=europa_19] Les élections européennes devraient avoir des listes transnationales, communes à tous les pays.
+7. [id=europa_18] La France devrait verser moins au budget européen, même si elle reçoit moins d'aides en retour.
+8. [id=europa_15] De nouveaux pays, comme l'Ukraine ou la Moldavie, devraient pouvoir rejoindre l'Union européenne.
+9. [id=europa_02] La France devrait organiser un référendum sur sa sortie de l'Union européenne.
+10. [id=europa_13] L'Union européenne devrait pouvoir s'endetter en commun, comme pour le plan de relance de 2020.
+11. [id=europa_03] Les décisions européennes devraient se prendre à la majorité qualifiée, sans droit de veto national.
+12. [id=europa_12] La Commission européenne a trop de pouvoir face aux États élus.
+13. [id=europa_11] La politique d'asile et d'immigration devrait être décidée au niveau européen, avec une répartition obligatoire des demandeurs.
+14. [id=europa_04] Le droit français devrait primer sur le droit européen lorsqu'ils entrent en conflit.
+15. [id=europa_14] La France devrait pouvoir refuser d'appliquer les règles budgétaires européennes (déficit, dette).
+16. [id=europa_05] L'Union européenne devrait pouvoir lever ses propres impôts pour financer un budget commun.
+17. [id=europa_08] La dissuasion nucléaire française doit rester sous la seule décision du président de la République, sans partage européen.
+18. [id=europa_06] La France devrait sortir de l'euro et retrouver une monnaie nationale.
+19. [id=europa_10] La France devrait pouvoir rétablir durablement ses contrôles aux frontières, quitte à sortir de l'espace Schengen.
+20. [id=europa_09] Le Parlement européen devrait avoir plus de pouvoir que les gouvernements nationaux dans l'Union.

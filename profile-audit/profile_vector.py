@@ -24,7 +24,7 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(BASE, "..", "backend", "src", "main", "resources", "data")
 
 AXIS_ORDER = ['estrutura', 'representacao', 'poder', 'imigracao', 'diplomacia', 'intervencao',
-              'economia', 'controle', 'comercio', 'religiao', 'moral', 'tecnologia']
+              'economia', 'controle', 'comercio', 'religiao', 'moral', 'tecnologia', 'europa']
 SCORE = {'DT': 0, 'D': 0.25, 'N': 0.5, 'C': 0.75, 'CT': 1}
 ARCHETYPE_KEY = "archetype"
 
@@ -65,8 +65,10 @@ def archetype_problems(data):
 def compute_vector(data, qmap=None):
     """Vetor 0-100 por eixo: 20 respostas por eixo + alternativas de arquetipo."""
     qmap = qmap or question_map()
-    totals = {ax: [0.0, 0.0] for ax in AXIS_ORDER}  # soma, peso
-    for ax in AXIS_ORDER:
+    # Un eixo ausente da saida (ex.: "europa" nos perfis auditados antes dele) fica fora do vetor.
+    axes = [ax for ax in AXIS_ORDER if ax in data]
+    totals = {ax: [0.0, 0.0] for ax in axes}  # soma, peso
+    for ax in axes:
         for qid, ans in data[ax]['answers'].items():
             q = qmap[qid]
             s = SCORE[ans]
@@ -78,9 +80,11 @@ def compute_vector(data, qmap=None):
         if opt is None:
             continue
         for ax, left_percent in opt['effects'].items():
+            if ax not in totals:
+                continue
             totals[ax][0] += left_percent / 100.0
             totals[ax][1] += 1.0
-    return {ax: round(totals[ax][0] / totals[ax][1] * 100, 1) for ax in AXIS_ORDER}
+    return {ax: round(totals[ax][0] / totals[ax][1] * 100, 1) for ax in axes}
 
 
 def archetype_prompt_block():

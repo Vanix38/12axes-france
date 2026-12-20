@@ -81,6 +81,10 @@ Use este bloco como trava anti-confusão antes de auditar qualquer perfil. A ref
 - `moral` — Progressista × Tradicionalista: mede progressismo cultural/direitos civis vs. tradição, costumes, família e conservadorismo moral.
 - `tecnologia` — Tecnologia × Biologia: mede entusiasmo por tecnologia, IA, industrialização e transhumanismo vs. cautela biológica, preservacionista, rural ou naturalista.
 
+## Fork France: eixo `europa` e reauditoria parcial (dez. 2026)
+
+O fork France criou um 13º eixo, `europa` (Federalista × Soberanista, 20 perguntas: federalismo europeu vs. soberania nacional), e trocou o texto de 33 perguntas (mesmo id, mesmo polo). Perfis novos respondem os 13 eixos (260 perguntas, já em `questions-template.txt`). Os perfis antigos passam por uma reauditoria parcial só dessas 53 perguntas, com `reaudit_partial.py` (`prompt`, depois `merge`); o backend ignora o eixo `europa` de um perfil que ainda não o tem.
+
 ## O processo, passo a passo
 
 Escolha um catálogo (`personality`, `ideology`, `country` ou `party`) e repita este ciclo até

@@ -1,0 +1,107 @@
+Você está reauditando, pergunta a pergunta e de forma totalmente independente, o perfil "Marxismo-Leninismo" (catálogo: ideologia política) do projeto 12axes (versão francesa). Só algumas perguntas mudaram de texto e um eixo novo ("europa") foi criado: responda APENAS às perguntas abaixo. Avalie ESTE perfil sozinho.
+
+Dados curados deste perfil (não invente informação além disto; use só fatos amplamente documentados sobre esta entidade específica):
+id: marxismo-leninismo
+name: Marxismo-Leninismo
+category: Esquerda Radical
+description: Vertente revolucionária do marxismo que defende a tomada do poder por um partido de vanguarda e a ditadura do proletariado, com economia planificada e coletivização, servindo de base aos regimes comunistas do século XX.
+
+METODOLOGIA (obrigatória):
+- Para CADA eixo listado: escreva um persona brief de 1-2 frases ligando a description ao tema daquele eixo, depois responda cada pergunta com um código: DT (discordo totalmente), D (discordo), N (neutro), C (concordo), CT (concordo totalmente).
+- Simule como o próprio perfil / seus porta-vozes reais responderiam CADA pergunta. Não escolha um valor-alvo para o eixo. Evite N salvo quando o perfil realmente não tem posição.
+- As perguntas falam da França. Para um perfil estrangeiro ou histórico, responda como ele julgaria a mesma medida aplicada ao seu próprio país/época (ex.: "a França deveria sair do euro" = "o meu país deveria sair da moeda comum / de uma união supranacional").
+- Para o catálogo país/nação, responda como o REGIME em exercício (ou do período), pela prática real.
+
+SAÍDA (obrigatória): use a ferramenta Write para gravar UM arquivo JSON estrito exatamente neste caminho:
+/home/user/12axes-france/profile-audit/subagent-out/ideology/marxismo-leninismo.partial.json
+
+Formato (todas as perguntas abaixo, pelo id):
+{
+  "representacao": { "personaBrief": "...", "answers": { "representacao_03": "C", ... } },
+  "poder": { "personaBrief": "...", "answers": { "poder_01": "C", ... } },
+  "imigracao": { "personaBrief": "...", "answers": { "imigracao_01": "C", ... } },
+  "diplomacia": { "personaBrief": "...", "answers": { "diplomacia_02": "C", ... } },
+  "economia": { "personaBrief": "...", "answers": { "economia_11": "C", ... } },
+  "controle": { "personaBrief": "...", "answers": { "controle_03": "C", ... } },
+  "religiao": { "personaBrief": "...", "answers": { "religiao_03": "C", ... } },
+  "moral": { "personaBrief": "...", "answers": { "moral_16": "C", ... } },
+  "tecnologia": { "personaBrief": "...", "answers": { "tecnologia_07": "C", ... } },
+  "europa": { "personaBrief": "...", "answers": { "europa_01": "C", ... } }
+}
+
+Depois de gravar, responda apenas "OK ideology:marxismo-leninismo".
+
+=== PERGUNTAS ===
+
+### Eixo "representacao"
+1. [id=representacao_03] Les députés devraient être élus à la proportionnelle intégrale.
+2. [id=representacao_15] Le gouvernement ne devrait plus pouvoir faire adopter une loi sans vote grâce au 49.3.
+
+### Eixo "poder"
+1. [id=poder_01] Les forces de l'ordre devraient mener des opérations massives contre le narcotrafic dans les quartiers touchés, même au prix de contrôles généralisés.
+2. [id=poder_09] Les contrôles d'identité devraient pouvoir être effectués sans motif particulier pour prévenir la délinquance.
+3. [id=poder_15] La peine de mort devrait être rétablie pour les crimes les plus graves (terrorisme, meurtre d'enfant).
+
+### Eixo "imigracao" (modelo de integração: assimilação exigida vs. multiculturalismo (NÃO mede o volume de imigração))
+1. [id=imigracao_01] L'assimilation, c'est-à-dire adopter les mœurs et usages français, devrait être exigée des immigrés, et pas seulement le respect des lois.
+2. [id=imigracao_03] Le port du voile devrait être interdit à l'université et pour les usagers des services publics.
+3. [id=imigracao_09] Les enfants d'immigrés devraient d'abord apprendre la culture et l'histoire françaises, plutôt que celles de leurs parents.
+4. [id=imigracao_11] Le droit du sol devrait être supprimé ou fortement restreint.
+5. [id=imigracao_12] L'État devrait soutenir les associations qui aident chaque communauté à faire vivre sa langue et sa culture.
+6. [id=imigracao_14] Les mères qui accompagnent les sorties scolaires devraient pouvoir porter le voile.
+7. [id=imigracao_17] Le communautarisme devrait être combattu, même si cela restreint certaines pratiques religieuses ou culturelles.
+8. [id=imigracao_18] Les statistiques ethniques devraient être autorisées pour mesurer et combattre les discriminations.
+
+### Eixo "diplomacia"
+1. [id=diplomacia_02] La France devrait cesser de livrer des armes à l'Ukraine pour favoriser une négociation.
+2. [id=diplomacia_20] La France devrait signer le traité d'interdiction des armes nucléaires.
+
+### Eixo "economia"
+1. [id=economia_11] Les droits de succession devraient être fortement relevés sur les gros héritages.
+2. [id=economia_15] L'âge légal de départ à la retraite devrait revenir à 62 ans ou moins, financé par des cotisations plus élevées.
+
+### Eixo "controle"
+1. [id=controle_03] La Banque centrale européenne devrait avoir pour mission le plein emploi et le financement de la transition écologique, pas seulement la stabilité des prix.
+2. [id=controle_04] Les entreprises devraient pouvoir fixer la durée du travail au-delà des 35 heures par accord interne, sans majoration légale des heures supplémentaires.
+3. [id=controle_05] L'impôt sur la fortune (ISF) devrait être rétabli.
+4. [id=controle_08] Le système de retraite devrait inclure une part de capitalisation individuelle à côté de la répartition.
+5. [id=controle_16] L'indépendance de la Banque centrale européenne doit être préservée face aux pressions des gouvernements.
+6. [id=controle_17] L'État devrait pouvoir plafonner les prix de l'énergie (bouclier tarifaire) pour protéger les ménages et les entreprises.
+7. [id=controle_18] Les professions réglementées (pharmacies, notaires, taxis) devraient être pleinement ouvertes à la concurrence.
+
+### Eixo "religiao" (irreligião/laicidade aplicada a TODAS as religiões, cristianismo incluído, vs. religiosidade)
+1. [id=religiao_03] La laïcité veut dire que l'État ne favorise aucune religion, pas même le catholicisme qui a façonné l'histoire de la France.
+2. [id=religiao_05] Les écoles privées catholiques sous contrat ne devraient plus être financées par l'État.
+3. [id=religiao_07] La neutralité religieuse devrait s'appliquer à toutes les religions de la même façon, y compris aux crèches de Noël dans les mairies.
+4. [id=religiao_10] Les responsables religieux devraient être consultés sur les lois de bioéthique (fin de vie, PMA).
+5. [id=religiao_17] Le régime d'Alsace-Moselle (cultes payés par l'État, cours de religion à l'école) devrait être supprimé.
+
+### Eixo "moral"
+1. [id=moral_16] La GPA devrait rester interdite en France, y compris lorsqu'elle est pratiquée à l'étranger par des Français.
+2. [id=moral_19] La PMA devrait rester ouverte à toutes les femmes, y compris seules ou en couple de femmes.
+
+### Eixo "tecnologia"
+1. [id=tecnologia_07] La France devrait construire de nouveaux réacteurs nucléaires (EPR2) pour décarboner son électricité.
+2. [id=tecnologia_12] La France devrait sortir progressivement du nucléaire en misant sur la sobriété énergétique.
+
+### Eixo "europa" (federalismo europeu (mais integração na UE) vs. soberanismo nacional (França decide sozinha))
+1. [id=europa_01] L'Union européenne devrait évoluer vers une fédération, avec un gouvernement européen élu.
+2. [id=europa_02] La France devrait organiser un référendum sur sa sortie de l'Union européenne.
+3. [id=europa_03] Les décisions européennes devraient se prendre à la majorité qualifiée, sans droit de veto national.
+4. [id=europa_04] Le droit français devrait primer sur le droit européen lorsqu'ils entrent en conflit.
+5. [id=europa_05] L'Union européenne devrait pouvoir lever ses propres impôts pour financer un budget commun.
+6. [id=europa_06] La France devrait sortir de l'euro et retrouver une monnaie nationale.
+7. [id=europa_07] L'Europe devrait se doter d'une armée commune sous commandement européen.
+8. [id=europa_08] La dissuasion nucléaire française doit rester sous la seule décision du président de la République, sans partage européen.
+9. [id=europa_09] Le Parlement européen devrait avoir plus de pouvoir que les gouvernements nationaux dans l'Union.
+10. [id=europa_10] La France devrait pouvoir rétablir durablement ses contrôles aux frontières, quitte à sortir de l'espace Schengen.
+11. [id=europa_11] La politique d'asile et d'immigration devrait être décidée au niveau européen, avec une répartition obligatoire des demandeurs.
+12. [id=europa_12] La Commission européenne a trop de pouvoir face aux États élus.
+13. [id=europa_13] L'Union européenne devrait pouvoir s'endetter en commun, comme pour le plan de relance de 2020.
+14. [id=europa_14] La France devrait pouvoir refuser d'appliquer les règles budgétaires européennes (déficit, dette).
+15. [id=europa_15] De nouveaux pays, comme l'Ukraine ou la Moldavie, devraient pouvoir rejoindre l'Union européenne.
+16. [id=europa_16] La France devrait pouvoir bloquer seule un accord commercial européen qu'elle juge contraire à ses intérêts.
+17. [id=europa_17] Je me sens autant européen que français.
+18. [id=europa_18] La France devrait verser moins au budget européen, même si elle reçoit moins d'aides en retour.
+19. [id=europa_19] Les élections européennes devraient avoir des listes transnationales, communes à tous les pays.
+20. [id=europa_20] La France devrait pouvoir quitter la Cour européenne des droits de l'homme si ses décisions bloquent la politique nationale.
