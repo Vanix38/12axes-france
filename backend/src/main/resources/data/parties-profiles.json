@@ -2613,102 +2613,108 @@
     "partyId": "casa-de-habsburgo-espanha",
     "vector": {
       "estrutura": 59.2,
-      "representacao": 12.6,
-      "poder": 86.2,
-      "imigracao": 83.7,
-      "diplomacia": 77.9,
+      "representacao": 9.0,
+      "poder": 89.8,
+      "imigracao": 86.0,
+      "diplomacia": 81.4,
       "intervencao": 7.9,
       "economia": 42.3,
-      "controle": 75.5,
+      "controle": 76.7,
       "comercio": 72.9,
-      "religiao": 3.3,
+      "religiao": 2.1,
       "moral": 7.7,
-      "tecnologia": 50.0
+      "tecnologia": 47.6,
+      "europa": 62.5
     }
   },
   {
     "partyId": "casa-de-orange",
     "vector": {
       "estrutura": 48.2,
-      "representacao": 25.7,
+      "representacao": 21.0,
       "poder": 75.7,
-      "imigracao": 39.6,
-      "diplomacia": 82.6,
+      "imigracao": 45.6,
+      "diplomacia": 85.0,
       "intervencao": 13.8,
-      "economia": 23.4,
+      "economia": 24.6,
       "controle": 36.6,
       "comercio": 25.8,
-      "religiao": 10.5,
+      "religiao": 8.1,
       "moral": 6.5,
-      "tecnologia": 64.1
+      "tecnologia": 64.1,
+      "europa": 65.0
     }
   },
   {
     "partyId": "casa-de-osman",
     "vector": {
       "estrutura": 23.5,
-      "representacao": 7.9,
-      "poder": 88.6,
-      "imigracao": 30.1,
+      "representacao": 6.7,
+      "poder": 89.8,
+      "imigracao": 26.5,
       "diplomacia": 91.0,
       "intervencao": 9.0,
       "economia": 60.1,
-      "controle": 81.4,
+      "controle": 82.6,
       "comercio": 46.7,
       "religiao": 2.1,
       "moral": 8.9,
-      "tecnologia": 59.4
+      "tecnologia": 59.4,
+      "europa": 25.0
     }
   },
   {
     "partyId": "estado-islamico",
     "vector": {
       "estrutura": 15.1,
-      "representacao": 9.0,
-      "poder": 92.1,
-      "imigracao": 67.0,
+      "representacao": 7.9,
+      "poder": 93.3,
+      "imigracao": 71.8,
       "diplomacia": 95.7,
       "intervencao": 24.5,
-      "economia": 54.2,
-      "controle": 73.1,
+      "economia": 51.8,
+      "controle": 69.5,
       "comercio": 87.1,
       "religiao": 3.3,
       "moral": 13.7,
-      "tecnologia": 36.9
+      "tecnologia": 35.7,
+      "europa": 68.8
     }
   },
   {
     "partyId": "dpp-taiwan",
     "vector": {
       "estrutura": 39.0,
-      "representacao": 90.6,
-      "poder": 48.4,
-      "imigracao": 35.5,
-      "diplomacia": 57.6,
+      "representacao": 85.9,
+      "poder": 43.7,
+      "imigracao": 27.1,
+      "diplomacia": 63.6,
       "intervencao": 37.6,
       "economia": 53.2,
-      "controle": 61.6,
+      "controle": 54.5,
       "comercio": 43.7,
-      "religiao": 59.5,
-      "moral": 74.0,
-      "tecnologia": 61.8
+      "religiao": 64.3,
+      "moral": 75.2,
+      "tecnologia": 59.4,
+      "europa": 31.2
     }
   },
   {
     "partyId": "taisei-yokusankai",
     "vector": {
       "estrutura": 10.1,
-      "representacao": 19.8,
-      "poder": 90.0,
-      "imigracao": 89.6,
-      "diplomacia": 93.3,
+      "representacao": 18.6,
+      "poder": 92.4,
+      "imigracao": 90.8,
+      "diplomacia": 94.5,
       "intervencao": 6.7,
-      "economia": 59.0,
+      "economia": 60.1,
       "controle": 88.6,
       "comercio": 90.7,
-      "religiao": 14.0,
-      "moral": 17.2,
-      "tecnologia": 74.9
+      "religiao": 12.9,
+      "moral": 14.9,
+      "tecnologia": 74.9,
+      "europa": 30.0
     }
   },
   {
@@ -2716,152 +2722,161 @@
     "vector": {
       "estrutura": 65.2,
       "representacao": 95.4,
-      "poder": 17.5,
-      "imigracao": 17.6,
-      "diplomacia": 16.9,
+      "poder": 12.7,
+      "imigracao": 21.2,
+      "diplomacia": 21.7,
       "intervencao": 67.2,
-      "economia": 72.2,
-      "controle": 55.7,
+      "economia": 71.0,
+      "controle": 59.2,
       "comercio": 30.6,
-      "religiao": 86.9,
-      "moral": 81.2,
-      "tecnologia": 63.0
+      "religiao": 88.1,
+      "moral": 82.4,
+      "tecnologia": 63.0,
+      "europa": 85.0
     }
   },
   {
     "partyId": "liga-dos-comunistas-da-iugoslavia",
     "vector": {
       "estrutura": 61.6,
-      "representacao": 32.9,
-      "poder": 85.0,
-      "imigracao": 26.0,
-      "diplomacia": 44.3,
+      "representacao": 29.3,
+      "poder": 87.4,
+      "imigracao": 33.1,
+      "diplomacia": 46.7,
       "intervencao": 62.5,
-      "economia": 88.1,
-      "controle": 82.9,
+      "economia": 89.3,
+      "controle": 85.3,
       "comercio": 68.1,
-      "religiao": 94.0,
-      "moral": 49.0,
-      "tecnologia": 74.9
+      "religiao": 97.6,
+      "moral": 46.7,
+      "tecnologia": 77.2,
+      "europa": 25.0
     }
   },
   {
     "partyId": "uniao-brasil",
     "vector": {
       "estrutura": 54.5,
-      "representacao": 72.8,
-      "poder": 50.8,
-      "imigracao": 46.9,
+      "representacao": 69.2,
+      "poder": 52.0,
+      "imigracao": 48.1,
       "diplomacia": 45.7,
       "intervencao": 48.3,
-      "economia": 27.0,
-      "controle": 30.7,
+      "economia": 25.8,
+      "controle": 27.1,
       "comercio": 31.8,
-      "religiao": 49.6,
+      "religiao": 47.2,
       "moral": 30.1,
-      "tecnologia": 68.9
+      "tecnologia": 71.3,
+      "europa": 31.2
     }
   },
   {
     "partyId": "partido-dos-trabalhadores-da-coreia",
     "vector": {
       "estrutura": 3.2,
-      "representacao": 16.2,
+      "representacao": 13.8,
       "poder": 98.1,
-      "imigracao": 92.4,
-      "diplomacia": 91.0,
+      "imigracao": 93.6,
+      "diplomacia": 93.3,
       "intervencao": 32.9,
       "economia": 97.2,
-      "controle": 90.1,
+      "controle": 93.7,
       "comercio": 91.9,
-      "religiao": 92.0,
+      "religiao": 94.4,
       "moral": 21.4,
-      "tecnologia": 70.1
+      "tecnologia": 72.5,
+      "europa": 1.2
     }
   },
   {
     "partyId": "dpk-coreia",
     "vector": {
       "estrutura": 39.0,
-      "representacao": 91.8,
-      "poder": 50.8,
-      "imigracao": 35.5,
-      "diplomacia": 37.1,
+      "representacao": 89.4,
+      "poder": 44.9,
+      "imigracao": 30.7,
+      "diplomacia": 40.7,
       "intervencao": 50.6,
-      "economia": 67.5,
-      "controle": 67.6,
+      "economia": 66.3,
+      "controle": 70.0,
       "comercio": 37.7,
-      "religiao": 69.0,
-      "moral": 53.8,
-      "tecnologia": 55.8
+      "religiao": 67.9,
+      "moral": 55.0,
+      "tecnologia": 59.4,
+      "europa": 37.5
     }
   },
   {
     "partyId": "ppp-coreia",
     "vector": {
       "estrutura": 23.6,
-      "representacao": 68.0,
-      "poder": 74.6,
-      "imigracao": 74.3,
-      "diplomacia": 69.5,
+      "representacao": 63.2,
+      "poder": 72.2,
+      "imigracao": 76.7,
+      "diplomacia": 74.3,
       "intervencao": 24.5,
-      "economia": 30.6,
-      "controle": 31.9,
+      "economia": 31.8,
+      "controle": 28.3,
       "comercio": 33.0,
-      "religiao": 36.5,
+      "religiao": 38.9,
       "moral": 14.6,
-      "tecnologia": 66.5
+      "tecnologia": 68.9,
+      "europa": 36.2
     }
   },
   {
     "partyId": "partido-democratico-republicano-coreia",
     "vector": {
       "estrutura": 13.7,
-      "representacao": 26.9,
+      "representacao": 23.3,
       "poder": 93.6,
-      "imigracao": 78.1,
-      "diplomacia": 76.7,
+      "imigracao": 80.5,
+      "diplomacia": 81.4,
       "intervencao": 26.9,
       "economia": 41.1,
-      "controle": 76.7,
+      "controle": 70.7,
       "comercio": 57.4,
-      "religiao": 62.2,
-      "moral": 13.1,
-      "tecnologia": 77.2
+      "religiao": 68.2,
+      "moral": 14.3,
+      "tecnologia": 79.6,
+      "europa": 15.0
     }
   },
   {
     "partyId": "partido-democrata-eua-new-deal",
     "vector": {
       "estrutura": 39.0,
-      "representacao": 72.8,
-      "poder": 65.1,
-      "imigracao": 60.0,
-      "diplomacia": 56.4,
+      "representacao": 65.6,
+      "poder": 67.5,
+      "imigracao": 57.6,
+      "diplomacia": 63.6,
       "intervencao": 36.4,
-      "economia": 61.5,
-      "controle": 81.9,
+      "economia": 65.1,
+      "controle": 80.7,
       "comercio": 36.5,
-      "religiao": 31.8,
-      "moral": 9.9,
-      "tecnologia": 60.6
+      "religiao": 38.9,
+      "moral": 8.7,
+      "tecnologia": 60.6,
+      "europa": 37.5
     }
   },
   {
     "partyId": "partido-nacional-africa-do-sul-apartheid",
     "vector": {
       "estrutura": 25.6,
-      "representacao": 16.2,
-      "poder": 90.0,
-      "imigracao": 92.0,
+      "representacao": 17.4,
+      "poder": 92.4,
+      "imigracao": 73.0,
       "diplomacia": 91.0,
       "intervencao": 11.4,
-      "economia": 47.0,
-      "controle": 64.8,
+      "economia": 48.2,
+      "controle": 56.4,
       "comercio": 80.0,
-      "religiao": 3.3,
+      "religiao": 4.5,
       "moral": 1.8,
-      "tecnologia": 71.3
+      "tecnologia": 72.5,
+      "europa": 12.5
     }
   },
   {
@@ -2869,203 +2884,215 @@
     "vector": {
       "estrutura": 29.5,
       "representacao": 74.0,
-      "poder": 41.3,
-      "imigracao": 30.7,
-      "diplomacia": 26.4,
+      "poder": 37.7,
+      "imigracao": 22.4,
+      "diplomacia": 27.6,
       "intervencao": 75.6,
-      "economia": 78.6,
-      "controle": 71.0,
+      "economia": 77.4,
+      "controle": 73.4,
       "comercio": 55.0,
-      "religiao": 50.0,
+      "religiao": 54.8,
       "moral": 59.8,
-      "tecnologia": 57.1
+      "tecnologia": 57.1,
+      "europa": 53.8
     }
   },
   {
     "partyId": "inc-india",
     "vector": {
       "estrutura": 43.8,
-      "representacao": 87.0,
-      "poder": 42.5,
-      "imigracao": 27.1,
-      "diplomacia": 48.6,
+      "representacao": 83.5,
+      "poder": 41.3,
+      "imigracao": 22.4,
+      "diplomacia": 51.0,
       "intervencao": 50.2,
-      "economia": 71.0,
-      "controle": 73.5,
+      "economia": 68.7,
+      "controle": 71.1,
       "comercio": 60.3,
-      "religiao": 52.4,
+      "religiao": 54.8,
       "moral": 62.1,
-      "tecnologia": 47.6
+      "tecnologia": 52.4,
+      "europa": 36.2
     }
   },
   {
     "partyId": "dsa-eua",
     "vector": {
       "estrutura": 54.5,
-      "representacao": 90.6,
-      "poder": 19.9,
-      "imigracao": 2.1,
-      "diplomacia": 5.1,
+      "representacao": 89.4,
+      "poder": 16.3,
+      "imigracao": 4.5,
+      "diplomacia": 4.0,
       "intervencao": 94.8,
-      "economia": 95.3,
+      "economia": 96.5,
       "controle": 90.0,
       "comercio": 71.7,
-      "religiao": 79.8,
-      "moral": 96.7,
-      "tecnologia": 40.5
+      "religiao": 81.0,
+      "moral": 95.5,
+      "tecnologia": 40.5,
+      "europa": 53.8
     }
   },
   {
     "partyId": "centro-democratico",
     "vector": {
       "estrutura": 24.8,
-      "representacao": 77.5,
-      "poder": 56.8,
-      "imigracao": 52.9,
+      "representacao": 74.0,
+      "poder": 59.1,
+      "imigracao": 54.0,
       "diplomacia": 71.9,
       "intervencao": 21.0,
-      "economia": 33.0,
-      "controle": 34.2,
+      "economia": 30.6,
+      "controle": 31.9,
       "comercio": 30.6,
-      "religiao": 34.1,
-      "moral": 26.5,
-      "tecnologia": 55.8
+      "religiao": 33.0,
+      "moral": 25.3,
+      "tecnologia": 58.2,
+      "europa": 27.5
     }
   },
   {
     "partyId": "pacto-historico",
     "vector": {
       "estrutura": 43.8,
-      "representacao": 81.1,
-      "poder": 37.7,
+      "representacao": 77.5,
+      "poder": 33.0,
       "imigracao": 22.4,
-      "diplomacia": 21.7,
+      "diplomacia": 22.9,
       "intervencao": 60.1,
-      "economia": 89.3,
-      "controle": 85.3,
+      "economia": 87.0,
+      "controle": 84.1,
       "comercio": 66.9,
-      "religiao": 69.0,
-      "moral": 80.0,
-      "tecnologia": 27.4
+      "religiao": 71.4,
+      "moral": 81.2,
+      "tecnologia": 29.8,
+      "europa": 66.2
     }
   },
   {
     "partyId": "ddp-weimar",
     "vector": {
       "estrutura": 30.7,
-      "representacao": 89.4,
-      "poder": 37.7,
-      "imigracao": 38.8,
-      "diplomacia": 31.2,
+      "representacao": 88.2,
+      "poder": 35.3,
+      "imigracao": 37.6,
+      "diplomacia": 33.6,
       "intervencao": 68.4,
       "economia": 38.9,
-      "controle": 39.0,
+      "controle": 37.8,
       "comercio": 29.4,
-      "religiao": 68.3,
-      "moral": 56.2,
-      "tecnologia": 72.5
+      "religiao": 70.7,
+      "moral": 51.4,
+      "tecnologia": 72.5,
+      "europa": 76.2
     }
   },
   {
     "partyId": "partido-liberal-imperio",
     "vector": {
       "estrutura": 78.3,
-      "representacao": 63.2,
-      "poder": 35.3,
-      "imigracao": 61.2,
-      "diplomacia": 34.8,
+      "representacao": 62.0,
+      "poder": 30.6,
+      "imigracao": 54.0,
+      "diplomacia": 38.3,
       "intervencao": 68.4,
       "economia": 34.1,
-      "controle": 29.5,
+      "controle": 30.7,
       "comercio": 30.6,
-      "religiao": 60.3,
+      "religiao": 61.5,
       "moral": 26.5,
-      "tecnologia": 31.0
+      "tecnologia": 34.5,
+      "europa": 36.2
     }
   },
   {
     "partyId": "partido-conservador-imperio",
     "vector": {
       "estrutura": 10.1,
-      "representacao": 29.3,
-      "poder": 60.2,
-      "imigracao": 70.7,
-      "diplomacia": 66.0,
+      "representacao": 26.9,
+      "poder": 62.6,
+      "imigracao": 68.3,
+      "diplomacia": 68.3,
       "intervencao": 15.0,
-      "economia": 37.5,
-      "controle": 58.8,
+      "economia": 36.3,
+      "controle": 52.9,
       "comercio": 71.7,
-      "religiao": 29.4,
+      "religiao": 22.2,
       "moral": 6.3,
-      "tecnologia": 32.1
+      "tecnologia": 35.7,
+      "europa": 13.8
     }
   },
   {
     "partyId": "liberais-italianos-giolitti",
     "vector": {
       "estrutura": 24.8,
-      "representacao": 75.1,
-      "poder": 42.5,
-      "imigracao": 60.2,
+      "representacao": 72.8,
+      "poder": 41.3,
+      "imigracao": 63.8,
       "diplomacia": 62.4,
       "intervencao": 54.3,
       "economia": 50.8,
       "controle": 58.0,
       "comercio": 68.7,
-      "religiao": 68.3,
-      "moral": 31.2,
-      "tecnologia": 71.3
+      "religiao": 69.5,
+      "moral": 30.0,
+      "tecnologia": 71.3,
+      "europa": 35.0
     }
   },
   {
     "partyId": "partido-radical-franca",
     "vector": {
       "estrutura": 22.4,
-      "representacao": 91.8,
-      "poder": 38.9,
-      "imigracao": 68.8,
+      "representacao": 87.0,
+      "poder": 35.3,
+      "imigracao": 73.6,
       "diplomacia": 44.3,
       "intervencao": 44.6,
       "economia": 41.3,
-      "controle": 64.0,
+      "controle": 62.8,
       "comercio": 61.5,
       "religiao": 97.6,
-      "moral": 31.2,
-      "tecnologia": 69.0
+      "moral": 30.0,
+      "tecnologia": 69.0,
+      "europa": 43.8
     }
   },
   {
     "partyId": "spd-weimar",
     "vector": {
       "estrutura": 29.5,
-      "representacao": 93.0,
-      "poder": 40.1,
-      "imigracao": 28.3,
-      "diplomacia": 30.0,
+      "representacao": 91.8,
+      "poder": 35.3,
+      "imigracao": 26.0,
+      "diplomacia": 28.8,
       "intervencao": 72.0,
-      "economia": 63.1,
-      "controle": 60.3,
+      "economia": 64.3,
+      "controle": 62.7,
       "comercio": 32.4,
-      "religiao": 97.6,
-      "moral": 70.5,
-      "tecnologia": 67.7
+      "religiao": 92.9,
+      "moral": 68.1,
+      "tecnologia": 68.9,
+      "europa": 80.0
     }
   },
   {
     "partyId": "pnl-chile",
     "vector": {
       "estrutura": 68.5,
-      "representacao": 70.0,
-      "poder": 53.0,
-      "imigracao": 83.7,
-      "diplomacia": 71.9,
+      "representacao": 65.2,
+      "poder": 57.7,
+      "imigracao": 82.5,
+      "diplomacia": 70.7,
       "intervencao": 44.8,
       "economia": 7.7,
-      "controle": 14.7,
+      "controle": 8.7,
       "comercio": 14.9,
-      "religiao": 24.8,
-      "moral": 6.5,
-      "tecnologia": 74.9
+      "religiao": 23.6,
+      "moral": 8.9,
+      "tecnologia": 76.0,
+      "europa": 6.2
     }
   },
   {
@@ -3073,33 +3100,35 @@
     "vector": {
       "estrutura": 21.1,
       "representacao": 15.0,
-      "poder": 86.2,
-      "imigracao": 75.3,
+      "poder": 85.0,
+      "imigracao": 67.0,
       "diplomacia": 27.6,
       "intervencao": 60.1,
       "economia": 44.7,
-      "controle": 64.8,
+      "controle": 60.0,
       "comercio": 46.7,
-      "religiao": 24.8,
-      "moral": 12.5,
-      "tecnologia": 78.4
+      "religiao": 18.8,
+      "moral": 11.3,
+      "tecnologia": 74.9,
+      "europa": 27.5
     }
   },
   {
     "partyId": "casa-de-al-sabah",
     "vector": {
       "estrutura": 25.6,
-      "representacao": 47.1,
+      "representacao": 43.6,
       "poder": 74.5,
-      "imigracao": 76.5,
+      "imigracao": 68.2,
       "diplomacia": 37.1,
       "intervencao": 74.4,
-      "economia": 37.7,
-      "controle": 66.4,
+      "economia": 40.1,
+      "controle": 62.8,
       "comercio": 35.3,
-      "religiao": 24.8,
-      "moral": 20.8,
-      "tecnologia": 59.5
+      "religiao": 20.0,
+      "moral": 19.6,
+      "tecnologia": 59.5,
+      "europa": 35.0
     }
   },
   {
@@ -3107,33 +3136,35 @@
     "vector": {
       "estrutura": 16.1,
       "representacao": 28.1,
-      "poder": 82.9,
-      "imigracao": 56.4,
-      "diplomacia": 66.0,
+      "poder": 79.3,
+      "imigracao": 52.9,
+      "diplomacia": 67.1,
       "intervencao": 29.3,
-      "economia": 43.7,
-      "controle": 65.2,
+      "economia": 41.3,
+      "controle": 56.9,
       "comercio": 40.1,
-      "religiao": 13.9,
-      "moral": 17.0,
-      "tecnologia": 68.9
+      "religiao": 12.7,
+      "moral": 14.6,
+      "tecnologia": 68.9,
+      "europa": 30.0
     }
   },
   {
     "partyId": "casa-de-bernadotte",
     "vector": {
       "estrutura": 42.6,
-      "representacao": 88.2,
-      "poder": 23.4,
-      "imigracao": 37.6,
-      "diplomacia": 32.4,
+      "representacao": 87.0,
+      "poder": 22.2,
+      "imigracao": 34.0,
+      "diplomacia": 37.1,
       "intervencao": 62.5,
-      "economia": 58.4,
-      "controle": 46.0,
+      "economia": 56.0,
+      "controle": 42.4,
       "comercio": 33.6,
-      "religiao": 60.0,
-      "moral": 52.6,
-      "tecnologia": 58.2
+      "religiao": 57.6,
+      "moral": 55.0,
+      "tecnologia": 58.2,
+      "europa": 50.0
     }
   },
   {
@@ -3158,17 +3189,18 @@
     "partyId": "psd-portugal",
     "vector": {
       "estrutura": 26.0,
-      "representacao": 85.9,
-      "poder": 40.1,
-      "imigracao": 50.5,
-      "diplomacia": 43.3,
+      "representacao": 79.9,
+      "poder": 41.3,
+      "imigracao": 51.7,
+      "diplomacia": 44.5,
       "intervencao": 47.1,
-      "economia": 33.0,
-      "controle": 33.0,
+      "economia": 29.4,
+      "controle": 30.7,
       "comercio": 25.8,
-      "religiao": 56.8,
-      "moral": 42.0,
-      "tecnologia": 65.3
+      "religiao": 49.6,
+      "moral": 45.6,
+      "tecnologia": 64.1,
+      "europa": 72.5
     }
   },
   {
@@ -3176,135 +3208,143 @@
     "vector": {
       "estrutura": 26.0,
       "representacao": 88.2,
-      "poder": 33.0,
-      "imigracao": 31.9,
-      "diplomacia": 38.6,
+      "poder": 31.8,
+      "imigracao": 26.0,
+      "diplomacia": 42.1,
       "intervencao": 40.0,
-      "economia": 60.8,
-      "controle": 57.9,
+      "economia": 57.2,
+      "controle": 60.3,
       "comercio": 28.8,
-      "religiao": 75.0,
-      "moral": 75.2,
-      "tecnologia": 70.1
+      "religiao": 72.6,
+      "moral": 76.4,
+      "tecnologia": 65.3,
+      "europa": 81.2
     }
   },
   {
     "partyId": "plaid-cymru",
     "vector": {
       "estrutura": 87.9,
-      "representacao": 87.0,
-      "poder": 28.2,
-      "imigracao": 21.2,
-      "diplomacia": 21.7,
+      "representacao": 88.2,
+      "poder": 25.8,
+      "imigracao": 18.8,
+      "diplomacia": 24.0,
       "intervencao": 76.8,
       "economia": 81.0,
-      "controle": 74.6,
+      "controle": 75.8,
       "comercio": 36.0,
       "religiao": 75.0,
-      "moral": 80.0,
-      "tecnologia": 40.5
+      "moral": 81.2,
+      "tecnologia": 42.9,
+      "europa": 71.2
     }
   },
   {
     "partyId": "koalicja-obywatelska",
     "vector": {
       "estrutura": 30.7,
-      "representacao": 84.7,
-      "poder": 42.5,
-      "imigracao": 63.8,
-      "diplomacia": 74.3,
+      "representacao": 82.3,
+      "poder": 43.7,
+      "imigracao": 54.3,
+      "diplomacia": 76.7,
       "intervencao": 28.1,
-      "economia": 28.2,
+      "economia": 29.4,
       "controle": 30.7,
       "comercio": 24.6,
-      "religiao": 48.1,
-      "moral": 62.1,
-      "tecnologia": 70.1
+      "religiao": 54.0,
+      "moral": 63.3,
+      "tecnologia": 72.5,
+      "europa": 61.3
     }
   },
   {
     "partyId": "rozwoj-plus",
     "vector": {
       "estrutura": 23.6,
-      "representacao": 75.1,
-      "poder": 63.9,
-      "imigracao": 81.3,
-      "diplomacia": 74.3,
+      "representacao": 70.4,
+      "poder": 61.5,
+      "imigracao": 82.5,
+      "diplomacia": 76.7,
       "intervencao": 35.2,
-      "economia": 39.9,
-      "controle": 48.1,
+      "economia": 36.3,
+      "controle": 46.9,
       "comercio": 58.6,
-      "religiao": 24.8,
-      "moral": 17.2,
-      "tecnologia": 72.5
+      "religiao": 20.0,
+      "moral": 16.0,
+      "tecnologia": 74.9,
+      "europa": 21.2
     }
   },
   {
     "partyId": "arbeiderpartiet",
     "vector": {
       "estrutura": 26.0,
-      "representacao": 85.9,
-      "poder": 30.6,
-      "imigracao": 62.9,
-      "diplomacia": 45.7,
+      "representacao": 84.7,
+      "poder": 29.4,
+      "imigracao": 52.1,
+      "diplomacia": 49.3,
       "intervencao": 32.9,
-      "economia": 65.5,
-      "controle": 60.3,
+      "economia": 60.8,
+      "controle": 62.7,
       "comercio": 36.0,
-      "religiao": 65.5,
-      "moral": 80.0,
-      "tecnologia": 74.9
+      "religiao": 64.3,
+      "moral": 75.2,
+      "tecnologia": 71.3,
+      "europa": 53.8
     }
   },
   {
     "partyId": "fremskrittspartiet",
     "vector": {
       "estrutura": 26.0,
-      "representacao": 82.3,
-      "poder": 54.4,
-      "imigracao": 76.7,
-      "diplomacia": 64.8,
+      "representacao": 79.9,
+      "poder": 55.6,
+      "imigracao": 77.9,
+      "diplomacia": 67.1,
       "intervencao": 32.9,
-      "economia": 24.4,
-      "controle": 24.2,
+      "economia": 23.2,
+      "controle": 26.6,
       "comercio": 38.7,
-      "religiao": 63.9,
-      "moral": 27.7,
-      "tecnologia": 63.0
+      "religiao": 56.8,
+      "moral": 32.5,
+      "tecnologia": 65.3,
+      "europa": 11.2
     }
   },
   {
     "partyId": "socialdemokraterna",
     "vector": {
       "estrutura": 26.0,
-      "representacao": 83.5,
-      "poder": 52.0,
-      "imigracao": 62.9,
-      "diplomacia": 45.7,
+      "representacao": 82.3,
+      "poder": 55.6,
+      "imigracao": 58.1,
+      "diplomacia": 51.7,
       "intervencao": 40.0,
-      "economia": 72.7,
-      "controle": 55.5,
+      "economia": 67.9,
+      "controle": 59.1,
       "comercio": 40.7,
-      "religiao": 82.1,
-      "moral": 80.0,
-      "tecnologia": 60.6
+      "religiao": 83.3,
+      "moral": 77.6,
+      "tecnologia": 57.0,
+      "europa": 52.5
     }
   },
   {
     "partyId": "moderaterna",
     "vector": {
       "estrutura": 30.7,
-      "representacao": 87.0,
-      "poder": 49.6,
-      "imigracao": 73.3,
-      "diplomacia": 60.0,
+      "representacao": 84.7,
+      "poder": 55.6,
+      "imigracao": 68.6,
+      "diplomacia": 62.4,
       "intervencao": 44.8,
-      "economia": 25.8,
+      "economia": 24.6,
       "controle": 25.9,
       "comercio": 25.8,
-      "religiao": 69.5,
-      "moral": 50.2,
-      "tecnologia": 74.9
+      "religiao": 66.0,
+      "moral": 51.4,
+      "tecnologia": 77.2,
+      "europa": 50.0
     }
   },
   {
@@ -3312,135 +3352,143 @@
     "vector": {
       "estrutura": 49.8,
       "representacao": 76.3,
-      "poder": 61.5,
-      "imigracao": 58.1,
+      "poder": 55.6,
+      "imigracao": 43.8,
       "diplomacia": 27.6,
       "intervencao": 79.1,
       "economia": 75.7,
-      "controle": 75.4,
+      "controle": 82.6,
       "comercio": 76.8,
       "religiao": 53.6,
-      "moral": 75.2,
-      "tecnologia": 38.1
+      "moral": 76.4,
+      "tecnologia": 45.2,
+      "europa": 53.8
     }
   },
   {
     "partyId": "anr-colorado",
     "vector": {
       "estrutura": 18.8,
-      "representacao": 49.0,
-      "poder": 73.4,
-      "imigracao": 65.8,
+      "representacao": 51.3,
+      "poder": 72.2,
+      "imigracao": 63.4,
       "diplomacia": 51.0,
       "intervencao": 65.7,
-      "economia": 28.0,
-      "controle": 36.2,
+      "economia": 26.8,
+      "controle": 35.0,
       "comercio": 39.5,
-      "religiao": 24.8,
-      "moral": 11.3,
-      "tecnologia": 38.1
+      "religiao": 22.4,
+      "moral": 12.5,
+      "tecnologia": 36.9,
+      "europa": 31.2
     }
   },
   {
     "partyId": "pri",
     "vector": {
       "estrutura": 37.9,
-      "representacao": 41.8,
-      "poder": 63.9,
-      "imigracao": 48.1,
-      "diplomacia": 29.5,
+      "representacao": 44.2,
+      "poder": 61.5,
+      "imigracao": 41.0,
+      "diplomacia": 28.3,
       "intervencao": 75.2,
-      "economia": 57.9,
-      "controle": 49.2,
+      "economia": 55.5,
+      "controle": 42.1,
       "comercio": 51.8,
-      "religiao": 52.0,
-      "moral": 32.5,
-      "tecnologia": 50.0
+      "religiao": 60.3,
+      "moral": 34.9,
+      "tecnologia": 50.0,
+      "europa": 36.2
     }
   },
   {
     "partyId": "pan",
     "vector": {
       "estrutura": 59.3,
-      "representacao": 75.1,
-      "poder": 44.9,
-      "imigracao": 57.6,
+      "representacao": 72.8,
+      "poder": 46.0,
+      "imigracao": 51.7,
       "diplomacia": 43.3,
       "intervencao": 35.2,
-      "economia": 25.8,
-      "controle": 25.9,
+      "economia": 24.6,
+      "controle": 24.7,
       "comercio": 22.2,
-      "religiao": 25.8,
-      "moral": 25.3,
-      "tecnologia": 72.5
+      "religiao": 23.4,
+      "moral": 24.1,
+      "tecnologia": 72.5,
+      "europa": 41.2
     }
   },
   {
     "partyId": "partido-republicano-paulista",
     "vector": {
       "estrutura": 68.5,
-      "representacao": 31.7,
-      "poder": 68.6,
+      "representacao": 30.5,
+      "poder": 69.8,
       "imigracao": 65.0,
-      "diplomacia": 45.0,
+      "diplomacia": 49.8,
       "intervencao": 62.1,
-      "economia": 19.6,
-      "controle": 36.1,
+      "economia": 20.8,
+      "controle": 27.8,
       "comercio": 26.8,
-      "religiao": 57.5,
-      "moral": 17.9,
-      "tecnologia": 68.9
+      "religiao": 63.4,
+      "moral": 16.7,
+      "tecnologia": 66.5,
+      "europa": 31.2
     }
   },
   {
     "partyId": "psd-historico",
     "vector": {
       "estrutura": 46.2,
-      "representacao": 71.6,
-      "poder": 61.5,
+      "representacao": 70.4,
+      "poder": 62.7,
       "imigracao": 57.6,
-      "diplomacia": 45.7,
+      "diplomacia": 50.5,
       "intervencao": 41.2,
-      "economia": 55.4,
-      "controle": 71.9,
+      "economia": 54.2,
+      "controle": 68.3,
       "comercio": 61.0,
-      "religiao": 25.8,
+      "religiao": 27.0,
       "moral": 17.0,
-      "tecnologia": 61.8
+      "tecnologia": 61.8,
+      "europa": 40.0
     }
   },
   {
     "partyId": "dup",
     "vector": {
       "estrutura": 31.9,
-      "representacao": 83.5,
+      "representacao": 79.9,
       "poder": 66.3,
-      "imigracao": 74.1,
-      "diplomacia": 60.0,
+      "imigracao": 77.7,
+      "diplomacia": 66.0,
       "intervencao": 35.2,
-      "economia": 30.6,
-      "controle": 34.2,
+      "economia": 33.0,
+      "controle": 35.4,
       "comercio": 41.3,
-      "religiao": 10.5,
-      "moral": 11.3,
-      "tecnologia": 48.8
+      "religiao": 9.3,
+      "moral": 8.9,
+      "tecnologia": 50.0,
+      "europa": 3.8
     }
   },
   {
     "partyId": "lega-nord",
     "vector": {
       "estrutura": 87.9,
-      "representacao": 82.3,
-      "poder": 55.6,
-      "imigracao": 86.2,
-      "diplomacia": 42.6,
+      "representacao": 76.3,
+      "poder": 59.1,
+      "imigracao": 85.0,
+      "diplomacia": 43.8,
       "intervencao": 57.4,
-      "economia": 30.6,
-      "controle": 27.1,
+      "economia": 33.0,
+      "controle": 33.0,
       "comercio": 67.5,
-      "religiao": 34.1,
-      "moral": 31.3,
-      "tecnologia": 53.6
+      "religiao": 30.6,
+      "moral": 26.5,
+      "tecnologia": 53.6,
+      "europa": 11.2
     }
   },
   {
@@ -3448,135 +3496,143 @@
     "vector": {
       "estrutura": 53.3,
       "representacao": 85.9,
-      "poder": 30.6,
-      "imigracao": 17.6,
+      "poder": 25.8,
+      "imigracao": 15.2,
       "diplomacia": 21.7,
       "intervencao": 58.9,
-      "economia": 75.0,
-      "controle": 74.6,
+      "economia": 77.4,
+      "controle": 80.5,
       "comercio": 51.4,
-      "religiao": 77.4,
-      "moral": 87.1,
-      "tecnologia": 46.4
+      "religiao": 82.1,
+      "moral": 86.0,
+      "tecnologia": 45.2,
+      "europa": 75.0
     }
   },
   {
     "partyId": "partido-verde-reino-unido",
     "vector": {
       "estrutura": 62.9,
-      "representacao": 89.4,
-      "poder": 24.6,
+      "representacao": 90.6,
+      "poder": 18.7,
       "imigracao": 12.9,
-      "diplomacia": 16.9,
+      "diplomacia": 19.3,
       "intervencao": 64.9,
       "economia": 85.8,
-      "controle": 75.8,
+      "controle": 79.3,
       "comercio": 70.5,
-      "religiao": 79.8,
+      "religiao": 83.3,
       "moral": 88.3,
-      "tecnologia": 22.9
+      "tecnologia": 21.7,
+      "europa": 66.2
     }
   },
   {
     "partyId": "snp",
     "vector": {
       "estrutura": 73.6,
-      "representacao": 88.2,
-      "poder": 35.3,
-      "imigracao": 24.8,
-      "diplomacia": 18.1,
+      "representacao": 85.9,
+      "poder": 30.6,
+      "imigracao": 23.6,
+      "diplomacia": 22.9,
       "intervencao": 60.1,
       "economia": 72.7,
       "controle": 66.2,
       "comercio": 37.1,
-      "religiao": 65.5,
+      "religiao": 66.7,
       "moral": 77.6,
-      "tecnologia": 45.2
+      "tecnologia": 42.9,
+      "europa": 71.2
     }
   },
   {
     "partyId": "union-civica-radical",
     "vector": {
       "estrutura": 47.4,
-      "representacao": 85.9,
-      "poder": 42.5,
-      "imigracao": 35.5,
-      "diplomacia": 33.6,
+      "representacao": 84.7,
+      "poder": 37.7,
+      "imigracao": 33.1,
+      "diplomacia": 37.1,
       "intervencao": 58.9,
-      "economia": 55.6,
-      "controle": 52.1,
+      "economia": 53.2,
+      "controle": 49.7,
       "comercio": 42.5,
-      "religiao": 57.1,
-      "moral": 63.3,
-      "tecnologia": 54.8
+      "religiao": 60.7,
+      "moral": 62.1,
+      "tecnologia": 57.1,
+      "europa": 60.0
     }
   },
   {
     "partyId": "csu",
     "vector": {
       "estrutura": 61.7,
-      "representacao": 76.3,
-      "poder": 68.7,
-      "imigracao": 76.7,
-      "diplomacia": 50.5,
+      "representacao": 72.8,
+      "poder": 69.9,
+      "imigracao": 80.2,
+      "diplomacia": 56.4,
       "intervencao": 40.0,
-      "economia": 37.7,
-      "controle": 40.2,
+      "economia": 36.5,
+      "controle": 36.6,
       "comercio": 44.9,
-      "religiao": 25.8,
-      "moral": 31.3,
-      "tecnologia": 56.0
+      "religiao": 23.4,
+      "moral": 27.7,
+      "tecnologia": 58.3,
+      "europa": 56.2
     }
   },
   {
     "partyId": "forza-italia",
     "vector": {
       "estrutura": 35.5,
-      "representacao": 79.9,
-      "poder": 42.5,
+      "representacao": 74.0,
+      "poder": 44.9,
       "imigracao": 63.6,
-      "diplomacia": 41.0,
+      "diplomacia": 48.1,
       "intervencao": 38.8,
       "economia": 24.6,
       "controle": 28.3,
       "comercio": 29.4,
-      "religiao": 29.4,
-      "moral": 34.9,
-      "tecnologia": 66.5
+      "religiao": 28.2,
+      "moral": 30.1,
+      "tecnologia": 68.9,
+      "europa": 77.5
     }
   },
   {
     "partyId": "avante",
     "vector": {
       "estrutura": 48.6,
-      "representacao": 79.9,
+      "representacao": 78.7,
       "poder": 58.0,
-      "imigracao": 45.7,
+      "imigracao": 42.1,
       "diplomacia": 47.9,
       "intervencao": 50.6,
-      "economia": 48.4,
-      "controle": 55.7,
+      "economia": 49.6,
+      "controle": 59.2,
       "comercio": 52.0,
       "religiao": 38.9,
-      "moral": 36.0,
-      "tecnologia": 65.3
+      "moral": 34.9,
+      "tecnologia": 65.3,
+      "europa": 40.0
     }
   },
   {
     "partyId": "refah-partisi",
     "vector": {
       "estrutura": 28.3,
-      "representacao": 64.4,
-      "poder": 56.8,
-      "imigracao": 49.1,
+      "representacao": 63.2,
+      "poder": 54.4,
+      "imigracao": 40.8,
       "diplomacia": 61.7,
       "intervencao": 43.1,
-      "economia": 59.0,
-      "controle": 68.3,
+      "economia": 57.8,
+      "controle": 71.9,
       "comercio": 75.2,
       "religiao": 10.5,
       "moral": 12.5,
-      "tecnologia": 59.4
+      "tecnologia": 60.6,
+      "europa": 18.8
     }
   },
   {
@@ -3584,16 +3640,17 @@
     "vector": {
       "estrutura": 22.0,
       "representacao": 32.9,
-      "poder": 75.7,
-      "imigracao": 81.4,
-      "diplomacia": 71.9,
+      "poder": 76.9,
+      "imigracao": 80.2,
+      "diplomacia": 74.3,
       "intervencao": 26.9,
-      "economia": 25.6,
-      "controle": 56.4,
+      "economia": 28.0,
+      "controle": 49.3,
       "comercio": 57.4,
-      "religiao": 24.6,
+      "religiao": 27.0,
       "moral": 6.3,
-      "tecnologia": 68.9
+      "tecnologia": 68.9,
+      "europa": 88.8
     }
   },
   {
@@ -4557,17 +4614,18 @@
     "partyId": "revolution-nationale-etat-francais-1940",
     "vector": {
       "estrutura": 17.5,
-      "representacao": 25.7,
-      "poder": 81.4,
-      "imigracao": 77.7,
-      "diplomacia": 80.2,
+      "representacao": 23.3,
+      "poder": 86.2,
+      "imigracao": 81.3,
+      "diplomacia": 74.3,
       "intervencao": 13.8,
       "economia": 56.6,
-      "controle": 82.6,
+      "controle": 77.9,
       "comercio": 83.6,
-      "religiao": 48.6,
-      "moral": 26.8,
-      "tecnologia": 68.9
+      "religiao": 33.1,
+      "moral": 25.6,
+      "tecnologia": 65.3,
+      "europa": 12.5
     }
   },
   {

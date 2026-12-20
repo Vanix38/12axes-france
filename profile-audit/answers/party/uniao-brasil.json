@@ -32,7 +32,7 @@
       "representacao_20": "D",
       "representacao_11": "D",
       "representacao_04": "D",
-      "representacao_03": "CT",
+      "representacao_03": "D",
       "representacao_08": "DT",
       "representacao_12": "D",
       "representacao_17": "DT",
@@ -64,20 +64,20 @@
       "poder_16": "C",
       "poder_11": "C",
       "poder_06": "D",
-      "poder_01": "CT",
+      "poder_01": "C",
       "poder_19": "D",
       "poder_04": "C",
       "poder_10": "C",
       "poder_05": "CT",
       "poder_07": "D",
-      "poder_09": "D",
+      "poder_09": "C",
       "poder_08": "DT"
     }
   },
   "imigracao": {
     "personaBrief": "Nacionalismo brasileiro moderado, sem pauta anti-imigração; apoia a Operação Acolhida e a integração pelo idioma e pelo trabalho, sem exigir abandono de costumes.",
     "answers": {
-      "imigracao_09": "N",
+      "imigracao_09": "C",
       "imigracao_10": "C",
       "imigracao_06": "C",
       "imigracao_19": "D",
@@ -87,16 +87,16 @@
       "imigracao_20": "D",
       "imigracao_17": "D",
       "imigracao_13": "C",
-      "imigracao_11": "C",
+      "imigracao_11": "D",
       "imigracao_08": "D",
       "imigracao_02": "D",
       "imigracao_18": "D",
       "imigracao_05": "D",
-      "imigracao_03": "DT",
-      "imigracao_01": "C",
+      "imigracao_03": "D",
+      "imigracao_01": "N",
       "imigracao_14": "C",
       "imigracao_16": "C",
-      "imigracao_12": "C"
+      "imigracao_12": "D"
     }
   },
   "diplomacia": {
@@ -163,9 +163,9 @@
       "economia_17": "C",
       "economia_12": "C",
       "economia_04": "D",
-      "economia_11": "C",
+      "economia_11": "D",
       "economia_18": "CT",
-      "economia_15": "DT",
+      "economia_15": "D",
       "economia_20": "C",
       "economia_01": "DT",
       "economia_10": "DT",
@@ -177,7 +177,7 @@
   "controle": {
     "personaBrief": "Apoiou teto de gastos e independência do Banco Central e quer menos impostos e regulação, sem radicalismo libertário; mantém salário mínimo legal e aceita incentivos setoriais pontuais.",
     "answers": {
-      "controle_05": "D",
+      "controle_05": "DT",
       "controle_20": "C",
       "controle_19": "C",
       "controle_14": "C",
@@ -192,10 +192,10 @@
       "controle_13": "DT",
       "controle_01": "D",
       "controle_11": "D",
-      "controle_03": "DT",
+      "controle_03": "D",
       "controle_15": "D",
       "controle_12": "N",
-      "controle_18": "DT",
+      "controle_18": "C",
       "controle_09": "D"
     }
   },
@@ -230,7 +230,7 @@
       "religiao_02": "D",
       "religiao_11": "D",
       "religiao_19": "C",
-      "religiao_03": "C",
+      "religiao_03": "D",
       "religiao_10": "C",
       "religiao_13": "D",
       "religiao_12": "C",
@@ -286,7 +286,7 @@
       "tecnologia_05": "CT",
       "tecnologia_04": "N",
       "tecnologia_16": "D",
-      "tecnologia_07": "D",
+      "tecnologia_07": "C",
       "tecnologia_08": "D",
       "tecnologia_03": "C",
       "tecnologia_15": "C",
@@ -305,5 +305,30 @@
     "economia": "C",
     "mundo": "B",
     "tecnologia": "D"
+  },
+  "europa": {
+    "personaBrief": "Defende o Mercosul como zona de livre-comércio e o acordo com a UE pelo agronegócio, mas rejeita moeda comum, instituições supranacionais e perda de soberania do Brasil.",
+    "answers": {
+      "europa_01": "D",
+      "europa_02": "D",
+      "europa_03": "D",
+      "europa_04": "C",
+      "europa_05": "D",
+      "europa_06": "C",
+      "europa_07": "D",
+      "europa_08": "C",
+      "europa_09": "D",
+      "europa_10": "C",
+      "europa_11": "D",
+      "europa_12": "C",
+      "europa_13": "D",
+      "europa_14": "C",
+      "europa_15": "N",
+      "europa_16": "C",
+      "europa_17": "D",
+      "europa_18": "C",
+      "europa_19": "D",
+      "europa_20": "D"
+    }
   }
 }
