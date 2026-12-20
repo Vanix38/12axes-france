@@ -19,7 +19,7 @@
     "historical": false,
     "period": "",
     "vector": null,
-    "religions": []
+    "religions": ["protestant", "catholic"]
   },
   {
     "id": "mexico",
@@ -1913,7 +1913,7 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg",
     "flagNote": "Bandeira nacional do Peru.",
-    "religions": []
+    "religions": ["catholic"]
   },
   {
     "id": "paraguai",
@@ -2057,7 +2057,7 @@
     "flagSourceName": "Wikimedia Commons",
     "flagSourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Wyoming.svg",
     "flagNote": "Bandeira do estado de Wyoming (Estados Unidos) usada como referência visual da região.",
-    "religions": []
+    "religions": ["protestant", "catholic"]
   },
   {
     "id": "peru-fujimorista",

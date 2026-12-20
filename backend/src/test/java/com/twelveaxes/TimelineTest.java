@@ -12,6 +12,7 @@ import com.twelveaxes.service.QuizDataService;
 import com.twelveaxes.service.ScoringService;
 import com.twelveaxes.service.TimelineService;
 import java.util.List;
+import java.util.Map;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -99,7 +100,13 @@ class TimelineTest {
     @Test
     void profilesLandInTheEraOfTheirDeathOrOrigin() {
         boolean sawParty = false;
-        for (TimelineEra era : timeline(null, true)) {
+        // Com as respostas "mixed" nenhum partido entra nos cartoes desde a reauditoria;
+        // o vetor de um partido garante que ao menos um partido seja verificado.
+        List<AxisResult> partyAxes = axisResults(
+                dataService.getPartyProfiles().get("partido-dos-trabalhadores").vector());
+        List<TimelineEra> eras = new java.util.ArrayList<>(timeline(null, true));
+        eras.addAll(timelineService.build(partyAxes, "pt", null, true));
+        for (TimelineEra era : eras) {
             for (TimelineEntry entry : era.entries()) {
                 int year;
                 if (entry.personality() != null) {
@@ -143,5 +150,17 @@ class TimelineTest {
     // Pais atual = seculo XXI; historico = primeiro ano do periodo.
     private static int originYear(Country country) {
         return country.historical() ? EraResolver.startYear(country.period()).orElseThrow() : 2000;
+    }
+
+    private List<AxisResult> axisResults(Map<String, Double> vector) {
+        return dataService.getAxes().stream()
+                .map(axis -> {
+                    double leftPercent = vector.getOrDefault(axis.id(), 50.0);
+                    double rightPercent = Math.round((100.0 - leftPercent) * 10.0) / 10.0;
+                    String dominantPole = leftPercent >= rightPercent ? axis.leftPole() : axis.rightPole();
+                    return new AxisResult(axis.id(), axis.label(), axis.leftPole(), axis.rightPole(),
+                            leftPercent, rightPercent, dominantPole, "");
+                })
+                .toList();
     }
 }
